@@ -223,7 +223,8 @@ def test_write_interpolation_cites_only_the_admitted():
     assert comb.node_type == "combiner"
     it = P.interpolation_of(g, comb.node_id)
     assert P.INTERP_KEY not in comb.data                       # MICRO-PT18: properties of the combiner
-    assert it["method"] == "rst" and it["params"] == {"tension": 200, "smooth": 0, "normalization": "grass"}  # PT12
+    assert it["method"] == "rst" and it["params"] == {"tension": 200, "smooth": 0, "normalization": "grass",
+                                                       "residual_tolerance": 0.001}  # PT12; PT23 tolerance
     assert "v.surf.rst" in it["tool"]
     assert it["filter"]["admitted"] == ["PQ1"] and set(it["filter"]["excluded"]) == {"PQ2", "PQ3", "PQ5"}
     assert sorted(it["filter"]["excluded_extractors"]) == ["X6", "X7", "X8"]

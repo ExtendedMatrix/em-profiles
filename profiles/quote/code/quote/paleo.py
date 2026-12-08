@@ -46,6 +46,51 @@ DEFAULT_CLASS_STEP = C.DEFAULT_CLASS_STEP
 #: the plugin, the first software line of what it computes
 PLUGIN = {"name": "quote", "version": "0.1.0"}
 RESIDUAL_TOLERANCE = C.RESIDUAL_TOLERANCE
+#: the key of the tolerance among the profile's ``computation_parameters`` and
+#: among the combiner's ``computation_parameter`` (MICRO-PT23)
+TOLERANCE_KEY = "residual_tolerance"
+
+
+def declared_tolerance() -> Dict[str, Any]:
+    """THE TOLERANCE OF THE REFUSAL AS THE PROFILE «quote» DECLARES IT
+    (MICRO-PT23, E.D. 8 Dec 2026): ``computation_parameters`` of the package
+    this code came with (``data/profile.json`` beside ``code/``), else of the
+    profile «quote» installed, else :data:`RESIDUAL_TOLERANCE` (1 mm).
+    ``{value, origin, note}`` — ``origin`` ``declared`` when a profile says
+    it, ``default`` otherwise (the origins of ``params_origin``)."""
+    import json
+    from pathlib import Path
+
+    def _from(manifest: Any, where: str) -> Optional[Dict[str, Any]]:
+        for p in (manifest or {}).get("computation_parameters") or []:
+            if isinstance(p, dict) and p.get("key") == TOLERANCE_KEY and isinstance(p.get("value"), (int, float)):
+                v = float(p["value"])
+                if v > 0:
+                    return {"value": v, "origin": "declared",
+                            "note": f"profile quote {manifest.get('version') or ''} ({where})".replace("  ", " ")}
+        return None
+
+    here = Path(__file__).resolve().parents[2] / "data" / "profile.json"
+    try:
+        got = _from(json.loads(here.read_text(encoding="utf-8")), "computation_parameters")
+        if got:
+            return got
+    except (OSError, ValueError):
+        pass
+    try:
+        from s3dgraphy.profiles import store
+        prof = store.find("quote")
+        got = _from(prof.manifest if prof is not None else None, "computation_parameters, installed")
+        if got:
+            return got
+    except Exception:  # noqa: BLE001 — no store, no profile: the default
+        pass
+    return {"value": float(RESIDUAL_TOLERANCE), "origin": "default",
+            "note": "1 mm: no profile «quote» declares residual_tolerance"}
+
+
+def _mm(v: float) -> str:
+    return f"{v * 1000:g} mm"
 
 
 class SurfaceRefused(ValueError):
@@ -56,9 +101,16 @@ class SurfaceRefused(ValueError):
     ``tolerance``; ``en`` / ``it`` the message."""
 
     def __init__(self, *, point: Dict[str, Any], residual: float, tension: Any, suggested: Optional[float],
-                 tolerance: float, n: int):
+                 tolerance: float, n: int, tolerance_origin: str = "given"):
         self.point, self.residual, self.tension, self.suggested = point, residual, tension, suggested
-        self.tolerance, self.n = tolerance, n
+        self.tolerance, self.n, self.tolerance_origin = tolerance, n, tolerance_origin
+        # MICRO-PT23: the message says the tolerance used and where it comes from
+        en_t = {"profile": f"tolerance {_mm(tolerance)}, declared in the profile «quote»",
+                "default": f"tolerance {_mm(tolerance)}, the default"}.get(tolerance_origin,
+                                                                           f"tolerance {_mm(tolerance)}")
+        it_t = {"profile": f"tolleranza {_mm(tolerance)}, dichiarata nel profilo «quote»",
+                "default": f"tolleranza {_mm(tolerance)}, quella predefinita"}.get(tolerance_origin,
+                                                                                  f"tolleranza {_mm(tolerance)}")
         who = point.get("name") or point.get("extractor")
         z = point.get("z")
         miss = abs(residual)
@@ -70,22 +122,37 @@ class SurfaceRefused(ValueError):
             it_s = "neanche una tensione più alta passa: controlla i punti (due quote troppo vicine?)"
         self.en = (f"The surface does not pass through its points, so it is not written: at {who} "
                    f"({point.get('extractor')}) it misses the height {z:.3f} m by {miss:.3f} m "
-                   f"(tolerance {tolerance:g} m) with tension {tension:g} and smoothing 0 — at this tension the "
+                   f"({en_t}) with tension {tension:g} and smoothing 0 — at this tension the "
                    f"system is ill-conditioned; {en_s}.")
         self.it = (f"La superficie non passa per i suoi punti, quindi non viene scritta: a {who} "
                    f"({point.get('extractor')}) manca la quota {z:.3f} m di {miss:.3f} m "
-                   f"(tolleranza {tolerance:g} m) con tensione {tension:g} e smussamento 0 — a questa tensione il "
+                   f"({it_t}) con tensione {tension:g} e smussamento 0 — a questa tensione il "
                    f"sistema è mal condizionato; {it_s}.")
         super().__init__(self.en)
 
 
+def _tolerance(given: Optional[float]) -> Dict[str, Any]:
+    """The tolerance of a computation: the caller's (declared by whoever asks)
+    or the profile's (:func:`declared_tolerance`)."""
+    if given is not None:
+        return {"value": float(given), "origin": "declared", "note": "given with the request", "said": "given"}
+    got = declared_tolerance()
+    return dict(got, said="profile" if got["origin"] == "declared" else "default")
+
+
+def _applies(method: str, params: Dict[str, Any]) -> bool:
+    """The tolerance applies to an RST with smoothing 0 only (MICRO-PT21)."""
+    return method == "rst" and float(params.get("smooth", 0.0) or 0.0) == 0.0
+
+
 def _refuse_if_off(cited: Sequence[Dict[str, Any]], method: str, params: Dict[str, Any],
-                   polygons: Optional[Sequence[Dict[str, Any]]], tolerance: float) -> None:
+                   polygons: Optional[Sequence[Dict[str, Any]]], tolerance: float,
+                   tolerance_origin: str = "given") -> None:
     """Refuse (:class:`SurfaceRefused`) an RST with smoothing 0 whose surface
     misses one of its points by more than ``tolerance``; the points of a
     polygon are checked with their own model. A smoothing > 0 does not pass
     on the points by design; IDW passes by construction."""
-    if method != "rst" or float(params.get("smooth", 0.0) or 0.0) != 0.0:
+    if not _applies(method, params):
         return
     groups: List[List[int]] = []
     if polygons:
@@ -106,6 +173,7 @@ def _refuse_if_off(cited: Sequence[Dict[str, Any]], method: str, params: Dict[st
                                         if r["residuals"][r["worst"]] is not None else None},
                                  residual=r["residuals"][r["worst"]] or float("inf"),
                                  tension=float(params.get("tension")), n=len(pts), tolerance=tolerance,
+                                 tolerance_origin=tolerance_origin,
                                  suggested=C.min_passing_tension(pts, params, tolerance=tolerance))
 
 
@@ -142,7 +210,7 @@ def write_interpolation(graph: Any, extractor_ids: Sequence[str], *, method: str
                         cell: Optional[float] = None, k: int = 5, seed: int = 1,
                         author: Optional[str] = None, act_start: Optional[str] = None,
                         params_origin: Optional[Dict[str, Dict[str, Any]]] = None,
-                        tolerance: float = RESIDUAL_TOLERANCE) -> Dict[str, Any]:
+                        tolerance: Optional[float] = None) -> Dict[str, Any]:
     """«Interpolate the spot heights…»: a CombinerNode that ``combines`` the
     ADMITTED extractors and a USV/s whose PropertyNode ``palaeosurface`` has
     the combiner as its provenance; the cross-validation and the check of the
@@ -153,7 +221,10 @@ def write_interpolation(graph: Any, extractor_ids: Sequence[str], *, method: str
     named in the filter, not cited, still in the graph. An RST with smoothing
     0 whose surface misses one of its points by more than ``tolerance`` is
     REFUSED before anything is written (:class:`SurfaceRefused`: which point,
-    by how much, the smallest tension that passes — MICRO-PT21). ``{combiner_id,
+    by how much, the smallest tension that passes — MICRO-PT21); ``tolerance``
+    None = the one the profile «quote» declares (:func:`declared_tolerance`,
+    MICRO-PT23), archived with the parameters (``residual_tolerance``, a
+    ``computation_parameter``) whenever it applied. ``{combiner_id,
     unit_id, property_id, cited, excluded, cross_validation, checks}``."""
     if method not in METHODS:
         raise ValueError(f"method {method!r}: one of {', '.join(METHODS)}")
@@ -183,7 +254,8 @@ def write_interpolation(graph: Any, extractor_ids: Sequence[str], *, method: str
             raise ValueError(f"params_origin[{k2!r}]: an origin among {', '.join(G.PARAM_ORIGINS)}")
         origins[k2] = dict(o)
     pts = _xyz(cited)
-    _refuse_if_off(cited, method, params, polygons, tolerance)
+    tol = _tolerance(tolerance)
+    _refuse_if_off(cited, method, params, polygons, tol["value"], tol["said"])
     crs = crs or next((s["crs"] for s in cited if s.get("crs")), None)
     g = C.grid_spec(pts, cell=cell)
     surf = C.interpolate(pts, method=method, params=params, grid=g, polygons=polygons, crs=crs)
@@ -191,6 +263,11 @@ def write_interpolation(graph: Any, extractor_ids: Sequence[str], *, method: str
     checks = C.check_limits(surf, excluded)
     cat = category or next((s.get("category") for s in cited if s.get("category")), None)
     key = G.stable_key(cat, epoch, method, sorted(s["extractor"] for s in cited), sorted(params.items()))
+    # the tolerance is a parameter of the computation (not of the surface: the
+    # key above does not see it) — archived only where it applied (MICRO-PT23)
+    if _applies(method, params):
+        params[TOLERANCE_KEY] = tol["value"]
+        origins[TOLERANCE_KEY] = {"origin": tol["origin"], "note": tol["note"]}
     codes_seen = sorted({s["code"] or "—" for s in spots})
     descriptor = {
         "category": cat, "method": method, "tool": _tool(method, params),
@@ -241,8 +318,11 @@ def calibrate_combiner(graph: Any, combiner_id: str, reference: Sequence[Sequenc
                               reference_name=reference_name)
     params["tension"] = cal["best"]["tension"]
     params["smooth"] = 0.0
-    # MICRO-PT21: a calibrated tension that misses the points is refused too
-    _refuse_if_off(G.points_of(graph, it["cited"]), "rst", params, None, RESIDUAL_TOLERANCE)
+    # MICRO-PT21: a calibrated tension that misses the points is refused too;
+    # MICRO-PT23: with the tolerance the profile declares, archived with it
+    tol = _tolerance(None)
+    _refuse_if_off(G.points_of(graph, it["cited"]), "rst", params, None, tol["value"], tol["said"])
+    params[TOLERANCE_KEY] = tol["value"]
     origin: Dict[str, Any] = {"origin": "calibrated",
                               "calibration": {k2: cal[k2] for k2 in ("metric", "normalization", "smooth", "npmin",
                                                                       "dnorm_m", "reference", "curve", "best")}}
@@ -252,6 +332,7 @@ def calibrate_combiner(graph: Any, combiner_id: str, reference: Sequence[Sequenc
     po = dict(it.get("params_origin") or {})
     po["tension"] = origin
     po["smooth"] = {"origin": "declared", "note": "0: the surface passes exactly on the points (v.surf.rst smooth=0)"}
+    po[TOLERANCE_KEY] = {"origin": tol["origin"], "note": tol["note"]}
     cv = C.cross_validate(pts, method="rst", params=params, k=k, seed=seed)
     surf = C.interpolate(pts, method="rst", params=params, grid=it.get("grid"), crs=it.get("crs"))
     excluded = G.points_of(graph, (it.get("filter") or {}).get("excluded_extractors") or [])
@@ -762,7 +843,8 @@ def thickness_check(graph: Any, bottom: str, *, field: str = "ATTGEO", base_dir:
 
 __all__ = [
     "DEFAULT_ADMITTED", "METHODS", "DEFAULT_TENSION", "NORMALIZATIONS", "DEFAULT_NORMALIZATION", "GRASS_NPMIN",
-    "NODATA", "CHAIN_FOLDER", "DEFAULT_CLASS_STEP", "RESIDUAL_TOLERANCE", "SurfaceRefused",
+    "NODATA", "CHAIN_FOLDER", "DEFAULT_CLASS_STEP", "RESIDUAL_TOLERANCE", "TOLERANCE_KEY", "declared_tolerance",
+    "SurfaceRefused",
     "write_interpolation", "calibrate_combiner", "read_raster", "import_surface", "surface_of", "full_surface",
     "surface_at", "export_dem", "palaeo_contours", "to_scene", "surface_mesh", "thickness_grid",
     "write_burial_map", "thickness_check", "residuals",

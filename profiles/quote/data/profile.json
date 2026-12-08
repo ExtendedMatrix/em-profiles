@@ -113,6 +113,25 @@
     }
   ],
   "visual_rules": {},
+  "computation_parameters": [
+    {
+      "key": "residual_tolerance",
+      "value": 0.001,
+      "unit": "m",
+      "applies_to": {
+        "method": "rst",
+        "smooth": 0
+      },
+      "label": {
+        "it": "Tolleranza sui punti",
+        "en": "Tolerance on the points"
+      },
+      "description": {
+        "it": "Di quanto una superficie RST con smussamento 0 può mancare uno dei suoi punti quota ed essere ancora scritta (le quote sono scritte al millimetro). Oltre, la superficie è rifiutata. Con smussamento la superficie non deve passare per i punti e la tolleranza non si applica. Il valore usato è archiviato fra i parametri di calcolo del combinatore (computation_parameter).",
+        "en": "How far an RST surface with smoothing 0 may miss one of its spot heights and still be written (the heights are written to the millimetre). Beyond it the surface is refused. With smoothing the surface need not pass through the points and the tolerance does not apply. The value used is archived among the combiner's computation parameters (computation_parameter)."
+      }
+    }
+  ],
   "color_schemes": [
     {
       "id": "quote:pq",

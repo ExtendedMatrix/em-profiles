@@ -68,6 +68,7 @@ know»). A 0.1 manifest is still read by every 0.2 tool.
 | labels, help, examples | texts in the manifest | `languages`, `i18n/`, `help/`, `examples/` (§5.10) |
 | node and edge types | yes | **suspended in EM 1.6** (§5.11) |
 | plugins | pointers | unchanged; a plugin a profile needs is in `requires.plugins` |
+| computation parameters | — | **`computation_parameters`**, declared values a package's code reads (§5.13) |
 | dependencies | — | **`requires`** (§4.3) |
 | licences | one `license` | `license` + **`parts`** (§4.4) |
 | distribution | the folder | the folder **and** the archive with its envelope `em-extension.toml` (§6) |
@@ -494,6 +495,19 @@ architecture, the versions it speaks, whether it `writes`). A plugin that
 declares `writes: false` declares no writing capability. A plugin the
 profile **needs** is named in `requires.plugins`; one that travels with it is
 the `[code]` section of the same archive (§6.4).
+
+### 5.13 Computation parameters (`computation_parameters`)
+
+A package whose code computes may **declare** the parameters of its
+computations that belong to the community, not to the code: `key` (lower
+case), `value`, `unit`, `applies_to` (when it is used, e.g. `{"method": "rst",
+"smooth": 0}`), `label`, `description`. A declaration, never code: the
+plugin reads it and falls back on its own default when no profile declares
+it; a computation archives the value it **used** as a `computation_parameter`
+of its combiner (origin `declared` with the profile named, or `default`),
+beside the others (the tension). Example: the profile `quote` declares
+`residual_tolerance` = 0.001 m — how far an RST surface with smoothing 0 may
+miss one of its points and still be written (MICRO-PT23, 8 December 2026).
 
 ## 6. The archive and its envelope (`em-extension.toml`)
 
@@ -964,7 +978,8 @@ package in `profiles/`.
   good practice, encouraged and never required: the code of a package stamps
   the artifacts it derives (`ctx.stamp`, `em` API 1.2; §6.7), and the
   validator advises the code that writes files and stamps none (19 November
-  2026, G-5).
+  2026, G-5). `computation_parameters`, the parameters of a package's
+  computations declared by the community (§5.13; 8 December 2026, MICRO-PT23).
 - **0.1 — 25 October 2026 (Editor's Draft).** First draft: the manifest, the
   PROF correspondence, the five kinds of content, the fallback, the three axes
   of version, the declaration in the em.json header.

@@ -262,7 +262,8 @@ def test_the_interpolation_declares_phi_and_passes_on_the_points():
     geo = [s["extractor"] for s in P.spot_heights(g) if s["category"] == "GEO"]
     r = P.write_interpolation(g, geo, category="GEO", epoch="EP.G", crs=CRS)
     it = P.interpolation_of(g, r["combiner_id"])
-    assert it["params"] == {"tension": 1800.0, "smooth": 0.0, "normalization": "grass"}
+    assert it["params"] == {"tension": 1800.0, "smooth": 0.0, "normalization": "grass",
+                            "residual_tolerance": 0.001}  # MICRO-PT23: the tolerance used, archived
     assert it["phi_per_m"] > 0 and "dnorm" in it["tool"]
     prop = g.find_node_by_id(r["property_id"])
     assert prop.name == "palaeosurface" and prop.property_type == "palaeosurface"
