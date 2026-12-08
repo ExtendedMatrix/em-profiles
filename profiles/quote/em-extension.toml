@@ -4,9 +4,9 @@ version = "0.1.0"
 name = "Quote"
 tagline = "Spot heights from cores, maps and testimonies"
 maintainer = "Emanuel Demetrescu (CNR-ISPC)"
-license = ["SPDX:CC-BY-4.0"]
+license = ["SPDX:CC-BY-4.0", "SPDX:GPL-3.0-or-later"]
 em_api_min = "1.2"
-type = "community-package"
+type = "mixed"
 
 [requires]
 core = { em = ">=1.6,<1.7" }
@@ -23,3 +23,92 @@ profile = "profile.json"
   license = "SPDX:CC-BY-4.0"
   tier = "A"
   digest = "sha256:50e3252495d41e7fa5436b18ae652ad0d5236754d023c6cf46917c53f1c429e6"
+
+[code]
+version = "0.1.0"
+root = "code/"
+license = "SPDX:GPL-3.0-or-later"
+entry = "quote:plugin"
+hosts = ["emstudio", "blender", "server"]
+  [code.permissions]
+  files = "Reads rasters and contours, writes the DEM, contours, mesh"
+  [code.descriptor]
+  host = "emstudio-side"
+  transport = ["direct"]
+  capabilities = ["read-graph", "write-graph"]
+  provenance = "derivation"
+  [[code.commands]]
+  id = "quote.interpolate"
+  label = { en = "Interpolate the spot heights", it = "Interpola i punti quota" }
+  writes = true
+  in = []
+  slots = [
+    { name = "category", kind = "string", required = false },
+    { name = "extractors", kind = "string", required = false },
+    { name = "method", kind = "string", required = false },
+    { name = "params", kind = "string", required = false },
+    { name = "admitted", kind = "string", required = false },
+    { name = "epoch", kind = "id", required = false },
+    { name = "name", kind = "string", required = false },
+  ]
+  [[code.commands]]
+  id = "quote.calibrate"
+  label = { en = "Calibrate the tension", it = "Tara la tensione" }
+  writes = true
+  in = []
+  slots = [
+    { name = "unit", kind = "id" },
+    { name = "path", kind = "path" },
+    { name = "level_field", kind = "string", required = false },
+    { name = "remembered", kind = "string", required = false },
+  ]
+  [[code.commands]]
+  id = "quote.dem"
+  label = { en = "Export the DEM (GeoTIFF)", it = "Esporta il DEM (GeoTIFF)" }
+  writes = true
+  in = []
+  slots = [{ name = "unit", kind = "id" }, { name = "folder", kind = "path" }, { name = "at", kind = "string", required = false }]
+  [[code.commands]]
+  id = "quote.contours"
+  label = { en = "Contour lines", it = "Curve di livello" }
+  writes = true
+  in = []
+  slots = [
+    { name = "unit", kind = "id" },
+    { name = "folder", kind = "path" },
+    { name = "interval", kind = "number", required = false },
+    { name = "at", kind = "string", required = false },
+  ]
+  [[code.commands]]
+  id = "quote.mesh"
+  label = { en = "Mesh of the surface", it = "Mesh della superficie" }
+  writes = true
+  in = []
+  slots = [
+    { name = "unit", kind = "id" },
+    { name = "folder", kind = "path" },
+    { name = "url", kind = "string", required = false },
+    { name = "at", kind = "string", required = false },
+  ]
+  [[code.commands]]
+  id = "quote.burial"
+  label = { en = "Carta degli interri", it = "Carta degli interri" }
+  writes = true
+  in = []
+  slots = [
+    { name = "top", kind = "id" },
+    { name = "bottom", kind = "id" },
+    { name = "folder", kind = "path" },
+    { name = "step", kind = "number", required = false },
+    { name = "at", kind = "string", required = false },
+  ]
+  [[code.commands]]
+  id = "quote.attgeo"
+  label = { en = "Control on the boreholes (ATTGEO)", it = "Controllo sui sondaggi (ATTGEO)" }
+  writes = false
+  in = []
+  slots = [
+    { name = "unit", kind = "id" },
+    { name = "field", kind = "string", required = false },
+    { name = "folder", kind = "path", required = false },
+  ]

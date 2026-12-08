@@ -3,11 +3,14 @@ quote — a community package of Extended Matrix
 Copyright 2026 Consiglio Nazionale delle Ricerche — Istituto di Scienze del
 Patrimonio Culturale (CNR-ISPC).
 
-data/ (the profile, the vocabulary of the categories, the colour schemes, the
-import mappings, the strings, the help and the examples) — Creative Commons
-Attribution 4.0 International (CC-BY-4.0),
-https://creativecommons.org/licenses/by/4.0/
+Two licences, because there are two things:
 
-The package has no code yet. The computations on spot heights (tension spline,
-DEM, contours, carta degli interri) will come as its plugin, under code/, with
-their own licence (MICRO-PT17).
+* data/ (the profile, the vocabulary of the categories, the colour schemes,
+  the import mappings, the strings, the help and the examples) — Creative
+  Commons Attribution 4.0 International (CC-BY-4.0),
+  https://creativecommons.org/licenses/by/4.0/
+* code/ (the plugin and its computing core, quote_core: the tension spline,
+  the DEM, the contours, the mesh, the carta degli interri — they came out of
+  s3Dgraphy with MICRO-PT17) — GNU General Public License, version 3 or (at
+  your option) any later version (GPL-3.0-or-later),
+  https://www.gnu.org/licenses/gpl-3.0.html

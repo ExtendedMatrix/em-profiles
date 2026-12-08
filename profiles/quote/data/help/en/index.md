@@ -23,7 +23,19 @@ bottom heights in the **epoch** of its category.
 | extractor, region, heights, the time it refers to, campaign; the generic mapped import; circles or extruded | the **core** (s3Dgraphy, EMStudio) | it is grammar: it holds for every community |
 | the vocabulary of PQ types | **ExtendedMatrix/vocabularies** (`em-spot-height-type`) | it serves several communities: the package cites it, does not copy it |
 | the Metro C categories, the colours, the example mappings | **this package** | they are a community's: another brings its own without touching the core |
-| tension spline, DEM, contours, carta degli interri | the package's **plugin** (MICRO-PT17) | computations outside the closed set of SPEC §5.4 |
+| definitions (extractor with `spot_height`, combiner with `interpolation`, USV/s, property `palaeosurface`), connections, graph queries (an epoch's palaeosurface, cores, campaigns, anomalies), declarative visual rules (ramps, render modes), structural validation (`paleosurface.check`), the pointer to the PQ vocabulary, RDF; the results are **resources** (DEM, contours, mesh, carta degli interri: gis_layer or proxy with their DTC) | the **core**, `s3dgraphy.paleosurface` | it is the language: whoever reads a graph must understand it without the plugin |
+| the algorithm and everything that produces or reads numbers on grids: regularised spline with tension, IDW, cross-validation, tension calibration, grids and resampling, reading/writing rasters, contours and classes, the mesh's triangulation, thickness between two surfaces | the package's **plugin**: `code/quote_core` (a pure library: numpy only, no s3dgraphy, importable alone like `geofisica_core`) | it is computation: it changes with the method, not with the language |
+| reading the Metro C tables (categories, columns, proposed epochs) and writing into the graph what the computation produces | the package's **plugin**: `code/quote` (adapters: `quote.boreholes`, `quote.paleo`, the commands `quote.*`) | it binds the computation to the grammar, through the core's writers |
+| the scene (grids reduced for drawing, vertex colours, the view of the carta degli interri) | **EMStudio** (the bridge) | it is one tool's need |
+
+## The plugin (MICRO-PT17)
+
+The package's code (`code/`, GPL-3.0-or-later) has two layers:
+
+- **`quote_core`** — the pure library: interpolation (RST with tension, GRASS normalisation, IDW), cross-validation, tension calibration, grids, ASCII rasters, classes, triangles. numpy only; it imports and is tested without s3Dgraphy.
+- **`quote`** — the adapters: they read and write the graph with the core's grammar (`s3dgraphy.paleosurface.declare_interpolation`, `declare_output`, `attach_mesh`, `declare_burial_map`…) and declare the commands `quote.interpolate`, `quote.calibrate`, `quote.dem`, `quote.contours`, `quote.mesh`, `quote.burial`, `quote.attgeo`.
+
+EMStudio uses it from the bridge: the installed package (or the plugins' development folder). Without the plugin the palaeosurface is **read** — the surfaces, maps, DTC already in the graph — but not **computed**: the computing routes answer 501 and say so in English and Italian.
 
 ## Importing
 
