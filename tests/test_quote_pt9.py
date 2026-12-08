@@ -113,7 +113,7 @@ def bench():
 
 def test_render_modes_in_the_visual_rules():
     rules = load_json_mapping("em_visual_rules.json")
-    assert rules["version"] in ("1.6.55", "1.6.56", "1.6.57", "1.6.58", "1.6.59", "1.6.60", "1.6.61") and "1.6.55" in rules["_changelog"]  # 1.6.56 MICRO-PT10
+    assert rules["version"] in ("1.6.55", "1.6.56", "1.6.57", "1.6.58", "1.6.59", "1.6.60", "1.6.61", "1.6.62", "1.6.63") and "1.6.55" in rules["_changelog"]  # 1.6.56 MICRO-PT10
     rm = rules["render_modes"]
     assert set(rm) >= {"binary", "evidence_gradient", "point_glyph", "spot_glyphs", "core", "fill_map"}
     eg = rm["evidence_gradient"]
@@ -135,7 +135,7 @@ def test_render_modes_in_the_visual_rules():
 
 def test_the_datamodel_declares_the_spot_height():
     dm = load_json_mapping("s3Dgraphy_node_datamodel.json")
-    assert dm["s3Dgraphy_data_model_version"] == "1.6.68"  # 1.6.68 MICRO-PT18;  1.6.67 dal 8 dic 2026 (MICRO-PT16: i punti quota dall'import mappato, spot_height allargato); 1.6.66 dal 8 dic 2026 (MICRO-PT14: l'epoca a cui si riferisce l'estrattore, ExtractorNode data.refers_to); 1.6.65 dal 8 dic 2026 (MICRO-PT13: le origini dei parametri, la carta degli interri, la campagna di carotaggio); 1.6.64 MICRO-PT12: proposed in PT9, declared in PT12
+    assert dm["s3Dgraphy_data_model_version"] == "1.6.69"  # 1.6.69 MICRO-PT21; 1.6.68 MICRO-PT18;  1.6.67 dal 8 dic 2026 (MICRO-PT16: i punti quota dall'import mappato, spot_height allargato); 1.6.66 dal 8 dic 2026 (MICRO-PT14: l'epoca a cui si riferisce l'estrattore, ExtractorNode data.refers_to); 1.6.65 dal 8 dic 2026 (MICRO-PT13: le origini dei parametri, la carta degli interri, la campagna di carotaggio); 1.6.64 MICRO-PT12: proposed in PT9, declared in PT12
     ext = dm["paradata_nodes"]["ParadataNode"]["subtypes"]["ExtractorNode"]["properties"]
     assert P.SPOT_KEY in ext and "position" not in json.dumps(ext[P.SPOT_KEY]["shape"])
 
@@ -375,10 +375,10 @@ def test_import_boreholes_absolute_and_from_the_collar():
     assert rd["z_max"] == 27.0 and rd["z_min"] == 25.0 and rd["position"] == [100.0, 200.0]
     usd = g.find_node_by_id("sond.S1.R")
     assert usd.node_type == "USD"
-    # MICRO-PT18: the USD has every property the reading states (the second shore)
+    # MICRO-PT18: the USD has the properties the reading states (the second shore);
+    # MICRO-PT21: only those of scope «unit», and its place written by the place combiner
     assert {c["name"] for c in P.provenance(g, "sond.S1.R")} == {
-        "elevation_max_absolute", "elevation_min_absolute", "evidence_type_max", "evidence_type_min",
-        "evidence_category", "refers_to_time"}
+        "elevation_max_absolute", "elevation_min_absolute", "evidence_category", "absolute_position"}
     # importing again updates, never doubles
     n = len(g.nodes)
     P.import_boreholes(g, rows, mp, crs=CRS)

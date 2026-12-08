@@ -209,22 +209,27 @@ def import_boreholes(graph: Any, rows: Sequence[Dict[str, Any]], mapping: Dict[s
     exists,
 
     * one DocumentNode per borehole (the interpreted reading of the sounding:
-      its row, ``data.borehole`` {table, row}) whose GEOREFERENCE is its own
-      properties (MICRO-PT18, :func:`s3dgraphy.readings.set_head`): the collar
-      ``absolute_position`` [E, N, Z] with the CRS, ``orientation`` when the
-      mapping names ``inclination`` / ``azimuth`` columns, the kept fields
-      (``record_field``: a control such as ATTGEO);
+      its row, ``data.borehole`` {table, row}) whose PLACE IS READ ON IT
+      (MICRO-PT21, :func:`s3dgraphy.readings.set_head`): the head of the record
+      states the collar — ``absolute_position`` [E, N] with the CRS and
+      ``elevation`` —, the axis ``orientation`` when the mapping names
+      ``inclination`` / ``azimuth`` columns (readings, not properties of the
+      document); the kept fields are the document's (``record_field``: a
+      control such as ATTGEO);
     * for each category read, one ExtractorNode (on it only the act: the row
       read, ``data.record``) extracted_from the document, and what it STATES
       as properties whose provenance it is (:func:`s3dgraphy.readings.write_spot`:
       the PQ codes, the category with its label and ``natural``, the depths
-      along the axis when the table gave depths). Its place in the world is
-      DERIVED (collar + depth along the axis), no region is written;
+      along the axis when the table gave depths). No region is written: the
+      extractor stays on the record;
     * for each category, one USD — the tract between max and min, or the
       point of a top — with PropertyNodes ``elevation_max_absolute`` /
-      ``elevation_min_absolute`` (collar − depth·cos(inclination) for depths)
-      whose provenance is the extractor, and which the USD HAS together with
-      every other property the reading states (the second shore), in the
+      ``elevation_min_absolute``: read (provenance the extractor) when the
+      table gives heights, written by the PLACE COMBINER of the reading when
+      it gives depths (collar − depth·cos(inclination), MICRO-PT21,
+      :func:`s3dgraphy.readings.declare_place`), which also writes the USD's
+      ``absolute_position``; the USD HAS the heights and the reading's other
+      properties of scope «unit» (its category: the second shore), in the
       epoch the person mapped the category on (``has_first_epoch``); the same
       epoch is the TIME THE READING REFERS TO, the property ``refers_to_time``
       (set_by ``import`` — what a person wrote by hand is kept);
@@ -378,8 +383,16 @@ def import_boreholes(graph: Any, rows: Sequence[Dict[str, Any]], mapping: Dict[s
             if _node(graph, uid) is None:
                 graph.add_node(DocumentaryStratigraphicUnit(uid, f"{name} {c['key']}"))
             units.append(uid)
+            # MICRO-PT21: a depth along the core is not a height read — the
+            # place combiner of s3Dgraphy (head + axis + reading) writes the
+            # unit's heights and its position, with provenance from it
+            computed = bool(depths and not present)
+            if computed:
+                R.declare_place(graph, xid, uid, heights={
+                    "elevation_max_absolute": None if hi is None else round(hi, 3),
+                    "elevation_min_absolute": None if lo is None else round(lo, 3)})
             for qual, val in (("elevation_max_absolute", hi), ("elevation_min_absolute", lo)):
-                if val is None:
+                if val is None or computed:
                     continue
                 pid = f"{uid}.{qual}"
                 p = _node(graph, pid)
@@ -390,8 +403,12 @@ def import_boreholes(graph: Any, rows: Sequence[Dict[str, Any]], mapping: Dict[s
                     p.value = round(val, 3)
                     p.data["value"] = round(val, 3)
                 add_edge(pid, xid, "has_data_provenance")
-            # the second shore: the USD has every property the reading states
+            # the second shore: the USD has the properties of scope «unit» the
+            # reading states (MICRO-PT21: never its type, depth, time referred to)
             R.link_reading(graph, xid, uid)
+            if not computed:
+                # MICRO-PT21: the «where» of the unit, written by its place combiner
+                R.declare_place(graph, xid, uid)
             if c.get("epoch"):
                 add_edge(uid, c["epoch"], "has_first_epoch")
                 # MICRO-PT14 · the time the reading REFERS TO, in bulk: the

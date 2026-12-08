@@ -84,7 +84,11 @@ def interpolate(slots: Dict[str, Any]) -> Dict[str, Any]:
     kw = dict(method=str(slots.get("method") or "rst"), params=_json(slots.get("params"), "params"),
               admitted=_list(slots.get("admitted")) or None, category=cat, epoch=slots.get("epoch") or None,
               name=slots.get("name") or None)
-    got = _act(f"Interpolazione {cat or ''}".strip(), lambda g: paleo.write_interpolation(g, ids, **kw))
+    try:
+        got = _act(f"Interpolazione {cat or ''}".strip(), lambda g: paleo.write_interpolation(g, ids, **kw))
+    except paleo.SurfaceRefused as exc:
+        # MICRO-PT21: no surface that does not respect its points
+        raise Said(exc.en, exc.it) from exc
     return {"combiner_id": got["combiner_id"], "unit_id": got["unit_id"], "cited": len(got["cited"]),
             "excluded": len(got["excluded"]),
             "cross_validation": {k: got["cross_validation"][k] for k in ("rmse", "mae", "max_abs", "bias")},
@@ -107,8 +111,11 @@ def calibrate(slots: Dict[str, Any]) -> Dict[str, Any]:
             lines = [lines]
         ref += [(q[0], q[1], float(lv)) for ln in lines for q in ln]
     rem = [float(x) for x in _list(slots.get("remembered"))] or None
-    got = _act("Taratura della tensione", lambda g: paleo.calibrate_combiner(
-        g, str(slots.get("unit") or ""), ref, reference_name=os.path.basename(path), remembered=rem))
+    try:
+        got = _act("Taratura della tensione", lambda g: paleo.calibrate_combiner(
+            g, str(slots.get("unit") or ""), ref, reference_name=os.path.basename(path), remembered=rem))
+    except paleo.SurfaceRefused as exc:
+        raise Said(exc.en, exc.it) from exc
     return {"tension": got["tension"], "phi_per_m": got["phi_per_m"], "best": got["calibration"]["best"]}
 
 

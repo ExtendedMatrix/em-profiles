@@ -26,14 +26,15 @@ __version__ = "0.1.0"
 from .classes import DEFAULT_CLASS_STEP, class_breaks, class_polygons
 from .geometry import centroid, grid_triangles
 from .surface import (CALIBRATION_TENSIONS, DEFAULT_NORMALIZATION, DEFAULT_TENSION, EULER, GRASS_NPMIN,
-                      METHODS, NODATA, NORMALIZATIONS, Model, calibrate_tension, check_limits,
-                      cross_validate, dnorm, fill_map, grid_rows, grid_spec, interpolate, phi_of, predict,
-                      raster_from_band, read_ascii_grid, resample, rst_basis, sample)
+                      METHODS, NODATA, NORMALIZATIONS, RESIDUAL_TOLERANCE, Model, calibrate_tension, check_limits,
+                      cross_validate, dnorm, fill_map, grid_rows, grid_spec, interpolate, min_passing_tension,
+                      phi_of, predict, raster_from_band, read_ascii_grid, resample, residuals_on_points,
+                      rst_basis, sample)
 
 __all__ = [
     "__version__", "CALIBRATION_TENSIONS", "DEFAULT_CLASS_STEP", "DEFAULT_NORMALIZATION", "DEFAULT_TENSION",
     "EULER", "GRASS_NPMIN", "METHODS", "NODATA", "NORMALIZATIONS", "Model", "calibrate_tension", "centroid",
     "check_limits", "class_breaks", "class_polygons", "cross_validate", "dnorm", "fill_map", "grid_rows",
     "grid_spec", "grid_triangles", "interpolate", "phi_of", "predict", "raster_from_band", "read_ascii_grid",
-    "resample", "rst_basis", "sample",
+    "resample", "rst_basis", "sample", "RESIDUAL_TOLERANCE", "residuals_on_points", "min_passing_tension",
 ]

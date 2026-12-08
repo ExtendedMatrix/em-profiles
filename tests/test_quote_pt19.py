@@ -8,8 +8,10 @@ What the run of 8 Dec 2026 found and this file holds: with tension 1800 (PT12) a
 calibrated one of PT13) every surface passes (max |residual| ≤ 5·10⁻¹¹ m); with a LOW
 tension (40) and smoothing 0 the dense system is ill-conditioned and the surface MISSES its
 points by metres on the large categories (TA 73.8 m, ATT 6.6 m, GEO 2.8 m): the criterion
-catches it. Marked xfail(strict): when the solver is made stable, it turns into a failure
-that asks to remove the mark."""
+catches it. MICRO-PT21 (E.D. 8 Dec 2026: «niente superficie che non rispetta i punti»):
+the plugin now REFUSES such a surface (quote.paleo.SurfaceRefused: which point, by how
+much, the smallest tension that passes) — the xfail(strict) became the test of the
+refusal."""
 from __future__ import annotations
 
 import sys
@@ -63,6 +65,8 @@ def _surfaces(g, tension):
         try:
             r = QP.write_interpolation(g, ids, category=cat, epoch="EP.G", crs=CRS,
                                        params={"tension": tension, "smooth": 0.0})
+        except QP.SurfaceRefused:
+            raise
         except ValueError:      # the plugin admits none of them (structures): no surface to test
             continue
         res = QP.residuals(g, r["unit_id"])
@@ -81,11 +85,16 @@ def test_amba_every_category_passes_on_its_points(tension):
 
 
 @pytest.mark.skipif(not AMBA.exists(), reason="the Amba bench is not on this machine")
-@pytest.mark.xfail(strict=True, reason="tension 40, smoothing 0: the dense RST system is ill-conditioned on Amba "
-                   "(TA misses its points by 73.8 m, ATT 6.6, GEO 2.8 on 8 Dec 2026) — MICRO-PT19 §5")
-def test_amba_low_tension_still_passes_on_its_points():
-    bad = [x for x in _surfaces(_amba(), 40.0) if x[2] >= TOL]
-    assert not bad, bad
+def test_amba_low_tension_is_refused():
+    """tension 40, smoothing 0: the dense RST system is ill-conditioned on Amba (TA misses
+    its points by 73.8 m, ATT 6.6, GEO 2.8 on 8 Dec 2026, MICRO-PT19 §5) — MICRO-PT21: the
+    surface is refused, nothing is written, the message says the point, the miss, the
+    tension that passes."""
+    with pytest.raises(QP.SurfaceRefused) as got:
+        _surfaces(_amba(), 40.0)
+    e = got.value
+    assert abs(e.residual) > 1e-3 and e.suggested is not None and e.suggested > 40.0
+    assert "tension of at least" in e.en and "tensione di almeno" in e.it and e.point["extractor"] in e.en
 
 
 @pytest.mark.skipif(not SYNTH.exists(), reason="the synthetic bench of PT16 is not on this machine")

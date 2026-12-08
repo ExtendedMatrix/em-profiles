@@ -221,6 +221,65 @@ class _Model:
                 out[i:i + chunk] = v
 
 
+#: how far a surface may miss a point it was given and still pass on it (m): the
+#: heights are written to the millimetre (MICRO-PT21, E.D. 8 Dec 2026: «niente
+#: superficie che non rispetta i punti»)
+RESIDUAL_TOLERANCE = 1e-3
+
+
+def residuals_on_points(points: Sequence[Sequence[float]], method: str, params: Dict[str, Any]) -> Dict[str, Any]:
+    """THE SURFACE ON ITS OWN POINTS (MICRO-PT21): the model fitted on
+    ``points`` evaluated at each of them, minus its height. ``{residuals
+    [float | None], max_abs, worst (index | None), coincident [index]}`` —
+    the points that share a spot (within 1 cm) with a DIFFERENT height cannot
+    both be passed through (the model takes their mean): they are listed in
+    ``coincident`` and left out of ``max_abs``."""
+    np = _np()
+    if not points:
+        return {"residuals": [], "max_abs": 0.0, "worst": None, "coincident": []}
+    m = _Model(points, method, params)
+    xs = [float(p[0]) for p in points]
+    ys = [float(p[1]) for p in points]
+    h = m.predict(np.array(xs), np.array(ys))
+    cells: Dict[Tuple[int, int], List[int]] = {}
+    for i, p in enumerate(points):
+        cells.setdefault((round(p[0] / 0.01), round(p[1] / 0.01)), []).append(i)
+    coincident = sorted(i for v in cells.values() if len(v) > 1 and len({round(float(points[j][2]), 6) for j in v}) > 1
+                        for i in v)
+    res: List[Optional[float]] = []
+    worst, mx = None, 0.0
+    for i, p in enumerate(points):
+        r = float(h[i]) - float(p[2]) if math.isfinite(float(h[i])) else float("inf")
+        res.append(r if math.isfinite(r) else None)
+        if i in coincident:
+            continue
+        a = abs(r)
+        if worst is None or a > mx:
+            worst, mx = i, a
+    return {"residuals": res, "max_abs": mx, "worst": worst, "coincident": coincident}
+
+
+def min_passing_tension(points: Sequence[Sequence[float]], params: Dict[str, Any], *,
+                        tolerance: float = RESIDUAL_TOLERANCE, factor: float = 1.25,
+                        steps: int = 60) -> Optional[float]:
+    """The SMALLEST TENSION, going up from ``params['tension']`` by ``factor``,
+    whose RST with these parameters passes on every point within
+    ``tolerance`` (two significant figures, rounded up, checked again). None
+    when none passes within ``steps`` steps. A higher tension makes the dense
+    system better conditioned (MICRO-PT19 §5)."""
+    t = float(params.get("tension", DEFAULT_TENSION))
+    for _ in range(steps):
+        t *= factor
+        q = dict(params, tension=t)
+        if residuals_on_points(points, "rst", q)["max_abs"] <= tolerance:
+            e = 10 ** (math.floor(math.log10(t)) - 1)
+            nice = math.ceil(t / e) * e
+            for cand in (nice, t):
+                if residuals_on_points(points, "rst", dict(params, tension=cand))["max_abs"] <= tolerance:
+                    return float(round(cand, 6))
+    return None
+
+
 def _point_in_ring(x: float, y: float, ring: Sequence[Sequence[float]]) -> bool:
     inside = False
     n = len(ring)
