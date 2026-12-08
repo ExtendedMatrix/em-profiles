@@ -1,0 +1,167 @@
+{
+  "$schema": "https://w3id.org/extendedmatrix/schemas/profile.v0.2.schema.json",
+  "profile_format": "0.2",
+  "iri": "https://w3id.org/extendedmatrix/profile/quote",
+  "name": "quote",
+  "prefix": "quote",
+  "version": "0.1.0",
+  "lifecycle": "proposed",
+  "title": {
+    "it": "Punti quota: sondaggi, mappe, testimonianze",
+    "en": "Spot heights: cores, maps, testimonies"
+  },
+  "description": {
+    "it": "I punti quota di una comunità che restituisce paleosuperfici: un sondaggio, una quota letta su una mappa storica, una testimonianza («a –3,50 dal piano del nuovo fabbricato»), una quota di scavo. Il pacchetto porta i dati e le dichiarazioni della comunità — il vocabolario delle categorie delle tabelle Metro C, i colori dei codici e delle categorie, le mappe d'importazione d'esempio — e si appoggia al vocabolario dei tipi di punto quota (em-spot-height-type). La grammatica (estrattore, regione nel mondo, quote, epoca a cui si riferisce, campagna) e l'import mappato generico sono del nucleo; i calcoli (spline in tensione, DEM, curve, carta degli interri) saranno nel plugin del pacchetto.",
+    "en": "The spot heights of a community that restores palaeosurfaces: a core, a height read on a historical map, a testimony («–3.50 from the floor of the new building»), an excavation height. The package carries the community's data and declarations — the vocabulary of the categories of the Metro C tables, the colours of the codes and of the categories, example import mappings — and leans on the vocabulary of spot height types (em-spot-height-type). The grammar (extractor, region in the world, heights, the time it refers to, campaign) and the generic mapped import belong to the core; the computations (tension spline, DEM, contours, carta degli interri) will be the package's plugin."
+  },
+  "languages": [
+    "en",
+    "it"
+  ],
+  "curators": [
+    "@zalmoxes-laran"
+  ],
+  "license": "CC-BY-4.0",
+  "is_profile_of": [
+    {
+      "iri": "https://w3id.org/extendedmatrix/spec/em-json/",
+      "version": "1.1"
+    },
+    {
+      "iri": "https://w3id.org/extendedmatrix/core/",
+      "version": "1.6"
+    }
+  ],
+  "datamodel_checked": {
+    "nodes": "1.6.67",
+    "connections": "1.6.65",
+    "qualia": "1.6.24"
+  },
+  "requires": {
+    "core": {
+      "em": ">=1.6,<1.7"
+    }
+  },
+  "qualia_vocabularies": [
+    {
+      "property_type": "quote:tipo_pq",
+      "label": {
+        "it": "Tipo di punto quota",
+        "en": "Spot height type"
+      },
+      "scheme": "https://w3id.org/extendedmatrix/vocab/spot-height-type/",
+      "version": "0.1.0"
+    },
+    {
+      "property_type": "quote:categoria",
+      "label": {
+        "it": "Categoria della tabella",
+        "en": "Category of the table"
+      },
+      "scheme": "https://w3id.org/extendedmatrix/profile/quote/vocab/categorie-metro-c/",
+      "version": "0.1.0"
+    }
+  ],
+  "qualia": [
+    {
+      "id": "quote:tipo_pq",
+      "label": {
+        "it": "Tipo di punto quota",
+        "en": "Spot height type"
+      },
+      "description": {
+        "it": "Il rapporto del punto con l'interfaccia (Pq1 sull'interfaccia, Pq2/Pq3 un suo limite, Pq4–Pq10 una struttura): non un grado di certezza. Nel grafo è spot_height.type_max/min con il concetto accanto.",
+        "en": "The relation of the point with the interface (Pq1 on it, Pq2/Pq3 one of its bounds, Pq4–Pq10 a structure): not a degree of certainty. In the graph, spot_height.type_max/min with the concept beside it."
+      },
+      "data_type": "controlled_vocabulary"
+    },
+    {
+      "id": "quote:categoria",
+      "label": {
+        "it": "Categoria della tabella",
+        "en": "Category of the table"
+      },
+      "description": {
+        "it": "La categoria di strati o di strutture a cui la quota appartiene (MOD, TA, GEO, S_A1…); nel grafo spot_height.category e spot_height.category_concept.",
+        "en": "The category of strata or structures the height belongs to (MOD, TA, GEO, S_A1…); in the graph spot_height.category and spot_height.category_concept."
+      },
+      "data_type": "controlled_vocabulary"
+    }
+  ],
+  "extractor_types": [
+    {
+      "id": "quote:punto_quota",
+      "specializes": "extractor",
+      "label": {
+        "it": "Punto quota",
+        "en": "Spot height"
+      },
+      "geometry": {
+        "primitive": "point",
+        "produces": "elevation",
+        "unit": "m",
+        "snap": "free",
+        "frame": "graph"
+      },
+      "produces": [
+        "quote:tipo_pq",
+        "quote:categoria"
+      ],
+      "source_documents": [
+        "document"
+      ]
+    }
+  ],
+  "visual_rules": {},
+  "color_schemes": [
+    {
+      "id": "quote:pq",
+      "path": "colors/pq.emc",
+      "property": "quote:tipo_pq",
+      "label": {
+        "it": "Codici PQ",
+        "en": "PQ codes"
+      }
+    },
+    {
+      "id": "quote:categorie",
+      "path": "colors/categorie.emc",
+      "property": "quote:categoria",
+      "label": {
+        "it": "Categorie Metro C",
+        "en": "Metro C categories"
+      }
+    }
+  ],
+  "mappings": [
+    {
+      "id": "quote:punti_quota_sondaggi",
+      "path": "mappings/punti_quota_sondaggi.json",
+      "kind": "spot_heights",
+      "label": {
+        "it": "Punti quota · sondaggi (Metro C, Amba Aradam)",
+        "en": "Spot heights · cores (Metro C, Amba Aradam)"
+      }
+    },
+    {
+      "id": "quote:punti_quota_testimonianze",
+      "path": "mappings/punti_quota_testimonianze.json",
+      "kind": "spot_heights",
+      "label": {
+        "it": "Punti quota · testimonianze (Celio, 2011)",
+        "en": "Spot heights · testimonies (Celio, 2011)"
+      }
+    }
+  ],
+  "i18n": {
+    "it": "i18n/it.json",
+    "en": "i18n/en.json"
+  },
+  "help": {
+    "it": "help/it/",
+    "en": "help/en/"
+  },
+  "examples": [
+    "examples/punti-quota.em.json"
+  ]
+}

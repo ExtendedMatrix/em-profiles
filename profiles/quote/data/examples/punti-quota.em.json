@@ -1,0 +1,148 @@
+{
+  "header": {
+    "format": "em.json",
+    "version": "1.1",
+    "schema_version": 2,
+    "generator": {
+      "tool": "hand-written example of the quote package",
+      "version": "0.1.0"
+    },
+    "profiles": [
+      {
+        "iri": "https://w3id.org/extendedmatrix/profile/quote",
+        "version": "0.1.0"
+      }
+    ]
+  },
+  "graphs": {
+    "quote": {
+      "graph_id": "quote",
+      "name": "A core read as spot heights (example)",
+      "nodes": [
+        {
+          "id": "EP.TA",
+          "node_type": "EpochNode",
+          "name": "Tardoantico",
+          "data": {
+            "start_time": 300,
+            "end_time": 600
+          }
+        },
+        {
+          "id": "sond.S1",
+          "node_type": "document",
+          "name": "S1",
+          "description": "Core S1: the record of the table, read as a document (example)",
+          "data": {
+            "collar_elevation": 34.62,
+            "borehole": {
+              "table": "esempio.xlsx",
+              "row": 2,
+              "fields": {}
+            }
+          }
+        },
+        {
+          "id": "sond.S1.TA.r",
+          "node_type": "annotation_region",
+          "name": "S1 · TA",
+          "data": {
+            "geometry_kind": "point",
+            "coords": [
+              [
+                2313319.57,
+                4640069.51,
+                28.62
+              ]
+            ],
+            "crs": "EPSG:3004",
+            "vertex_count": 1,
+            "resource_id": "sond.S1"
+          }
+        },
+        {
+          "id": "sond.S1.TA.x",
+          "node_type": "extractor",
+          "name": "S1 · TA (tardoantico)",
+          "description": "A spot height read from the table (example)",
+          "data": {
+            "em_kind": "quote:punto_quota",
+            "spot_height": {
+              "type_max": "PQ2",
+              "category": "TA",
+              "label": "tardoantico",
+              "category_concept": "https://w3id.org/extendedmatrix/profile/quote/vocab/categorie-metro-c/ta",
+              "vocabulary": {
+                "scheme": "https://w3id.org/extendedmatrix/vocab/spot-height-type/",
+                "version": "0.1.0"
+              },
+              "concept_max": "https://w3id.org/extendedmatrix/vocab/spot-height-type/pq2",
+              "from_collar": false,
+              "reference": {
+                "label": "boccaforo",
+                "height": 34.62
+              },
+              "record": {
+                "table": "esempio.xlsx",
+                "row": 2,
+                "id": "S1",
+                "mapping": "punti_quota_sondaggi"
+              }
+            },
+            "refers_to": {
+              "from_epoch": "EP.TA",
+              "to_epoch": "EP.TA",
+              "set_by": "import"
+            }
+          }
+        },
+        {
+          "id": "sond.S1.TA",
+          "node_type": "USD",
+          "name": "S1 TA"
+        },
+        {
+          "id": "sond.S1.TA.elevation_max_absolute",
+          "node_type": "property",
+          "name": "elevation_max_absolute",
+          "data": {
+            "property_type": "elevation_max_absolute",
+            "value": 28.62
+          }
+        }
+      ],
+      "edges": [
+        {
+          "id": "e1",
+          "edge_source": "sond.S1.TA.r",
+          "edge_target": "sond.S1",
+          "edge_type": "is_on_resource"
+        },
+        {
+          "id": "e2",
+          "edge_source": "sond.S1.TA.x",
+          "edge_target": "sond.S1.TA.r",
+          "edge_type": "extracted_from"
+        },
+        {
+          "id": "e3",
+          "edge_source": "sond.S1.TA",
+          "edge_target": "sond.S1.TA.elevation_max_absolute",
+          "edge_type": "has_property"
+        },
+        {
+          "id": "e4",
+          "edge_source": "sond.S1.TA.elevation_max_absolute",
+          "edge_target": "sond.S1.TA.x",
+          "edge_type": "has_data_provenance"
+        },
+        {
+          "id": "e5",
+          "edge_source": "sond.S1.TA",
+          "edge_target": "EP.TA",
+          "edge_type": "has_first_epoch"
+        }
+      ]
+    }
+  }
+}

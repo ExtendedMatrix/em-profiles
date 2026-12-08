@@ -1,0 +1,7 @@
+{
+  "quote.package": "Spot heights",
+  "quote.import": "Import spot heights",
+  "quote.by_code": "Colour by PQ code",
+  "quote.by_category": "Colour by category",
+  "quote.not_placed": "readings without a position"
+}

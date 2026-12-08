@@ -1,0 +1,25 @@
+schema_version = "1.0.0"
+id = "quote"
+version = "0.1.0"
+name = "Quote"
+tagline = "Spot heights from cores, maps and testimonies"
+maintainer = "Emanuel Demetrescu (CNR-ISPC)"
+license = ["SPDX:CC-BY-4.0"]
+em_api_min = "1.2"
+type = "community-package"
+
+[requires]
+core = { em = ">=1.6,<1.7" }
+vocabularies = [{ scheme = "https://w3id.org/extendedmatrix/vocab/spot-height-type/", version = "^0.1" }]
+
+[data]
+version = "0.1.0"
+root = "data/"
+profile = "profile.json"
+  [[data.vocabularies]]
+  path = "vocab/categorie-metro-c.ttl"
+  scheme = "https://w3id.org/extendedmatrix/profile/quote/vocab/categorie-metro-c/"
+  version = "0.1.0"
+  license = "SPDX:CC-BY-4.0"
+  tier = "A"
+  digest = "sha256:50e3252495d41e7fa5436b18ae652ad0d5236754d023c6cf46917c53f1c429e6"

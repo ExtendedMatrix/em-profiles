@@ -1,0 +1,91 @@
+{
+ "name": "punti_quota_testimonianze",
+ "display_name": "Punti quota · testimonianze (Celio, 2011)",
+ "description": "I punti quota del Celio (2011): una riga è un punto letto in una fonte (una pianta, una relazione, una testimonianza «-3,50 dal piano del nuovo fabbricato»), con la quota archeologica, il suo codice PQ, la quota attuale e il riferimento relativo. Il documento di una riga è la sua fonte bibliografica; la categoria è la cronologia scritta nella riga; senza coordinate nel foglio, le letture restano non collocate.",
+ "version": "1.0",
+ "kind": "spot_heights",
+ "source_settings": {
+  "format_type": "ods",
+  "sheet_name": "Foglio1",
+  "header_row": 1
+ },
+ "spot_heights": {
+  "prefix": "celio",
+  "record": {
+   "id": "id.punto",
+   "name": "id.punto",
+   "document": "Rif. Biblio",
+   "note": "oggetto",
+   "keep": [
+    "Settore",
+    "Via/luogo",
+    "nome antico",
+    "Note"
+   ]
+  },
+  "heights": "absolute",
+  "reference": {
+   "column": "quota s.l.m. Riferimento relativo",
+   "label_column": "Riferimento relativo"
+  },
+  "absent": [
+   0,
+   "",
+   "nr"
+  ],
+  "vocabulary": {
+   "scheme": "https://w3id.org/extendedmatrix/vocab/spot-height-type/",
+   "version": "0.1.0"
+  },
+  "groups": {
+   "punto": {
+    "max": "quota archeologica",
+    "type_max": "tipologia PQ"
+   }
+  },
+  "category_from": {
+   "column": "Cronologia",
+   "group": "punto",
+   "empty": "senza cronologia"
+  },
+  "categories": [
+   {
+    "key": "ATT",
+    "label": {
+     "it": "piano attuale",
+     "en": "present ground"
+    },
+    "columns": {
+     "max": "quota attuale s.l.m."
+    },
+    "constants": {
+     "type_max": "Pq1"
+    },
+    "present": true
+   },
+   {
+    "key": "GEO",
+    "label": {
+     "it": "non antropico",
+     "en": "not anthropic"
+    },
+    "columns": {
+     "max": "quota non antropico"
+    },
+    "natural": true
+   }
+  ],
+  "epochs": {
+   "ATT": "Moderno",
+   "GEO": "Non antropico",
+   "T.A.": "Tardoantico",
+   "T.A.?": null,
+   "età neroniana": "Antico (imperiale)",
+   "età neroniana ?": null,
+   "età augustea ?": null,
+   "Media-tarda età imperiale": "Antico (imperiale)",
+   "senza cronologia": null
+  },
+  "_epochs_source": "a proposal: the chronologies written in the rows read on the epochs of the Amba bench; a «?» in the source and an empty chronology stay without an epoch (said in the report), never guessed"
+ }
+}

@@ -1,0 +1,75 @@
+{
+  "metadata": {
+    "property_name": "quote:categoria",
+    "created": "2026-12-08",
+    "description": "Le categorie dei carotaggi Metro C per età: moderno grigio, medievale blu, tardoantico viola, antico rossi, geologico terra, piano attuale nero."
+  },
+  "color_mapping": {
+    "https://w3id.org/extendedmatrix/profile/quote/vocab/categorie-metro-c/mod": [
+      0.173439,
+      0.173439,
+      0.173439,
+      1.0
+    ],
+    "https://w3id.org/extendedmatrix/profile/quote/vocab/categorie-metro-c/al-m": [
+      0.052842,
+      0.297653,
+      0.554227,
+      1.0
+    ],
+    "https://w3id.org/extendedmatrix/profile/quote/vocab/categorie-metro-c/s-md1": [
+      0.011126,
+      0.133209,
+      0.420508,
+      1.0
+    ],
+    "https://w3id.org/extendedmatrix/profile/quote/vocab/categorie-metro-c/ta": [
+      0.325037,
+      0.163641,
+      0.415148,
+      1.0
+    ],
+    "https://w3id.org/extendedmatrix/profile/quote/vocab/categorie-metro-c/al-a": [
+      0.804559,
+      0.666117,
+      0.812241,
+      1.0
+    ],
+    "https://w3id.org/extendedmatrix/profile/quote/vocab/categorie-metro-c/st-i": [
+      0.68002,
+      0.116576,
+      0.071761,
+      1.0
+    ],
+    "https://w3id.org/extendedmatrix/profile/quote/vocab/categorie-metro-c/s-a1": [
+      0.453456,
+      0.005522,
+      0.019918,
+      1.0
+    ],
+    "https://w3id.org/extendedmatrix/profile/quote/vocab/categorie-metro-c/s-a2": [
+      0.907547,
+      0.383775,
+      0.227137,
+      1.0
+    ],
+    "https://w3id.org/extendedmatrix/profile/quote/vocab/categorie-metro-c/s-a5": [
+      0.982826,
+      0.715465,
+      0.579547,
+      1.0
+    ],
+    "https://w3id.org/extendedmatrix/profile/quote/vocab/categorie-metro-c/geo": [
+      0.38891,
+      0.119264,
+      0.006585,
+      1.0
+    ],
+    "https://w3id.org/extendedmatrix/profile/quote/vocab/categorie-metro-c/att": [
+      0.006585,
+      0.006585,
+      0.006585,
+      1.0
+    ]
+  }
+}

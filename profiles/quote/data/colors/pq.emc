@@ -1,0 +1,75 @@
+{
+  "metadata": {
+    "property_name": "quote:tipo_pq",
+    "created": "2026-12-08",
+    "description": "I codici dei punti quota (em-spot-height-type) per rapporto con l'interfaccia: Pq1 verde, Pq2 arancio, Pq3 viola, le strutture Pq4–Pq10 in terre e rossi, Pq11 grigio."
+  },
+  "color_mapping": {
+    "https://w3id.org/extendedmatrix/vocab/spot-height-type/pq1": [
+      0.007155,
+      0.190463,
+      0.03423,
+      1.0
+    ],
+    "https://w3id.org/extendedmatrix/vocab/spot-height-type/pq2": [
+      0.751895,
+      0.227137,
+      0.003697,
+      1.0
+    ],
+    "https://w3id.org/extendedmatrix/vocab/spot-height-type/pq3": [
+      0.183549,
+      0.018913,
+      0.230998,
+      1.0
+    ],
+    "https://w3id.org/extendedmatrix/vocab/spot-height-type/pq4": [
+      0.267358,
+      0.080219,
+      0.000805,
+      1.0
+    ],
+    "https://w3id.org/extendedmatrix/vocab/spot-height-type/pq5": [
+      0.453456,
+      0.005522,
+      0.019918,
+      1.0
+    ],
+    "https://w3id.org/extendedmatrix/vocab/spot-height-type/pq6": [
+      0.68002,
+      0.116576,
+      0.071761,
+      1.0
+    ],
+    "https://w3id.org/extendedmatrix/vocab/spot-height-type/pq7": [
+      0.907547,
+      0.383775,
+      0.227137,
+      1.0
+    ],
+    "https://w3id.org/extendedmatrix/vocab/spot-height-type/pq8": [
+      0.529523,
+      0.22331,
+      0.022013,
+      1.0
+    ],
+    "https://w3id.org/extendedmatrix/vocab/spot-height-type/pq9": [
+      0.74453,
+      0.547994,
+      0.20836,
+      1.0
+    ],
+    "https://w3id.org/extendedmatrix/vocab/spot-height-type/pq10": [
+      0.21952,
+      0.618686,
+      0.541798,
+      1.0
+    ],
+    "https://w3id.org/extendedmatrix/vocab/spot-height-type/pq11": [
+      0.259027,
+      0.259027,
+      0.259027,
+      1.0
+    ]
+  }
+}

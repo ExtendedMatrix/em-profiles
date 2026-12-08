@@ -1,0 +1,91 @@
+# Categorie della tabella dei carotaggi Metro C (Amba Aradam, 2011) — modulo SKOS del pacchetto «quote» (0.1.0).
+#
+# PERCHE' ESISTE. Le tabelle dei carotaggi della linea C di Roma (2011) raccolgono, per
+# ogni foro, le quote di categorie di strati e di strutture scritte con sigle (MOD, AL_M,
+# TA, GEO, ST_I, S_A1…). Le sigle sono della comunità che ha fatto quel lavoro, non del
+# linguaggio EM: vivono qui, nel pacchetto «quote», e il nucleo ne tiene solo il puntatore.
+#
+# DA DOVE VENGONO. Le sigle e le loro letture: E.D., 8 dicembre 2026 (le risposte ai referti
+# PT9–PT13), sulle tabelle «carotaggi_asinaria_fori_v2» e «Carotaggi Utili … con PQ» del 2011.
+# Le definizioni sono scritte con parole nostre. La notazione è la sigla della tabella.
+
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct:  <http://purl.org/dc/terms/> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix cat:  <https://w3id.org/extendedmatrix/profile/quote/vocab/categorie-metro-c/> .
+
+cat: a skos:ConceptScheme ;
+    dct:title "Categorie dei carotaggi Metro C"@it ;
+    dct:title "Categories of the Metro C cores"@en ;
+    dct:description "The categories of strata and structures of the coring tables of Rome's Metro C (Amba Aradam, 2011), read as the time a spot height refers to."@en ;
+    dct:creator "Extended Matrix — package «quote», CNR-ISPC" ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionInfo "0.1.0" ;
+    dct:issued "2026-12-08"^^<http://www.w3.org/2001/XMLSchema#date> ;
+    skos:hasTopConcept cat:mod, cat:al-m, cat:al-a, cat:ta, cat:geo, cat:st-i, cat:s-a1, cat:s-a2, cat:s-a5, cat:s-md1, cat:att .
+
+cat:mod a skos:Concept ; skos:inScheme cat: ; skos:topConceptOf cat: ; skos:notation "MOD" ;
+    skos:prefLabel "moderno"@it ; skos:prefLabel "modern"@en ;
+    skos:definition "Gli strati di età moderna e contemporanea (riporti, macerie), tetto e base."@it ;
+    skos:definition "The layers of the modern and contemporary age (made ground, rubble), top and bottom."@en ;
+    dct:source "E.D., 8 dicembre 2026; tabelle dei carotaggi Metro C, Amba Aradam, 2011" .
+
+cat:al-m a skos:Concept ; skos:inScheme cat: ; skos:topConceptOf cat: ; skos:notation "AL_M" ;
+    skos:prefLabel "alluvionale medievale"@it ; skos:prefLabel "medieval alluvial"@en ;
+    skos:definition "Gli strati alluvionali o colluviali di età medievale."@it ;
+    skos:definition "The alluvial or colluvial layers of the medieval age."@en ;
+    dct:source "E.D., 8 dicembre 2026; tabelle dei carotaggi Metro C, Amba Aradam, 2011" .
+
+cat:al-a a skos:Concept ; skos:inScheme cat: ; skos:topConceptOf cat: ; skos:notation "AL_A" ;
+    skos:prefLabel "alluvionale antico"@it ; skos:prefLabel "ancient alluvial"@en ;
+    skos:definition "Gli strati alluvionali o colluviali di età antica."@it ;
+    skos:definition "The alluvial or colluvial layers of the ancient age."@en ;
+    dct:source "E.D., 8 dicembre 2026; tabelle dei carotaggi Metro C, Amba Aradam, 2011" .
+
+cat:ta a skos:Concept ; skos:inScheme cat: ; skos:topConceptOf cat: ; skos:notation "TA" ;
+    skos:prefLabel "tardoantico"@it ; skos:prefLabel "late antique"@en ;
+    skos:definition "Il tetto degli strati di età tardoantica."@it ;
+    skos:definition "The top of the layers of the late antique age."@en ;
+    dct:source "E.D., 8 dicembre 2026; tabelle dei carotaggi Metro C, Amba Aradam, 2011" .
+
+cat:geo a skos:Concept ; skos:inScheme cat: ; skos:topConceptOf cat: ; skos:notation "GEO" ;
+    skos:prefLabel "geologico (non antropico)"@it ; skos:prefLabel "geological (not anthropic)"@en ;
+    skos:definition "Il tetto del non antropico: il primo strato che non porta tracce dell'uomo."@it ;
+    skos:definition "The top of the not anthropic: the first layer with no trace of man."@en ;
+    dct:source "E.D., 8 dicembre 2026; tabelle dei carotaggi Metro C, Amba Aradam, 2011" .
+
+cat:st-i a skos:Concept ; skos:inScheme cat: ; skos:topConceptOf cat: ; skos:notation "ST_I" ;
+    skos:prefLabel "strutture imperiali"@it ; skos:prefLabel "imperial structures"@en ;
+    skos:definition "Resti strutturali di età imperiale (nelle tabelle del 2011 anche «strutture di età incerta»), quota massima e minima."@it ;
+    skos:definition "Structural remains of the imperial age (in the 2011 tables also «structures of uncertain age»), top and bottom."@en ;
+    dct:source "E.D., 8 dicembre 2026; tabelle dei carotaggi Metro C, Amba Aradam, 2011" .
+
+cat:s-a1 a skos:Concept ; skos:inScheme cat: ; skos:topConceptOf cat: ; skos:notation "S_A1" ;
+    skos:prefLabel "strutture antiche, fase 1"@it ; skos:prefLabel "ancient structures, phase 1"@en ;
+    skos:definition "La prima struttura antica letta nel sondaggio, quota massima e minima."@it ;
+    skos:definition "The first ancient structure read in the core, top and bottom."@en ;
+    dct:source "E.D., 8 dicembre 2026; tabelle dei carotaggi Metro C, Amba Aradam, 2011" .
+
+cat:s-a2 a skos:Concept ; skos:inScheme cat: ; skos:topConceptOf cat: ; skos:notation "S_A2" ;
+    skos:prefLabel "strutture antiche, fase 2"@it ; skos:prefLabel "ancient structures, phase 2"@en ;
+    skos:definition "La seconda struttura antica letta nel sondaggio."@it ;
+    skos:definition "The second ancient structure read in the core."@en ;
+    dct:source "E.D., 8 dicembre 2026; tabelle dei carotaggi Metro C, Amba Aradam, 2011" .
+
+cat:s-a5 a skos:Concept ; skos:inScheme cat: ; skos:topConceptOf cat: ; skos:notation "S_A5" ;
+    skos:prefLabel "strutture antiche, fase 5"@it ; skos:prefLabel "ancient structures, phase 5"@en ;
+    skos:definition "La quinta struttura antica letta nel sondaggio."@it ;
+    skos:definition "The fifth ancient structure read in the core."@en ;
+    dct:source "E.D., 8 dicembre 2026; tabelle dei carotaggi Metro C, Amba Aradam, 2011" .
+
+cat:s-md1 a skos:Concept ; skos:inScheme cat: ; skos:topConceptOf cat: ; skos:notation "S_MD1" ;
+    skos:prefLabel "strutture medievali, fase 1"@it ; skos:prefLabel "medieval structures, phase 1"@en ;
+    skos:definition "La prima struttura medievale o moderna letta nel sondaggio."@it ;
+    skos:definition "The first medieval or modern structure read in the core."@en ;
+    dct:source "E.D., 8 dicembre 2026; tabelle dei carotaggi Metro C, Amba Aradam, 2011" .
+
+cat:att a skos:Concept ; skos:inScheme cat: ; skos:topConceptOf cat: ; skos:notation "ATT" ;
+    skos:prefLabel "piano attuale (boccaforo)"@it ; skos:prefLabel "present ground (collar)"@en ;
+    skos:definition "La quota del boccaforo letta come un punto della superficie attuale (Pq1 dell'interfaccia di oggi)."@it ;
+    skos:definition "The height of the collar read as a point of the present surface (Pq1 of today's interface)."@en ;
+    dct:source "E.D., 8 dicembre 2026; tabelle dei carotaggi Metro C, Amba Aradam, 2011" .

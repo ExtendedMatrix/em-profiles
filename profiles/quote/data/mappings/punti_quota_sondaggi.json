@@ -1,0 +1,193 @@
+{
+ "name": "punti_quota_sondaggi",
+ "display_name": "Punti quota · sondaggi (Metro C, Amba Aradam)",
+ "description": "La tabella dei carotaggi della linea C (Amba Aradam, 2011; carotaggi_asinaria_fori_v2): per ogni foro il boccaforo e, per categoria, la quota massima e minima con i codici PQ. Un gruppo di colonne ripetuto (la tripletta MAX/codici/MIN) dichiarato una volta; 0.00 = assente. Le epoche sono una proposta, confermata o cambiata all'import.",
+ "version": "1.0",
+ "kind": "spot_heights",
+ "source_settings": {
+  "format_type": "shp"
+ },
+ "spot_heights": {
+  "prefix": "sond",
+  "record": {
+   "id": "NOME",
+   "name": "NOME",
+   "campaign": "CAMPAGNA",
+   "note": "NOTE",
+   "keep": [
+    "ATTGEO",
+    "VERIFICATO",
+    "AREA"
+   ]
+  },
+  "position": {
+   "geometry": true
+  },
+  "crs": null,
+  "heights": "absolute",
+  "reference": {
+   "column": "BOCCAF",
+   "collar": true,
+   "label": {
+    "it": "boccaforo",
+    "en": "collar"
+   }
+  },
+  "absent": [
+   0,
+   "",
+   "nr"
+  ],
+  "vocabulary": {
+   "scheme": "https://w3id.org/extendedmatrix/vocab/spot-height-type/",
+   "version": "0.1.0"
+  },
+  "groups": {
+   "top": {
+    "max": "{key}",
+    "type_max": "N_{key}"
+   },
+   "tract": {
+    "max": "{key}_MAX",
+    "type_max": "N_{key}_MX",
+    "type_min": "N_{key}_MN",
+    "min": "{key}_MIN"
+   }
+  },
+  "categories": [
+   {
+    "key": "MOD",
+    "label": {
+     "it": "moderno",
+     "en": "modern"
+    },
+    "concept": "https://w3id.org/extendedmatrix/profile/quote/vocab/categorie-metro-c/mod",
+    "group": "top"
+   },
+   {
+    "key": "AL_M",
+    "label": {
+     "it": "alluvionale medievale",
+     "en": "medieval alluvial"
+    },
+    "concept": "https://w3id.org/extendedmatrix/profile/quote/vocab/categorie-metro-c/al-m",
+    "columns": {
+     "max": "AL_M_MAX",
+     "type_max": "N_AL_M",
+     "min": "AL_M_MIN"
+    }
+   },
+   {
+    "key": "TA",
+    "label": {
+     "it": "tardoantico",
+     "en": "late antique"
+    },
+    "concept": "https://w3id.org/extendedmatrix/profile/quote/vocab/categorie-metro-c/ta",
+    "group": "top"
+   },
+   {
+    "key": "AL_A",
+    "label": {
+     "it": "alluvionale antico",
+     "en": "ancient alluvial"
+    },
+    "concept": "https://w3id.org/extendedmatrix/profile/quote/vocab/categorie-metro-c/al-a",
+    "columns": {
+     "max": "AL_A_MAX",
+     "type_max": "N_AL_ANT",
+     "min": "AL_A_MIN"
+    }
+   },
+   {
+    "key": "GEO",
+    "label": {
+     "it": "geologico (non antropico)",
+     "en": "geological (not anthropic)"
+    },
+    "concept": "https://w3id.org/extendedmatrix/profile/quote/vocab/categorie-metro-c/geo",
+    "group": "top",
+    "natural": true
+   },
+   {
+    "key": "ST_I",
+    "label": {
+     "it": "strutture imperiali",
+     "en": "imperial structures"
+    },
+    "concept": "https://w3id.org/extendedmatrix/profile/quote/vocab/categorie-metro-c/st-i",
+    "group": "tract"
+   },
+   {
+    "key": "S_A1",
+    "label": {
+     "it": "strutture antiche, fase 1",
+     "en": "ancient structures, phase 1"
+    },
+    "concept": "https://w3id.org/extendedmatrix/profile/quote/vocab/categorie-metro-c/s-a1",
+    "group": "tract"
+   },
+   {
+    "key": "S_A2",
+    "label": {
+     "it": "strutture antiche, fase 2",
+     "en": "ancient structures, phase 2"
+    },
+    "concept": "https://w3id.org/extendedmatrix/profile/quote/vocab/categorie-metro-c/s-a2",
+    "group": "tract"
+   },
+   {
+    "key": "S_A5",
+    "label": {
+     "it": "strutture antiche, fase 5",
+     "en": "ancient structures, phase 5"
+    },
+    "concept": "https://w3id.org/extendedmatrix/profile/quote/vocab/categorie-metro-c/s-a5",
+    "group": "tract"
+   },
+   {
+    "key": "S_MD1",
+    "label": {
+     "it": "strutture medievali, fase 1",
+     "en": "medieval structures, phase 1"
+    },
+    "concept": "https://w3id.org/extendedmatrix/profile/quote/vocab/categorie-metro-c/s-md1",
+    "columns": {
+     "max": "S_MD1_MX",
+     "type_max": "N_S_MD1_MX",
+     "type_min": "N_S_MD1_MN",
+     "min": "S_MD1_MN"
+    }
+   },
+   {
+    "key": "ATT",
+    "label": {
+     "it": "piano attuale (boccaforo)",
+     "en": "present ground (collar)"
+    },
+    "concept": "https://w3id.org/extendedmatrix/profile/quote/vocab/categorie-metro-c/att",
+    "columns": {
+     "max": "BOCCAF"
+    },
+    "constants": {
+     "type_max": "Pq1"
+    },
+    "present": true
+   }
+  ],
+  "epochs": {
+   "MOD": "Moderno",
+   "AL_M": "Medievale",
+   "TA": "Tardoantico",
+   "AL_A": "Antico (imperiale)",
+   "GEO": "Non antropico",
+   "ST_I": "Antico (imperiale)",
+   "S_A1": "Antico (imperiale)",
+   "S_A2": "Antico (imperiale)",
+   "S_A5": "Antico (imperiale)",
+   "S_MD1": "Medievale",
+   "ATT": "Moderno"
+  },
+  "_epochs_source": "E.D., 8 Dec 2026 (the categories of the Metro C tables and the epochs they are read in, MICRO-PT13); the names are those of the Amba bench graph: another graph confirms or changes them at import"
+ }
+}
