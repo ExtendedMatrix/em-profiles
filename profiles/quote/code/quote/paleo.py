@@ -333,6 +333,36 @@ def surface_at(graph: Any, node_id: str, xy: Sequence[Sequence[float]], *,
     return [float(v) for v in m.predict([p[0] for p in xy], [p[1] for p in xy])]
 
 
+def residuals(graph: Any, node_id: str, *, base_dir: Optional[str] = None,
+              tolerance: float = 1e-6) -> Dict[str, Any]:
+    """THE ACCEPTANCE OF A SURFACE (MICRO-PT18 §9, E.D. 8 Dec 2026: «la
+    ricostruzione deve passare come v.surf.rst per i punti dati, che vanno
+    rispettati»): the surface at EVERY point its combiner cites, minus the
+    height the point gives. ``{n, max_abs, ok, tolerance, rows: [{extractor,
+    z, surface, residual}], coincident: [...]}`` — ``ok`` when every
+    |residual| ≤ ``tolerance``. Two cited points on the same spot (within 1 cm)
+    with different heights cannot both be passed through: they are listed in
+    ``coincident`` (the model takes their mean), never hidden."""
+    cid = G.combiner_of(graph, node_id)
+    it = G.interpolation_of(graph, cid) if cid else None
+    if not it:
+        raise ValueError(f"{node_id!r} has no interpolation")
+    spots = G.points_of(graph, it["cited"])
+    xs = [[s["position"][0], s["position"][1]] for s in spots if s.get("z") is not None]
+    hs = surface_at(graph, cid, xs, base_dir=base_dir)
+    rows, cells = [], {}
+    for s, h in zip([s for s in spots if s.get("z") is not None], hs):
+        r = None if h is None else float(h) - float(s["z"])
+        rows.append({"extractor": s["extractor"], "z": s["z"], "surface": h, "residual": r})
+        cells.setdefault((round(s["position"][0] / 0.01), round(s["position"][1] / 0.01)), []).append(rows[-1])
+    coincident = [g for g in cells.values() if len(g) > 1 and len({round(x["z"], 6) for x in g}) > 1]
+    skip = {x["extractor"] for g in coincident for x in g}
+    rr = [abs(x["residual"]) for x in rows if x["residual"] is not None and x["extractor"] not in skip]
+    mx = max(rr) if rr else 0.0
+    return {"n": len(rows), "max_abs": mx, "tolerance": tolerance, "ok": mx <= tolerance and not coincident,
+            "rows": rows, "coincident": coincident}
+
+
 # ── the chain that leaves EMStudio: raster DEM → contours → mesh (MICRO-PT12) ─
 
 def export_dem(graph: Any, node_id: str, out_path: str, *, base_dir: Optional[str] = None,
@@ -611,13 +641,21 @@ def thickness_check(graph: Any, bottom: str, *, field: str = "ATTGEO", base_dir:
             # the code of the bottom's reading in this borehole (a PQ1 wins)
             if code_of.get(s["document"]) != "PQ1":
                 code_of[s["document"]] = s.get("code")
+    from s3dgraphy import readings as R  # noqa: PLC0415
+    rix = R.index(graph)
     for n in graph.nodes:
         if getattr(n, "node_type", "") != "document":
             continue
+        # MICRO-PT18: the collar and the kept fields are the document's
+        # properties (its head); a file before PT18 still has them in data
+        head = R.head_of(graph, n.node_id, index=rix)
         d = n.data if isinstance(getattr(n, "data", None), dict) else {}
-        bh = d.get(G.BOREHOLE_KEY) or {}
-        val = (bh.get("fields") or {}).get(field)
-        collar = d.get(G.COLLAR_KEY)
+        if head is not None:
+            val = head["fields"].get(field)
+            collar = head["position"][2]
+        else:
+            val = ((d.get(G.BOREHOLE_KEY) or {}).get("fields") or {}).get(field)
+            collar = d.get(G.COLLAR_KEY)
         if not isinstance(val, (int, float)) or not val or collar is None or n.node_id not in pos:
             continue
         rows.append({"document": n.node_id, "name": getattr(n, "name", None), "table": float(val),
@@ -658,5 +696,5 @@ __all__ = [
     "NODATA", "CHAIN_FOLDER", "DEFAULT_CLASS_STEP",
     "write_interpolation", "calibrate_combiner", "read_raster", "import_surface", "surface_of", "full_surface",
     "surface_at", "export_dem", "palaeo_contours", "to_scene", "surface_mesh", "thickness_grid",
-    "write_burial_map", "thickness_check",
+    "write_burial_map", "thickness_check", "residuals",
 ]

@@ -135,7 +135,7 @@ def test_render_modes_in_the_visual_rules():
 
 def test_the_datamodel_declares_the_spot_height():
     dm = load_json_mapping("s3Dgraphy_node_datamodel.json")
-    assert dm["s3Dgraphy_data_model_version"] == "1.6.67"  #  1.6.67 dal 8 dic 2026 (MICRO-PT16: i punti quota dall'import mappato, spot_height allargato); 1.6.66 dal 8 dic 2026 (MICRO-PT14: l'epoca a cui si riferisce l'estrattore, ExtractorNode data.refers_to); 1.6.65 dal 8 dic 2026 (MICRO-PT13: le origini dei parametri, la carta degli interri, la campagna di carotaggio); 1.6.64 MICRO-PT12: proposed in PT9, declared in PT12
+    assert dm["s3Dgraphy_data_model_version"] == "1.6.68"  # 1.6.68 MICRO-PT18;  1.6.67 dal 8 dic 2026 (MICRO-PT16: i punti quota dall'import mappato, spot_height allargato); 1.6.66 dal 8 dic 2026 (MICRO-PT14: l'epoca a cui si riferisce l'estrattore, ExtractorNode data.refers_to); 1.6.65 dal 8 dic 2026 (MICRO-PT13: le origini dei parametri, la carta degli interri, la campagna di carotaggio); 1.6.64 MICRO-PT12: proposed in PT9, declared in PT12
     ext = dm["paradata_nodes"]["ParadataNode"]["subtypes"]["ExtractorNode"]["properties"]
     assert P.SPOT_KEY in ext and "position" not in json.dumps(ext[P.SPOT_KEY]["shape"])
 
@@ -221,7 +221,8 @@ def test_write_interpolation_cites_only_the_admitted():
     assert sorted(r["excluded"]) == ["X6", "X7", "X8"]
     comb = g.find_node_by_id(r["combiner_id"])
     assert comb.node_type == "combiner"
-    it = comb.data[P.INTERP_KEY]
+    it = P.interpolation_of(g, comb.node_id)
+    assert P.INTERP_KEY not in comb.data                       # MICRO-PT18: properties of the combiner
     assert it["method"] == "rst" and it["params"] == {"tension": 200, "smooth": 0, "normalization": "grass"}  # PT12
     assert "v.surf.rst" in it["tool"]
     assert it["filter"]["admitted"] == ["PQ1"] and set(it["filter"]["excluded"]) == {"PQ2", "PQ3", "PQ5"}
@@ -364,14 +365,20 @@ def test_import_boreholes_absolute_and_from_the_collar():
     assert got["skipped"] == [{"row": 2, "name": "S3", "why": "no position"}]
     assert got["extractors"] == ["sond.S1.GEO.x", "sond.S1.R.x"]  # S2: 0.00 = absent
     doc = g.find_node_by_id("sond.S1")
-    assert doc.node_type == "document" and doc.data[P.COLLAR_KEY] == 30.0
-    sp = g.find_node_by_id("sond.S1.R.x").data[P.SPOT_KEY]
-    assert sp["type_max"] == "PQ5" and sp["type_min"] == "PQ7" and "z_max" not in sp  # PT12: the heights are the qualia
+    from s3dgraphy import readings as R
+    assert doc.node_type == "document" and R.head_of(g, "sond.S1")["position"] == [100.0, 200.0, 30.0]
+    assert P.COLLAR_KEY not in doc.data                        # MICRO-PT18: the document's georeference
+    rx = R.readings_of(g, "sond.S1.R.x")
+    assert rx["evidence_type_max"]["value"] == "PQ5" and rx["evidence_type_min"]["value"] == "PQ7"
+    assert P.SPOT_KEY not in g.find_node_by_id("sond.S1.R.x").data
     rd = {s["extractor"]: s for s in P.spot_heights(g)}["sond.S1.R.x"]
     assert rd["z_max"] == 27.0 and rd["z_min"] == 25.0 and rd["position"] == [100.0, 200.0]
     usd = g.find_node_by_id("sond.S1.R")
     assert usd.node_type == "USD"
-    assert {c["name"] for c in P.provenance(g, "sond.S1.R")} == {"elevation_max_absolute", "elevation_min_absolute"}
+    # MICRO-PT18: the USD has every property the reading states (the second shore)
+    assert {c["name"] for c in P.provenance(g, "sond.S1.R")} == {
+        "elevation_max_absolute", "elevation_min_absolute", "evidence_type_max", "evidence_type_min",
+        "evidence_category", "refers_to_time"}
     # importing again updates, never doubles
     n = len(g.nodes)
     P.import_boreholes(g, rows, mp, crs=CRS)
@@ -381,8 +388,8 @@ def test_import_boreholes_absolute_and_from_the_collar():
     rows2 = [{"NOME": "S1", "_x": 0.0, "_y": 0.0, "BOCCAF": 30.0, "GEO": 10.0, "N_GEO": "PQ1"}]
     P.import_boreholes(g2, rows2, {"name": "NOME", "collar": "BOCCAF", "depths": True,
                                    "categories": [{"key": "GEO", "max": "GEO", "type_max": "N_GEO"}]}, crs=CRS)
-    sp2 = g2.find_node_by_id("sond.S1.GEO.x").data[P.SPOT_KEY]
-    assert P.spot_heights(g2)[0]["z_max"] == 20.0 and sp2["from_collar"] is True and sp2["depth_max"] == 10.0
+    sp2 = P.spot_heights(g2)[0]
+    assert sp2["z_max"] == 20.0 and R.readings_of(g2, "sond.S1.GEO.x")["depth_top"]["value"] == 10.0
 
 
 def test_read_table_csv(tmp_path):
@@ -414,7 +421,7 @@ def test_import_surface_declares_the_combiner(tmp_path):
     a.write_text("NCOLS 6\nNROWS 6\nXLLCORNER -5\nYLLCORNER -5\nCELLSIZE 10\nNODATA_VALUE -9999\n" + "\n".join(rows) + "\n")
     r = P.import_surface(g, str(a), extractor_ids=[f"X{i}" for i in range(1, 9)], params={"tension": 60, "smooth": 0},
                          category="GEO", epoch="EP.R", base_dir=str(tmp_path))
-    it = g.find_node_by_id(r["combiner_id"]).data[P.INTERP_KEY]
+    it = P.interpolation_of(g, r["combiner_id"])
     assert it["method"] == "external" and it["tool"].startswith("v.surf.rst") and it["result"] == {"kind": "raster", "path": "surf.asc"}
     assert it["fit_on_cited"]["n"] == 5
     s = P.surface_of(g, r["unit_id"], base_dir=str(tmp_path))
@@ -432,9 +439,9 @@ def test_emjson_round_trip_keeps_the_provisional_keys(tmp_path):
     out = tmp_path / "pt9.em.json"
     export_emjson(g, str(out))
     g2, _warn = parse_emjson(json.loads(out.read_text(encoding="utf-8")))
-    assert g2.find_node_by_id("X6").data[P.SPOT_KEY]["type_max"] == "PQ2"
+    assert g2.find_node_by_id("X6").data[P.SPOT_KEY]["type_max"] == "PQ2"   # the bench is a file before PT18
     assert g2.find_node_by_id("D.C1").data[P.COLLAR_KEY] == 31.2
-    it = g2.find_node_by_id(r["combiner_id"]).data[P.INTERP_KEY]
+    it = P.interpolation_of(g2, r["combiner_id"])              # MICRO-PT18: the descriptor round-trips as properties
     assert it["method"] == "rst" and it["filter"]["admitted"] == ["PQ1"]
     assert sorted(P.interpolation_of(g2, r["combiner_id"])["cited"]) == r["cited"]
     s = P.surface_of(g2, r["unit_id"])

@@ -25,6 +25,7 @@ import math
 from typing import Any, Dict, List, Optional, Sequence
 
 from quote_core.geometry import centroid as _centroid
+from s3dgraphy import readings as R
 from s3dgraphy.paleosurface import BOREHOLE_KEY, COLLAR_KEY, SPOT_KEY, core_stratigraphy, write_campaigns
 
 
@@ -208,21 +209,25 @@ def import_boreholes(graph: Any, rows: Sequence[Dict[str, Any]], mapping: Dict[s
     exists,
 
     * one DocumentNode per borehole (the interpreted reading of the sounding:
-      its row), ``data.collar_elevation`` its collar, ``data.borehole`` the
-      row ({table, row, fields: the fields kept — a control such as ATTGEO});
-    * for each category read, one ExtractorNode with ``data.spot_height`` (the
-      VALUES: its PQ codes, the category and its label, the depths when the
-      table gave depths) and its REGION: an AnnotationRegion of kind point in
-      the coordinates of the WORLD (``crs``, [E, N, H] with H the height the
-      reading gives) on the document (is_on_resource), the extractor
-      extracted_from it;
+      its row, ``data.borehole`` {table, row}) whose GEOREFERENCE is its own
+      properties (MICRO-PT18, :func:`s3dgraphy.readings.set_head`): the collar
+      ``absolute_position`` [E, N, Z] with the CRS, ``orientation`` when the
+      mapping names ``inclination`` / ``azimuth`` columns, the kept fields
+      (``record_field``: a control such as ATTGEO);
+    * for each category read, one ExtractorNode (on it only the act: the row
+      read, ``data.record``) extracted_from the document, and what it STATES
+      as properties whose provenance it is (:func:`s3dgraphy.readings.write_spot`:
+      the PQ codes, the category with its label and ``natural``, the depths
+      along the axis when the table gave depths). Its place in the world is
+      DERIVED (collar + depth along the axis), no region is written;
     * for each category, one USD — the tract between max and min, or the
       point of a top — with PropertyNodes ``elevation_max_absolute`` /
-      ``elevation_min_absolute`` whose provenance is the extractor, in the
+      ``elevation_min_absolute`` (collar − depth·cos(inclination) for depths)
+      whose provenance is the extractor, and which the USD HAS together with
+      every other property the reading states (the second shore), in the
       epoch the person mapped the category on (``has_first_epoch``); the same
-      epoch is the TIME THE READING REFERS TO, written in bulk on the
-      extractor (``data.refers_to``, set_by ``import``, node datamodel 1.6.66 —
-      MICRO-PT14: what a person wrote by hand is kept);
+      epoch is the TIME THE READING REFERS TO, the property ``refers_to_time``
+      (set_by ``import`` — what a person wrote by hand is kept);
     * with ``stratigraphy`` (default), the STRATIGRAPHY INSIDE THE CORE
       (:func:`core_stratigraphy`): ``overlies`` from the higher category to
       the lower where the heights say so; a natural reading above an
@@ -296,14 +301,22 @@ def import_boreholes(graph: Any, rows: Sequence[Dict[str, Any]], mapping: Dict[s
         sid = slug(name) + (f"~{n + 1}" if n else "")
         did = f"{prefix}.{sid}"
         doc = _node(graph, did)
-        bh = {"table": table, "row": i,
-              "fields": {k: r.get(k) for k in mapping.get("keep") or [] if k in r}}
-        ddata = {COLLAR_KEY: collar, BOREHOLE_KEY: bh}
+        # MICRO-PT18: data keeps WHICH row of WHICH table the document is; the
+        # collar (position, height) and the kept fields are the document's
+        # properties, read by the extractor of the head of the record
+        bh = {"table": table, "row": i}
+        fields = {k: r.get(k) for k in mapping.get("keep") or [] if k in r}
+        ddata = {BOREHOLE_KEY: bh}
         if doc is None:
             graph.add_node(DocumentNode(did, name, description=f"Borehole {name}: the interpreted reading of the sounding",
                                         data=ddata))
         else:
             doc.data.update(ddata)
+            doc.data.pop(COLLAR_KEY, None)
+        incl = _val(r, mapping.get("inclination"), False) if mapping.get("inclination") else None
+        azim = _val(r, mapping.get("azimuth"), False) if mapping.get("azimuth") else None
+        R.set_head(graph, did, position=[float(x), float(y), collar], crs=crs, inclination=incl, azimuth=azim,
+                   fields=fields or None)
         docs.append(did)
         if camp_field:
             cv_ = str(r.get(camp_field) or "").strip()
@@ -324,8 +337,11 @@ def import_boreholes(graph: Any, rows: Sequence[Dict[str, Any]], mapping: Dict[s
                 continue
             dmax, dmin = (hi, lo) if (depths and not present) else (None, None)
             if depths and not present:
-                hi = None if hi is None else collar - hi
-                lo = None if lo is None else collar - lo
+                # MICRO-PT18: a depth is ALONG THE AXIS; an inclined sounding
+                # gives the height collar − depth·cos(inclination)
+                ci = math.cos(math.radians(incl or 0.0))
+                hi = None if hi is None else collar - hi * ci
+                lo = None if lo is None else collar - lo * ci
                 if hi is not None and lo is not None and lo > hi:
                     hi, lo = lo, hi
             tmax = "PQ1" if present else (r.get(c.get("type_max")) if c.get("type_max") else None)
@@ -333,40 +349,32 @@ def import_boreholes(graph: Any, rows: Sequence[Dict[str, Any]], mapping: Dict[s
             ck = slug(str(c["key"]))
             label = c.get("label") or category_label(c["key"], lang)
             xid, uid, rid = f"{did}.{ck}.x", f"{did}.{ck}", f"{did}.{ck}.r"
-            sp = {"type_max": (str(tmax).strip() or None) if tmax is not None else None,
-                  "type_min": (str(tmin).strip() or None) if tmin is not None else None,
-                  "category": c["key"], "from_collar": depths and not present}
-            if present:
-                sp["present"] = True
             # MICRO-PT17: a NATURAL category (GEO) said on the reading, the flag
             # s3Dgraphy's core_stratigraphy reads (it no longer knows the acronyms)
-            if c.get("natural") or (KNOWN_CATEGORIES.get(str(c["key"]).strip().upper()) or {}).get("natural"):
-                sp["natural"] = True
-            if label:
-                sp["label"] = label
-            if depths and not present:
-                sp["depth_max"], sp["depth_min"] = dmax, dmin
+            natural = bool(c.get("natural") or (KNOWN_CATEGORIES.get(str(c["key"]).strip().upper()) or {}).get("natural"))
             ext = _node(graph, xid)
             shown = f"{c['key']} ({label})" if label else c["key"]
             if ext is None:
                 graph.add_node(ExtractorNode(xid, f"{name} · {shown}",
-                                             description="A spot height read from the borehole", data={SPOT_KEY: sp}))
+                                             description="A spot height read from the borehole",
+                                             data={"record": {"table": table, "row": i}}))
             else:
-                ext.data[SPOT_KEY] = sp
-            h = hi if hi is not None else lo
-            reg = _node(graph, rid)
-            pt = [[float(x), float(y), float(h)]]
-            if reg is None:
-                graph.add_node(AnnotationRegionNode(rid, f"{name} · {c['key']}", geometry_kind="point",
-                                                    coords=pt, crs=crs, resource_id=did,
-                                                    description="Where the borehole is, in the world: the point of this reading"))
-            else:   # importing again: the point moves with the row
-                reg.coords, reg.crs = pt, crs
-                reg.data.update({"coords": pt, "vertex_count": 1, "crs": crs, "resource_id": did})
-            add_edge(rid, did, "is_on_resource")
-            add_edge(xid, rid, "extracted_from")
+                ext.data.pop(SPOT_KEY, None)
+                ext.data.pop("refers_to", None)
+                ext.data["record"] = {"table": table, "row": i}
+            # MICRO-PT18: what the reading states are properties whose provenance
+            # it is (types, category, depths); its place is DERIVED from the
+            # document's georeference — no region is written
+            R.write_spot(graph, xid,
+                         type_max=(str(tmax).strip() or None) if tmax is not None else None,
+                         type_min=(str(tmin).strip() or None) if tmin is not None else None,
+                         category=c["key"], label=label or None, natural=natural, present=present,
+                         depth_top=dmax if (depths and not present) else None,
+                         depth_bottom=dmin if (depths and not present) else None)
+            if _node(graph, rid) is not None:
+                graph.remove_node(rid)
+            add_edge(xid, did, "extracted_from")
             exts.append(xid)
-            regions.append(rid)
             if _node(graph, uid) is None:
                 graph.add_node(DocumentaryStratigraphicUnit(uid, f"{name} {c['key']}"))
             units.append(uid)
@@ -381,8 +389,9 @@ def import_boreholes(graph: Any, rows: Sequence[Dict[str, Any]], mapping: Dict[s
                 else:
                     p.value = round(val, 3)
                     p.data["value"] = round(val, 3)
-                add_edge(uid, pid, "has_property")
                 add_edge(pid, xid, "has_data_provenance")
+            # the second shore: the USD has every property the reading states
+            R.link_reading(graph, xid, uid)
             if c.get("epoch"):
                 add_edge(uid, c["epoch"], "has_first_epoch")
                 # MICRO-PT14 · the time the reading REFERS TO, in bulk: the
@@ -397,12 +406,14 @@ def import_boreholes(graph: Any, rows: Sequence[Dict[str, Any]], mapping: Dict[s
 
 
 def _refers_in_bulk(graph: Any, extractor_id: str, epoch_id: str) -> None:
-    from s3dgraphy.extractors_space import set_refers_to  # noqa: PLC0415
-    set_refers_to(graph, [extractor_id], from_epoch=epoch_id, to_epoch=epoch_id, set_by="import", only_unset=True)
+    # the time the reading refers to: a property it states (MICRO-PT18); what a
+    # person wrote by hand is kept, an import's follows the mapping
+    from s3dgraphy.extractors_space import _index, _refers_raw, set_refers_to  # noqa: PLC0415
     n = _node(graph, extractor_id)
-    r = (n.data or {}).get("refers_to") if n is not None else None
-    if isinstance(r, dict) and r.get("set_by") == "import":   # importing again follows the mapping
-        r["from_epoch"] = r["to_epoch"] = epoch_id
+    cur = _refers_raw(_index(graph), n) if n is not None else None
+    if isinstance(cur, dict) and cur and cur.get("set_by") != "import":
+        return
+    set_refers_to(graph, [extractor_id], from_epoch=epoch_id, to_epoch=epoch_id, set_by="import")
 
 
 

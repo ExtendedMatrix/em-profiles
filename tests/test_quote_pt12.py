@@ -108,7 +108,7 @@ def _georef(g, sx=1000.0, sy=2000.0, sz=0.0):
 
 def test_the_datamodel_declares_the_three_properties_and_the_world_point():
     dm = load_json_mapping("s3Dgraphy_node_datamodel.json")
-    assert dm["s3Dgraphy_data_model_version"] == "1.6.67"  # 1.6.67 MICRO-PT16
+    assert dm["s3Dgraphy_data_model_version"] == "1.6.68"  # 1.6.68 MICRO-PT18; 1.6.67 MICRO-PT16
     sub = dm["paradata_nodes"]["ParadataNode"]["subtypes"]
     assert sub["ExtractorNode"]["properties"]["spot_height"]["em_json"] == "data.spot_height"
     sh = json.dumps(sub["ExtractorNode"]["properties"]["spot_height"]["shape"])
@@ -121,12 +121,12 @@ def test_the_datamodel_declares_the_three_properties_and_the_world_point():
     assert "1.6.64" in ar["geometry_kinds"]["point"] and "WORLD" in ar["coords"]["frame"]
     # no new class, no new edge
     reg = load_json_mapping("node_registry.generated.json")
-    assert reg["s3Dgraphy_data_model_version"] == "1.6.67"  # 1.6.67 MICRO-PT16
+    assert reg["s3Dgraphy_data_model_version"] == "1.6.68"  # 1.6.68 MICRO-PT18; 1.6.67 MICRO-PT16
 
 
 def test_the_quale_palaeosurface_and_the_dtc_kind_interpolation():
     q = load_json_mapping("em_qualia_types.json")
-    assert q["metadata"]["version"] == "1.6.24"
+    assert q["metadata"]["version"] == "1.6.25"  # 1.6.25 MICRO-PT18
     spatial = q["qualia_categories"][1]["subcategories"]["spatial"]["qualia"]
     pal = next(x for x in spatial if x["id"] == "palaeosurface")
     assert pal["applies_to"][0]["node_type"] == "StructuralVirtualStratigraphicUnit"
@@ -160,17 +160,22 @@ def test_a_point_in_the_world_on_a_document():
 # ── the import: regions, labels, controls, the stratigraphy in the core ──────
 
 def test_import_writes_a_region_per_reading_and_no_position_on_the_extractor():
+    # MICRO-PT18: no region and no key in data — the georeference is the
+    # document's (its head), the place of the reading is DERIVED
+    from s3dgraphy import readings as R
     g, got = _imported()
-    assert got["skipped"] == [] and len(got["regions"]) == len(got["extractors"])
+    assert got["skipped"] == [] and got["regions"] == [] and got["extractors"]
     x = g.find_node_by_id("sond.S1.GEO.x")
-    assert "position" not in x.data[P.SPOT_KEY] and "z_max" not in x.data[P.SPOT_KEY]
-    assert x.data[P.SPOT_KEY]["label"] == "geologico (non antropico)"
-    reg = P.region_of(g, "sond.S1.GEO.x")
-    assert reg.node_id == "sond.S1.GEO.r" and reg.crs == CRS and reg.coords == [[1000.0, 2000.0, 22.0]]
+    assert set(x.data) <= {"record"} and R.data_keys(g) == []
+    assert R.readings_of(g, "sond.S1.GEO.x")["evidence_category"]["label"] == "geologico (non antropico)"
+    assert P.region_of(g, "sond.S1.GEO.x") is None
+    where = R.reading_position(g, "sond.S1.GEO.x")
+    assert where["source"] == "document" and where["crs"] == CRS and where["top"] == [1000.0, 2000.0, 22.0]
     assert P.document_of(g, "sond.S1.GEO.x") == "sond.S1"
     doc = g.find_node_by_id("sond.S1")
-    assert doc.data[P.COLLAR_KEY] == 30.0 and doc.data[P.BOREHOLE_KEY] == {"table": "t.dbf", "row": 0,
-                                                                         "fields": {"ATTGEO": 8.0}}
+    head = R.head_of(g, "sond.S1")
+    assert head["position"][2] == 30.0 and head["fields"] == {"ATTGEO": 8.0}
+    assert doc.data[P.BOREHOLE_KEY] == {"table": "t.dbf", "row": 0}
     sp = {s["extractor"]: s for s in P.spot_heights(g)}
     s = sp["sond.S1.TA.x"]
     assert s["position"] == [1000.0, 2000.0] and s["z_max"] == 27.0 and s["z_min"] == 24.0 and s["crs"] == CRS
@@ -181,7 +186,7 @@ def test_import_writes_a_region_per_reading_and_no_position_on_the_extractor():
     rows = _rows()
     rows[0]["_x"] = 1001.0
     P.import_boreholes(g, rows, _mapping(), crs=CRS)
-    assert len(g.nodes) == n and P.region_of(g, "sond.S1.GEO.x").coords[0][0] == 1001.0
+    assert len(g.nodes) == n and R.reading_position(g, "sond.S1.GEO.x")["position"][0] == 1001.0
 
 
 def test_the_crs_is_declared_never_guessed():
@@ -256,7 +261,7 @@ def test_the_interpolation_declares_phi_and_passes_on_the_points():
     g, _ = _imported()
     geo = [s["extractor"] for s in P.spot_heights(g) if s["category"] == "GEO"]
     r = P.write_interpolation(g, geo, category="GEO", epoch="EP.G", crs=CRS)
-    it = g.find_node_by_id(r["combiner_id"]).data[P.INTERP_KEY]
+    it = P.interpolation_of(g, r["combiner_id"])
     assert it["params"] == {"tension": 1800.0, "smooth": 0.0, "normalization": "grass"}
     assert it["phi_per_m"] > 0 and "dnorm" in it["tool"]
     prop = g.find_node_by_id(r["property_id"])
@@ -293,7 +298,7 @@ def test_the_dem_is_an_output_resource_of_the_combiner(tmp_path):
     assert res.data["raster"]["kind"] == "dem" and not res.node_type.startswith("representation")
     assert g.find_edge_by_id(f"{r['combiner_id']}__has_linked_resource__{d['resource_id']}") is not None
     assert P.dem_of(g, r["unit_id"]) == d["resource_id"]
-    assert g.find_node_by_id(r["combiner_id"]).data[P.INTERP_KEY]["result"]["dem"] == d["resource_id"]
+    assert P.interpolation_of(g, r["combiner_id"])["result"]["dem"] == d["resource_id"]
     proc = g.find_node_by_id(d["process_id"])
     assert proc.data.get("dtc_kind") == "interpolation" and proc.data.get("parameters", {}).get("phi_per_m")
     # the raster read back is the surface
@@ -456,7 +461,8 @@ def test_the_prj_is_read_and_checked():
 
 def test_the_spot_heights_index_is_one_pass():
     g, _ = _imported()
-    # every spot height has a region and a document; nothing reads a provisional key
+    # every spot height has a place (derived from its document, MICRO-PT18) and a
+    # document; nothing reads a provisional key
     for s in P.spot_heights(g):
-        assert s["region"].endswith(".r") and s["document"].startswith("sond.")
+        assert s["region"] is None and s["position_source"] == "document" and s["document"].startswith("sond.")
     assert os.path.basename(_G.__file__) == "paleosurface.py"

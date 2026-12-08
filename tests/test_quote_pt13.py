@@ -124,7 +124,7 @@ def _surfaces(g):
 
 def test_the_datamodels_declare_what_pt13_writes():
     dm = load_json_mapping("s3Dgraphy_node_datamodel.json")
-    assert dm["s3Dgraphy_data_model_version"] == "1.6.67"  # 1.6.67 MICRO-PT16
+    assert dm["s3Dgraphy_data_model_version"] == "1.6.68"  # 1.6.68 MICRO-PT18; 1.6.67 MICRO-PT16
     comb = dm["paradata_nodes"]["ParadataNode"]["subtypes"]["CombinerNode"]["properties"] \
         if "subtypes" in dm["paradata_nodes"].get("ParadataNode", {}) else None
     text = json.dumps(dm)
@@ -225,7 +225,8 @@ def test_attgeo_is_equal_on_the_pq1_and_a_minimum_elsewhere():
     assert s9["map"] > 9.0 and s9["status"] == "ok"
     assert chk["equal"]["n"] == 8 and chk["at_least"]["n"] == 1 and chk["at_least"]["ok"] == 1
     # a minimum the map does not reach is «to verify»
-    g.find_node_by_id(next(r["document"] for r in chk["rows"] if r["name"] == "S9")).data["borehole"]["fields"]["ATTGEO"] = 30.0
+    from s3dgraphy import readings as R
+    R.set_head(g, next(r["document"] for r in chk["rows"] if r["name"] == "S9"), fields={"ATTGEO": 30.0})
     chk2 = P.thickness_check(g, geo["unit_id"], field="ATTGEO")
     s9b = next(r for r in chk2["rows"] if r["name"] == "S9")
     assert s9b["status"] == "to_verify" and chk2["at_least"]["to_verify"] == 1
@@ -267,7 +268,8 @@ def test_the_carta_degli_interri_is_the_output_of_a_combiner(tmp_path):
                             stem="interri", base_dir=str(tmp_path), author="test", at="2026-12-08")
     comb = g.find_node_by_id(bm["combiner_id"])
     assert comb.node_type == "combiner"
-    d = comb.data["burial_map"]
+    assert "burial_map" not in comb.data                       # MICRO-PT18: properties of the combiner
+    d = P.burial_map_of(g, comb.node_id)
     assert d["top"] == att["combiner_id"] and d["bottom"] == geo["combiner_id"]
     assert 11.0 < d["stats"]["mean"] < 13.0
     assert "10–15 m" in [r["label"] for r in d["classes"]["rows"]]   # only the classes present are rows
