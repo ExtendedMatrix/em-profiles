@@ -509,6 +509,13 @@ beside the others (the tension). Example: the profile `quote` declares
 `residual_tolerance` = 0.001 m — how far an RST surface with smoothing 0 may
 miss one of its points and still be written (MICRO-PT23, 8 December 2026).
 
+**Decision of E.D., 8 December 2026** (MICRO-PT24, on question 1 of the
+report of PT23): the key `computation_parameters` stays in the profile schema
+0.2 as it is — a parameter of a computation that belongs to the community is
+declared in its profile, not in the code's manifest (`[code]` of
+`em-extension.toml`), so a community that uses another value changes it
+without touching the code.
+
 ## 6. The archive and its envelope (`em-extension.toml`)
 
 A profile travels as an **archive** — a folder or a zip — with an envelope at
@@ -979,7 +986,8 @@ package in `profiles/`.
   the artifacts it derives (`ctx.stamp`, `em` API 1.2; §6.7), and the
   validator advises the code that writes files and stamps none (19 November
   2026, G-5). `computation_parameters`, the parameters of a package's
-  computations declared by the community (§5.13; 8 December 2026, MICRO-PT23).
+  computations declared by the community (§5.13; 8 December 2026, MICRO-PT23;
+  confirmed by E.D. the same day, MICRO-PT24).
 - **0.1 — 25 October 2026 (Editor's Draft).** First draft: the manifest, the
   PROF correspondence, the five kinds of content, the fallback, the three axes
   of version, the declaration in the em.json header.
