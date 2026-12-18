@@ -54,8 +54,10 @@ hosts = ["emstudio", "blender"]
   id = "starc.read"
   label = { en = "XML of the Cyprus Institute (STARC, Derynia)", it = "XML del Cyprus Institute (STARC, Derynia)" }
   in = ["door.reader@2"]
-  claims = [".xml"]
-  panel = "import"
+  # MICRO-PT67 · taken, not only claimed: «Bring in…» with a CyI XML imports it in
+  # one gesture (one undo); an XML no mapping fits is refused in two languages.
+  # The panel «import» stays for choosing the mapping by hand.
+  accept = [".xml"]
   writes = true
   slots = [{ name = "path", kind = "path" }]
   [[code.commands]]

@@ -175,3 +175,12 @@ def test_a_file_no_mapping_fits_is_refused_in_both_languages(session, tmp_path):
     assert not res.ok
     msgs = res.data["messages"]
     assert msgs["en"] and msgs["it"] and msgs["en"] != msgs["it"]
+
+
+def test_bring_in_takes_an_xml_straight_away(session):
+    """«Bring in…» with an XML: starc.read ACCEPTS it (read in one gesture),
+    with no panel in between — the panel stays for choosing by hand."""
+    from s3dgraphy.em import plugins as PL
+    readers = [c for c in PL.readers_for(str(FIX / "starc_min.xml"), False) if c.plugin == "starc"]
+    assert [c.id for c in readers] == ["starc.read"]
+    assert readers[0].panel == ""
