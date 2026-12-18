@@ -1,0 +1,18 @@
+starc — a community package of Extended Matrix (The Cyprus Institute, STARC)
+
+Copyright 2026 Consiglio Nazionale delle Ricerche — Istituto di Scienze del
+Patrimonio Culturale (CNR-ISPC).
+
+Two licences, because there are two things:
+
+* data/ (the profile, the import mappings, the vocabularies, the strings and
+  the help) — Creative Commons Attribution 4.0 International (CC-BY-4.0),
+  https://creativecommons.org/licenses/by/4.0/
+* code/ (the plugin: the reader of «Porta dentro…» and the import panel) —
+  GNU General Public License, version 3 or (at your option) any later version
+  (GPL-3.0-or-later), https://www.gnu.org/licenses/gpl-3.0.html
+
+The XML schemas the mappings read (STARC, and the records of the Derynia use
+case) are The Cyprus Institute's. The vocabularies of this package carry the
+terms those records USE, with definitions written by us and the source cited;
+they are provisional, to be replaced by the Cyprus Institute's own lists.

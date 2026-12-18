@@ -1,0 +1,115 @@
+schema_version = "1.0.0"
+id = "starc"
+version = "0.1.0"
+name = "STARC · The Cyprus Institute"
+tagline = "STARC and Derynia XML records into EM, mapped on CIDOC"
+maintainer = "Emanuel Demetrescu (CNR-ISPC)"
+license = ["SPDX:CC-BY-4.0", "SPDX:GPL-3.0-or-later"]
+em_api_min = "1.2"
+type = "mixed"
+
+[requires]
+core = { em = ">=1.6,<1.7" }
+
+[data]
+version = "0.1.0"
+root = "data/"
+profile = "profile.json"
+  [[data.vocabularies]]
+  path = "vocab/materials.ttl"
+  scheme = "https://w3id.org/extendedmatrix/profile/starc/vocab/materials/"
+  version = "0.1.0"
+  license = "SPDX:CC-BY-4.0"
+  tier = "A"
+  digest = "sha256:603fc747ea4d782dfc6feb593475e26bc3a057a184dfb47da595bcedd816c2ad"
+  [[data.vocabularies]]
+  path = "vocab/condition.ttl"
+  scheme = "https://w3id.org/extendedmatrix/profile/starc/vocab/condition/"
+  version = "0.1.0"
+  license = "SPDX:CC-BY-4.0"
+  tier = "A"
+  digest = "sha256:4b1569d5dae5daa4fc34fc4c021710d8b8ce2c0655008d2473cb20732dc0f1a8"
+  [[data.vocabularies]]
+  path = "vocab/types.ttl"
+  scheme = "https://w3id.org/extendedmatrix/profile/starc/vocab/types/"
+  version = "0.1.0"
+  license = "SPDX:CC-BY-4.0"
+  tier = "A"
+  digest = "sha256:483290c2f0e27faa99dff04ebaea07c448e2bc6e1b596f6b94c075735fa70c5c"
+
+[code]
+version = "0.1.0"
+root = "code/"
+license = "SPDX:GPL-3.0-or-later"
+entry = "starc:plugin"
+hosts = ["emstudio", "blender"]
+  [code.permissions]
+  files = "Reads the XML records the person chooses (STARC, Derynia)"
+  [code.descriptor]
+  host = "emstudio-side"
+  transport = ["direct"]
+  capabilities = ["read-graph", "write-graph"]
+  provenance = "acquisition"
+  [[code.commands]]
+  id = "starc.read"
+  label = { en = "XML of the Cyprus Institute (STARC, Derynia)", it = "XML del Cyprus Institute (STARC, Derynia)" }
+  in = ["door.reader@2"]
+  claims = [".xml"]
+  panel = "import"
+  writes = true
+  slots = [{ name = "path", kind = "path" }]
+  [[code.commands]]
+  id = "starc.import"
+  label = { en = "Import a Cyprus Institute XML", it = "Importa un XML del Cyprus Institute" }
+  writes = true
+  in = []
+  slots = [
+    { name = "path", kind = "path" },
+    { name = "mapping", kind = "string", required = false },
+  ]
+  [[code.commands]]
+  id = "starc.recognise"
+  label = { en = "Which mapping the XML is", it = "Quale mappatura è l'XML" }
+  writes = false
+  in = []
+  slots = [{ name = "path", kind = "path", required = false }]
+  [[code.commands]]
+  id = "starc.mappings"
+  label = { en = "The mappings of the package", it = "Le mappature del pacchetto" }
+  writes = false
+  in = []
+  slots = []
+  [[code.panels]]
+  id = "import"
+  label = { en = "Cyprus Institute XML", it = "XML del Cyprus Institute" }
+  place = "right"
+  when = "document"
+    [[code.panels.fields]]
+    kind = "text"
+    name = "path"
+    label = { en = "XML file", it = "File XML" }
+    help = { en = "«Porta dentro…» an XML writes it here, or write its path", it = "«Porta dentro…» un XML lo scrive qui, oppure scrivine il percorso" }
+    [[code.panels.fields]]
+    kind = "value"
+    command = "starc.recognise"
+    label = { en = "What it is", it = "Che cos'è" }
+    [[code.panels.fields]]
+    kind = "choice"
+    name = "mapping"
+    label = { en = "Mapping", it = "Mappatura" }
+    options = [
+      { value = "", label = { en = "the one the file is", it = "quella che il file è" } },
+      { value = "starc_cs03", label = { en = "STARC · CS03 Ayios Ioannis Lampadistis", it = "STARC · CS03 Ayios Ioannis Lampadistis" } },
+      { value = "derynia_object", label = { en = "Derynia · the object (Object1.xml)", it = "Derynia · l'oggetto (Object1.xml)" } },
+      { value = "derynia_examinations", label = { en = "Derynia · examinations", it = "Derynia · esami" } },
+      { value = "derynia_conservation", label = { en = "Derynia · conservation", it = "Derynia · conservazione" } },
+      { value = "derynia_restoration", label = { en = "Derynia · restoration works", it = "Derynia · interventi di restauro" } },
+      { value = "derynia_valuation", label = { en = "Derynia · valuation", it = "Derynia · valutazione" } },
+      { value = "derynia_devices", label = { en = "Derynia · devices", it = "Derynia · strumenti" } },
+      { value = "derynia_locations", label = { en = "Derynia · places", it = "Derynia · luoghi" } },
+      { value = "derynia_organizations", label = { en = "Derynia · organisations", it = "Derynia · organizzazioni" } },
+    ]
+    [[code.panels.fields]]
+    kind = "button"
+    command = "starc.import"
+    label = { en = "Import", it = "Importa" }

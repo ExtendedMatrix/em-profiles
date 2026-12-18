@@ -1,0 +1,1679 @@
+{
+ "name": "derynia_object",
+ "version": "0.3.0",
+ "description": "Derynia use case (The Cyprus Institute) · Object1.xml — the icon of the Nativity, its dimensions, decorations and markings. One package, one XML.",
+ "source_settings": {
+  "format_type": "xml"
+ },
+ "source_lang": "en",
+ "records": [
+  {
+   "key": "object",
+   "label": "Object",
+   "record_path": "/root/Object",
+   "column_mappings": {
+    "ObjectIdentification/MainObjectName": {
+     "source_path": "ObjectIdentification/MainObjectName",
+     "cidoc": "hdto:HC1_Heritage_Entity",
+     "is_id": true,
+     "notes": [
+      {
+       "text": "The icon is the heritage entity (HC1). Its name is the record's identity.",
+       "status": "certain",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18"
+      }
+     ]
+    },
+    "ObjectIdentification/Description": {
+     "source_path": "ObjectIdentification/Description",
+     "is_description": true,
+     "target_id_column": "ObjectIdentification/MainObjectName",
+     "notes": [
+      {
+       "text": "The description of the icon.",
+       "status": "certain",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18"
+      }
+     ]
+    },
+    "ObjectIdentification/ObjectCodeNumber/Value": {
+     "source_path": "ObjectIdentification/ObjectCodeNumber/Value",
+     "property_name": "inventory_number",
+     "cidoc_property": "crm:P1_is_identified_by",
+     "notes": [
+      {
+       "text": "A.296 read as the inventory number (quale inventory_number). Is it the number of the Department of Antiquities or of the Bishopric? Its Category is empty.",
+       "status": "to_validate",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true
+      }
+     ]
+    },
+    "ObjectIdentification/OriginatorOfReference": {
+     "source_path": "ObjectIdentification/OriginatorOfReference",
+     "cidoc": "crm:E74_Group",
+     "is_linked_entity": true,
+     "link_cidoc": "crm:P49_has_former_or_current_keeper",
+     "notes": [
+      {
+       "text": "The Bishopric as keeper (P49). P49 wants an E18 Physical Thing: s3Dgraphy's HC1 is an E70 Thing, so the link falls back on generic_connection (the question of PT65: HC1 as E18 for a material heritage).",
+       "status": "missing",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true,
+       "about": "link_cidoc"
+      },
+      {
+       "text": "Organizations.xml writes it «Bishopcry of Constantia and Ammochostos, Cyprus»: a typo in one of the two files makes two groups (round 2).",
+       "status": "to_validate",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true
+      }
+     ]
+    },
+    "ObjectIdentification/ObjectKind": {
+     "source_path": "ObjectIdentification/ObjectKind",
+     "cidoc": "crm:E55_Type",
+     "is_linked_entity": true,
+     "link_cidoc": "crm:P2_has_type",
+     "notes": [
+      {
+       "text": "The kind of object, a type (E55) by P2.",
+       "status": "certain",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18"
+      },
+      {
+       "text": "Round 3: a TYPE (E55) cannot carry its term — value_terms puts the concept on a PropertyNode of a quale, and no quale says «what kind this is». An E55 node IS a concept: it should be the vocabulary term itself (its IRI). Asked of the language.",
+       "status": "missing",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true,
+       "request": "property"
+      }
+     ]
+    },
+    "ObjectIdentification/MonumentOfOrigin/OtherMonument/MonumentName": {
+     "source_path": "ObjectIdentification/MonumentOfOrigin/OtherMonument/MonumentName",
+     "cidoc": "crm:E53_Place",
+     "is_linked_entity": true,
+     "link_cidoc": "crm:P53_has_former_or_current_location",
+     "notes": [
+      {
+       "text": "The church the icon comes from, as a place (E53, a toponym). It is itself a heritage entity: an HC1 of its own, linked to the icon, would say more (a monument record of CyI). P53 wants an E18.",
+       "status": "uncertain",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true,
+       "about": "cidoc"
+      }
+     ]
+    },
+    "ObjectIdentification/MonumentOfOrigin/PositionOfMonument": {
+     "source_path": "ObjectIdentification/MonumentOfOrigin/PositionOfMonument",
+     "cidoc": "crm:E55_Type",
+     "is_linked_entity": true,
+     "link_cidoc": "crm:P2_has_type",
+     "notes": [
+      {
+       "text": "«Iconostasis» is WHERE in the church the icon stood, read as a type (E55). A place inside the monument (E53 P89 falls within the church) would be closer: to discuss with CyI.",
+       "status": "uncertain",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true
+      }
+     ]
+    },
+    "ObjectIdentification/RepresentativeImage": {
+     "source_path": "ObjectIdentification/RepresentativeImage",
+     "cidoc": "crmdig:D1_Digital_Object",
+     "is_linked_entity": true,
+     "link_cidoc": "crm:P138i_has_representation",
+     "notes": [
+      {
+       "text": "The picture file becomes a resource (D1 → ResourceFileNode); the file itself is not in the folder received.",
+       "status": "to_validate",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true
+      }
+     ]
+    },
+    "ObjectIdentification/Condition/GeneralCondition": {
+     "source_path": "ObjectIdentification/Condition/GeneralCondition",
+     "cidoc": "crm:E3_Condition_State",
+     "is_linked_entity": true,
+     "link_cidoc": "crm:P44_has_condition",
+     "repeated": true,
+     "value_terms": {
+      "vocabulary": "starc-condition",
+      "version": "0.1.0",
+      "terms": {
+       "Craqueleurs": {
+        "concept": "https://w3id.org/extendedmatrix/profile/starc/vocab/condition/craqueleurs",
+        "label": "Craqueleurs",
+        "lang": "en"
+       },
+       "Yellowish varnish aging": {
+        "concept": "https://w3id.org/extendedmatrix/profile/starc/vocab/condition/yellowish-varnish-aging",
+        "label": "Yellowish varnish aging",
+        "lang": "en"
+       },
+       "Deteriorated (mild)": {
+        "concept": "https://w3id.org/extendedmatrix/profile/starc/vocab/condition/deteriorated-mild",
+        "label": "Deteriorated (mild)",
+        "lang": "en"
+       }
+      },
+      "quale": "conservation_state"
+     },
+     "notes": [
+      {
+       "text": "Three condition states, one entity each (E3); P44 wants an E18: generic_connection.",
+       "status": "missing",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true,
+       "about": "link_cidoc"
+      },
+      {
+       "text": "Round 1 read only the first of the three GeneralCondition (Craqueleurs): `repeated` reads all.",
+       "status": "certain",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18"
+      }
+     ]
+    },
+    "ObjectDetailedDocumentation/ObjectHistory/ObjectCreation/CreationPhase/CreationDate": {
+     "source_path": "ObjectDetailedDocumentation/ObjectHistory/ObjectCreation/CreationPhase/CreationDate",
+     "property_name": "period_attribution",
+     "notes": [
+      {
+       "text": "«17th century» is an attribution of a period to the icon: quale period_attribution (round 3; round 1–2 made it a catalogue period E4, out of the lanes). The x/y attributes (104861840, 111398864) look like a time-span in CyI's encoding: to ask.",
+       "status": "to_validate",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true
+      }
+     ]
+    },
+    "ObjectDetailedDocumentation/ObjectHistory/ObjectCreation/CreationPhase/CreationPlace": {
+     "source_path": "ObjectDetailedDocumentation/ObjectHistory/ObjectCreation/CreationPhase/CreationPlace",
+     "cidoc": "crm:E53_Place",
+     "is_linked_entity": true,
+     "link_cidoc": "crm:P53_has_former_or_current_location",
+     "notes": [
+      {
+       "text": "Where the icon was made. It belongs to the creation (E12 Production P7 took place at), not to the icon: CreationPhase has no name of its own, so it cannot be a record (a record needs a name).",
+       "status": "missing",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true,
+       "request": "class"
+      }
+     ]
+    },
+    "ObjectDetailedDocumentation/ObjectHistory/ObjectCreation/CreationPhase/Creator/Organisation": {
+     "source_path": "ObjectDetailedDocumentation/ObjectHistory/ObjectCreation/CreationPhase/Creator/Organisation",
+     "property_name": "school",
+     "notes": [
+      {
+       "text": "«Cretan» is the painting school (Organizations.xml: «Artistic context, school, cretan»): quale school (round 3). Rounds 1–2 made it an E74 Group linked by generic_connection (P108i wants an E24).",
+       "status": "to_validate",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true
+      }
+     ]
+    },
+    "ObjectDetailedDocumentation/ObjectManagment/StorageLocations/StorageLocation/Location": {
+     "source_path": "ObjectDetailedDocumentation/ObjectManagment/StorageLocations/StorageLocation/Location",
+     "cidoc": "crm:E53_Place",
+     "is_linked_entity": true,
+     "link_cidoc": "crm:P55_has_current_location",
+     "notes": [
+      {
+       "text": "«Archive»: where the icon is kept today. P55 wants an E19 Physical Object.",
+       "status": "uncertain",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true
+      }
+     ]
+    },
+    "ObjectDetailedDocumentation/ObjectHistory/ObjectExaminations/ObjectExamination": {
+     "source_path": "ObjectDetailedDocumentation/ObjectHistory/ObjectExaminations/ObjectExamination",
+     "cidoc": "crmsci:S4_Single_Observation",
+     "is_linked_entity": true,
+     "link_cidoc": "crm:P140i_was_attributed_by",
+     "repeated": true,
+     "notes": [
+      {
+       "text": "The examinations of the icon (FTIR, MA-XRF): references to Examinations.xml by sps_id. Joined BY NAME: imported after Examinations.xml into the same graph, the entity «FTIR» is the examination record itself. A join by sps_id across files would be safer.",
+       "status": "to_validate",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true
+      }
+     ]
+    },
+    "ObjectDetailedDocumentation/ObjectHistory/ObjectConservations/ObjectConservation": {
+     "source_path": "ObjectDetailedDocumentation/ObjectHistory/ObjectConservations/ObjectConservation",
+     "cidoc": "crm:E11_Modification",
+     "is_linked_entity": true,
+     "link_cidoc": "crm:P31i_was_modified_by",
+     "notes": [
+      {
+       "text": "A reference to Conservations2.xml (sps_id 2). The names do NOT agree: «Derynia conservation» here, «Derynia icon conservation» there — two nodes until the join is by key.",
+       "status": "missing",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "dimension",
+   "label": "Dimensions",
+   "record_path": "/root/Object/ObjectIdentification/ObjectDimensions/Dimensions",
+   "column_mappings": {
+    "Dimension": {
+     "source_path": "Dimension",
+     "cidoc": "crm:E54_Dimension",
+     "is_id": true,
+     "notes": [
+      {
+       "text": "One E54 per dimension, named by its kind (Length, Width, Thickness). Two objects in one file would share «Length»: the name should be the object's and the kind's together (a name template, which the XML importer lacks).",
+       "status": "uncertain",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true
+      }
+     ]
+    }
+   },
+   "notes": [
+    {
+     "text": "34 × 23 × 6 cm do not travel: Value and MeasurementUnit have no quale (P90/P91 on an E54). See the excluded columns.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true,
+     "request": "property"
+    }
+   ]
+  },
+  {
+   "key": "decoration",
+   "label": "Decoration",
+   "record_path": "/root/Object/ObjectDetailedDocumentation/ObjectDescription/ObjectSides/ObjectSide/ObjectSideDecoration/Decoration",
+   "column_mappings": {
+    "DecorationPosition": {
+     "source_path": "DecorationPosition",
+     "cidoc": "crm:E25_Human-Made_Feature",
+     "is_id": true,
+     "notes": [
+      {
+       "text": "Decoration on E25 Human-Made Feature (decision of 13 Dec: E26 is the work of NATURAL origin, PT65 «Domande»). E25 resolves to the EM type UL (Working Unit), the only one implementing it: its scope note speaks of traces of stone working, and a paint layer is not that — but it is a stratigraphic unit, and the layers of an icon (preparation lower → upper → original → inpaint) ARE a stratigraphy. To validate with E.D.",
+       "status": "to_validate",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true,
+       "about": "cidoc"
+      }
+     ]
+    },
+    "Description": {
+     "source_path": "Description",
+     "is_description": true,
+     "target_id_column": "DecorationPosition",
+     "notes": [
+      {
+       "text": "The description of the decoration.",
+       "status": "certain",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18"
+      }
+     ]
+    },
+    "DecorationType": {
+     "source_path": "DecorationType",
+     "cidoc": "crm:E55_Type",
+     "is_linked_entity": true,
+     "link_cidoc": "crm:P2_has_type",
+     "notes": [
+      {
+       "text": "Painting, Gilding: a type (E55) by P2.",
+       "status": "certain",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18"
+      },
+      {
+       "text": "Round 3: a TYPE (E55) cannot carry its term — value_terms puts the concept on a PropertyNode of a quale, and no quale says «what kind this is». An E55 node IS a concept: it should be the vocabulary term itself (its IRI). Asked of the language.",
+       "status": "missing",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true,
+       "request": "property"
+      }
+     ]
+    },
+    "DecorationTechnique": {
+     "source_path": "DecorationTechnique",
+     "cidoc": "crm:E55_Type",
+     "is_linked_entity": true,
+     "link_cidoc": "crm:P32_used_general_technique",
+     "notes": [
+      {
+       "text": "Tempera, Water gilding: P32 belongs to the activity that made the decoration (E7), not to the decoration: generic_connection.",
+       "status": "missing",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true,
+       "about": "link_cidoc"
+      }
+     ]
+    },
+    "PaintingSurface/Materials": {
+     "source_path": "PaintingSurface/Materials",
+     "cidoc": "crm:E57_Material",
+     "is_linked_entity": true,
+     "link_cidoc": "crm:P45_consists_of",
+     "repeated": true,
+     "value_terms": {
+      "vocabulary": "starc-materials",
+      "version": "0.1.0",
+      "terms": {
+       "Vermillion / cinnabar": {
+        "concept": "https://w3id.org/extendedmatrix/profile/starc/vocab/materials/vermillion-cinnabar",
+        "label": "Vermillion / cinnabar",
+        "lang": "en"
+       },
+       "Red ochre": {
+        "concept": "https://w3id.org/extendedmatrix/profile/starc/vocab/materials/red-ochre",
+        "label": "Red ochre",
+        "lang": "en"
+       },
+       "Yellow ochre": {
+        "concept": "https://w3id.org/extendedmatrix/profile/starc/vocab/materials/yellow-ochre",
+        "label": "Yellow ochre",
+        "lang": "en"
+       },
+       "Lead white": {
+        "concept": "https://w3id.org/extendedmatrix/profile/starc/vocab/materials/lead-white",
+        "label": "Lead white",
+        "lang": "en"
+       },
+       "Copper-based": {
+        "concept": "https://w3id.org/extendedmatrix/profile/starc/vocab/materials/copper-based",
+        "label": "Copper-based",
+        "lang": "en"
+       },
+       "Brown ochre": {
+        "concept": "https://w3id.org/extendedmatrix/profile/starc/vocab/materials/brown-ochre",
+        "label": "Brown ochre",
+        "lang": "en"
+       },
+       "Barium white": {
+        "concept": "https://w3id.org/extendedmatrix/profile/starc/vocab/materials/barium-white",
+        "label": "Barium white",
+        "lang": "en"
+       },
+       "Cadmium red": {
+        "concept": "https://w3id.org/extendedmatrix/profile/starc/vocab/materials/cadmium-red",
+        "label": "Cadmium red",
+        "lang": "en"
+       },
+       "Chromium brown": {
+        "concept": "https://w3id.org/extendedmatrix/profile/starc/vocab/materials/chromium-brown",
+        "label": "Chromium brown",
+        "lang": "en"
+       },
+       "Chromium red": {
+        "concept": "https://w3id.org/extendedmatrix/profile/starc/vocab/materials/chromium-red",
+        "label": "Chromium red",
+        "lang": "en"
+       },
+       "Gold leaves": {
+        "concept": "https://w3id.org/extendedmatrix/profile/starc/vocab/materials/gold-leaves",
+        "label": "Gold leaves",
+        "lang": "en"
+       },
+       "Gypsum": {
+        "concept": "https://w3id.org/extendedmatrix/profile/starc/vocab/materials/gypsum",
+        "label": "Gypsum",
+        "lang": "en"
+       }
+      },
+      "quale": "material_type"
+     },
+     "notes": [
+      {
+       "text": "The pigments and materials of the layer, one E57 each, by P45 (operable: a UL is an E25 ⊂ E18).",
+       "status": "certain",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18"
+      },
+      {
+       "text": "Round 1 read the FIRST material of each decoration (5 of 13 values): `repeated` reads them all (12 materials, Lead white in two layers).",
+       "status": "certain",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18"
+      }
+     ]
+    }
+   },
+   "notes": [
+    {
+     "text": "The first Decoration of the file is empty (no position): it is skipped with a warning.",
+     "status": "certain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "key": "marking",
+   "label": "Marking",
+   "record_path": "/root/Object/ObjectDetailedDocumentation/ObjectDescription/ObjectSides/ObjectSide/ObjectSideMarkings/Marking",
+   "column_mappings": {
+    "InscriptionStampContent": {
+     "source_path": "InscriptionStampContent",
+     "cidoc": "crm:E34_Inscription",
+     "is_id": true,
+     "notes": [
+      {
+       "text": "An inscription (E34) named by its text («Maria»). The second Marking has no text («Illegible»): no name, so it is skipped — a record needs a name.",
+       "status": "uncertain",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true
+      }
+     ]
+    },
+    "Description": {
+     "source_path": "Description",
+     "is_description": true,
+     "target_id_column": "InscriptionStampContent",
+     "notes": [
+      {
+       "text": "«Cinnabar red»: the description of the inscription.",
+       "status": "certain",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18"
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "record_links": [
+  {
+   "source": "dimension",
+   "target": "object",
+   "by": "tree",
+   "cidoc": "crm:P43i_is_dimension_of",
+   "notes": [
+    {
+     "text": "Each dimension belongs to the icon it sits under.",
+     "status": "certain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "source": "decoration",
+   "target": "object",
+   "by": "tree",
+   "cidoc": "crm:P56i_is_found_on",
+   "notes": [
+    {
+     "text": "A decoration is found on the icon (P56i). P56i wants an E19 Physical Object as range: HC1 is E70 → generic_connection.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true,
+     "about": "cidoc"
+    }
+   ]
+  },
+  {
+   "source": "marking",
+   "target": "object",
+   "by": "tree",
+   "cidoc": "crm:P65i_is_shown_by",
+   "notes": [
+    {
+     "text": "The inscription is shown by the icon (P65i: E36 → E24). E34 ⊂ E37 ⊂ E36, but HC1 is not an E24: generic_connection.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true,
+     "about": "cidoc"
+    }
+   ]
+  }
+ ],
+ "excluded_columns": {
+  "/root/Object/ObjectIdentification/IdentificationNumber": {
+   "notes": [
+    {
+     "text": "The record's id in CyI's system (Object/1, Examination/2, an IRI): the KEY the other files use (sps_id). Not a property of the thing: it is what a package over several files would join on.",
+     "status": "to_validate",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "record_links by key across files (grammar: a package reads one XML)"
+  },
+  "/root/Object/ObjectIdentification/ObjectCodeNumber/Category": {
+   "notes": [
+    {
+     "text": "The category of a number or a name (sps_vocabulary): empty in every file received.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "the type of the identifier (E55) on a P37/P1 assignment"
+  },
+  "/root/Object/ObjectIdentification/ObjectCodeNumber/AttributedBy": {
+   "notes": [
+    {
+     "text": "Who gave the number: empty in every file received.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true,
+     "request": "class"
+    }
+   ],
+   "hypothesis": "E13 Attribute Assignment P14 → E39"
+  },
+  "/root/Object/ObjectIdentification/ObjectCodeNumber/AttributionDate": {
+   "notes": [
+    {
+     "text": "When the number was given: empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "E13 P4 → E52"
+  },
+  "/root/Object/ObjectIdentification/ObjectCodeNumber/ExpirationDate": {
+   "notes": [
+    {
+     "text": "When the number stopped holding: empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "E13 P4 → E52"
+  },
+  "/root/Object/ObjectIdentification/OtherNumber/Code": {
+   "notes": [
+    {
+     "text": "Holds 'ГФ-93'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/root/Object/ObjectIdentification/OtherNumber/Category": {
+   "notes": [
+    {
+     "text": "The category of a number or a name (sps_vocabulary): empty in every file received.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "the type of the identifier (E55) on a P37/P1 assignment"
+  },
+  "/root/Object/ObjectIdentification/OtherNumber/AttributedBy": {
+   "notes": [
+    {
+     "text": "Who gave the number: empty in every file received.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true,
+     "request": "class"
+    }
+   ],
+   "hypothesis": "E13 Attribute Assignment P14 → E39"
+  },
+  "/root/Object/ObjectIdentification/OtherNumber/AttributionDate": {
+   "notes": [
+    {
+     "text": "When the number was given: empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "E13 P4 → E52"
+  },
+  "/root/Object/ObjectIdentification/OtherNumber/ExpirationDate": {
+   "notes": [
+    {
+     "text": "When the number stopped holding: empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "E13 P4 → E52"
+  },
+  "/root/Object/ObjectIdentification/Department": {
+   "notes": [
+    {
+     "text": "The department holding the object: empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "E74 Group, P49 has keeper"
+  },
+  "/root/Object/ObjectIdentification/MainMaterial": {
+   "notes": [
+    {
+     "text": "Empty in Object1.xml.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "quale material_type (P45 → E57)"
+  },
+  "/root/Object/ObjectIdentification/MainColor": {
+   "notes": [
+    {
+     "text": "Empty in Object1.xml.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "quale color"
+  },
+  "/root/Object/ObjectIdentification/MonumentOfOrigin/DatabaseMonument": {
+   "notes": [
+    {
+     "text": "A monument of CyI's database (sps_type): empty; OtherMonument is used.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "HC1 of the monument, by key across files"
+  },
+  "/root/Object/ObjectIdentification/MonumentOfOrigin/OtherMonument/MonumentKind": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "E55 Type of the monument"
+  },
+  "/root/Object/ObjectIdentification/Condition/ObjectIntegrity/Integrity": {
+   "notes": [
+    {
+     "text": "Empty in Object1.xml.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "quale integrity"
+  },
+  "/root/Object/ObjectIdentification/Condition/ObjectIntegrity/NumberOfSherds": {
+   "notes": [
+    {
+     "text": "Empty in Object1.xml.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "quale integrity"
+  },
+  "/root/Object/ObjectIdentification/Condition/PreviousConservations": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "the Conservation records (Conservations2.xml)"
+  },
+  "/root/Object/ObjectIdentification/Condition/ConservationPriority": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true,
+     "request": "property"
+    }
+   ],
+   "hypothesis": "a quale for a priority (none in EM)"
+  },
+  "/root/Object/ObjectIdentification/Condition/Description": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "the description of the E3 condition"
+  },
+  "/root/Object/ObjectIdentification/Condition/ConditionRecordingDate": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true,
+     "request": "class"
+    }
+   ],
+   "hypothesis": "E14 Condition Assessment P4 → E52"
+  },
+  "/root/Object/ObjectIdentification/ObjectDimensions/Dimensions/Value": {
+   "notes": [
+    {
+     "text": "Holds '34', '23', '6'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/root/Object/ObjectIdentification/ObjectDimensions/Dimensions/MeasurementUnit": {
+   "notes": [
+    {
+     "text": "Holds 'cm', 'cm', 'cm'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/root/Object/ObjectIdentification/ObjectDimensions/Dimensions/MeasurementInstrument": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "E16 Measurement P39 → device (DTCDeviceNode)"
+  },
+  "/root/Object/ObjectIdentification/ObjectDimensions/PersonResponsible": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "E16 Measurement P14 → E21"
+  },
+  "/root/Object/ObjectIdentification/ObjectDimensions/Date": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "E16 Measurement P4 → E52"
+  },
+  "/root/Object/ObjectIdentification/ObjectDimensions/Comment": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "a note on the measurement"
+  },
+  "/root/Object/ObjectDetailedDocumentation/ObjectDescription/ObjectSides/NumberOfObjectSides": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "a count, no quale"
+  },
+  "/root/Object/ObjectDetailedDocumentation/ObjectDescription/ObjectSides/ObjectSide/ObjectSideName": {
+   "notes": [
+    {
+     "text": "Empty: the decorations below hang on an unnamed side.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "a part of the object (E25/E26) between the object and its decorations"
+  },
+  "/root/Object/ObjectDetailedDocumentation/ObjectDescription/ObjectSides/ObjectSide/ObjectPart": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "a part of the object"
+  },
+  "/root/Object/ObjectDetailedDocumentation/ObjectDescription/ObjectSides/ObjectSide/CharacteristicPhoto": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "DocumentNode / ResourceFileNode"
+  },
+  "/root/Object/ObjectDetailedDocumentation/ObjectDescription/ObjectSides/ObjectSide/Photograph": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "DocumentNode / ResourceFileNode"
+  },
+  "/root/Object/ObjectDetailedDocumentation/ObjectDescription/ObjectSides/ObjectSide/ObjectSideMeasurements/Dimensions/Dimension": {
+   "notes": [
+    {
+     "text": "Empty: the measures of one side.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "as ObjectDimensions"
+  },
+  "/root/Object/ObjectDetailedDocumentation/ObjectDescription/ObjectSides/ObjectSide/ObjectSideMeasurements/Dimensions/Value": {
+   "notes": [
+    {
+     "text": "Empty: the measures of one side.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "as ObjectDimensions"
+  },
+  "/root/Object/ObjectDetailedDocumentation/ObjectDescription/ObjectSides/ObjectSide/ObjectSideMeasurements/Dimensions/MeasurementUnit": {
+   "notes": [
+    {
+     "text": "Empty: the measures of one side.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "as ObjectDimensions"
+  },
+  "/root/Object/ObjectDetailedDocumentation/ObjectDescription/ObjectSides/ObjectSide/ObjectSideMeasurements/Dimensions/MeasurementInstrument": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "E16 Measurement P39 → device (DTCDeviceNode)"
+  },
+  "/root/Object/ObjectDetailedDocumentation/ObjectDescription/ObjectSides/ObjectSide/ObjectSideMeasurements/PersonResponsible": {
+   "notes": [
+    {
+     "text": "Empty: the measures of one side.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "as ObjectDimensions"
+  },
+  "/root/Object/ObjectDetailedDocumentation/ObjectDescription/ObjectSides/ObjectSide/ObjectSideMeasurements/Date": {
+   "notes": [
+    {
+     "text": "Empty: the measures of one side.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "as ObjectDimensions"
+  },
+  "/root/Object/ObjectDetailedDocumentation/ObjectDescription/ObjectSides/ObjectSide/ObjectSideMeasurements/Comment": {
+   "notes": [
+    {
+     "text": "Empty: the measures of one side.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "as ObjectDimensions"
+  },
+  "/root/Object/ObjectDetailedDocumentation/ObjectDescription/ObjectSides/ObjectSide/ObjectSideDecoration/Decoration/PaintingSurface/Colors": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "quale color"
+  },
+  "/root/Object/ObjectDetailedDocumentation/ObjectDescription/ObjectSides/ObjectSide/ObjectSideDecoration/Decoration/Photos": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "DocumentNode / ResourceFileNode, P138i"
+  },
+  "/root/Object/ObjectDetailedDocumentation/ObjectDescription/ObjectSides/ObjectSide/ObjectSideDecoration/Decoration/Drawings": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "DocumentNode"
+  },
+  "/root/Object/ObjectDetailedDocumentation/ObjectDescription/ObjectSides/ObjectSide/ObjectSideMarkings/Marking/MarkingPosition": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "E55 Type"
+  },
+  "/root/Object/ObjectDetailedDocumentation/ObjectDescription/ObjectSides/ObjectSide/ObjectSideMarkings/Marking/MarkingType": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "E55 Type"
+  },
+  "/root/Object/ObjectDetailedDocumentation/ObjectDescription/ObjectSides/ObjectSide/ObjectSideMarkings/Marking/Technique": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "E55 Type, P32"
+  },
+  "/root/Object/ObjectDetailedDocumentation/ObjectDescription/ObjectSides/ObjectSide/ObjectSideMarkings/Marking/Photos": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "DocumentNode / ResourceFileNode, P138i"
+  },
+  "/root/Object/ObjectDetailedDocumentation/ObjectDescription/ObjectSides/ObjectSide/ObjectSideMarkings/Marking/Drawings": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "DocumentNode"
+  },
+  "/root/Object/ObjectDetailedDocumentation/ObjectHistory/ObjectCreation/CreationPhase/Creator/Person": {
+   "notes": [
+    {
+     "text": "Empty: the creator is the Organisation (the Cretan school).",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "AuthorNode (E21), P14 of the E12 Production"
+  },
+  "/root/Object/ObjectDetailedDocumentation/ObjectHistory/ObjectCreation/CreationPhase/CreationMaterials": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "P126 employed → E57"
+  },
+  "/root/Object/ObjectDetailedDocumentation/ObjectHistory/ObjectCreation/CreationPhase/CreationTechnique": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "P32 used general technique → E55"
+  },
+  "/root/Object/ObjectDetailedDocumentation/ObjectHistory/ObjectCreation/CreationPhase/Description": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "the description of the E12 Production"
+  },
+  "/root/Object/ObjectDetailedDocumentation/ObjectHistory/FindingFieldCollection/Event/CreationDate": {
+   "notes": [
+    {
+     "text": "Empty: the finding (field collection) of the object.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true,
+     "request": "class"
+    }
+   ],
+   "hypothesis": "crmsci:S19 Encounter Event / E8 Acquisition"
+  },
+  "/root/Object/ObjectDetailedDocumentation/ObjectHistory/FindingFieldCollection/Event/PersonInvolved/Person": {
+   "notes": [
+    {
+     "text": "Empty: the finding (field collection) of the object.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true,
+     "request": "class"
+    }
+   ],
+   "hypothesis": "crmsci:S19 Encounter Event / E8 Acquisition"
+  },
+  "/root/Object/ObjectDetailedDocumentation/ObjectHistory/FindingFieldCollection/Event/PersonInvolved/Role": {
+   "notes": [
+    {
+     "text": "Empty: the finding (field collection) of the object.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true,
+     "request": "class"
+    }
+   ],
+   "hypothesis": "crmsci:S19 Encounter Event / E8 Acquisition"
+  },
+  "/root/Object/ObjectDetailedDocumentation/ObjectHistory/FindingFieldCollection/Event/Description": {
+   "notes": [
+    {
+     "text": "Empty: the finding (field collection) of the object.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true,
+     "request": "class"
+    }
+   ],
+   "hypothesis": "crmsci:S19 Encounter Event / E8 Acquisition"
+  },
+  "/root/Object/ObjectDetailedDocumentation/ObjectHistory/FindingFieldCollection/Event/Place": {
+   "notes": [
+    {
+     "text": "Empty: the finding (field collection) of the object.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true,
+     "request": "class"
+    }
+   ],
+   "hypothesis": "crmsci:S19 Encounter Event / E8 Acquisition"
+  },
+  "/root/Object/ObjectDetailedDocumentation/ObjectHistory/FindingFieldCollection/Event/Field": {
+   "notes": [
+    {
+     "text": "Empty: the finding (field collection) of the object.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true,
+     "request": "class"
+    }
+   ],
+   "hypothesis": "crmsci:S19 Encounter Event / E8 Acquisition"
+  },
+  "/root/Object/ObjectDetailedDocumentation/ObjectHistory/Projects/Project": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "ProjectNode, by key across files"
+  },
+  "/root/Object/ObjectDetailedDocumentation/ObjectManagment/StorageLocations/StorageLocation/LocationType": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "E55 Type of the place"
+  },
+  "/root/Object/ObjectDetailedDocumentation/ObjectManagment/StorageLocations/StorageLocation/Date": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "the time-span of the custody"
+  },
+  "/root/Object/ObjectDetailedDocumentation/ObjectManagment/StorageLocations/StorageLocation/Comment": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "a note"
+  },
+  "/root/Object/ObjectDetailedDocumentation/ObjectManagment/LoansOut/LoanOut/LoanPeriod/From": {
+   "notes": [
+    {
+     "text": "Empty: the loans of the object.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true,
+     "request": "class"
+    }
+   ],
+   "hypothesis": "E10 Transfer of Custody"
+  },
+  "/root/Object/ObjectDetailedDocumentation/ObjectManagment/LoansOut/LoanOut/LoanPeriod/To": {
+   "notes": [
+    {
+     "text": "Empty: the loans of the object.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true,
+     "request": "class"
+    }
+   ],
+   "hypothesis": "E10 Transfer of Custody"
+  },
+  "/root/Object/ObjectDetailedDocumentation/ObjectManagment/LoansOut/LoanOut/Purpose": {
+   "notes": [
+    {
+     "text": "Empty: the loans of the object.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true,
+     "request": "class"
+    }
+   ],
+   "hypothesis": "E10 Transfer of Custody"
+  },
+  "/root/Object/ObjectDetailedDocumentation/ObjectManagment/LoansOut/LoanOut/LendersAuthorizer/Person": {
+   "notes": [
+    {
+     "text": "Empty: the loans of the object.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true,
+     "request": "class"
+    }
+   ],
+   "hypothesis": "E10 Transfer of Custody"
+  },
+  "/root/Object/ObjectDetailedDocumentation/ObjectManagment/LoansOut/LoanOut/LendersAuthorizer/Organisation": {
+   "notes": [
+    {
+     "text": "Empty: the loans of the object.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true,
+     "request": "class"
+    }
+   ],
+   "hypothesis": "E10 Transfer of Custody"
+  },
+  "/root/Object/ObjectDetailedDocumentation/ObjectManagment/LoansOut/LoanOut/BorowersAuthorizer/Person": {
+   "notes": [
+    {
+     "text": "Empty: the loans of the object.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true,
+     "request": "class"
+    }
+   ],
+   "hypothesis": "E10 Transfer of Custody"
+  },
+  "/root/Object/ObjectDetailedDocumentation/ObjectManagment/LoansOut/LoanOut/BorowersAuthorizer/Organisation": {
+   "notes": [
+    {
+     "text": "Empty: the loans of the object.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true,
+     "request": "class"
+    }
+   ],
+   "hypothesis": "E10 Transfer of Custody"
+  },
+  "/root/Object/ObjectDetailedDocumentation/ObjectManagment/LoansOut/LoanOut/Note": {
+   "notes": [
+    {
+     "text": "Empty: the loans of the object.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true,
+     "request": "class"
+    }
+   ],
+   "hypothesis": "E10 Transfer of Custody"
+  },
+  "/root/Object/ObjectDetailedDocumentation/ObjectManagment/LoansOut/LoanOut/AdministrativeDocuments/AdministrativeDocument": {
+   "notes": [
+    {
+     "text": "Empty: the loans of the object.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true,
+     "request": "class"
+    }
+   ],
+   "hypothesis": "E10 Transfer of Custody"
+  },
+  "/root/Object/ObjectDetailedDocumentation/ObjectManagment/Exhibitions/Exhibition/Title": {
+   "notes": [
+    {
+     "text": "Empty: the exhibitions.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "quale exhibition_history, or an E7 Activity"
+  },
+  "/root/Object/ObjectDetailedDocumentation/ObjectManagment/Exhibitions/Exhibition/Place": {
+   "notes": [
+    {
+     "text": "Empty: the exhibitions.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "quale exhibition_history, or an E7 Activity"
+  },
+  "/root/Object/ObjectDetailedDocumentation/ObjectManagment/Exhibitions/Exhibition/Duration/From": {
+   "notes": [
+    {
+     "text": "Empty: the exhibitions.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "quale exhibition_history, or an E7 Activity"
+  },
+  "/root/Object/ObjectDetailedDocumentation/ObjectManagment/Exhibitions/Exhibition/Duration/To": {
+   "notes": [
+    {
+     "text": "Empty: the exhibitions.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "quale exhibition_history, or an E7 Activity"
+  },
+  "/root/Object/ObjectDetailedDocumentation/ObjectManagment/Exhibitions/Exhibition/Organizer": {
+   "notes": [
+    {
+     "text": "Empty: the exhibitions.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "quale exhibition_history, or an E7 Activity"
+  },
+  "/root/Object/ObjectDetailedDocumentation/ObjectManagment/Exhibitions/Exhibition/AdministrativeDocuments/AdministrativeDocument": {
+   "notes": [
+    {
+     "text": "Empty: the exhibitions.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "quale exhibition_history, or an E7 Activity"
+  },
+  "/root/Object/ObjectDetailedDocumentation/ObjectManagment/Exhibitions/Exhibition/Documents/BibliographicReference/Link": {
+   "notes": [
+    {
+     "text": "Empty: the exhibitions.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "quale exhibition_history, or an E7 Activity"
+  },
+  "/root/Object/ObjectDetailedDocumentation/ObjectManagment/Exhibitions/Exhibition/Documents/BibliographicReference/Note": {
+   "notes": [
+    {
+     "text": "Empty: the exhibitions.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "quale exhibition_history, or an E7 Activity"
+  },
+  "/root/Object/ObjectDetailedDocumentation/ObjectManagment/Exhibitions/Exhibition/Documents/Texts/Title": {
+   "notes": [
+    {
+     "text": "Empty: the exhibitions.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "quale exhibition_history, or an E7 Activity"
+  },
+  "/root/Object/ObjectDetailedDocumentation/ObjectManagment/Exhibitions/Exhibition/Documents/Texts/Purpose": {
+   "notes": [
+    {
+     "text": "Empty: the exhibitions.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "quale exhibition_history, or an E7 Activity"
+  },
+  "/root/Object/ObjectDetailedDocumentation/ObjectManagment/Exhibitions/Exhibition/Documents/Texts/Text": {
+   "notes": [
+    {
+     "text": "Empty: the exhibitions.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "quale exhibition_history, or an E7 Activity"
+  },
+  "/root/Object/ObjectDetailedDocumentation/ObjectManagment/Exhibitions/Exhibition/Documents/Texts/File": {
+   "notes": [
+    {
+     "text": "Empty: the exhibitions.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "quale exhibition_history, or an E7 Activity"
+  },
+  "/root/Object/ObjectDetailedDocumentation/ObjectManagment/Exhibitions/Exhibition/Documents/Texts/Language": {
+   "notes": [
+    {
+     "text": "Empty: the exhibitions.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "quale exhibition_history, or an E7 Activity"
+  },
+  "/root/Object/ObjectDetailedDocumentation/ObjectManagment/Exhibitions/Exhibition/Documents/Texts/CreationDate": {
+   "notes": [
+    {
+     "text": "Empty: the exhibitions.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "quale exhibition_history, or an E7 Activity"
+  },
+  "/root/Object/ObjectDetailedDocumentation/ObjectManagment/Exhibitions/Exhibition/Documents/Texts/Author": {
+   "notes": [
+    {
+     "text": "Empty: the exhibitions.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "quale exhibition_history, or an E7 Activity"
+  },
+  "/root/Object/ObjectDetailedDocumentation/Bibliography/BibliographicReference/Link": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "DocumentNode (E31), P70i"
+  },
+  "/root/Object/ObjectDetailedDocumentation/Bibliography/BibliographicReference/Note": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "DocumentNode (E31), P70i"
+  },
+  "/root/Object/ObjectDetailedDocumentation/AdministrativeDocuments/AdministrativeDocument/Link": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "DocumentNode (E31)"
+  }
+ },
+ "notes": [
+  {
+   "text": "Round 1 (18 Dec 2026): the PT55 package brought to the rule of PT65/PT68 — CIDOC classes in compact form, a property only when it is a quale (PT68), every other element excluded with a note; Decoration on E25 (3b).",
+   "status": "certain",
+   "author": "MICRO-PT67 (Claude Code, for E.D.)",
+   "date": "2026-12-18"
+  },
+  {
+   "text": "Round 2 (18 Dec 2026): repeated siblings read (grammar 1.3, `repeated`); references to the other files joined BY NAME when the names agree; measures and markings.",
+   "status": "certain",
+   "author": "MICRO-PT67 (Claude Code, for E.D.)",
+   "date": "2026-12-18"
+  },
+  {
+   "text": "Round 3 (18 Dec 2026): the values on the package's vocabularies (value_terms, starc-*), the qualia that say a value better than an entity, the questions for CyI written as notes.",
+   "status": "certain",
+   "author": "MICRO-PT67 (Claude Code, for E.D.)",
+   "date": "2026-12-18"
+  },
+  {
+   "text": "Object1.xml cites the other Derynia files by sps_id (Organization 1/2, Location 1, Examination 2/3, Conservation 2). A package reads ONE XML: the references are joined by name when imported into the same graph after those files (order: Organizations, Locations, Devices, Examinations, Conservations, RestorationWorks, Valuation, Object).",
+   "status": "to_validate",
+   "author": "MICRO-PT67 (Claude Code, for E.D.)",
+   "date": "2026-12-18",
+   "transient": true
+  },
+  {
+   "text": "For CyI (Valentina Vassallo): the sps_vocabulary lists (ObjectKind.xml, Materials.xml, GeneralCondition.xml, DecorationPosition.xml …) are not in the folder received. The package carries the terms the files USE (starc-* vocabularies, 0.1.0): please send the full lists, with their licence, to replace them.",
+   "status": "missing",
+   "author": "MICRO-PT67 (Claude Code, for E.D.)",
+   "date": "2026-12-18",
+   "transient": true
+  }
+ ],
+ "_validated_against": {
+  "s3dgraphy": "1.6.0.dev197",
+  "schema_version": "1.3",
+  "node_datamodel": "1.6.78",
+  "connections_datamodel": "1.6.73",
+  "on": "2026-12-18"
+ }
+}

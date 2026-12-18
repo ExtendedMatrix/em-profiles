@@ -1,0 +1,7 @@
+{
+  "starc.package": "STARC · The Cyprus Institute",
+  "starc.read": "XML of the Cyprus Institute (STARC, Derynia)",
+  "starc.import": "Import a Cyprus Institute XML",
+  "starc.recognise": "Which mapping the XML is",
+  "starc.no_mapping": "no mapping of the package fits this XML"
+}

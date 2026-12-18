@@ -1,0 +1,6152 @@
+{
+ "name": "starc_cs03",
+ "version": "0.3.0",
+ "description": "STARC (The Cyprus Institute) · CS03 Ayios Ioannis Lampadistis — collection, object, 3D PDF, acquisition activity, camera. One package, one XML.",
+ "source_settings": {
+  "format_type": "xml"
+ },
+ "records": [
+  {
+   "key": "collection",
+   "label": "Collection",
+   "record_path": "/STARC_collection/Collection",
+   "column_mappings": {
+    "Title": {
+     "source_path": "Title",
+     "cidoc": "hdto:HC13_Project",
+     "is_id": true,
+     "notes": [
+      {
+       "text": "The Collection record's identity (hdto:HC13_Project).",
+       "status": "certain",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18"
+      }
+     ]
+    },
+    "Rights": {
+     "source_path": "Rights",
+     "cidoc": "E30 Right",
+     "is_linked_entity": true,
+     "link_cidoc": "P104_is_subject_to",
+     "notes": [
+      {
+       "text": "E30 Right by P104_is_subject_to.",
+       "status": "to_validate",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true
+      }
+     ]
+    },
+    "Source": {
+     "source_path": "Source",
+     "cidoc": "E39 Actor",
+     "is_linked_entity": true,
+     "link_cidoc": "P14_carried_out_by",
+     "notes": [
+      {
+       "text": "E39 Actor by P14_carried_out_by.",
+       "status": "to_validate",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true
+      }
+     ]
+    },
+    "Location": {
+     "source_path": "Location",
+     "cidoc": "E53 Place",
+     "is_linked_entity": true,
+     "link_cidoc": "P7_took_place_at",
+     "notes": [
+      {
+       "text": "E53 Place by P7_took_place_at.",
+       "status": "to_validate",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true
+      }
+     ]
+    },
+    "temporal_coverage/period_name": {
+     "source_path": "temporal_coverage/period_name",
+     "cidoc": "E4 Period",
+     "is_linked_entity": true,
+     "link_cidoc": "P10_falls_within",
+     "notes": [
+      {
+       "text": "E4 Period by P10_falls_within.",
+       "status": "to_validate",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "object",
+   "label": "Object",
+   "record_path": "/STARC_collection/Object",
+   "column_mappings": {
+    "Appellation/Name": {
+     "source_path": "Appellation/Name",
+     "cidoc": "hdto:HC1_Heritage_Entity",
+     "is_id": true,
+     "notes": [
+      {
+       "text": "The Object record's identity (hdto:HC1_Heritage_Entity).",
+       "status": "certain",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18"
+      }
+     ]
+    },
+    "Description": {
+     "source_path": "Description",
+     "is_description": true,
+     "target_id_column": "Appellation/Name",
+     "notes": [
+      {
+       "text": "The description.",
+       "status": "certain",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18"
+      }
+     ]
+    },
+    "Appellation/Alternative_name": {
+     "source_path": "Appellation/Alternative_name",
+     "property_name": "alternative_label",
+     "notes": [
+      {
+       "text": "Read as the quale alternative_label.",
+       "status": "to_validate",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true
+      }
+     ]
+    },
+    "Status": {
+     "source_path": "Status",
+     "property_name": "conservation_status",
+     "notes": [
+      {
+       "text": "Read as the quale conservation_status.",
+       "status": "to_validate",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true
+      }
+     ]
+    },
+    "temporal_coverage/time_span/start_Date": {
+     "source_path": "temporal_coverage/time_span/start_Date",
+     "property_name": "terminus_post_quem",
+     "notes": [
+      {
+       "text": "Read as the quale terminus_post_quem.",
+       "status": "to_validate",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true
+      }
+     ]
+    },
+    "temporal_coverage/time_span/end_Date": {
+     "source_path": "temporal_coverage/time_span/end_Date",
+     "property_name": "terminus_ante_quem",
+     "notes": [
+      {
+       "text": "Read as the quale terminus_ante_quem.",
+       "status": "to_validate",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true
+      }
+     ]
+    },
+    "Type": {
+     "source_path": "Type",
+     "cidoc": "E55 Type",
+     "is_linked_entity": true,
+     "link_cidoc": "P2_has_type",
+     "separator": ",",
+     "notes": [
+      {
+       "text": "E55 Type by P2_has_type.",
+       "status": "to_validate",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true
+      },
+      {
+       "text": "Round 3: a TYPE (E55) cannot carry its term — value_terms puts the concept on a PropertyNode of a quale, and no quale says «what kind this is». An E55 node IS a concept: it should be the vocabulary term itself (its IRI). Asked of the language.",
+       "status": "missing",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true,
+       "request": "property"
+      }
+     ]
+    },
+    "Material": {
+     "source_path": "Material",
+     "cidoc": "E57 Material",
+     "is_linked_entity": true,
+     "link_cidoc": "P45_consists_of",
+     "separator": ",",
+     "value_terms": {
+      "vocabulary": "getty-aat-materials",
+      "version": "2026-11-18",
+      "quale": "material_type",
+      "terms": {
+       "stone": {
+        "concept": "http://vocab.getty.edu/aat/300011176",
+        "label": "stone",
+        "lang": "en"
+       },
+       "wood": {
+        "concept": "http://vocab.getty.edu/aat/300011914",
+        "label": "wood",
+        "lang": "en"
+       }
+      }
+     },
+     "notes": [
+      {
+       "text": "E57 Material by P45_consists_of.",
+       "status": "to_validate",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true
+      }
+     ]
+    },
+    "Record_Information/source": {
+     "source_path": "Record_Information/source",
+     "cidoc": "E39 Actor",
+     "is_linked_entity": true,
+     "link_cidoc": "P49_has_former_or_current_keeper",
+     "notes": [
+      {
+       "text": "E39 Actor by P49_has_former_or_current_keeper.",
+       "status": "to_validate",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true
+      }
+     ]
+    },
+    "Record_Information/rights": {
+     "source_path": "Record_Information/rights",
+     "cidoc": "E30 Right",
+     "is_linked_entity": true,
+     "link_cidoc": "P104_is_subject_to",
+     "notes": [
+      {
+       "text": "E30 Right by P104_is_subject_to.",
+       "status": "to_validate",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true
+      }
+     ]
+    },
+    "Record_Information/country": {
+     "source_path": "Record_Information/country",
+     "cidoc": "E53 Place",
+     "is_linked_entity": true,
+     "link_cidoc": "P53_has_former_or_current_location",
+     "notes": [
+      {
+       "text": "E53 Place by P53_has_former_or_current_location.",
+       "status": "to_validate",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true
+      }
+     ]
+    },
+    "Spatial_information/Location_name": {
+     "source_path": "Spatial_information/Location_name",
+     "cidoc": "E53 Place",
+     "is_linked_entity": true,
+     "link_cidoc": "P53_has_former_or_current_location",
+     "notes": [
+      {
+       "text": "E53 Place by P53_has_former_or_current_location.",
+       "status": "to_validate",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true
+      }
+     ]
+    },
+    "Spatial_information/Geopolitical_area": {
+     "source_path": "Spatial_information/Geopolitical_area",
+     "cidoc": "E53 Place",
+     "is_linked_entity": true,
+     "link_cidoc": "P53_has_former_or_current_location",
+     "notes": [
+      {
+       "text": "E53 Place by P53_has_former_or_current_location.",
+       "status": "to_validate",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true
+      }
+     ]
+    },
+    "temporal_coverage/period_name": {
+     "source_path": "temporal_coverage/period_name",
+     "cidoc": "E4 Period",
+     "is_linked_entity": true,
+     "link_cidoc": "P10_falls_within",
+     "notes": [
+      {
+       "text": "E4 Period by P10_falls_within.",
+       "status": "to_validate",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true
+      }
+     ]
+    },
+    "Measurement/perimeter/value": {
+     "source_path": "Measurement/perimeter/value",
+     "cidoc": "E54 Dimension",
+     "is_linked_entity": true,
+     "link_cidoc": "P43_has_dimension",
+     "notes": [
+      {
+       "text": "E54 Dimension by P43_has_dimension.",
+       "status": "to_validate",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "pdf_3d",
+   "label": "3D PDF",
+   "record_path": "/STARC_collection/Digital_resource/PDF_3D",
+   "column_mappings": {
+    "Appellation/ID": {
+     "source_path": "Appellation/ID",
+     "cidoc": "crmdig:D1_Digital_Object",
+     "is_id": true,
+     "notes": [
+      {
+       "text": "The 3D PDF record's identity (crmdig:D1_Digital_Object).",
+       "status": "certain",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18"
+      }
+     ]
+    },
+    "Description": {
+     "source_path": "Description",
+     "is_description": true,
+     "target_id_column": "Appellation/ID",
+     "notes": [
+      {
+       "text": "The description.",
+       "status": "certain",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18"
+      }
+     ]
+    },
+    "Type": {
+     "source_path": "Type",
+     "cidoc": "E55 Type",
+     "is_linked_entity": true,
+     "link_cidoc": "P2_has_type",
+     "notes": [
+      {
+       "text": "E55 Type by P2_has_type.",
+       "status": "to_validate",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true
+      },
+      {
+       "text": "Round 3: a TYPE (E55) cannot carry its term — value_terms puts the concept on a PropertyNode of a quale, and no quale says «what kind this is». An E55 node IS a concept: it should be the vocabulary term itself (its IRI). Asked of the language.",
+       "status": "missing",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true,
+       "request": "property"
+      }
+     ]
+    },
+    "Spatial": {
+     "source_path": "Spatial",
+     "cidoc": "E53 Place",
+     "is_linked_entity": true,
+     "link_cidoc": "P53_has_former_or_current_location",
+     "notes": [
+      {
+       "text": "E53 Place by P53_has_former_or_current_location.",
+       "status": "to_validate",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true
+      }
+     ]
+    },
+    "rights": {
+     "source_path": "rights",
+     "cidoc": "E30 Right",
+     "is_linked_entity": true,
+     "link_cidoc": "P104_is_subject_to",
+     "notes": [
+      {
+       "text": "E30 Right by P104_is_subject_to.",
+       "status": "to_validate",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true
+      }
+     ]
+    },
+    "data_weight": {
+     "source_path": "data_weight",
+     "cidoc": "E54 Dimension",
+     "is_linked_entity": true,
+     "link_cidoc": "P43_has_dimension",
+     "notes": [
+      {
+       "text": "E54 Dimension by P43_has_dimension.",
+       "status": "to_validate",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "activity",
+   "label": "Activity",
+   "record_path": "/STARC_collection/Activity",
+   "column_mappings": {
+    "Appellation/Name": {
+     "source_path": "Appellation/Name",
+     "cidoc": "E7 Activity",
+     "is_id": true,
+     "notes": [
+      {
+       "text": "The Activity record's identity (E7 Activity).",
+       "status": "certain",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18"
+      }
+     ]
+    },
+    "Description": {
+     "source_path": "Description",
+     "is_description": true,
+     "target_id_column": "Appellation/Name",
+     "notes": [
+      {
+       "text": "The description.",
+       "status": "certain",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18"
+      }
+     ]
+    },
+    "Actors": {
+     "source_path": "Actors",
+     "cidoc": "E39 Actor",
+     "is_linked_entity": true,
+     "link_cidoc": "P14_carried_out_by",
+     "notes": [
+      {
+       "text": "E39 Actor by P14_carried_out_by.",
+       "status": "to_validate",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true
+      }
+     ]
+    },
+    "Event_type": {
+     "source_path": "Event_type",
+     "cidoc": "E55 Type",
+     "is_linked_entity": true,
+     "link_cidoc": "P2_has_type",
+     "notes": [
+      {
+       "text": "E55 Type by P2_has_type.",
+       "status": "to_validate",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true
+      },
+      {
+       "text": "Round 3: a TYPE (E55) cannot carry its term — value_terms puts the concept on a PropertyNode of a quale, and no quale says «what kind this is». An E55 node IS a concept: it should be the vocabulary term itself (its IRI). Asked of the language.",
+       "status": "missing",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true,
+       "request": "property"
+      }
+     ]
+    },
+    "Spatial": {
+     "source_path": "Spatial",
+     "cidoc": "E53 Place",
+     "is_linked_entity": true,
+     "link_cidoc": "P7_took_place_at",
+     "notes": [
+      {
+       "text": "E53 Place by P7_took_place_at.",
+       "status": "to_validate",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "camera",
+   "label": "Camera",
+   "record_path": "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Images/Camera",
+   "column_mappings": {
+    "model": {
+     "source_path": "model",
+     "cidoc": "crmdig:D8_Digital_Device",
+     "is_id": true,
+     "notes": [
+      {
+       "text": "The Camera record's identity (crmdig:D8_Digital_Device).",
+       "status": "certain",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18"
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "record_links": [
+  {
+   "source": "object",
+   "target": "collection",
+   "by": "tree",
+   "cidoc": "P46i_forms_part_of"
+  },
+  {
+   "source": "pdf_3d",
+   "target": "object",
+   "by": "key",
+   "source_field": "../ID",
+   "target_field": "Record_Information/ID",
+   "cidoc": "P138_represents"
+  },
+  {
+   "source": "activity",
+   "target": "pdf_3d",
+   "by": "tree",
+   "cidoc": "P94_has_created"
+  }
+ ],
+ "excluded_columns": {
+  "/STARC_collection/Collection/ID": {
+   "notes": [
+    {
+     "text": "The record's id in STARC: a key, not a property.",
+     "status": "to_validate",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Collection/Contacts": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Collection/Language": {
+   "notes": [
+    {
+     "text": "The language of the record: metadata of the record, not of the thing.",
+     "status": "certain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Collection/temporal_coverage/time_span/start_Date": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Collection/temporal_coverage/time_span/end_Date": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Collection/temporal_coverage/display_date": {
+   "notes": [
+    {
+     "text": "A date written for display («15th century»): the period entity says it.",
+     "status": "certain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Collection/creation_date": {
+   "notes": [
+    {
+     "text": "When the collection record was made: no quale.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true,
+     "request": "property"
+    }
+   ]
+  },
+  "/STARC_collection/Object/Record_Information/ID": {
+   "notes": [
+    {
+     "text": "The record's id in STARC: a key, not a property.",
+     "status": "to_validate",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Object/Record_Information/creator": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Object/Record_Information/creation_date": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Object/Record_Information/language": {
+   "notes": [
+    {
+     "text": "The language of the record.",
+     "status": "certain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Object/inventory_number": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Object/Technique": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Object/temporal_coverage/display_date": {
+   "notes": [
+    {
+     "text": "A date written for display («15th century»): the period entity says it.",
+     "status": "certain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Object/Measurement/perimeter/type": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Object/Measurement/perimeter/unit": {
+   "notes": [
+    {
+     "text": "«meters»: the unit of the perimeter E54 (P91): no quale.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true,
+     "request": "property"
+    }
+   ]
+  },
+  "/STARC_collection/Object/Measurement/area/type": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Object/Measurement/area/value": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Object/Measurement/area/unit": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Object/Measurement/volume/type": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Object/Measurement/volume/value": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Object/Measurement/volume/unit": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Object/Measurement/height/type": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Object/Measurement/height/value": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Object/Measurement/height/unit": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Object/Measurement/length/type": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Object/Measurement/length/value": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Object/Measurement/length/unit": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Object/Measurement/width/type": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Object/Measurement/width/value": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Object/Measurement/width/unit": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Object/Spatial_information/Historical_Name": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Object/Spatial_information/Cadastral_reference": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Object/Spatial_information/Spatial_reference_system": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Object/Spatial_information/latitude": {
+   "notes": [
+    {
+     "text": "A coordinate: the GeoPositionNode (EPSG:4326) is the place for it — the mapping grammar has no geometry role yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true,
+     "request": "class"
+    }
+   ]
+  },
+  "/STARC_collection/Object/Spatial_information/longitude": {
+   "notes": [
+    {
+     "text": "A coordinate: as latitude.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true,
+     "request": "class"
+    }
+   ]
+  },
+  "/STARC_collection/Object/Spatial_information/altitude_MaSL": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Object/Spatial_information/quickpoint/x": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Object/Spatial_information/quickpoint/y": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Object/Spatial_information/Site": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Object/Spatial_information/Area": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Object/Spatial_information/Square": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Object/Spatial_information/Building": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Object/Spatial_information/Room": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Object/References/Appellation/Name": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Object/References/Appellation/ID": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Object/References/Actors": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Object/References/Type": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Object/References/Medium": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Object/References/Subject": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Object/Object_component/object_component_name": {
+   "notes": [
+    {
+     "text": "A component of the object (the plank): a record of its own would make it a part (P46).",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Object/Object_component/object_component_ID": {
+   "notes": [
+    {
+     "text": "The component's id.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Object/Object_component/object_component_description": {
+   "notes": [
+    {
+     "text": "Holds 'Vaulted rooms, East wing, Room F_4'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Object/Object_component/sample": {
+   "notes": [
+    {
+     "text": "Holds 'for dendro/chemical analysis'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Object/Object_component/sample/sample_ID": {
+   "notes": [
+    {
+     "text": "A sample (SampleNode): a record of its own, sampled_from the component.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Object/Object_component/sample/sample_position": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Object/Object_component/sample/sample_description": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Object/Object_component/sample/sample_dimension": {
+   "notes": [
+    {
+     "text": "Holds 'if needed'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Object/Object_component/sample/sampling_date": {
+   "notes": [
+    {
+     "text": "The date of the sampling act.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Object/Object_component/sample/sample_state": {
+   "notes": [
+    {
+     "text": "Holds 'Dry'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Object/Object_component/sample/wood_completeness/pith_presence": {
+   "notes": [
+    {
+     "text": "Holds 'absent'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Object/Object_component/sample/wood_completeness/heartwood_presence": {
+   "notes": [
+    {
+     "text": "Holds 'incomplete'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Object/Object_component/sample/wood_completeness/sapwood_presence": {
+   "notes": [
+    {
+     "text": "Holds 'complete'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Object/Object_component/sample/wood_completeness/bark_presence": {
+   "notes": [
+    {
+     "text": "Holds 'present'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Photogrammetry/technology": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Photogrammetry/Software": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Photogrammetry/device_features": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Photogrammetry/Camera/Model": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Photogrammetry/Camera/Serial_Number": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Photogrammetry/Lens/Model": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Photogrammetry/Lens/Serial_Number": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Photogrammetry/Lens/Aperture": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Photogrammetry/Focal_lenght": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Photogrammetry/Exposure_time": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Photogrammetry/number_of_cameras": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Photogrammetry/output_format": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Photogrammetry/accuracy": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Photogrammetry/operating_distance": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Photogrammetry/number_of_operators": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Photogrammetry/time_required": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Photogrammetry/institution_author": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Photogrammetry/copyright": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Images/Camera/sensor_type": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Images/Camera/sensor_size": {
+   "notes": [
+    {
+     "text": "The camera's sensor: DTCDeviceNode metadata.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Images/Camera/pixel_pitch_um": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Images/Camera/bit_depth": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Images/Camera/dynamic_range_bits": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Images/Camera/serial_number": {
+   "notes": [
+    {
+     "text": "The camera's serial number: DTCDeviceNode metadata.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Images/Camera/Software": {
+   "notes": [
+    {
+     "text": "The software of the digital resource: DTC process (paradata), not a property.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true,
+     "request": "class"
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Images/Capture_settings/institution_author_operator": {
+   "notes": [
+    {
+     "text": "Holds 'APAC team'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Images/Capture_settings/Capture_date": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Images/Capture_settings/capture_sequence": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Images/Capture_settings/Exposure_time": {
+   "notes": [
+    {
+     "text": "Holds '1/20 sec'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Images/Capture_settings/iso": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Images/Capture_settings/white_balance": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Images/Capture_settings/shooting_mode": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Images/Capture_settings/focus_mode": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Images/Capture_settings/illumination_type": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Images/Capture_settings/illumination_geometry": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Images/Capture_settings/light_sources": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Images/Capture_settings/light_distance": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Images/Capture_settings/light_angle": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Images/Capture_settings/color_temperature": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Images/Capture_settings/illumination_uniformity": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Images/Capture_settings/camera_orientation": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Images/Capture_settings/object_position": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Images/Capture_settings/magnification": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Images/Lens/Model": {
+   "notes": [
+    {
+     "text": "Holds 'AF-S MICRO NIKKOR 1:2.8G ED'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Images/Lens/Serial_number": {
+   "notes": [
+    {
+     "text": "Holds '352524'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Images/Lens/Aperture": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Images/Lens/focus_distance": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Images/Lens/distortion_model": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Images/Lens/Focal_lenght": {
+   "notes": [
+    {
+     "text": "Holds '105 mm'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Images/copyright": {
+   "notes": [
+    {
+     "text": "Holds 'The Cyprus Insitute - STARC'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/ThreeDim_scanner/model": {
+   "notes": [
+    {
+     "text": "Holds 'Surphaser 3D Scanner'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/ThreeDim_scanner/technology": {
+   "notes": [
+    {
+     "text": "Holds 'Time-of-flight laser scanner'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/ThreeDim_scanner/points_second": {
+   "notes": [
+    {
+     "text": "Holds '50000 p/s'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/ThreeDim_scanner/time_acquisition": {
+   "notes": [
+    {
+     "text": "Holds '1 min each scan'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/ThreeDim_scanner/number_of_scans": {
+   "notes": [
+    {
+     "text": "Holds '300'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/ThreeDim_scanner/acquisition_range": {
+   "notes": [
+    {
+     "text": "Holds '34.29 x 25.65 cm'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/ThreeDim_scanner/accuracy": {
+   "notes": [
+    {
+     "text": "Holds '0.038 cm'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/ThreeDim_scanner/integrated_camera": {
+   "notes": [
+    {
+     "text": "Holds 'Y'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/ThreeDim_scanner/camera_resolution": {
+   "notes": [
+    {
+     "text": "Holds 'x Mpx'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/ThreeDim_scanner/target_model": {
+   "notes": [
+    {
+     "text": "Holds 'N'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/ThreeDim_scanner/number_of_targets": {
+   "notes": [
+    {
+     "text": "Holds 'N'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/ThreeDim_scanner/Integrated_GPS": {
+   "notes": [
+    {
+     "text": "Holds 'N'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/ThreeDim_scanner/physical_characteristics": {
+   "notes": [
+    {
+     "text": "Holds '22x28x9 cm'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/ThreeDim_scanner/number_of_operators": {
+   "notes": [
+    {
+     "text": "Holds '2'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/ThreeDim_scanner/institution_author": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/ThreeDim_scanner/software/Name": {
+   "notes": [
+    {
+     "text": "Holds 'Scan'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/ThreeDim_scanner/software/Number_of_points_max": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/ThreeDim_scanner/software/Data_input_format": {
+   "notes": [
+    {
+     "text": "Holds 'SCN'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/ThreeDim_scanner/software/Data_output_format": {
+   "notes": [
+    {
+     "text": "Holds 'PLY'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/ThreeDim_scanner/software/data_decimation": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/ThreeDim_scanner/software/data_weight": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/ThreeDim_scanner/software/data_compression": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/ThreeDim_scanner/software/institution_author": {
+   "notes": [
+    {
+     "text": "Holds 'The Cyprus Institute - STARC'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/ThreeDim_scanner/software/copyright": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/GPS_data/Model": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/GPS_data/Technology": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/GPS_data/Num._of_GPS_points": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/GPS_data/Data_output_format": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/GPS_data/UTM_zone": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/GPS_data/UTM_coordinate": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/GPS_data/Global_coordinate_system": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/GPS_data/Institution_author": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Dendrochronology/Analyst": {
+   "notes": [
+    {
+     "text": "Holds 'Mehmetcan'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Dendrochronology/TwoD_scanner": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/MA-XRF/Device_information/Model": {
+   "notes": [
+    {
+     "text": "Holds 'MuSeSca3D'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/MA-XRF/Device_information/Manufacturer": {
+   "notes": [
+    {
+     "text": "Holds 'Raphael Moreau, Science & Technology in Archaeology and Cult'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/MA-XRF/Device_information/Year_manufacture_yyyy": {
+   "notes": [
+    {
+     "text": "Holds '2024'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/MA-XRF/Device_information/X-ray_tube/Model": {
+   "notes": [
+    {
+     "text": "Holds 'iMOXS/2-MFR'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/MA-XRF/Device_information/X-ray_tube/Manufacturer": {
+   "notes": [
+    {
+     "text": "Holds 'Helmut Fischer GmbH'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/MA-XRF/Device_information/X-ray_tube/Energy_max_keV": {
+   "notes": [
+    {
+     "text": "Holds '50'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/MA-XRF/Device_information/X-ray_tube/Current_max_uA": {
+   "notes": [
+    {
+     "text": "Holds '700'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/MA-XRF/Device_information/X-ray_tube/Power_max_W": {
+   "notes": [
+    {
+     "text": "Holds '30'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/MA-XRF/Device_information/X-ray_tube/Anode_material": {
+   "notes": [
+    {
+     "text": "Holds 'Rhodium (Rh)'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/MA-XRF/Device_information/X-ray_tube/Window_material": {
+   "notes": [
+    {
+     "text": "Holds 'Beryllium (Be)'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/MA-XRF/Device_information/X-ray_tube/Window_thickness_mm": {
+   "notes": [
+    {
+     "text": "Holds '0.1'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/MA-XRF/Device_information/X-ray_tube/Incident_angle_anode_deg": {
+   "notes": [
+    {
+     "text": "Holds '12'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/MA-XRF/Device_information/X-ray_tube/Exit_angle_anode_deg": {
+   "notes": [
+    {
+     "text": "Holds '8'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/MA-XRF/Device_information/X-ray_tube/X-ray_beam_divergence_deg": {
+   "notes": [
+    {
+     "text": "Holds '9.1'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/MA-XRF/Device_information/Detector/Model": {
+   "notes": [
+    {
+     "text": "Holds 'X-123SDD-FAST'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/MA-XRF/Device_information/Detector/Manufacturer": {
+   "notes": [
+    {
+     "text": "Holds 'AMPTEK'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/MA-XRF/Device_information/Detector/Window_material": {
+   "notes": [
+    {
+     "text": "Holds 'Beryllium (Be)'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/MA-XRF/Device_information/Detector/Window_thickness_um": {
+   "notes": [
+    {
+     "text": "Holds '12.5'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/MA-XRF/Device_information/Detector/Detector_material": {
+   "notes": [
+    {
+     "text": "Holds 'Silicon Drift Detector (SDD)'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/MA-XRF/Device_information/Detector/Size_mm2": {
+   "notes": [
+    {
+     "text": "Holds '70'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/MA-XRF/Device_information/Detector/Number_of_energy_channels": {
+   "notes": [
+    {
+     "text": "Holds '512'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/MA-XRF/Device_information/Device_geometry/Source_sample_distance_mm": {
+   "notes": [
+    {
+     "text": "Holds '17.4'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/MA-XRF/Device_information/Device_geometry/Beam_incoming_angle_deg": {
+   "notes": [
+    {
+     "text": "Holds '90'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/MA-XRF/Device_information/Device_geometry/Beam_outgoing_angle_deg": {
+   "notes": [
+    {
+     "text": "Holds '45'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/MA-XRF/Device_information/Device_geometry/Step_size_minimum_mm": {
+   "notes": [
+    {
+     "text": "Holds '0.5'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/MA-XRF/Device_information/Mapping_hardwares/Translation_stages/Model": {
+   "notes": [
+    {
+     "text": "Holds 'X-LSQ E01'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/MA-XRF/Device_information/Mapping_hardwares/Translation_stages/Manufacturer": {
+   "notes": [
+    {
+     "text": "Holds 'Zaber'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/MA-XRF/Device_information/Mapping_hardwares/Translation_stages/x_axis_maximum": {
+   "notes": [
+    {
+     "text": "Holds '45'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/MA-XRF/Device_information/Mapping_hardwares/Translation_stages/y_axis_maximum": {
+   "notes": [
+    {
+     "text": "Holds '30'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/MA-XRF/Device_information/Mapping_hardwares/Translation_stages/z_axis_maximum": {
+   "notes": [
+    {
+     "text": "Holds '15'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/MA-XRF/Device_information/Mapping_hardwares/Tripod/Manufacturer": {
+   "notes": [
+    {
+     "text": "Holds 'Manfrotto'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/MA-XRF/Device_information/Mapping_hardwares/Tripod/Head_model": {
+   "notes": [
+    {
+     "text": "Holds 'Studio Geared Head 400'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/MA-XRF/Data_collection_parameters/X-ray_tube_settings/Energy_keV": {
+   "notes": [
+    {
+     "text": "Holds '50'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/MA-XRF/Data_collection_parameters/X-ray_tube_settings/Current_uA": {
+   "notes": [
+    {
+     "text": "Holds '600'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/MA-XRF/Data_collection_parameters/X-ray_tube_settings/Beam_size_mm": {
+   "notes": [
+    {
+     "text": "Holds '0.2'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/MA-XRF/Data_collection_parameters/Scanning_parameters/Number_of_scans": {
+   "notes": [
+    {
+     "text": "Holds '4'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/MA-XRF/Data_collection_parameters/Scanning_parameters/Scan_dimension_x_cm_y_cm": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/MA-XRF/Data_collection_parameters/Scanning_parameters/Source_sample_distance_mm": {
+   "notes": [
+    {
+     "text": "Holds '17.4'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/MA-XRF/Data_collection_parameters/Scanning_parameters/Step_size_mm": {
+   "notes": [
+    {
+     "text": "Holds '2'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/MA-XRF/Data_collection_parameters/Scanning_parameters/Point_acquisition_time_ms": {
+   "notes": [
+    {
+     "text": "Holds '150'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/MA-XRF/Data_collection_parameters/Data_collection_software": {
+   "notes": [
+    {
+     "text": "Holds 'Start_MultiSensorScanner.py'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/MA-XRF/Data_collection_parameters/Data_collection_software/Creator": {
+   "notes": [
+    {
+     "text": "Holds 'Raphael Moreau, Science & Technology in Archaeology and Cult'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Point_XRF/Device_information/Model": {
+   "notes": [
+    {
+     "text": "Holds 'ELIO'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Point_XRF/Device_information/Manufacturer": {
+   "notes": [
+    {
+     "text": "Holds 'Bruker Nano GmbH'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Point_XRF/Device_information/Year_purchase_yyyy": {
+   "notes": [
+    {
+     "text": "Holds '2020'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Point_XRF/Device_information/X-ray_tube/Energy_keV": {
+   "notes": [
+    {
+     "text": "Holds '50'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Point_XRF/Device_information/X-ray_tube/Current_uA": {
+   "notes": [
+    {
+     "text": "Holds '200'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Point_XRF/Device_information/X-ray_tube/Power_max_W": {
+   "notes": [
+    {
+     "text": "Holds '4'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Point_XRF/Device_information/X-ray_tube/Anode_material": {
+   "notes": [
+    {
+     "text": "Holds 'Rhodium (Rh)'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Point_XRF/Device_information/X-ray_tube/Window_material": {
+   "notes": [
+    {
+     "text": "Holds 'Beryllium (Be)'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Point_XRF/Device_information/X-ray_tube/Window_thickness_um": {
+   "notes": [
+    {
+     "text": "Holds '12.5'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Point_XRF/Device_information/X-ray_tube/Incident_angle_anode_deg": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Point_XRF/Device_information/X-ray_tube/Exit_angle_anode_deg": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Point_XRF/Device_information/X-ray_tube/X-ray_beam_divergence_deg": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Point_XRF/Device_information/Detector/Material": {
+   "notes": [
+    {
+     "text": "Holds 'Silicon (Si)'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Point_XRF/Device_information/Detector/Size_mm2": {
+   "notes": [
+    {
+     "text": "Holds '50'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Point_XRF/Device_information/Detector/Number_of_energy_channels": {
+   "notes": [
+    {
+     "text": "Holds '4096'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Point_XRF/Device_information/Device_geometry/Source_sample_distance": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Point_XRF/Device_information/Device_geometry/Beam_incoming_angle_deg": {
+   "notes": [
+    {
+     "text": "Holds '68'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Point_XRF/Device_information/Device_geometry/Beam_outgoing_angle_deg": {
+   "notes": [
+    {
+     "text": "Holds '63.5'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Point_XRF/Data_collection_parameters/X-ray_tube_settings/Energy_keV": {
+   "notes": [
+    {
+     "text": "Holds '40'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Point_XRF/Data_collection_parameters/X-ray_tube_settings/Current_mA": {
+   "notes": [
+    {
+     "text": "Holds '80'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Point_XRF/Data_collection_parameters/X-ray_tube_settings/Beam_size_mm": {
+   "notes": [
+    {
+     "text": "Holds '1.2'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Point_XRF/Data_collection_parameters/Scanning_parameters/Number_of_collected_points": {
+   "notes": [
+    {
+     "text": "Holds '20'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Point_XRF/Data_collection_parameters/Scanning_parameters/Point_acquisition_time_s": {
+   "notes": [
+    {
+     "text": "Holds '25'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Point_XRF/Data_collection_parameters/Scanning_parameters/Working_distance_range_cm": {
+   "notes": [
+    {
+     "text": "Holds '1.4'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Point_XRF/Data_collection_software": {
+   "notes": [
+    {
+     "text": "Holds 'ELIO Software'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Digital_microscopy/Device_information/Model": {
+   "notes": [
+    {
+     "text": "Holds 'HiROX KH-8700'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Digital_microscopy/Device_information/Manufacturer": {
+   "notes": [
+    {
+     "text": "Holds 'Hirox company, Ltd.'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Digital_microscopy/Device_information/Year_purchase_yyyy": {
+   "notes": [
+    {
+     "text": "Holds '2013'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Digital_microscopy/Device_information/Lens/Low_range/Magnification": {
+   "notes": [
+    {
+     "text": "Holds '35-250x'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Digital_microscopy/Device_information/Lens/Mid_range/Magnification": {
+   "notes": [
+    {
+     "text": "Holds '140-1000x'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Digital_microscopy/Device_information/Lens/High_range/Magnification": {
+   "notes": [
+    {
+     "text": "Holds '350-2500x'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Digital_microscopy/Device_information/Camera/Type": {
+   "notes": [
+    {
+     "text": "Holds 'CCD'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Digital_microscopy/Device_information/Camera/Pixel_resolution": {
+   "notes": [
+    {
+     "text": "Holds '2110000'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Digital_microscopy/Device_information/Light_source/Type": {
+   "notes": [
+    {
+     "text": "Holds 'LED'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Digital_microscopy/Device_information/Light_source/Color_temperature": {
+   "notes": [
+    {
+     "text": "Holds '5700 K'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Digital_microscopy/Data_collection_parameters/Lens": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Digital_microscopy/Data_collection_parameters/Magnification": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Digital_microscopy/Data_collection_parameters/Shutter_speed_s": {
+   "notes": [
+    {
+     "text": "Holds '0.01/0.1'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Digital_microscopy/Data_collection_parameters/three_dimension_collection_parameters/Step_internval_um": {
+   "notes": [
+    {
+     "text": "Holds '45'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/Digital_microscopy/Data_collection_software": {
+   "notes": [
+    {
+     "text": "Holds 'KH-8700 main unit'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/FTIR/Device_information/Model": {
+   "notes": [
+    {
+     "text": "Holds '4300 Handheld'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/FTIR/Device_information/Manufacturer": {
+   "notes": [
+    {
+     "text": "Holds 'Agilent'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/FTIR/Device_information/Year_purchase_yyyy": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/FTIR/Device_information/Spectral_range_cm-1": {
+   "notes": [
+    {
+     "text": "Holds '4000-650'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/FTIR/Device_information/Detector_type": {
+   "notes": [
+    {
+     "text": "Holds 'DTGS'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/FTIR/Data_collection_parameters/Sampling_module": {
+   "notes": [
+    {
+     "text": "Holds 'Diamond-ATR/Diffuse reflectance/Specular reflectance/Germani'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/FTIR/Data_collection_parameters/Spectral_resolution_cm-1": {
+   "notes": [
+    {
+     "text": "Holds '8'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/FTIR/Data_collection_parameters/Number_of_scans": {
+   "notes": [
+    {
+     "text": "Holds '32/64'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_acquisition_process/FTIR/Data_collection_parameters/Data_collection_software": {
+   "notes": [
+    {
+     "text": "Holds 'Agilent Microlab'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/Photogrammetry/Mesh/Appellation/Name": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/Photogrammetry/Mesh/Appellation/ID": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/Photogrammetry/Mesh/Software": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/Photogrammetry/Mesh/Number_of_photos": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/Photogrammetry/Mesh/Data_format_input": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/Photogrammetry/Mesh/Number_of_vertices": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/Photogrammetry/Mesh/Number_of_faces": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/Photogrammetry/Mesh/Data_weight": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/Photogrammetry/Mesh/Institution_author": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/Photogrammetry/Mesh/Copyright": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/Multispectral/bands": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/RTI/light_positions": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/Large_format/scan_direction": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/Laser_Scanner/Points_cloud/Appellation/Name": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/Laser_Scanner/Points_cloud/Appellation/ID": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/Laser_Scanner/Points_cloud/Software": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/Laser_Scanner/Points_cloud/Number_of_points": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/Laser_Scanner/Points_cloud/Data_input_format": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/Laser_Scanner/Points_cloud/Data_output_format": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/Laser_Scanner/Points_cloud/Data_decimation": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/Laser_Scanner/Points_cloud/Data_weight": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/Laser_Scanner/Points_cloud/Institution_Author": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/Laser_Scanner/Points_cloud/Copyright": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/Laser_Scanner/Mesh/Appellation/Name": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/Laser_Scanner/Mesh/Appellation/ID": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/Laser_Scanner/Mesh/Software": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/Laser_Scanner/Mesh/Number_of_vertices": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/Laser_Scanner/Mesh/Number_of_faces": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/Laser_Scanner/Mesh/Data_format": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/Laser_Scanner/Mesh/Data_weight": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/Laser_Scanner/Mesh/Institution_author": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/Laser_Scanner/Mesh/Copyright": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/AI_based_methods/Gaussian_splatting/Appellation/Name": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/AI_based_methods/Gaussian_splatting/Appellation/ID": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/AI_based_methods/Gaussian_splatting/Software": {
+   "notes": [
+    {
+     "text": "Holds 'PostShot'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/AI_based_methods/Gaussian_splatting/Number_of_splats": {
+   "notes": [
+    {
+     "text": "Holds 'xx'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/AI_based_methods/Gaussian_splatting/Data_input_format": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/AI_based_methods/Gaussian_splatting/Data_output_format": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/AI_based_methods/Gaussian_splatting/Data_weight": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/AI_based_methods/Gaussian_splatting/Institution_Author": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/AI_based_methods/Gaussian_splatting/Copyright": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/Dendrochronology/dendrochronologist": {
+   "notes": [
+    {
+     "text": "Holds 'Mehmetcan'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/Dendrochronology/measuring_method": {
+   "notes": [
+    {
+     "text": "Holds 'Measuring platform'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/Dendrochronology/measuring_method/software": {
+   "notes": [
+    {
+     "text": "Holds 'Corina 2.10'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/Dendrochronology/measuring_method/Stat_Value": {
+   "notes": [
+    {
+     "text": "Holds '8.3'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/Dendrochronology/measuring_method/Stat_Value/type": {
+   "notes": [
+    {
+     "text": "Holds 't_score'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/MA-XRF/Software": {
+   "notes": [
+    {
+     "text": "Holds 'PyMCA'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/MA-XRF/Software/Version": {
+   "notes": [
+    {
+     "text": "Holds '5.9.4'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/MA-XRF/Elemental_maps/Format": {
+   "notes": [
+    {
+     "text": "Holds 'TIFF'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/MA-XRF/Elemental_maps/Method": {
+   "notes": [
+    {
+     "text": "Holds 'ROI_imaging, Fast_linear_fit'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/MA-XRF/Elemental_maps/Configure_file_cfg": {
+   "notes": [
+    {
+     "text": "Holds 'Add details if more settings are used in addition to instrum'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/MA-XRF/Elemental_maps/Fitting_energy_range_keV": {
+   "notes": [
+    {
+     "text": "Holds '0-35'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/MA-XRF/Elemental_maps/Image_intensity_scale": {
+   "notes": [
+    {
+     "text": "Holds 'Logarithm'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/MA-XRF/Elemental_maps/Brightness_contrast_adjustment": {
+   "notes": [
+    {
+     "text": "Holds 'Saturate 10-90% intensity levels'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/MA-XRF/Spectra/Format": {
+   "notes": [
+    {
+     "text": "Holds 'csv'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/MA-XRF/Spectra/Method": {
+   "notes": [
+    {
+     "text": "Holds 'ROI_imaging, area selection'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/MA-XRF/Spectra/Configure_file_cfg": {
+   "notes": [
+    {
+     "text": "Holds 'Add details if more settings are used in addition to instrum'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/MA-XRF/Spectra/Normalized": {
+   "notes": [
+    {
+     "text": "Holds 'Yes'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/MA-XRF/Spectra/Fitting_energy_range_keV": {
+   "notes": [
+    {
+     "text": "Holds '0-35'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/MA-XRF/Spectra/Intensity_scale": {
+   "notes": [
+    {
+     "text": "Holds 'Logarithm'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/Point_XRF/Software": {
+   "notes": [
+    {
+     "text": "Holds 'PyMCA'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/Point_XRF/Software/Version": {
+   "notes": [
+    {
+     "text": "Holds '5.9.4'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/Point_XRF/Spectra/Format": {
+   "notes": [
+    {
+     "text": "Holds 'csv'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/Point_XRF/Spectra/Method": {
+   "notes": [
+    {
+     "text": "Holds 'Spectral fit based on fundamental parameters'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/Point_XRF/Spectra/Configure_file_cfg": {
+   "notes": [
+    {
+     "text": "Holds 'Add details if more settings are used in addition to instrum'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/Point_XRF/Spectra/Normalized": {
+   "notes": [
+    {
+     "text": "Holds 'Yes'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/Point_XRF/Spectra/Fitting_energy_range_keV": {
+   "notes": [
+    {
+     "text": "Holds '0-35'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/Digital_microscopy/Software": {
+   "notes": [
+    {
+     "text": "Holds 'ImageJ'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/Digital_microscopy/Purpose": {
+   "notes": [
+    {
+     "text": "Holds 'Image stitching, brightness/contrast adjustment, etc'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/Digital_microscopy/Algorithm_applied": {
+   "notes": [
+    {
+     "text": "Holds 'Gaussian filter, etc.'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/FTIR/Software": {
+   "notes": [
+    {
+     "text": "Holds 'OriginPro 8.1'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/FTIR/Purpose": {
+   "notes": [
+    {
+     "text": "Holds 'plot, baseline correction, peak deconvolution/integration, e'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource_provenance/Data_post_processing/FTIR/Methods_applied": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/ID": {
+   "notes": [
+    {
+     "text": "Holds '9cc6b4f8-a180-4b0d-b788-b47021dfeead'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/orthophoto/Appellation/Name": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/orthophoto/Appellation/ID": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/orthophoto/Actors": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/orthophoto/subject": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/orthophoto/software": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/orthophoto/data_format": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/orthophoto/data_weight": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/orthophoto/Spatial": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/orthophoto/Date": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/orthophoto/Type": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/orthophoto/Description": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/orthophoto/horizontal_resolution": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/orthophoto/vertical_resolution": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/orthophoto/width": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/orthophoto/height": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/orthophoto/data_compression": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/orthophoto/Link": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/orthophoto/object": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/orthophoto/IsShownAt": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/orthophoto/rights": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/PDF_3D/Appellation/Name": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/PDF_3D/Actors": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/PDF_3D/subject": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/PDF_3D/software": {
+   "notes": [
+    {
+     "text": "The software of the digital resource: DTC process (paradata), not a property.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true,
+     "request": "class"
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/PDF_3D/data_format": {
+   "notes": [
+    {
+     "text": "The file format (PDF 3D): DTC resource metadata.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/PDF_3D/Date": {
+   "notes": [
+    {
+     "text": "The date of the digital resource.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/PDF_3D/horizontal_resolution": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/PDF_3D/vertical_resolution": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/PDF_3D/width": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/PDF_3D/height": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/PDF_3D/Link": {
+   "notes": [
+    {
+     "text": "The URL of the resource: url of the ResourceFileNode.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true,
+     "request": "property"
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/PDF_3D/object": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/PDF_3D/IsShownAt": {
+   "notes": [
+    {
+     "text": "Holds 'link'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Text/Appellation/Name": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Text/Appellation/ID": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Text/Actors": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Text/subject": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Text/software": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Text/data_format": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Text/data_weight": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Text/Spatial": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Text/Date": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Text/Type": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Text/Description": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Text/horizontal_resolution": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Text/vertical_resolution": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Text/width": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Text/height": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Text/Link": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Text/object": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Text/IsShownAt": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Text/rights": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Report": {
+   "notes": [
+    {
+     "text": "Holds 'to be analysed/expanded'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/threeD_model/Appellation/Name": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/threeD_model/Appellation/ID": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/threeD_model/Actors": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/threeD_model/subject": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/threeD_model/software": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/threeD_model/Dimensions/height": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/threeD_model/Dimensions/length": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/threeD_model/Dimensions/width": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/threeD_model/Dimensions/units": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/threeD_model/Dimensions/shape": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/threeD_model/Dimensions/area": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/threeD_model/Dimensions/perimeter": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/threeD_model/Dimensions/Volume": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/threeD_model/data_format": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/threeD_model/data_weight": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/threeD_model/Spatial": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/threeD_model/Date": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/threeD_model/Type": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/threeD_model/Description": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/threeD_model/number_of_vertices": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/threeD_model/number_of_faces": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/threeD_model/Texture_resolution": {
+   "notes": [
+    {
+     "text": "Holds 'xx'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/threeD_model/Texture_count": {
+   "notes": [
+    {
+     "text": "Holds 'xx'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/threeD_model/rendering_time": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/threeD_model/Link": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/threeD_model/Object": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/threeD_model/IsShownAt": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/threeD_model/Rights": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Image/Appellation/Name": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Image/Appellation/ID": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Image/Actors": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Image/subject": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Image/software": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Image/data_format": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Image/data_weight": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Image/Spatial": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Image/Date": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Image/Creation_time": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Image/Type": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Image/Description": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Image/width": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Image/height": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Image/Resolution": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Image/Link": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Image/Object": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Image/IsShownAt": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Image/Rights": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Video/Appellation/Name": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Video/Appellation/ID": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Video/Actors": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Video/subject": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Video/software": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Video/data_format": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Video/data_weight": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Video/Duration": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Video/Resolution": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Video/Frame_rate": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Video/Spatial": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Video/Date": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Video/Type": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Video/Description": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Video/Link": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Video/object": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Video/IsShownAt": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Video/Rights": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/MA-XRF/Raw_data/Format": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/MA-XRF/Raw_data/Data_tube_dimension": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/MA-XRF/Raw_data/Notes": {
+   "notes": [
+    {
+     "text": "Holds 'Shifted/rotated/stitched'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/MA-XRF/Configure_file_cfg": {
+   "notes": [
+    {
+     "text": "Holds 'Attach configure file here'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/MA-XRF/Configure_file_cfg/Format": {
+   "notes": [
+    {
+     "text": "Holds '.cfg'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/MA-XRF/Elemental_maps/Map_1": {
+   "notes": [
+    {
+     "text": "Holds 'Attach map file here'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/MA-XRF/Elemental_maps/Map_1/Data_format": {
+   "notes": [
+    {
+     "text": "Holds 'PNG'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/MA-XRF/Elemental_maps/Map_1/Element_attributes": {
+   "notes": [
+    {
+     "text": "Holds 'Pb-L'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/MA-XRF/Elemental_maps/Map_1/Width": {
+   "notes": [
+    {
+     "text": "Holds '100'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/MA-XRF/Elemental_maps/Map_1/Height": {
+   "notes": [
+    {
+     "text": "Holds '200'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/MA-XRF/Elemental_maps/Map_1/Spatial_resolution_mm": {
+   "notes": [
+    {
+     "text": "Holds '2'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/MA-XRF/Elemental_maps/Map_1/Image_intensity_scale": {
+   "notes": [
+    {
+     "text": "Holds 'Logarithm'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/MA-XRF/Elemental_maps/Map_1/Material_attributes/Material_1": {
+   "notes": [
+    {
+     "text": "Holds 'Lead white, , this is to give the option to select and displ'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/MA-XRF/Elemental_maps/Map_1/Material_attributes/Material_2": {
+   "notes": [
+    {
+     "text": "Holds 'Lead-tin yellow'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/MA-XRF/Elemental_maps/Map_1/Usage_attributes/Usage_1": {
+   "notes": [
+    {
+     "text": "Holds 'Pigment, this is to give the option to select and display ce'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/MA-XRF/Elemental_maps/Map_1/Usage_attributes/Usage_2": {
+   "notes": [
+    {
+     "text": "Holds 'Preparatory layer'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/MA-XRF/Elemental_maps/Map_1/Usage_attributes/Usage_3": {
+   "notes": [
+    {
+     "text": "Holds 'Conservation intervention'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/MA-XRF/Elemental_maps/Map_1/Stratigraphy_attribute": {
+   "notes": [
+    {
+     "text": "Holds 'Preparation layer/Paint layer/Overpaint, this is to give the'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/MA-XRF/Elemental_maps/Map_1/Technique_attribute": {
+   "notes": [
+    {
+     "text": "Holds 'Brush strokes/pigment mixtures/pigment layering, this is to '; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/MA-XRF/Spectra/Area_1/Spectrum": {
+   "notes": [
+    {
+     "text": "Holds 'Attach Spectrum here'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/MA-XRF/Spectra/Area_1/Spectrum/Data_format": {
+   "notes": [
+    {
+     "text": "Holds 'csv/mca/etc.'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/MA-XRF/Spectra/Area_1/Spectrum/Energy_range_keV": {
+   "notes": [
+    {
+     "text": "Holds '1-16'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/MA-XRF/Spectra/Area_1/Spectrum/Intensity_display_scale": {
+   "notes": [
+    {
+     "text": "Holds 'Logarithm'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/MA-XRF/Spectra/Area_1/Elements/Element_1": {
+   "notes": [
+    {
+     "text": "Holds 'Pb'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/MA-XRF/Spectra/Area_1/Elements/Element_2": {
+   "notes": [
+    {
+     "text": "Holds 'Ca'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/MA-XRF/Spectra/Area_1/Area_position/x_axis": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/MA-XRF/Spectra/Area_1/Area_position/y_axis": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/MA-XRF/Spectra/Area_1/Color_attributes": {
+   "notes": [
+    {
+     "text": "Holds 'Red/yellow/etc., this is to give the option to select and di'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/MA-XRF/Spectra/Area_1/Shape_attributes": {
+   "notes": [
+    {
+     "text": "Holds 'Face, hand, etc.'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Point_XRF/Configure_file_cfg": {
+   "notes": [
+    {
+     "text": "Holds 'Attach configure file here'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Point_XRF/Configure_file_cfg/Data_format": {
+   "notes": [
+    {
+     "text": "Holds '.cfg'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Point_XRF/Point_1/Data": {
+   "notes": [
+    {
+     "text": "Holds 'Attach spectrum here'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Point_XRF/Point_1/Data/Data_format": {
+   "notes": [
+    {
+     "text": "Holds 'csv/mca/etc.'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Point_XRF/Point_1/Data/Energy_range_keV": {
+   "notes": [
+    {
+     "text": "Holds '1-16'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Point_XRF/Point_1/Data/Intensity_display_scale": {
+   "notes": [
+    {
+     "text": "Holds 'Logarithm'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Point_XRF/Point_1/Point_image": {
+   "notes": [
+    {
+     "text": "Holds 'Attach point image here'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Point_XRF/Point_1/Point_image/Data_format": {
+   "notes": [
+    {
+     "text": "Holds 'TIFF/PNG/JPG'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Point_XRF/Point_1/Point_image/Width": {
+   "notes": [
+    {
+     "text": "Holds '800'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Point_XRF/Point_1/Point_image/Height": {
+   "notes": [
+    {
+     "text": "Holds '600'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Point_XRF/Point_1/Point_position/x_axis": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Point_XRF/Point_1/Point_position/y_axis": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Point_XRF/Point_1/Element_attributes/Element_1": {
+   "notes": [
+    {
+     "text": "Holds 'Pb'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Point_XRF/Point_1/Element_attributes/Element_2": {
+   "notes": [
+    {
+     "text": "Holds 'Ca'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Point_XRF/Point_1/Material_attributes/Material_1": {
+   "notes": [
+    {
+     "text": "Holds 'Lead white'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Point_XRF/Point_1/Material_attributes/Material_2": {
+   "notes": [
+    {
+     "text": "Holds 'Calcite'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Point_XRF/Point_1/Color_attributes": {
+   "notes": [
+    {
+     "text": "Holds 'Red/yellow/etc.'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Point_XRF/Point_1/Shape_attributes": {
+   "notes": [
+    {
+     "text": "Holds 'Face, hand, etc.'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Digital_microscopy/Point_1/Data": {
+   "notes": [
+    {
+     "text": "Holds 'Attach point image here'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Digital_microscopy/Point_1/Data/Data_format": {
+   "notes": [
+    {
+     "text": "Holds 'TIF'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Digital_microscopy/Point_1/Data/Dimension_acquisition": {
+   "notes": [
+    {
+     "text": "Holds '2d/3d/etc.'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Digital_microscopy/Point_1/Data/Width": {
+   "notes": [
+    {
+     "text": "Holds '1600'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Digital_microscopy/Point_1/Data/Height": {
+   "notes": [
+    {
+     "text": "Holds '1200'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Digital_microscopy/Point_1/Data/dpi": {
+   "notes": [
+    {
+     "text": "Holds '1200'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Digital_microscopy/Point_1/Point_position/x_axis": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Digital_microscopy/Point_1/Point_position/y_axis": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Digital_microscopy/Point_1/Color_attributes": {
+   "notes": [
+    {
+     "text": "Holds 'Red/yellow/etc.'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/Digital_microscopy/Point_1/Shape_attributes": {
+   "notes": [
+    {
+     "text": "Holds 'Face, hand, etc.'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/FTIR/Point_1/Data": {
+   "notes": [
+    {
+     "text": "Holds 'Attach spectrum here'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/FTIR/Point_1/Data/Data_format": {
+   "notes": [
+    {
+     "text": "Holds 'csv/mca'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/FTIR/Point_1/Data/Spectral_range_cm-1": {
+   "notes": [
+    {
+     "text": "Holds '4000-650'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/FTIR/Point_1/Data/Spectrum_output": {
+   "notes": [
+    {
+     "text": "Holds 'Absorbance/transmittance'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/FTIR/Point_1/Data/Intensity_display_scale": {
+   "notes": [
+    {
+     "text": "Holds 'Linear'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/FTIR/Point_1/Point_position/x_axis": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/FTIR/Point_1/Point_position/y_axis": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/FTIR/Point_1/Material_attributes/Material_1/Chemical_composition": {
+   "notes": [
+    {
+     "text": "Holds 'Hydrocarbon'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/FTIR/Point_1/Material_attributes/Material_1/Wavelength_1_cm-1": {
+   "notes": [
+    {
+     "text": "Holds '2918', '2853'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/FTIR/Point_1/Color_attributes": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Digital_resource/FTIR/Point_1/Shape_attributes": {
+   "notes": [
+    {
+     "text": "Holds 'Face, hand, etc.'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Activity/Appellation/ID": {
+   "notes": [
+    {
+     "text": "The record's id in STARC: a key, not a property.",
+     "status": "to_validate",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Activity/Temporal": {
+   "notes": [
+    {
+     "text": "The time of the activity.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Activity/Time": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Activity/Event_method": {
+   "notes": [
+    {
+     "text": "Empty in every file received (18 Dec 2026): not mapped until a file carries a value.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/STARC_collection/Activity/Material_and_techniques_used": {
+   "notes": [
+    {
+     "text": "Free text of techniques.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  }
+ },
+ "notes": [
+  {
+   "text": "Round 1 (18 Dec 2026): the PT55 package brought to the rule of PT65/PT68 — CIDOC classes in compact form, a property only when it is a quale (PT68), every other element excluded with a note; Decoration on E25 (3b).",
+   "status": "certain",
+   "author": "MICRO-PT67 (Claude Code, for E.D.)",
+   "date": "2026-12-18"
+  },
+  {
+   "text": "Round 2 (18 Dec 2026): repeated siblings read (grammar 1.3, `repeated`); references to the other files joined BY NAME when the names agree; measures and markings.",
+   "status": "certain",
+   "author": "MICRO-PT67 (Claude Code, for E.D.)",
+   "date": "2026-12-18"
+  },
+  {
+   "text": "Round 3 (18 Dec 2026): the values on the package's vocabularies (value_terms, starc-*), the qualia that say a value better than an entity, the questions for CyI written as notes.",
+   "status": "certain",
+   "author": "MICRO-PT67 (Claude Code, for E.D.)",
+   "date": "2026-12-18"
+  },
+  {
+   "text": "The PT55 package (PT66's terms for Material) brought to the rule of PT65/PT68: the columns that were property names outside the language are a quale or excluded with a note.",
+   "status": "certain",
+   "author": "MICRO-PT67 (Claude Code, for E.D.)",
+   "date": "2026-12-18"
+  }
+ ],
+ "_validated_against": {
+  "s3dgraphy": "1.6.0.dev197",
+  "schema_version": "1.3",
+  "node_datamodel": "1.6.78",
+  "connections_datamodel": "1.6.73",
+  "on": "2026-12-18"
+ }
+}

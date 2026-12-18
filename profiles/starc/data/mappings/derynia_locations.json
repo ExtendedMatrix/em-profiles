@@ -1,0 +1,242 @@
+{
+ "name": "derynia_locations",
+ "version": "0.3.0",
+ "description": "Derynia use case · Locations.xml — the places.",
+ "source_settings": {
+  "format_type": "xml"
+ },
+ "source_lang": "en",
+ "records": [
+  {
+   "key": "location",
+   "label": "Location",
+   "record_path": "/root/Location",
+   "column_mappings": {
+    "Name": {
+     "source_path": "Name",
+     "cidoc": "crm:E53_Place",
+     "is_id": true,
+     "notes": [
+      {
+       "text": "A place (E53), a toponym; joined by name with Object1.xml's CreationPlace.",
+       "status": "certain",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18"
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "record_links": [],
+ "excluded_columns": {
+  "/root/Location/IdentificationNumber": {
+   "notes": [
+    {
+     "text": "The record's id in CyI's system (Object/1, Examination/2, an IRI): the KEY the other files use (sps_id). Not a property of the thing: it is what a package over several files would join on.",
+     "status": "to_validate",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "record_links by key across files (grammar: a package reads one XML)"
+  },
+  "/root/Location/Category": {
+   "notes": [
+    {
+     "text": "The category of a number or a name (sps_vocabulary): empty in every file received.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "the type of the identifier (E55) on a P37/P1 assignment"
+  },
+  "/root/Location/OtherNames/Name": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "quale alternative_label"
+  },
+  "/root/Location/OtherNames/Comment": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "quale alternative_label"
+  },
+  "/root/Location/GeopoliticalHierarchy": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "LocationNodeGroup nesting"
+  },
+  "/root/Location/Description": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "description"
+  },
+  "/root/Location/Topography": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "a note"
+  },
+  "/root/Location/GeotechnicalCharacteristics": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "a note"
+  },
+  "/root/Location/Coordinates/Value": {
+   "notes": [
+    {
+     "text": "Empty: no coordinates in Locations.xml.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "GeoPositionNode"
+  },
+  "/root/Location/Coordinates/Category": {
+   "notes": [
+    {
+     "text": "The category of a number or a name (sps_vocabulary): empty in every file received.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "the type of the identifier (E55) on a P37/P1 assignment"
+  },
+  "/root/Location/CodeNumber/Value": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "an identifier"
+  },
+  "/root/Location/CodeNumber/Category": {
+   "notes": [
+    {
+     "text": "The category of a number or a name (sps_vocabulary): empty in every file received.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "the type of the identifier (E55) on a P37/P1 assignment"
+  },
+  "/root/Location/CodeNumber/AttributionDate": {
+   "notes": [
+    {
+     "text": "When the number was given: empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "E13 P4 → E52"
+  },
+  "/root/Location/CodeNumber/ExpiryDate": {
+   "notes": [
+    {
+     "text": "When the code stopped holding: empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "E13 P4 → E52"
+  },
+  "/root/Location/CodeNumber/AttributedBy": {
+   "notes": [
+    {
+     "text": "Who gave the number: empty in every file received.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true,
+     "request": "class"
+    }
+   ],
+   "hypothesis": "E13 Attribute Assignment P14 → E39"
+  }
+ },
+ "notes": [
+  {
+   "text": "Round 1 (18 Dec 2026): the PT55 package brought to the rule of PT65/PT68 — CIDOC classes in compact form, a property only when it is a quale (PT68), every other element excluded with a note; Decoration on E25 (3b).",
+   "status": "certain",
+   "author": "MICRO-PT67 (Claude Code, for E.D.)",
+   "date": "2026-12-18"
+  },
+  {
+   "text": "Round 2 (18 Dec 2026): repeated siblings read (grammar 1.3, `repeated`); references to the other files joined BY NAME when the names agree; measures and markings.",
+   "status": "certain",
+   "author": "MICRO-PT67 (Claude Code, for E.D.)",
+   "date": "2026-12-18"
+  },
+  {
+   "text": "Round 3 (18 Dec 2026): the values on the package's vocabularies (value_terms, starc-*), the qualia that say a value better than an entity, the questions for CyI written as notes.",
+   "status": "certain",
+   "author": "MICRO-PT67 (Claude Code, for E.D.)",
+   "date": "2026-12-18"
+  }
+ ],
+ "_validated_against": {
+  "s3dgraphy": "1.6.0.dev197",
+  "schema_version": "1.3",
+  "node_datamodel": "1.6.78",
+  "connections_datamodel": "1.6.73",
+  "on": "2026-12-18"
+ }
+}

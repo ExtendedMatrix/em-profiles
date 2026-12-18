@@ -1,0 +1,224 @@
+# Types of the Cyprus Institute records — SKOS module of the «starc» package (0.1.0).
+#
+# WHY IT EXISTS. The records of The Cyprus Institute (the Derynia use case, STARC) cite
+# their controlled lists by file and id (sps_vocabulary="Materials.xml", sps_id="4"),
+# but the lists themselves were not in the folder received (18 Dec 2026). This module
+# carries the terms the records USE, with the list and the id they cite as notation,
+# so that an import maps a source value onto a concept (s3Dgraphy value_terms).
+#
+# PROVISIONAL. The labels are CyI's words, copied as the records write them; the scope
+# notes are ours. To be replaced by CyI's own lists, with their licence, when they arrive.
+
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct:  <http://purl.org/dc/terms/> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix v:    <https://w3id.org/extendedmatrix/profile/starc/vocab/types/> .
+
+v: a skos:ConceptScheme ;
+    dct:title "Types of the Cyprus Institute records"@en ;
+    dct:title "Tipi delle schede del Cyprus Institute"@it ;
+    dct:description "The other controlled lists the records cite (kinds of object, decoration, work, dimension; STARC types), each list a top concept."@en ;
+    dct:creator "Extended Matrix — package «starc», CNR-ISPC" ;
+    dct:source "The Cyprus Institute — STARC records (CS03) and the Derynia use case XMLs (2026)" ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionInfo "0.1.0" ;
+    dct:issued "2026-12-18"^^<http://www.w3.org/2001/XMLSchema#date> ;
+    skos:hasTopConcept <https://w3id.org/extendedmatrix/profile/starc/vocab/types/objectkind>, <https://w3id.org/extendedmatrix/profile/starc/vocab/types/positionofmonument>, <https://w3id.org/extendedmatrix/profile/starc/vocab/types/decorationtype>, <https://w3id.org/extendedmatrix/profile/starc/vocab/types/decorationtechnique>, <https://w3id.org/extendedmatrix/profile/starc/vocab/types/decorationposition>, <https://w3id.org/extendedmatrix/profile/starc/vocab/types/conservationworktype>, <https://w3id.org/extendedmatrix/profile/starc/vocab/types/conservationworkposition>, <https://w3id.org/extendedmatrix/profile/starc/vocab/types/dimension>, <https://w3id.org/extendedmatrix/profile/starc/vocab/types/measurementunit>, <https://w3id.org/extendedmatrix/profile/starc/vocab/types/starc-type>, <https://w3id.org/extendedmatrix/profile/starc/vocab/types/starc-event-type>, <https://w3id.org/extendedmatrix/profile/starc/vocab/types/starc-status> .
+
+<https://w3id.org/extendedmatrix/profile/starc/vocab/types/starc-status> a skos:Concept ; skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "STARC Status"@en ;
+    skos:scopeNote "The list STARC Status as the records cite it."@en .
+
+<https://w3id.org/extendedmatrix/profile/starc/vocab/types/starc-event-type> a skos:Concept ; skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "STARC Event_type"@en ;
+    skos:scopeNote "The list STARC Event_type as the records cite it."@en .
+
+<https://w3id.org/extendedmatrix/profile/starc/vocab/types/starc-type> a skos:Concept ; skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "STARC Type"@en ;
+    skos:scopeNote "The list STARC Type as the records cite it."@en .
+
+<https://w3id.org/extendedmatrix/profile/starc/vocab/types/measurementunit> a skos:Concept ; skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "MeasurementUnit"@en ;
+    skos:scopeNote "The list MeasurementUnit as the records cite it."@en .
+
+<https://w3id.org/extendedmatrix/profile/starc/vocab/types/dimension> a skos:Concept ; skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "Dimension"@en ;
+    skos:scopeNote "The list Dimension as the records cite it."@en .
+
+<https://w3id.org/extendedmatrix/profile/starc/vocab/types/conservationworkposition> a skos:Concept ; skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "ConservationWorkPosition"@en ;
+    skos:scopeNote "The list ConservationWorkPosition as the records cite it."@en .
+
+<https://w3id.org/extendedmatrix/profile/starc/vocab/types/conservationworktype> a skos:Concept ; skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "ConservationWorkType"@en ;
+    skos:scopeNote "The list ConservationWorkType as the records cite it."@en .
+
+<https://w3id.org/extendedmatrix/profile/starc/vocab/types/decorationposition> a skos:Concept ; skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "DecorationPosition"@en ;
+    skos:scopeNote "The list DecorationPosition as the records cite it."@en .
+
+<https://w3id.org/extendedmatrix/profile/starc/vocab/types/decorationtechnique> a skos:Concept ; skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "DecorationTechnique"@en ;
+    skos:scopeNote "The list DecorationTechnique as the records cite it."@en .
+
+<https://w3id.org/extendedmatrix/profile/starc/vocab/types/decorationtype> a skos:Concept ; skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "DecorationType"@en ;
+    skos:scopeNote "The list DecorationType as the records cite it."@en .
+
+<https://w3id.org/extendedmatrix/profile/starc/vocab/types/positionofmonument> a skos:Concept ; skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "PositionOfMonument"@en ;
+    skos:scopeNote "The list PositionOfMonument as the records cite it."@en .
+
+<https://w3id.org/extendedmatrix/profile/starc/vocab/types/objectkind> a skos:Concept ; skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:prefLabel "ObjectKind"@en ;
+    skos:scopeNote "The list ObjectKind as the records cite it."@en .
+
+<https://w3id.org/extendedmatrix/profile/starc/vocab/types/objectkind/religious-icon> a skos:Concept ; skos:inScheme v: ;
+    skos:broader <https://w3id.org/extendedmatrix/profile/starc/vocab/types/objectkind> ;
+    skos:notation "ObjectKind.xml#1" ;
+    skos:prefLabel "Religious icon"@en ;
+    skos:scopeNote "A term of the list ObjectKind."@en .
+
+<https://w3id.org/extendedmatrix/profile/starc/vocab/types/positionofmonument/iconostasis> a skos:Concept ; skos:inScheme v: ;
+    skos:broader <https://w3id.org/extendedmatrix/profile/starc/vocab/types/positionofmonument> ;
+    skos:notation "PositionOfMonument.xml#1" ;
+    skos:prefLabel "Iconostasis"@en ;
+    skos:scopeNote "A term of the list PositionOfMonument."@en .
+
+<https://w3id.org/extendedmatrix/profile/starc/vocab/types/decorationtype/painting> a skos:Concept ; skos:inScheme v: ;
+    skos:broader <https://w3id.org/extendedmatrix/profile/starc/vocab/types/decorationtype> ;
+    skos:notation "DecorationType.xml#1" ;
+    skos:prefLabel "Painting"@en ;
+    skos:scopeNote "A term of the list DecorationType."@en .
+
+<https://w3id.org/extendedmatrix/profile/starc/vocab/types/decorationtype/gilding> a skos:Concept ; skos:inScheme v: ;
+    skos:broader <https://w3id.org/extendedmatrix/profile/starc/vocab/types/decorationtype> ;
+    skos:notation "DecorationType.xml#2" ;
+    skos:prefLabel "Gilding"@en ;
+    skos:scopeNote "A term of the list DecorationType."@en .
+
+<https://w3id.org/extendedmatrix/profile/starc/vocab/types/decorationtechnique/water-gilding> a skos:Concept ; skos:inScheme v: ;
+    skos:broader <https://w3id.org/extendedmatrix/profile/starc/vocab/types/decorationtechnique> ;
+    skos:notation "DecorationTechnique.xml#1" ;
+    skos:prefLabel "Water gilding"@en ;
+    skos:scopeNote "A term of the list DecorationTechnique."@en .
+
+<https://w3id.org/extendedmatrix/profile/starc/vocab/types/decorationtechnique/tempera> a skos:Concept ; skos:inScheme v: ;
+    skos:broader <https://w3id.org/extendedmatrix/profile/starc/vocab/types/decorationtechnique> ;
+    skos:notation "DecorationTechnique.xml#2" ;
+    skos:prefLabel "Tempera"@en ;
+    skos:scopeNote "A term of the list DecorationTechnique."@en .
+
+<https://w3id.org/extendedmatrix/profile/starc/vocab/types/decorationposition/pictorial-inpaint-layer> a skos:Concept ; skos:inScheme v: ;
+    skos:broader <https://w3id.org/extendedmatrix/profile/starc/vocab/types/decorationposition> ;
+    skos:notation "DecorationPosition.xml#3" ;
+    skos:prefLabel "Pictorial - inpaint layer"@en ;
+    skos:scopeNote "A term of the list DecorationPosition."@en .
+
+<https://w3id.org/extendedmatrix/profile/starc/vocab/types/decorationposition/pictorial-original-layer> a skos:Concept ; skos:inScheme v: ;
+    skos:broader <https://w3id.org/extendedmatrix/profile/starc/vocab/types/decorationposition> ;
+    skos:notation "DecorationPosition.xml#4" ;
+    skos:prefLabel "Pictorial - original layer"@en ;
+    skos:scopeNote "A term of the list DecorationPosition."@en .
+
+<https://w3id.org/extendedmatrix/profile/starc/vocab/types/decorationposition/preparation-upper-layer> a skos:Concept ; skos:inScheme v: ;
+    skos:broader <https://w3id.org/extendedmatrix/profile/starc/vocab/types/decorationposition> ;
+    skos:notation "DecorationPosition.xml#5" ;
+    skos:prefLabel "Preparation - upper layer"@en ;
+    skos:scopeNote "A term of the list DecorationPosition."@en .
+
+<https://w3id.org/extendedmatrix/profile/starc/vocab/types/decorationposition/preparation-lower-layer> a skos:Concept ; skos:inScheme v: ;
+    skos:broader <https://w3id.org/extendedmatrix/profile/starc/vocab/types/decorationposition> ;
+    skos:notation "DecorationPosition.xml#6" ;
+    skos:prefLabel "Preparation - lower layer"@en ;
+    skos:scopeNote "A term of the list DecorationPosition."@en .
+
+<https://w3id.org/extendedmatrix/profile/starc/vocab/types/decorationposition/gilding> a skos:Concept ; skos:inScheme v: ;
+    skos:broader <https://w3id.org/extendedmatrix/profile/starc/vocab/types/decorationposition> ;
+    skos:notation "DecorationPosition.xml#7" ;
+    skos:prefLabel "Gilding"@en ;
+    skos:scopeNote "A term of the list DecorationPosition."@en .
+
+<https://w3id.org/extendedmatrix/profile/starc/vocab/types/conservationworktype/inpainting> a skos:Concept ; skos:inScheme v: ;
+    skos:broader <https://w3id.org/extendedmatrix/profile/starc/vocab/types/conservationworktype> ;
+    skos:notation "ConservationWorkType.xml#1" ;
+    skos:prefLabel "Inpainting"@en ;
+    skos:scopeNote "A term of the list ConservationWorkType."@en .
+
+<https://w3id.org/extendedmatrix/profile/starc/vocab/types/conservationworkposition/red-inscription> a skos:Concept ; skos:inScheme v: ;
+    skos:broader <https://w3id.org/extendedmatrix/profile/starc/vocab/types/conservationworkposition> ;
+    skos:notation "ConservationWorkPosition.xml#1" ;
+    skos:prefLabel "Red inscription"@en ;
+    skos:scopeNote "A term of the list ConservationWorkPosition."@en .
+
+<https://w3id.org/extendedmatrix/profile/starc/vocab/types/conservationworkposition/mary-red-dress> a skos:Concept ; skos:inScheme v: ;
+    skos:broader <https://w3id.org/extendedmatrix/profile/starc/vocab/types/conservationworkposition> ;
+    skos:notation "ConservationWorkPosition.xml#2" ;
+    skos:prefLabel "Mary red dress"@en ;
+    skos:scopeNote "A term of the list ConservationWorkPosition."@en .
+
+<https://w3id.org/extendedmatrix/profile/starc/vocab/types/conservationworkposition/brown-areas> a skos:Concept ; skos:inScheme v: ;
+    skos:broader <https://w3id.org/extendedmatrix/profile/starc/vocab/types/conservationworkposition> ;
+    skos:notation "ConservationWorkPosition.xml#3" ;
+    skos:prefLabel "Brown areas"@en ;
+    skos:scopeNote "A term of the list ConservationWorkPosition."@en .
+
+<https://w3id.org/extendedmatrix/profile/starc/vocab/types/dimension/length> a skos:Concept ; skos:inScheme v: ;
+    skos:broader <https://w3id.org/extendedmatrix/profile/starc/vocab/types/dimension> ;
+    skos:notation "Dimension.xml#1" ;
+    skos:prefLabel "Length"@en ;
+    skos:scopeNote "A term of the list Dimension."@en .
+
+<https://w3id.org/extendedmatrix/profile/starc/vocab/types/dimension/width> a skos:Concept ; skos:inScheme v: ;
+    skos:broader <https://w3id.org/extendedmatrix/profile/starc/vocab/types/dimension> ;
+    skos:notation "Dimension.xml#2" ;
+    skos:prefLabel "Width"@en ;
+    skos:scopeNote "A term of the list Dimension."@en .
+
+<https://w3id.org/extendedmatrix/profile/starc/vocab/types/dimension/thickness> a skos:Concept ; skos:inScheme v: ;
+    skos:broader <https://w3id.org/extendedmatrix/profile/starc/vocab/types/dimension> ;
+    skos:notation "Dimension.xml#3" ;
+    skos:prefLabel "Thickness"@en ;
+    skos:scopeNote "A term of the list Dimension."@en .
+
+<https://w3id.org/extendedmatrix/profile/starc/vocab/types/measurementunit/cm> a skos:Concept ; skos:inScheme v: ;
+    skos:broader <https://w3id.org/extendedmatrix/profile/starc/vocab/types/measurementunit> ;
+    skos:notation "MeasurementUnit.xml#1" ;
+    skos:prefLabel "cm"@en ;
+    skos:scopeNote "A term of the list MeasurementUnit."@en .
+
+<https://w3id.org/extendedmatrix/profile/starc/vocab/types/starc-type/church> a skos:Concept ; skos:inScheme v: ;
+    skos:broader <https://w3id.org/extendedmatrix/profile/starc/vocab/types/starc-type> ;
+    skos:notation "STARC Type" ;
+    skos:prefLabel "Church"@en ;
+    skos:scopeNote "A term of the list STARC Type."@en .
+
+<https://w3id.org/extendedmatrix/profile/starc/vocab/types/starc-type/3d> a skos:Concept ; skos:inScheme v: ;
+    skos:broader <https://w3id.org/extendedmatrix/profile/starc/vocab/types/starc-type> ;
+    skos:notation "STARC Type" ;
+    skos:prefLabel "3D"@en ;
+    skos:scopeNote "A term of the list STARC Type."@en .
+
+<https://w3id.org/extendedmatrix/profile/starc/vocab/types/starc-event-type/3d-model-creation> a skos:Concept ; skos:inScheme v: ;
+    skos:broader <https://w3id.org/extendedmatrix/profile/starc/vocab/types/starc-event-type> ;
+    skos:notation "STARC Event_type" ;
+    skos:prefLabel "3D model creation"@en ;
+    skos:scopeNote "A term of the list STARC Event_type."@en .
+
+<https://w3id.org/extendedmatrix/profile/starc/vocab/types/starc-status/restored> a skos:Concept ; skos:inScheme v: ;
+    skos:broader <https://w3id.org/extendedmatrix/profile/starc/vocab/types/starc-status> ;
+    skos:notation "STARC Status" ;
+    skos:prefLabel "Restored"@en ;
+    skos:scopeNote "A term of the list STARC Status."@en .

@@ -1,0 +1,681 @@
+{
+ "name": "derynia_examinations",
+ "version": "0.3.0",
+ "description": "Derynia use case · Examinations.xml — two scientific examinations of the icon (FTIR, MA-XRF).",
+ "source_settings": {
+  "format_type": "xml"
+ },
+ "source_lang": "en",
+ "records": [
+  {
+   "key": "examination",
+   "label": "Examination",
+   "record_path": "/root/Examination",
+   "column_mappings": {
+    "IdentityOfExamination/Name": {
+     "source_path": "IdentityOfExamination/Name",
+     "cidoc": "crmsci:S4_Single_Observation",
+     "is_id": true,
+     "notes": [
+      {
+       "text": "An examination is an observation (crmsci:S4): no EM type implements it, so it is a CIDOC entity. Close to EM: a DTC acquisition (dtc_acquisition) with its device and settings — to discuss.",
+       "status": "to_validate",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true,
+       "about": "cidoc"
+      }
+     ]
+    },
+    "IdentityOfExamination/Method": {
+     "source_path": "IdentityOfExamination/Method",
+     "cidoc": "crm:E55_Type",
+     "is_linked_entity": true,
+     "link_cidoc": "crm:P32_used_general_technique",
+     "value_terms": {
+      "vocabulary": "getty-aat",
+      "version": "2026-11-18",
+      "quale": "methodology_used",
+      "terms": {
+       "Fourier transform infrared microspectroscopy": {
+        "concept": "http://vocab.getty.edu/aat/300391288",
+        "label": "Fourier transform infrared microspectroscopy",
+        "lang": "en"
+       },
+       "macro x-ray fluorescence": {
+        "concept": "http://vocab.getty.edu/aat/300438508",
+        "label": "macro x-ray fluorescence",
+        "lang": "en"
+       }
+      }
+     },
+     "notes": [
+      {
+       "text": "The method, with its Getty AAT IRI in sps_id (aat/300391288, 300438508).",
+       "status": "certain",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18"
+      },
+      {
+       "text": "Round 3: onto AAT through the IRI CyI wrote (value_terms, getty-aat).",
+       "status": "to_validate",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true
+      }
+     ]
+    },
+    "IdentityOfExamination/RelatedObject": {
+     "source_path": "IdentityOfExamination/RelatedObject",
+     "cidoc": "hdto:HC1_Heritage_Entity",
+     "is_linked_entity": true,
+     "link_cidoc": "crm:P140_assigned_attribute_to",
+     "notes": [
+      {
+       "text": "The object examined, «Nativity» (sps_id 1). The icon's name in Object1.xml is longer: joined by name this makes a SECOND heritage entity. Needs the join by sps_id.",
+       "status": "missing",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true
+      }
+     ]
+    },
+    "Device": {
+     "source_path": "Device",
+     "cidoc": "crmdig:D8_Digital_Device",
+     "is_linked_entity": true,
+     "link_cidoc": "crm:P16_used_specific_object",
+     "notes": [
+      {
+       "text": "The instrument (Devices.xml, sps_id 16). In EM a device is a DTCDeviceNode; the name agrees with Devices.xml, so the join by name works.",
+       "status": "to_validate",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true,
+       "about": "cidoc"
+      }
+     ]
+    },
+    "RangeOfInterest/PreProcessing/Settings/Text": {
+     "source_path": "RangeOfInterest/PreProcessing/Settings/Text",
+     "property_name": "methodology_used",
+     "notes": [
+      {
+       "text": "The acquisition settings (range 650–4000 cm-1…): a quale methodology_used, until the DTC acquisition carries them as parameters.",
+       "status": "to_validate",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "record_links": [],
+ "excluded_columns": {
+  "/root/Examination/IdentityOfExamination/IdentificationNumber": {
+   "notes": [
+    {
+     "text": "The record's id in CyI's system (Object/1, Examination/2, an IRI): the KEY the other files use (sps_id). Not a property of the thing: it is what a package over several files would join on.",
+     "status": "to_validate",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "record_links by key across files (grammar: a package reads one XML)"
+  },
+  "/root/Examination/IdentityOfExamination/StartingDate": {
+   "notes": [
+    {
+     "text": "Empty in every file received.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "the start of the event (E52)"
+  },
+  "/root/Examination/IdentityOfExamination/EndingDate": {
+   "notes": [
+    {
+     "text": "Empty in every file received.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "the end of the event (E52)"
+  },
+  "/root/Examination/IdentityOfExamination/ObjectSideName": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "the part examined"
+  },
+  "/root/Examination/IdentityOfExamination/PersonInvolved": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "AuthorNode, P14"
+  },
+  "/root/Examination/IdentityOfExamination/Location": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "E53, P7"
+  },
+  "/root/Examination/IdentityOfExamination/State/Status": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "the state of the examination"
+  },
+  "/root/Examination/IdentityOfExamination/State/Comment": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "the state of the examination"
+  },
+  "/root/Examination/MethodReasoning": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "why this method: a note"
+  },
+  "/root/Examination/Annotation": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "AnnotationRegionNode"
+  },
+  "/root/Examination/RangeOfInterest/RangeOfInterestID": {
+   "notes": [
+    {
+     "text": "Empty but for the settings below: the area examined, the measures.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true,
+     "request": "class"
+    }
+   ],
+   "hypothesis": "crmsci S4 Observation / DTC acquisition with its parameters"
+  },
+  "/root/Examination/RangeOfInterest/Comment": {
+   "notes": [
+    {
+     "text": "Empty but for the settings below: the area examined, the measures.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true,
+     "request": "class"
+    }
+   ],
+   "hypothesis": "crmsci S4 Observation / DTC acquisition with its parameters"
+  },
+  "/root/Examination/RangeOfInterest/PhotoBefore": {
+   "notes": [
+    {
+     "text": "Empty but for the settings below: the area examined, the measures.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true,
+     "request": "class"
+    }
+   ],
+   "hypothesis": "crmsci S4 Observation / DTC acquisition with its parameters"
+  },
+  "/root/Examination/RangeOfInterest/LinkToDocument/Link": {
+   "notes": [
+    {
+     "text": "Empty but for the settings below: the area examined, the measures.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true,
+     "request": "class"
+    }
+   ],
+   "hypothesis": "crmsci S4 Observation / DTC acquisition with its parameters"
+  },
+  "/root/Examination/RangeOfInterest/LinkToDocument/Justification": {
+   "notes": [
+    {
+     "text": "Empty but for the settings below: the area examined, the measures.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true,
+     "request": "class"
+    }
+   ],
+   "hypothesis": "crmsci S4 Observation / DTC acquisition with its parameters"
+  },
+  "/root/Examination/RangeOfInterest/LinkToSample/Link": {
+   "notes": [
+    {
+     "text": "Empty but for the settings below: the area examined, the measures.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true,
+     "request": "class"
+    }
+   ],
+   "hypothesis": "crmsci S4 Observation / DTC acquisition with its parameters"
+  },
+  "/root/Examination/RangeOfInterest/LinkToSample/Justification": {
+   "notes": [
+    {
+     "text": "Empty but for the settings below: the area examined, the measures.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true,
+     "request": "class"
+    }
+   ],
+   "hypothesis": "crmsci S4 Observation / DTC acquisition with its parameters"
+  },
+  "/root/Examination/RangeOfInterest/PreProcessing/Settings/File": {
+   "notes": [
+    {
+     "text": "Empty but for the settings below: the area examined, the measures.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true,
+     "request": "class"
+    }
+   ],
+   "hypothesis": "crmsci S4 Observation / DTC acquisition with its parameters"
+  },
+  "/root/Examination/RangeOfInterest/PreProcessing/Settings/Parameter/Type": {
+   "notes": [
+    {
+     "text": "Empty but for the settings below: the area examined, the measures.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true,
+     "request": "class"
+    }
+   ],
+   "hypothesis": "crmsci S4 Observation / DTC acquisition with its parameters"
+  },
+  "/root/Examination/RangeOfInterest/PreProcessing/Settings/Parameter/Value": {
+   "notes": [
+    {
+     "text": "Empty but for the settings below: the area examined, the measures.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true,
+     "request": "class"
+    }
+   ],
+   "hypothesis": "crmsci S4 Observation / DTC acquisition with its parameters"
+  },
+  "/root/Examination/RangeOfInterest/PreProcessing/Settings/Parameter/Unit": {
+   "notes": [
+    {
+     "text": "Empty but for the settings below: the area examined, the measures.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true,
+     "request": "class"
+    }
+   ],
+   "hypothesis": "crmsci S4 Observation / DTC acquisition with its parameters"
+  },
+  "/root/Examination/RangeOfInterest/PreProcessing/MeasurementOutcome/Measurement/MeasurementID": {
+   "notes": [
+    {
+     "text": "Empty but for the settings below: the area examined, the measures.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true,
+     "request": "class"
+    }
+   ],
+   "hypothesis": "crmsci S4 Observation / DTC acquisition with its parameters"
+  },
+  "/root/Examination/RangeOfInterest/PreProcessing/MeasurementOutcome/Measurement/PhotoAfter": {
+   "notes": [
+    {
+     "text": "Empty but for the settings below: the area examined, the measures.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true,
+     "request": "class"
+    }
+   ],
+   "hypothesis": "crmsci S4 Observation / DTC acquisition with its parameters"
+  },
+  "/root/Examination/RangeOfInterest/PreProcessing/MeasurementOutcome/Measurement/File": {
+   "notes": [
+    {
+     "text": "Empty but for the settings below: the area examined, the measures.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true,
+     "request": "class"
+    }
+   ],
+   "hypothesis": "crmsci S4 Observation / DTC acquisition with its parameters"
+  },
+  "/root/Examination/RangeOfInterest/PreProcessing/MeasurementOutcome/Measurement/Spectrum": {
+   "notes": [
+    {
+     "text": "Empty but for the settings below: the area examined, the measures.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true,
+     "request": "class"
+    }
+   ],
+   "hypothesis": "crmsci S4 Observation / DTC acquisition with its parameters"
+  },
+  "/root/Examination/RangeOfInterest/PreProcessing/MeasurementOutcome/Measurement/Parameter/Type": {
+   "notes": [
+    {
+     "text": "Empty but for the settings below: the area examined, the measures.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true,
+     "request": "class"
+    }
+   ],
+   "hypothesis": "crmsci S4 Observation / DTC acquisition with its parameters"
+  },
+  "/root/Examination/RangeOfInterest/PreProcessing/MeasurementOutcome/Measurement/Parameter/Value": {
+   "notes": [
+    {
+     "text": "Empty but for the settings below: the area examined, the measures.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true,
+     "request": "class"
+    }
+   ],
+   "hypothesis": "crmsci S4 Observation / DTC acquisition with its parameters"
+  },
+  "/root/Examination/RangeOfInterest/PreProcessing/MeasurementOutcome/Measurement/Parameter/Unit": {
+   "notes": [
+    {
+     "text": "Empty but for the settings below: the area examined, the measures.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true,
+     "request": "class"
+    }
+   ],
+   "hypothesis": "crmsci S4 Observation / DTC acquisition with its parameters"
+  },
+  "/root/Examination/RangeOfInterest/PreProcessing/MeasurementOutcome/Measurement/Comment": {
+   "notes": [
+    {
+     "text": "Empty but for the settings below: the area examined, the measures.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true,
+     "request": "class"
+    }
+   ],
+   "hypothesis": "crmsci S4 Observation / DTC acquisition with its parameters"
+  },
+  "/root/Examination/RangeOfInterest/PreProcessing/MeasurementOutcome/Measurement/ElementAnalysis": {
+   "notes": [
+    {
+     "text": "Empty but for the settings below: the area examined, the measures.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true,
+     "request": "class"
+    }
+   ],
+   "hypothesis": "crmsci S4 Observation / DTC acquisition with its parameters"
+  },
+  "/root/Examination/RangeOfInterest/PreProcessing/MeasurementOutcome/Description": {
+   "notes": [
+    {
+     "text": "Empty but for the settings below: the area examined, the measures.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true,
+     "request": "class"
+    }
+   ],
+   "hypothesis": "crmsci S4 Observation / DTC acquisition with its parameters"
+  },
+  "/root/Examination/RangeOfInterest/PostProcessing/File": {
+   "notes": [
+    {
+     "text": "Empty but for the settings below: the area examined, the measures.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true,
+     "request": "class"
+    }
+   ],
+   "hypothesis": "crmsci S4 Observation / DTC acquisition with its parameters"
+  },
+  "/root/Examination/RangeOfInterest/PostProcessing/Conclusion": {
+   "notes": [
+    {
+     "text": "Empty but for the settings below: the area examined, the measures.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true,
+     "request": "class"
+    }
+   ],
+   "hypothesis": "crmsci S4 Observation / DTC acquisition with its parameters"
+  },
+  "/root/Examination/RangeOfInterest/RangeOfInterestConclusion": {
+   "notes": [
+    {
+     "text": "Empty but for the settings below: the area examined, the measures.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true,
+     "request": "class"
+    }
+   ],
+   "hypothesis": "crmsci S4 Observation / DTC acquisition with its parameters"
+  },
+  "/root/Examination/MethodResults/Map/File": {
+   "notes": [
+    {
+     "text": "Empty: the results.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true,
+     "request": "class"
+    }
+   ],
+   "hypothesis": "crmsci S4 Observation O16 observed value"
+  },
+  "/root/Examination/MethodResults/Map/Note": {
+   "notes": [
+    {
+     "text": "Empty: the results.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true,
+     "request": "class"
+    }
+   ],
+   "hypothesis": "crmsci S4 Observation O16 observed value"
+  },
+  "/root/Examination/MethodResults/Results/File": {
+   "notes": [
+    {
+     "text": "Empty: the results.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true,
+     "request": "class"
+    }
+   ],
+   "hypothesis": "crmsci S4 Observation O16 observed value"
+  },
+  "/root/Examination/MethodResults/Results/Type": {
+   "notes": [
+    {
+     "text": "Empty: the results.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true,
+     "request": "class"
+    }
+   ],
+   "hypothesis": "crmsci S4 Observation O16 observed value"
+  },
+  "/root/Examination/MethodResults/Results/Value": {
+   "notes": [
+    {
+     "text": "Empty: the results.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true,
+     "request": "class"
+    }
+   ],
+   "hypothesis": "crmsci S4 Observation O16 observed value"
+  },
+  "/root/Examination/MethodResults/Note": {
+   "notes": [
+    {
+     "text": "Empty: the results.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true,
+     "request": "class"
+    }
+   ],
+   "hypothesis": "crmsci S4 Observation O16 observed value"
+  },
+  "/root/Examination/MethodResults/TableOfNotes": {
+   "notes": [
+    {
+     "text": "Empty: the results.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true,
+     "request": "class"
+    }
+   ],
+   "hypothesis": "crmsci S4 Observation O16 observed value"
+  },
+  "/root/Examination/MethodResults/FinalReport": {
+   "notes": [
+    {
+     "text": "Empty: the results.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true,
+     "request": "class"
+    }
+   ],
+   "hypothesis": "crmsci S4 Observation O16 observed value"
+  }
+ },
+ "notes": [
+  {
+   "text": "Round 1 (18 Dec 2026): the PT55 package brought to the rule of PT65/PT68 — CIDOC classes in compact form, a property only when it is a quale (PT68), every other element excluded with a note; Decoration on E25 (3b).",
+   "status": "certain",
+   "author": "MICRO-PT67 (Claude Code, for E.D.)",
+   "date": "2026-12-18"
+  },
+  {
+   "text": "Round 2 (18 Dec 2026): repeated siblings read (grammar 1.3, `repeated`); references to the other files joined BY NAME when the names agree; measures and markings.",
+   "status": "certain",
+   "author": "MICRO-PT67 (Claude Code, for E.D.)",
+   "date": "2026-12-18"
+  },
+  {
+   "text": "Round 3 (18 Dec 2026): the values on the package's vocabularies (value_terms, starc-*), the qualia that say a value better than an entity, the questions for CyI written as notes.",
+   "status": "certain",
+   "author": "MICRO-PT67 (Claude Code, for E.D.)",
+   "date": "2026-12-18"
+  }
+ ],
+ "_validated_against": {
+  "s3dgraphy": "1.6.0.dev197",
+  "schema_version": "1.3",
+  "node_datamodel": "1.6.78",
+  "connections_datamodel": "1.6.73",
+  "on": "2026-12-18"
+ }
+}

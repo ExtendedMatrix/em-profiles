@@ -1,0 +1,149 @@
+{
+  "$schema": "https://w3id.org/extendedmatrix/schemas/profile.v0.2.schema.json",
+  "profile_format": "0.2",
+  "iri": "https://w3id.org/extendedmatrix/profile/starc",
+  "name": "starc",
+  "prefix": "starc",
+  "version": "0.1.0",
+  "lifecycle": "proposed",
+  "title": {
+    "it": "STARC · The Cyprus Institute: le schede XML in Extended Matrix",
+    "en": "STARC · The Cyprus Institute: the XML records into Extended Matrix"
+  },
+  "description": {
+    "en": "The records of The Cyprus Institute — the STARC collection schema (CS03 Ayios Ioannis Lampadistis) and the eight XMLs of the Derynia use case (the icon of the Nativity, its examinations, conservation, restoration, valuation) — read into an Extended Matrix graph. The package carries the import MAPPINGS, standardised on CIDOC (packages of records, linked entities, repeated siblings; every element of the files with its note and state: certain, uncertain, to validate, missing), the VOCABULARIES of the terms those records use (materials, condition states, types), and a small plugin: the reader of «Porta dentro…» that recognises which mapping an XML is and imports it in one act, and a panel. The XML reader and the mapping grammar are s3Dgraphy's (the core): the package only says how CyI's records map onto them.",
+    "it": "Le schede del Cyprus Institute — lo schema delle collezioni STARC (CS03 Ayios Ioannis Lampadistis) e gli otto XML del caso Derynia (l'icona della Natività, i suoi esami, la conservazione, il restauro, la valutazione) — lette in un grafo Extended Matrix. Il pacchetto porta le MAPPATURE d'importazione, standardizzate su CIDOC (pacchetti di record, entità collegate, figli ripetuti; ogni elemento dei file con la sua nota e il suo stato: certa, incerta, da validare, mancante), i VOCABOLARI dei termini che quelle schede usano (materiali, stati di conservazione, tipi) e un piccolo plugin: il lettore di «Porta dentro…» che riconosce quale mappatura è un XML e lo importa in un atto solo, e un pannello. Il lettore XML e la grammatica del mapping sono di s3Dgraphy (il nucleo): il pacchetto dice solo come le schede di CyI si mappano su di essi."
+  },
+  "languages": [
+    "en",
+    "it"
+  ],
+  "curators": [
+    "@zalmoxes-laran"
+  ],
+  "license": "CC-BY-4.0",
+  "is_profile_of": [
+    {
+      "iri": "https://w3id.org/extendedmatrix/spec/em-json/",
+      "version": "1.1"
+    },
+    {
+      "iri": "https://w3id.org/extendedmatrix/core/",
+      "version": "1.6"
+    }
+  ],
+  "datamodel_checked": {
+    "nodes": "1.6.78",
+    "connections": "1.6.73",
+    "qualia": "1.6.28"
+  },
+  "requires": {
+    "core": {
+      "em": ">=1.6,<1.7"
+    }
+  },
+  "mappings": [
+    {
+      "id": "starc:starc_cs03",
+      "path": "mappings/starc_cs03.json",
+      "kind": "generic",
+      "format": "xml",
+      "label": {
+        "en": "STARC · CS03 Ayios Ioannis Lampadistis",
+        "it": "STARC · CS03 Ayios Ioannis Lampadistis"
+      }
+    },
+    {
+      "id": "starc:derynia_object",
+      "path": "mappings/derynia_object.json",
+      "kind": "generic",
+      "format": "xml",
+      "label": {
+        "en": "Derynia · the icon (Object1.xml)",
+        "it": "Derynia · l'icona (Object1.xml)"
+      }
+    },
+    {
+      "id": "starc:derynia_examinations",
+      "path": "mappings/derynia_examinations.json",
+      "kind": "generic",
+      "format": "xml",
+      "label": {
+        "en": "Derynia · examinations (Examinations.xml)",
+        "it": "Derynia · esami (Examinations.xml)"
+      }
+    },
+    {
+      "id": "starc:derynia_conservation",
+      "path": "mappings/derynia_conservation.json",
+      "kind": "generic",
+      "format": "xml",
+      "label": {
+        "en": "Derynia · conservation (Conservations2.xml)",
+        "it": "Derynia · conservazione (Conservations2.xml)"
+      }
+    },
+    {
+      "id": "starc:derynia_restoration",
+      "path": "mappings/derynia_restoration.json",
+      "kind": "generic",
+      "format": "xml",
+      "label": {
+        "en": "Derynia · restoration works (RestorationWorks.xml)",
+        "it": "Derynia · interventi di restauro (RestorationWorks.xml)"
+      }
+    },
+    {
+      "id": "starc:derynia_valuation",
+      "path": "mappings/derynia_valuation.json",
+      "kind": "generic",
+      "format": "xml",
+      "label": {
+        "en": "Derynia · valuation (Derynia-Valuation.xml)",
+        "it": "Derynia · valutazione (Derynia-Valuation.xml)"
+      }
+    },
+    {
+      "id": "starc:derynia_devices",
+      "path": "mappings/derynia_devices.json",
+      "kind": "generic",
+      "format": "xml",
+      "label": {
+        "en": "Derynia · devices (Devices.xml)",
+        "it": "Derynia · strumenti (Devices.xml)"
+      }
+    },
+    {
+      "id": "starc:derynia_locations",
+      "path": "mappings/derynia_locations.json",
+      "kind": "generic",
+      "format": "xml",
+      "label": {
+        "en": "Derynia · places (Locations.xml)",
+        "it": "Derynia · luoghi (Locations.xml)"
+      }
+    },
+    {
+      "id": "starc:derynia_organizations",
+      "path": "mappings/derynia_organizations.json",
+      "kind": "generic",
+      "format": "xml",
+      "label": {
+        "en": "Derynia · organisations (Organizations.xml)",
+        "it": "Derynia · organizzazioni (Organizations.xml)"
+      }
+    }
+  ],
+  "visual_rules": {},
+  "i18n": {
+    "it": "i18n/it.json",
+    "en": "i18n/en.json"
+  },
+  "help": {
+    "it": "help/it/",
+    "en": "help/en/"
+  },
+  "examples": [
+    "examples/starc-cs03.em.json"
+  ]
+}

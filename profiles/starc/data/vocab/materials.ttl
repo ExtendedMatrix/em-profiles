@@ -1,0 +1,114 @@
+# Materials of the Cyprus Institute records — SKOS module of the «starc» package (0.1.0).
+#
+# WHY IT EXISTS. The records of The Cyprus Institute (the Derynia use case, STARC) cite
+# their controlled lists by file and id (sps_vocabulary="Materials.xml", sps_id="4"),
+# but the lists themselves were not in the folder received (18 Dec 2026). This module
+# carries the terms the records USE, with the list and the id they cite as notation,
+# so that an import maps a source value onto a concept (s3Dgraphy value_terms).
+#
+# PROVISIONAL. The labels are CyI's words, copied as the records write them; the scope
+# notes are ours. To be replaced by CyI's own lists, with their licence, when they arrive.
+
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct:  <http://purl.org/dc/terms/> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix v:    <https://w3id.org/extendedmatrix/profile/starc/vocab/materials/> .
+
+v: a skos:ConceptScheme ;
+    dct:title "Materials of the Cyprus Institute records"@en ;
+    dct:title "Materiali delle schede del Cyprus Institute"@it ;
+    dct:description "The pigments and materials the Derynia records (Materials.xml, Material.xml) and STARC CS03 name."@en ;
+    dct:creator "Extended Matrix — package «starc», CNR-ISPC" ;
+    dct:source "The Cyprus Institute — STARC records (CS03) and the Derynia use case XMLs (2026)" ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionInfo "0.1.0" ;
+    dct:issued "2026-12-18"^^<http://www.w3.org/2001/XMLSchema#date> ;
+    skos:hasTopConcept <https://w3id.org/extendedmatrix/profile/starc/vocab/materials/vermillion-cinnabar>, <https://w3id.org/extendedmatrix/profile/starc/vocab/materials/red-ochre>, <https://w3id.org/extendedmatrix/profile/starc/vocab/materials/yellow-ochre>, <https://w3id.org/extendedmatrix/profile/starc/vocab/materials/lead-white>, <https://w3id.org/extendedmatrix/profile/starc/vocab/materials/copper-based>, <https://w3id.org/extendedmatrix/profile/starc/vocab/materials/brown-ochre>, <https://w3id.org/extendedmatrix/profile/starc/vocab/materials/barium-white>, <https://w3id.org/extendedmatrix/profile/starc/vocab/materials/cadmium-red>, <https://w3id.org/extendedmatrix/profile/starc/vocab/materials/chromium-brown>, <https://w3id.org/extendedmatrix/profile/starc/vocab/materials/chromium-red>, <https://w3id.org/extendedmatrix/profile/starc/vocab/materials/gold-leaves>, <https://w3id.org/extendedmatrix/profile/starc/vocab/materials/gypsum>, <https://w3id.org/extendedmatrix/profile/starc/vocab/materials/stone>, <https://w3id.org/extendedmatrix/profile/starc/vocab/materials/wood> .
+
+<https://w3id.org/extendedmatrix/profile/starc/vocab/materials/vermillion-cinnabar> a skos:Concept ; skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:notation "Materials.xml#1" ;
+    skos:prefLabel "Vermillion / cinnabar"@en ;
+    skos:scopeNote "As the records name it; the notation is the list and id they cite."@en .
+
+<https://w3id.org/extendedmatrix/profile/starc/vocab/materials/red-ochre> a skos:Concept ; skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:notation "Materials.xml#2" ;
+    skos:prefLabel "Red ochre"@en ;
+    skos:scopeNote "As the records name it; the notation is the list and id they cite."@en .
+
+<https://w3id.org/extendedmatrix/profile/starc/vocab/materials/yellow-ochre> a skos:Concept ; skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:notation "Materials.xml#3" ;
+    skos:prefLabel "Yellow ochre"@en ;
+    skos:scopeNote "As the records name it; the notation is the list and id they cite."@en .
+
+<https://w3id.org/extendedmatrix/profile/starc/vocab/materials/lead-white> a skos:Concept ; skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:notation "Materials.xml#4" ;
+    skos:prefLabel "Lead white"@en ;
+    skos:scopeNote "As the records name it; the notation is the list and id they cite."@en .
+
+<https://w3id.org/extendedmatrix/profile/starc/vocab/materials/copper-based> a skos:Concept ; skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:notation "Materials.xml#5" ;
+    skos:prefLabel "Copper-based"@en ;
+    skos:scopeNote "As the records name it; the notation is the list and id they cite."@en .
+
+<https://w3id.org/extendedmatrix/profile/starc/vocab/materials/brown-ochre> a skos:Concept ; skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:notation "Materials.xml#6" ;
+    skos:prefLabel "Brown ochre"@en ;
+    skos:scopeNote "As the records name it; the notation is the list and id they cite."@en .
+
+<https://w3id.org/extendedmatrix/profile/starc/vocab/materials/barium-white> a skos:Concept ; skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:notation "Materials.xml#7" ;
+    skos:notation "Material.xml#7" ;
+    skos:prefLabel "Barium white"@en ;
+    skos:scopeNote "As the records name it; the notation is the list and id they cite."@en .
+
+<https://w3id.org/extendedmatrix/profile/starc/vocab/materials/cadmium-red> a skos:Concept ; skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:notation "Materials.xml#8" ;
+    skos:notation "Material.xml#6" ;
+    skos:prefLabel "Cadmium red"@en ;
+    skos:scopeNote "As the records name it; the notation is the list and id they cite."@en .
+
+<https://w3id.org/extendedmatrix/profile/starc/vocab/materials/chromium-brown> a skos:Concept ; skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:notation "Materials.xml#9" ;
+    skos:notation "Material.xml#8" ;
+    skos:prefLabel "Chromium brown"@en ;
+    skos:scopeNote "As the records name it; the notation is the list and id they cite."@en .
+
+<https://w3id.org/extendedmatrix/profile/starc/vocab/materials/chromium-red> a skos:Concept ; skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:notation "Materials.xml#10" ;
+    skos:notation "Material.xml#5" ;
+    skos:prefLabel "Chromium red"@en ;
+    skos:scopeNote "As the records name it; the notation is the list and id they cite."@en .
+
+<https://w3id.org/extendedmatrix/profile/starc/vocab/materials/gold-leaves> a skos:Concept ; skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:notation "Materials.xml#11" ;
+    skos:prefLabel "Gold leaves"@en ;
+    skos:scopeNote "As the records name it; the notation is the list and id they cite."@en .
+
+<https://w3id.org/extendedmatrix/profile/starc/vocab/materials/gypsum> a skos:Concept ; skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:notation "Materials.xml#13" ;
+    skos:prefLabel "Gypsum"@en ;
+    skos:scopeNote "As the records name it; the notation is the list and id they cite."@en .
+
+<https://w3id.org/extendedmatrix/profile/starc/vocab/materials/stone> a skos:Concept ; skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:notation "STARC Material" ;
+    skos:prefLabel "stone"@en ;
+    skos:scopeNote "As the records name it; the notation is the list and id they cite."@en .
+
+<https://w3id.org/extendedmatrix/profile/starc/vocab/materials/wood> a skos:Concept ; skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:notation "STARC Material" ;
+    skos:prefLabel "wood"@en ;
+    skos:scopeNote "As the records name it; the notation is the list and id they cite."@en .

@@ -1,0 +1,458 @@
+{
+ "name": "derynia_restoration",
+ "version": "0.3.0",
+ "description": "Derynia use case · RestorationWorks.xml — the restoration and its three works.",
+ "source_settings": {
+  "format_type": "xml"
+ },
+ "source_lang": "en",
+ "records": [
+  {
+   "key": "restoration",
+   "label": "Restoration work",
+   "record_path": "/root/RestorationWork",
+   "column_mappings": {
+    "WorkName": {
+     "source_path": "WorkName",
+     "cidoc": "crm:E11_Modification",
+     "is_id": true,
+     "notes": [
+      {
+       "text": "The restoration as a modification (E11).",
+       "status": "to_validate",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "work",
+   "label": "Work",
+   "record_path": "/root/RestorationWork/Work",
+   "column_mappings": {
+    "ConservationWorkPosition": {
+     "source_path": "ConservationWorkPosition",
+     "cidoc": "crm:E11_Modification",
+     "is_id": true,
+     "notes": [
+      {
+       "text": "One work per position on the icon (Red inscription, Mary red dress, Brown areas), an E11 each, named by the position. The three works are inpainting.",
+       "status": "to_validate",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true
+      }
+     ]
+    },
+    "ConservationWorkType": {
+     "source_path": "ConservationWorkType",
+     "cidoc": "crm:E55_Type",
+     "is_linked_entity": true,
+     "link_cidoc": "crm:P2_has_type",
+     "notes": [
+      {
+       "text": "Inpainting: a type (E55) by P2.",
+       "status": "certain",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18"
+      },
+      {
+       "text": "Round 3: a TYPE (E55) cannot carry its term — value_terms puts the concept on a PropertyNode of a quale, and no quale says «what kind this is». An E55 node IS a concept: it should be the vocabulary term itself (its IRI). Asked of the language.",
+       "status": "missing",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true,
+       "request": "property"
+      }
+     ]
+    },
+    "ConservationMaterial/Material": {
+     "source_path": "ConservationMaterial/Material",
+     "cidoc": "crm:E57_Material",
+     "is_linked_entity": true,
+     "link_cidoc": "crm:P126_employed",
+     "repeated": true,
+     "value_terms": {
+      "vocabulary": "starc-materials",
+      "version": "0.1.0",
+      "terms": {
+       "Vermillion / cinnabar": {
+        "concept": "https://w3id.org/extendedmatrix/profile/starc/vocab/materials/vermillion-cinnabar",
+        "label": "Vermillion / cinnabar",
+        "lang": "en"
+       },
+       "Red ochre": {
+        "concept": "https://w3id.org/extendedmatrix/profile/starc/vocab/materials/red-ochre",
+        "label": "Red ochre",
+        "lang": "en"
+       },
+       "Yellow ochre": {
+        "concept": "https://w3id.org/extendedmatrix/profile/starc/vocab/materials/yellow-ochre",
+        "label": "Yellow ochre",
+        "lang": "en"
+       },
+       "Lead white": {
+        "concept": "https://w3id.org/extendedmatrix/profile/starc/vocab/materials/lead-white",
+        "label": "Lead white",
+        "lang": "en"
+       },
+       "Copper-based": {
+        "concept": "https://w3id.org/extendedmatrix/profile/starc/vocab/materials/copper-based",
+        "label": "Copper-based",
+        "lang": "en"
+       },
+       "Brown ochre": {
+        "concept": "https://w3id.org/extendedmatrix/profile/starc/vocab/materials/brown-ochre",
+        "label": "Brown ochre",
+        "lang": "en"
+       },
+       "Barium white": {
+        "concept": "https://w3id.org/extendedmatrix/profile/starc/vocab/materials/barium-white",
+        "label": "Barium white",
+        "lang": "en"
+       },
+       "Cadmium red": {
+        "concept": "https://w3id.org/extendedmatrix/profile/starc/vocab/materials/cadmium-red",
+        "label": "Cadmium red",
+        "lang": "en"
+       },
+       "Chromium brown": {
+        "concept": "https://w3id.org/extendedmatrix/profile/starc/vocab/materials/chromium-brown",
+        "label": "Chromium brown",
+        "lang": "en"
+       },
+       "Chromium red": {
+        "concept": "https://w3id.org/extendedmatrix/profile/starc/vocab/materials/chromium-red",
+        "label": "Chromium red",
+        "lang": "en"
+       },
+       "Gold leaves": {
+        "concept": "https://w3id.org/extendedmatrix/profile/starc/vocab/materials/gold-leaves",
+        "label": "Gold leaves",
+        "lang": "en"
+       },
+       "Gypsum": {
+        "concept": "https://w3id.org/extendedmatrix/profile/starc/vocab/materials/gypsum",
+        "label": "Gypsum",
+        "lang": "en"
+       }
+      },
+      "quale": "material_type"
+     },
+     "notes": [
+      {
+       "text": "The materials employed (P126), one E57 each; the same words as the pigments of Object1.xml (Chromium red, Cadmium red, Barium white), so the same nodes.",
+       "status": "certain",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18"
+      },
+      {
+       "text": "Round 1 read the first ConservationMaterial of each work: `repeated` reads the three of «Mary red dress».",
+       "status": "certain",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18"
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "record_links": [
+  {
+   "source": "work",
+   "target": "restoration",
+   "by": "tree",
+   "cidoc": "crm:P9i_forms_part_of",
+   "notes": [
+    {
+     "text": "Each work is part of the restoration it sits under.",
+     "status": "certain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18"
+    }
+   ]
+  }
+ ],
+ "excluded_columns": {
+  "/root/RestorationWork/IdentificationNumber": {
+   "notes": [
+    {
+     "text": "The record's id in CyI's system (Object/1, Examination/2, an IRI): the KEY the other files use (sps_id). Not a property of the thing: it is what a package over several files would join on.",
+     "status": "to_validate",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "record_links by key across files (grammar: a package reads one XML)"
+  },
+  "/root/RestorationWork/ConservationName": {
+   "notes": [
+    {
+     "text": "Holds '.../Conservation/2, Nativity icon conservation'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/root/RestorationWork/Object": {
+   "notes": [
+    {
+     "text": "Holds '.../Object/1, Nativity'; not mapped yet.",
+     "status": "missing",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/root/RestorationWork/Annotation": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "AnnotationRegionNode"
+  },
+  "/root/RestorationWork/Work/AnnotationId": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "AnnotationRegionNode"
+  },
+  "/root/RestorationWork/Work/ObjectSideName": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "the part restored"
+  },
+  "/root/RestorationWork/Work/Date/StartingDate": {
+   "notes": [
+    {
+     "text": "Empty in every file received.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "the start of the event (E52)"
+  },
+  "/root/RestorationWork/Work/Date/EndingDate": {
+   "notes": [
+    {
+     "text": "Empty in every file received.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "the end of the event (E52)"
+  },
+  "/root/RestorationWork/Work/Supervisor": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "AuthorNode, P14 in the role of supervisor"
+  },
+  "/root/RestorationWork/Work/Conservator": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "AuthorNode, P14"
+  },
+  "/root/RestorationWork/Work/Description": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "description"
+  },
+  "/root/RestorationWork/Work/Technique": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "E55, P32"
+  },
+  "/root/RestorationWork/Work/ConservationMaterial/Quantity": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "E54, P43"
+  },
+  "/root/RestorationWork/Work/ConservationMaterial/MaterialApplicationTechnique": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "E55, P32"
+  },
+  "/root/RestorationWork/Work/Devices/Device/Link": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "DTCDeviceNode, P16"
+  },
+  "/root/RestorationWork/Work/Devices/Device/Parameter/Type": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "DTCDeviceNode, P16"
+  },
+  "/root/RestorationWork/Work/Devices/Device/Parameter/Value": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "DTCDeviceNode, P16"
+  },
+  "/root/RestorationWork/Work/Devices/Device/Parameter/Unit": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "DTCDeviceNode, P16"
+  },
+  "/root/RestorationWork/Work/DocumentationOfWork": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "DocumentNode"
+  },
+  "/root/RestorationWork/Work/PhotographicDocumentation": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "DocumentNode / ResourceFileNode"
+  },
+  "/root/RestorationWork/Work/Drawings": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "DocumentNode"
+  }
+ },
+ "notes": [
+  {
+   "text": "Round 1 (18 Dec 2026): the PT55 package brought to the rule of PT65/PT68 — CIDOC classes in compact form, a property only when it is a quale (PT68), every other element excluded with a note; Decoration on E25 (3b).",
+   "status": "certain",
+   "author": "MICRO-PT67 (Claude Code, for E.D.)",
+   "date": "2026-12-18"
+  },
+  {
+   "text": "Round 2 (18 Dec 2026): repeated siblings read (grammar 1.3, `repeated`); references to the other files joined BY NAME when the names agree; measures and markings.",
+   "status": "certain",
+   "author": "MICRO-PT67 (Claude Code, for E.D.)",
+   "date": "2026-12-18"
+  },
+  {
+   "text": "Round 3 (18 Dec 2026): the values on the package's vocabularies (value_terms, starc-*), the qualia that say a value better than an entity, the questions for CyI written as notes.",
+   "status": "certain",
+   "author": "MICRO-PT67 (Claude Code, for E.D.)",
+   "date": "2026-12-18"
+  }
+ ],
+ "_validated_against": {
+  "s3dgraphy": "1.6.0.dev197",
+  "schema_version": "1.3",
+  "node_datamodel": "1.6.78",
+  "connections_datamodel": "1.6.73",
+  "on": "2026-12-18"
+ }
+}

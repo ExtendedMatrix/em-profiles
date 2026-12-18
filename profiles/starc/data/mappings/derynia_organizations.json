@@ -1,0 +1,197 @@
+{
+ "name": "derynia_organizations",
+ "version": "0.3.0",
+ "description": "Derynia use case · Organizations.xml — the groups.",
+ "source_settings": {
+  "format_type": "xml"
+ },
+ "source_lang": "en",
+ "records": [
+  {
+   "key": "organization",
+   "label": "Organization",
+   "record_path": "/root/Organization",
+   "column_mappings": {
+    "Appellation": {
+     "source_path": "Appellation",
+     "cidoc": "crm:E74_Group",
+     "is_id": true,
+     "notes": [
+      {
+       "text": "A group (E74, a CIDOC entity: E74 is no longer a community by default, PT65).",
+       "status": "certain",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18"
+      },
+      {
+       "text": "«Bishopcry» here, «Bishopric» in Object1.xml: the join by name fails on the typo.",
+       "status": "to_validate",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true
+      }
+     ]
+    },
+    "Description": {
+     "source_path": "Description",
+     "is_description": true,
+     "target_id_column": "Appellation",
+     "notes": [
+      {
+       "text": "The description of the group.",
+       "status": "certain",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18"
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "record_links": [],
+ "excluded_columns": {
+  "/root/Organization/IdentificationNumber": {
+   "notes": [
+    {
+     "text": "The record's id in CyI's system (Object/1, Examination/2, an IRI): the KEY the other files use (sps_id). Not a property of the thing: it is what a package over several files would join on.",
+     "status": "to_validate",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "record_links by key across files (grammar: a package reads one XML)"
+  },
+  "/root/Organization/Type": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "E55 of the group"
+  },
+  "/root/Organization/Pursuit": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "a note"
+  },
+  "/root/Organization/HeadquartersLocation": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "E53, P74"
+  },
+  "/root/Organization/Location": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "E53, P74"
+  },
+  "/root/Organization/BeMemberOf": {
+   "notes": [
+    {
+     "text": "Empty.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "E74, P107i"
+  },
+  "/root/Organization/ContactInfo/Address": {
+   "notes": [
+    {
+     "text": "Contact data of a device maker or an organisation: not heritage knowledge.",
+     "status": "certain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/root/Organization/ContactInfo/Telephone": {
+   "notes": [
+    {
+     "text": "Contact data of a device maker or an organisation: not heritage knowledge.",
+     "status": "certain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/root/Organization/ContactInfo/Fax": {
+   "notes": [
+    {
+     "text": "Contact data of a device maker or an organisation: not heritage knowledge.",
+     "status": "certain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  },
+  "/root/Organization/ContactInfo/Email": {
+   "notes": [
+    {
+     "text": "Contact data of a device maker or an organisation: not heritage knowledge.",
+     "status": "certain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  }
+ },
+ "notes": [
+  {
+   "text": "Round 1 (18 Dec 2026): the PT55 package brought to the rule of PT65/PT68 — CIDOC classes in compact form, a property only when it is a quale (PT68), every other element excluded with a note; Decoration on E25 (3b).",
+   "status": "certain",
+   "author": "MICRO-PT67 (Claude Code, for E.D.)",
+   "date": "2026-12-18"
+  },
+  {
+   "text": "Round 2 (18 Dec 2026): repeated siblings read (grammar 1.3, `repeated`); references to the other files joined BY NAME when the names agree; measures and markings.",
+   "status": "certain",
+   "author": "MICRO-PT67 (Claude Code, for E.D.)",
+   "date": "2026-12-18"
+  },
+  {
+   "text": "Round 3 (18 Dec 2026): the values on the package's vocabularies (value_terms, starc-*), the qualia that say a value better than an entity, the questions for CyI written as notes.",
+   "status": "certain",
+   "author": "MICRO-PT67 (Claude Code, for E.D.)",
+   "date": "2026-12-18"
+  }
+ ],
+ "_validated_against": {
+  "s3dgraphy": "1.6.0.dev197",
+  "schema_version": "1.3",
+  "node_datamodel": "1.6.78",
+  "connections_datamodel": "1.6.73",
+  "on": "2026-12-18"
+ }
+}

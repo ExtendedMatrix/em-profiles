@@ -1,0 +1,7 @@
+{
+  "starc.package": "STARC · The Cyprus Institute",
+  "starc.read": "XML del Cyprus Institute (STARC, Derynia)",
+  "starc.import": "Importa un XML del Cyprus Institute",
+  "starc.recognise": "Quale mappatura è l'XML",
+  "starc.no_mapping": "nessuna mappatura del pacchetto corrisponde a questo XML"
+}

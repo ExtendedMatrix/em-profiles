@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A synthetic STARC record for the tests of the «starc» package (not real data). -->
+<STARC_collection xmlns:starc="starc_collections">
+  <Collection>
+    <ID>1</ID>
+    <Title>Test collection</Title>
+    <Rights>Test rights holder</Rights>
+    <Source>Test institute</Source>
+    <Location>Testland</Location>
+    <temporal_coverage><period_name>Test period</period_name></temporal_coverage>
+  </Collection>
+  <Object>
+    <Record_Information>
+      <ID>obj-1</ID>
+      <source>Test institute</source>
+      <country>Testland</country>
+      <rights>Test rights holder</rights>
+    </Record_Information>
+    <Type>Church</Type>
+    <Material>stone, wood</Material>
+    <Status>Restored</Status>
+    <Appellation><Name>Test church</Name><Alternative_name>The church of the tests</Alternative_name></Appellation>
+    <Description>A church that exists only in a test.</Description>
+  </Object>
+  <Digital_resource>
+    <ID>obj-1</ID>
+    <PDF_3D>
+      <Appellation><ID>pdf-1</ID></Appellation>
+      <Description>A 3D PDF of the test church.</Description>
+      <Type>3D</Type>
+    </PDF_3D>
+  </Digital_resource>
+</STARC_collection>

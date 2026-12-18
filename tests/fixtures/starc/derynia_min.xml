@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- A synthetic record in the shape of the Derynia use case, for the tests of the «starc» package (not real data). -->
+<root>
+	<Object>
+		<ObjectIdentification>
+			<IdentificationNumber sps_fixed="">Object/9</IdentificationNumber>
+			<ObjectKind sps_id="1" sps_vocabulary="ObjectKind.xml">Religious icon</ObjectKind>
+			<MainObjectName>Test icon</MainObjectName>
+			<Description>An icon that exists only in a test.</Description>
+			<Condition>
+				<GeneralCondition sps_id="1" sps_vocabulary="GeneralCondition.xml">Craqueleurs</GeneralCondition>
+				<GeneralCondition sps_id="2" sps_vocabulary="GeneralCondition.xml">Yellowish varnish aging</GeneralCondition>
+			</Condition>
+		</ObjectIdentification>
+		<ObjectDetailedDocumentation>
+			<ObjectDescription>
+				<ObjectSides>
+					<ObjectSide>
+						<ObjectSideDecoration>
+							<Decoration>
+								<DecorationPosition sps_id="4" sps_vocabulary="DecorationPosition.xml">Pictorial - original layer</DecorationPosition>
+								<DecorationType sps_id="1" sps_vocabulary="DecorationType.xml">Painting</DecorationType>
+								<PaintingSurface>
+									<Materials sps_id="4" sps_vocabulary="Materials.xml">Lead white</Materials>
+									<Materials sps_id="2" sps_vocabulary="Materials.xml">Red ochre</Materials>
+								</PaintingSurface>
+							</Decoration>
+						</ObjectSideDecoration>
+					</ObjectSide>
+				</ObjectSides>
+			</ObjectDescription>
+		</ObjectDetailedDocumentation>
+	</Object>
+</root>

@@ -1,0 +1,44 @@
+# Condition states of the Cyprus Institute records — SKOS module of the «starc» package (0.1.0).
+#
+# WHY IT EXISTS. The records of The Cyprus Institute (the Derynia use case, STARC) cite
+# their controlled lists by file and id (sps_vocabulary="Materials.xml", sps_id="4"),
+# but the lists themselves were not in the folder received (18 Dec 2026). This module
+# carries the terms the records USE, with the list and the id they cite as notation,
+# so that an import maps a source value onto a concept (s3Dgraphy value_terms).
+#
+# PROVISIONAL. The labels are CyI's words, copied as the records write them; the scope
+# notes are ours. To be replaced by CyI's own lists, with their licence, when they arrive.
+
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct:  <http://purl.org/dc/terms/> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix v:    <https://w3id.org/extendedmatrix/profile/starc/vocab/condition/> .
+
+v: a skos:ConceptScheme ;
+    dct:title "Condition states of the Cyprus Institute records"@en ;
+    dct:title "Stati di conservazione delle schede del Cyprus Institute"@it ;
+    dct:description "The general condition states the Derynia records name (GeneralCondition.xml)."@en ;
+    dct:creator "Extended Matrix — package «starc», CNR-ISPC" ;
+    dct:source "The Cyprus Institute — STARC records (CS03) and the Derynia use case XMLs (2026)" ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionInfo "0.1.0" ;
+    dct:issued "2026-12-18"^^<http://www.w3.org/2001/XMLSchema#date> ;
+    skos:hasTopConcept <https://w3id.org/extendedmatrix/profile/starc/vocab/condition/craqueleurs>, <https://w3id.org/extendedmatrix/profile/starc/vocab/condition/yellowish-varnish-aging>, <https://w3id.org/extendedmatrix/profile/starc/vocab/condition/deteriorated-mild> .
+
+<https://w3id.org/extendedmatrix/profile/starc/vocab/condition/craqueleurs> a skos:Concept ; skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:notation "GeneralCondition.xml#1" ;
+    skos:prefLabel "Craqueleurs"@en ;
+    skos:scopeNote "A general condition state of an object, as the record names it."@en .
+
+<https://w3id.org/extendedmatrix/profile/starc/vocab/condition/yellowish-varnish-aging> a skos:Concept ; skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:notation "GeneralCondition.xml#2" ;
+    skos:prefLabel "Yellowish varnish aging"@en ;
+    skos:scopeNote "A general condition state of an object, as the record names it."@en .
+
+<https://w3id.org/extendedmatrix/profile/starc/vocab/condition/deteriorated-mild> a skos:Concept ; skos:inScheme v: ;
+    skos:topConceptOf v: ;
+    skos:notation "GeneralCondition.xml#3" ;
+    skos:prefLabel "Deteriorated (mild)"@en ;
+    skos:scopeNote "A general condition state of an object, as the record names it."@en .

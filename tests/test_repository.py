@@ -23,7 +23,7 @@ def test_every_archive_of_the_repository_is_valid():
     paths = [a["path"] for a in res["archives"]]
     assert paths == ["examples/esempio-statuaria", "examples/esempio-statuaria-misto",
                      "examples/example-toolmarks", "examples/facemesh_fit", "profiles/geofisica",
-                     "profiles/quote"]  # quote: MICRO-PT16
+                     "profiles/quote", "profiles/starc"]  # quote: MICRO-PT16; starc: MICRO-PT67
     for a in res["archives"]:
         assert a["ok"], (a["path"], [e["en"] for e in a["errors"]])
     assert res["ok"], res["repository"]

@@ -1,0 +1,192 @@
+{
+ "name": "derynia_valuation",
+ "version": "0.3.0",
+ "description": "Derynia use case · Derynia-Valuation.xml — the valuation of the icon and its declaration (1935).",
+ "source_settings": {
+  "format_type": "xml"
+ },
+ "source_lang": "en",
+ "records": [
+  {
+   "key": "valuation",
+   "label": "Valuation",
+   "record_path": "/root/Valuation",
+   "column_mappings": {
+    "Description": {
+     "source_path": "Description",
+     "cidoc": "hdto:HC10_Heritage_Valuation",
+     "is_id": true,
+     "notes": [
+      {
+       "text": "The valuation (EM: HeritageValuationNode, HDT-O) named by its description, the only text it has.",
+       "status": "to_validate",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true
+      }
+     ]
+    },
+    "Date/StartingDate": {
+     "source_path": "Date/StartingDate",
+     "property_name": "absolute_time_start",
+     "notes": [
+      {
+       "text": "1935, the start of the valuation.",
+       "status": "to_validate",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true
+      }
+     ]
+    },
+    "HeritageEntity/Name": {
+     "source_path": "HeritageEntity/Name",
+     "cidoc": "hdto:HC1_Heritage_Entity",
+     "is_linked_entity": true,
+     "link_cidoc": "crm:P140_assigned_attribute_to",
+     "notes": [
+      {
+       "text": "The icon, by its full name: the same as Object1.xml's MainObjectName — the join by name works.",
+       "status": "certain",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18"
+      }
+     ]
+    },
+    "HeritageEntity/ID": {
+     "source_path": "HeritageEntity/ID",
+     "property_name": "inventory_number",
+     "notes": [
+      {
+       "text": "A.296, the inventory number: the key that would join by number, not by name.",
+       "status": "to_validate",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "declaration",
+   "label": "Heritage declaration",
+   "record_path": "/root/Valuation/HeritageDeclarationEvent",
+   "column_mappings": {
+    "Description": {
+     "source_path": "Description",
+     "cidoc": "hdto:HC12_Heritage_Declaration_Event",
+     "is_id": true,
+     "notes": [
+      {
+       "text": "The declaration under the Antiquities Law, Cap. 31 (EM: HeritageDeclarationNode, HDT-O).",
+       "status": "to_validate",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true
+      }
+     ]
+    },
+    "Actors/Name": {
+     "source_path": "Actors/Name",
+     "cidoc": "crm:E74_Group",
+     "is_linked_entity": true,
+     "link_cidoc": "crm:P14_carried_out_by",
+     "repeated": true,
+     "notes": [
+      {
+       "text": "Republic of Cyprus, Department of Antiquities: the actors of the declaration.",
+       "status": "to_validate",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true
+      }
+     ]
+    },
+    "Date/StartingDate": {
+     "source_path": "Date/StartingDate",
+     "property_name": "absolute_time_start",
+     "notes": [
+      {
+       "text": "1935.",
+       "status": "to_validate",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "record_links": [
+  {
+   "source": "declaration",
+   "target": "valuation",
+   "by": "tree",
+   "cidoc": "crm:P9i_forms_part_of",
+   "notes": [
+    {
+     "text": "The declaration as part of the valuation: in HDT-O they are two events; the relation between them is to validate.",
+     "status": "to_validate",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ]
+  }
+ ],
+ "excluded_columns": {
+  "/root/Valuation/Date/EndingDate": {
+   "notes": [
+    {
+     "text": "Empty in every file received.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "the end of the event (E52)"
+  },
+  "/root/Valuation/HeritageDeclarationEvent/Date/EndingDate": {
+   "notes": [
+    {
+     "text": "Empty in every file received.",
+     "status": "uncertain",
+     "author": "MICRO-PT67 (Claude Code, for E.D.)",
+     "date": "2026-12-18",
+     "transient": true
+    }
+   ],
+   "hypothesis": "the end of the event (E52)"
+  }
+ },
+ "notes": [
+  {
+   "text": "Round 1 (18 Dec 2026): the PT55 package brought to the rule of PT65/PT68 — CIDOC classes in compact form, a property only when it is a quale (PT68), every other element excluded with a note; Decoration on E25 (3b).",
+   "status": "certain",
+   "author": "MICRO-PT67 (Claude Code, for E.D.)",
+   "date": "2026-12-18"
+  },
+  {
+   "text": "Round 2 (18 Dec 2026): repeated siblings read (grammar 1.3, `repeated`); references to the other files joined BY NAME when the names agree; measures and markings.",
+   "status": "certain",
+   "author": "MICRO-PT67 (Claude Code, for E.D.)",
+   "date": "2026-12-18"
+  },
+  {
+   "text": "Round 3 (18 Dec 2026): the values on the package's vocabularies (value_terms, starc-*), the qualia that say a value better than an entity, the questions for CyI written as notes.",
+   "status": "certain",
+   "author": "MICRO-PT67 (Claude Code, for E.D.)",
+   "date": "2026-12-18"
+  }
+ ],
+ "_validated_against": {
+  "s3dgraphy": "1.6.0.dev197",
+  "schema_version": "1.3",
+  "node_datamodel": "1.6.78",
+  "connections_datamodel": "1.6.73",
+  "on": "2026-12-18"
+ }
+}
