@@ -41,15 +41,27 @@
     },
     "HeritageEntity/Name": {
      "source_path": "HeritageEntity/Name",
-     "cidoc": "hdto:HC1_Heritage_Entity",
+     "cidoc": "hdto:HC3_Tangible_Heritage_Entity",
      "is_linked_entity": true,
-     "link_cidoc": "crm:P140_assigned_attribute_to",
+     "link_cidoc": "hdto:HP14_values",
      "notes": [
       {
        "text": "The icon, by its full name: the same as Object1.xml's MainObjectName — the join by name works.",
        "status": "certain",
        "author": "MICRO-PT67 (Claude Code, for E.D.)",
        "date": "2026-12-18"
+      },
+      {
+       "text": "The heritage entity the valuation values is the icon, the HC3 of Object1.xml (MICRO-PT75): one node.",
+       "status": "certain",
+       "author": "MICRO-PT75 (Claude Code, for E.D.)",
+       "date": "2026-12-19"
+      },
+      {
+       "text": "The valuation VALUES the heritage entity (HDT-O HP14 values, the EM edge values, HC10 → HC1): HDT-O is whole in s3Dgraphy (MICRO-PT75); was P140 assigned attribute to, which wants an E13 and fell back on generic_connection.",
+       "status": "certain",
+       "author": "MICRO-PT75 (Claude Code, for E.D.)",
+       "date": "2026-12-19"
       }
      ]
     },
@@ -124,14 +136,21 @@
    "source": "declaration",
    "target": "valuation",
    "by": "tree",
-   "cidoc": "crm:P9i_forms_part_of",
+   "cidoc": "hdto:HP16_initiated",
    "notes": [
     {
      "text": "The declaration as part of the valuation: in HDT-O they are two events; the relation between them is to validate.",
      "status": "to_validate",
      "author": "MICRO-PT67 (Claude Code, for E.D.)",
      "date": "2026-12-18",
-     "transient": true
+     "transient": true,
+     "closed": "2026-12-19"
+    },
+    {
+     "text": "The declaration INITIATED the valuation (HDT-O HP16 initiated, the EM edge initiated, HC12 → HC10): the Antiquities Law of 1935 opens the valuation of the Department of Antiquities (MICRO-PT75); was P9i forms part of, a generic_connection.",
+     "status": "certain",
+     "author": "MICRO-PT75 (Claude Code, for E.D.)",
+     "date": "2026-12-19"
     }
    ]
   }
@@ -183,10 +202,10 @@
   }
  ],
  "_validated_against": {
-  "s3dgraphy": "1.6.0.dev198",
-  "schema_version": "1.4",
-  "node_datamodel": "1.6.79",
-  "connections_datamodel": "1.6.75",
+  "s3dgraphy": "1.6.0.dev200",
+  "schema_version": "1.5",
+  "node_datamodel": "1.6.81",
+  "connections_datamodel": "1.6.76",
   "on": "2026-12-19"
  }
 }

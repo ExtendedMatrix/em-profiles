@@ -1,0 +1,309 @@
+{
+ "_about": "MICRO-PT75 (E.D., 19 Dec 2026): ECHOES D7.1 Fig. 11 — «the icon of the Nativity of Derynia as an HC3» — written as the graph a mapping must produce. Node keys are the test's own; class and label are the figure's (spellings as drawn: Craqueleurs, Cretans, Bishopcry … Amochostos, 17th Century, ΓΦ-93). `em` says how the node is carried in the EM graph when it is not a CIDOC entity of that class (a quale, an EM node type). Edges are the figure's properties; `em` is the EM edge when it is not the property itself. `residuals` are the differences the test accepts, one per line, with the reason; any other difference fails.",
+ "source": "ECHOES D7.1 (Hermon et al. 2026, doi.org/10.5281/zenodo.20445938), §3, Fig. 11",
+ "mapping": "profiles/starc/data/mappings/derynia_object.json",
+ "record": "tests/fixtures/starc/derynia_fig11.xml",
+ "nodes": [
+  {
+   "key": "icon",
+   "class": "hdto:HC3_Tangible_Heritage_Entity",
+   "label": "Icon of Nativity of Church of Virgin Mary, Derynia, Cyprus"
+  },
+  {
+   "key": "type_icon",
+   "class": "crm:E55_Type",
+   "label": "religious icon",
+   "em": {
+    "quale": "type",
+    "value": "religious icon"
+   }
+  },
+  {
+   "key": "appellation",
+   "class": "crm:E41_Appellation",
+   "label": "Nativity"
+  },
+  {
+   "key": "id_a296",
+   "class": "crm:E42_Identifier",
+   "label": "A.296"
+  },
+  {
+   "key": "id_gf93",
+   "class": "crm:E42_Identifier",
+   "label": "ΓΦ-93"
+  },
+  {
+   "key": "type_other",
+   "class": "crm:E55_Type",
+   "label": "other"
+  },
+  {
+   "key": "production",
+   "class": "crm:E12_Production",
+   "label": "Painting of the Icon of Nativity"
+  },
+  {
+   "key": "timespan",
+   "class": "crm:E52_Time-Span",
+   "label": "17th Century"
+  },
+  {
+   "key": "place",
+   "class": "crm:E53_Place",
+   "label": "Cyprus",
+   "em": {
+    "node_type": "LocationNodeGroup"
+   }
+  },
+  {
+   "key": "cretans",
+   "class": "crm:E74_Group",
+   "label": "Cretans"
+  },
+  {
+   "key": "keeper",
+   "class": "crm:E74_Group",
+   "label": "Bishopcry of Constantia and Amochostos"
+  },
+  {
+   "key": "cond_mild",
+   "class": "crm:E3_Condition_State",
+   "label": "Deteriorated (mild)"
+  },
+  {
+   "key": "cond_craq",
+   "class": "crm:E3_Condition_State",
+   "label": "Craqueleurs"
+  },
+  {
+   "key": "image",
+   "class": "crm:E36_Visual_Item",
+   "label": "nativity.png",
+   "em": {
+    "node_type": "resource_file",
+    "media_role": "frontispiece"
+   }
+  },
+  {
+   "key": "dim_length",
+   "class": "crm:E54_Dimension",
+   "label": "34 cm length",
+   "em": {
+    "quale": "length",
+    "value": "34",
+    "unit": "cm"
+   }
+  },
+  {
+   "key": "dim_width",
+   "class": "crm:E54_Dimension",
+   "label": "23 cm width",
+   "em": {
+    "quale": "width",
+    "value": "23",
+    "unit": "cm"
+   }
+  },
+  {
+   "key": "dim_thickness",
+   "class": "crm:E54_Dimension",
+   "label": "6 cm thickness",
+   "em": {
+    "quale": "thickness",
+    "value": "6",
+    "unit": "cm"
+   }
+  },
+  {
+   "key": "intangible",
+   "class": "hdto:HC4_Intangible_Heritage_Entity",
+   "label": "Orthodox beliefs and faith symbolic representations"
+  },
+  {
+   "key": "model3d",
+   "class": "hdto:HC8_3D_Model",
+   "label": "3D Model of the Icon of Nativity"
+  },
+  {
+   "key": "twin",
+   "class": "hdto:HC2_Heritage_Digital_Twin",
+   "label": "The HDT of the Derynia Icon",
+   "em": {
+    "node_type": "hdt"
+   }
+  },
+  {
+   "key": "narrative",
+   "class": "dln:Narrative",
+   "label": "The orthodox story of Nativity"
+  },
+  {
+   "key": "narration",
+   "class": "dln:Narration",
+   "label": "Theological Narration of Nativity"
+  }
+ ],
+ "edges": [
+  {
+   "source": "icon",
+   "property": "crm:P2_has_type",
+   "target": "type_icon",
+   "em": "has_property"
+  },
+  {
+   "source": "icon",
+   "property": "crm:P1_is_identified_by",
+   "target": "appellation"
+  },
+  {
+   "source": "icon",
+   "property": "crm:P1_is_identified_by",
+   "target": "id_a296"
+  },
+  {
+   "source": "icon",
+   "property": "crm:P1_is_identified_by",
+   "target": "id_gf93"
+  },
+  {
+   "source": "id_gf93",
+   "property": "crm:P2_has_type",
+   "target": "type_other"
+  },
+  {
+   "source": "icon",
+   "property": "crm:P108i_was_produced_by",
+   "target": "production"
+  },
+  {
+   "source": "production",
+   "property": "crm:P4_has_time-span",
+   "target": "timespan"
+  },
+  {
+   "source": "production",
+   "property": "crm:P7_took_place_at",
+   "target": "place"
+  },
+  {
+   "source": "production",
+   "property": "crm:P14_carried_out_by",
+   "target": "cretans"
+  },
+  {
+   "source": "icon",
+   "property": "crm:P50_has_current_keeper",
+   "target": "keeper"
+  },
+  {
+   "source": "icon",
+   "property": "crm:P44_has_condition",
+   "target": "cond_mild"
+  },
+  {
+   "source": "icon",
+   "property": "crm:P44_has_condition",
+   "target": "cond_craq"
+  },
+  {
+   "source": "icon",
+   "property": "crm:P138i_has_representation",
+   "target": "image"
+  },
+  {
+   "source": "icon",
+   "property": "crm:P43_has_dimension",
+   "target": "dim_length",
+   "em": "has_property"
+  },
+  {
+   "source": "icon",
+   "property": "crm:P43_has_dimension",
+   "target": "dim_width",
+   "em": "has_property"
+  },
+  {
+   "source": "icon",
+   "property": "crm:P43_has_dimension",
+   "target": "dim_thickness",
+   "em": "has_property"
+  },
+  {
+   "source": "icon",
+   "property": "hdto:HP5_has_intangible_heritage_entity",
+   "target": "intangible"
+  },
+  {
+   "source": "icon",
+   "property": "hdto:HP21i_has_3D_representation",
+   "target": "model3d"
+  },
+  {
+   "source": "icon",
+   "property": "hdto:HP1_has_digital_twin",
+   "target": "twin",
+   "em": "has_digital_twin"
+  },
+  {
+   "source": "intangible",
+   "property": "hdto:HP2_has_story",
+   "target": "narrative"
+  },
+  {
+   "source": "narration",
+   "property": "hdto:HP4_narrates",
+   "target": "narrative"
+  }
+ ],
+ "residuals": [
+  {
+   "node": "narrative",
+   "where": "graph+rdf",
+   "reason": "dln:Narrative is outside HDT-O 1.1 and outside the registry (HP2's range is the DLN ontology); the CyI record does not carry the story: not produced."
+  },
+  {
+   "node": "narration",
+   "where": "graph+rdf",
+   "reason": "dln:Narration is outside HDT-O 1.1 and outside the registry; not produced."
+  },
+  {
+   "edge": [
+    "intangible",
+    "hdto:HP2_has_story",
+    "narrative"
+   ],
+   "where": "graph+rdf",
+   "reason": "its target is not produced (see narrative)."
+  },
+  {
+   "edge": [
+    "narration",
+    "hdto:HP4_narrates",
+    "narrative"
+   ],
+   "where": "graph+rdf",
+   "reason": "neither end is produced. The figure writes it «HP4 is narrated through» from the Narrative; HDT-O 1.1 has HP4 narrates (Narration → Narrative)."
+  },
+  {
+   "node": "type_icon",
+   "where": "rdf-label",
+   "reason": "the object kind is a quale `type` on the HC3 (PT72: a type is a concept, not a thing); in RDF it is an E55 reached by P2 whose term is the P90 value «religious icon» and whose rdfs:label is the quale's name, not the term."
+  },
+  {
+   "node": "dim_length",
+   "where": "rdf-label",
+   "reason": "the measure stays a dimension quale in the EM graph; in RDF it is an E54 with P2 (E55 «length»), P90 34 and P91 cm (E58): the figure's label «34 cm length» is not written as a label."
+  },
+  {
+   "node": "dim_width",
+   "where": "rdf-label",
+   "reason": "a dimension quale in the EM graph; in RDF an E54 with P2 (E55 «width»), P90 23 and P91 cm (E58): the label «23 cm width» is not written."
+  },
+  {
+   "node": "dim_thickness",
+   "where": "rdf-label",
+   "reason": "a dimension quale in the EM graph; in RDF an E54 with P2 (E55 «thickness»), P90 6 and P91 cm (E58): the label «6 cm thickness» is not written."
+  }
+ ]
+}

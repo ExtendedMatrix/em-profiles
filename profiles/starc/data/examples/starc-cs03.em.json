@@ -5,11 +5,11 @@
   "schema_version": 3,
   "generator": {
    "tool": "example of the starc package: STARC CS03 imported with mappings/starc_cs03.json",
-   "version": "0.2.0"
+   "version": "0.3.0"
   },
   "datamodel_versions": {
-   "nodes": "1.6.79",
-   "connections": "1.6.75",
+   "nodes": "1.6.81",
+   "connections": "1.6.76",
    "qualia": "1.6.29"
   },
   "ontology_versions": {
@@ -21,12 +21,12 @@
    "CRMinf": "1.2.1",
    "HDT-O": "1.1",
    "PROV-O": "W3C Recommendation 2013-04-30",
-   "CRMem": "1.6.42"
+   "CRMem": "1.6.43"
   },
   "profiles": [
    {
     "iri": "https://w3id.org/extendedmatrix/profile/starc",
-    "version": "0.2.0"
+    "version": "0.3.0"
    }
   ]
  },

@@ -48,7 +48,7 @@
     },
     "Object": {
      "source_path": "Object",
-     "cidoc": "crm:E19_Physical_Object",
+     "cidoc": "hdto:HC3_Tangible_Heritage_Entity",
      "is_linked_entity": true,
      "link_cidoc": "crm:P31_has_modified",
      "key": {
@@ -69,12 +69,19 @@
        "status": "uncertain",
        "author": "MICRO-PT72 (Claude Code, for E.D.)",
        "date": "2026-12-19",
-       "transient": true
+       "transient": true,
+       "closed": "2026-12-19"
       },
       {
        "text": "The record cited is recognised by its KEY (Object/<sps_id>, mapping grammar 1.4, key) before its name: the names of the two files may differ (E.D., 19 Dec 2026, decision 5).",
        "status": "certain",
        "author": "MICRO-PT72 (Claude Code, for E.D.)",
+       "date": "2026-12-19"
+      },
+      {
+       "text": "The icon cited is the HC3 Tangible Heritage Entity (MICRO-PT75), found by its key (Object/1).",
+       "status": "certain",
+       "author": "MICRO-PT75 (Claude Code, for E.D.)",
        "date": "2026-12-19"
       }
      ]
@@ -513,10 +520,10 @@
   }
  ],
  "_validated_against": {
-  "s3dgraphy": "1.6.0.dev198",
-  "schema_version": "1.4",
-  "node_datamodel": "1.6.79",
-  "connections_datamodel": "1.6.75",
+  "s3dgraphy": "1.6.0.dev200",
+  "schema_version": "1.5",
+  "node_datamodel": "1.6.81",
+  "connections_datamodel": "1.6.76",
   "on": "2026-12-19"
  }
 }

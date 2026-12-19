@@ -1,6 +1,6 @@
 # STARC · The Cyprus Institute
 
-*For Valentina Vassallo and Sorin Hermon (The Cyprus Institute). Version 0.2.0, 19 December 2026.*
+*For Valentina Vassallo and Sorin Hermon (The Cyprus Institute). Version 0.3.0, 19 December 2026.*
 
 This package brings the XML records of The Cyprus Institute into an Extended
 Matrix graph: the **STARC** records (case study CS03) and the eight files of
@@ -19,18 +19,23 @@ nothing is written back to it.
 - **One gesture to import.** In EMStudio, *Bring in…* (or the package's panel
   *Cyprus Institute XML*) recognises which mapping a file is, by the records it
   contains, and imports it into the open graph as a single act (one undo).
-- **CIDOC first.** Elements that Extended Matrix has a node type for become
-  that node. The icon is **two nodes**: the heritage entity (HC1, E70) and the
-  **physical object** (SF, E19), linked by *identified with*; the material
-  links (materials, condition, location, measures) and the qualia (inventory
-  number, period attribution, school) are on the object. The icon's **strata**
-  (lower and upper preparation, original paint, inpaint) are **US** of the
-  object with their relations (*overlies*); the **decorations** (gilding) stay
-  **UL** (E25). Everything else becomes a **CIDOC entity** of its own class
-  (E55 Type, E57 Material, E3 Condition State, E74 Group, E11 Modification, S4
-  Observation…), drawn with the glyph of its CIDOC family.
+- **CIDOC first, as ECHOES D7.1 Fig. 11 draws it.** Elements that Extended
+  Matrix has a node type for become that node. The icon is **one node**, an
+  **HC3 Tangible Heritage Entity** (⊂ HC1 and E18): its identifiers (E42 A.296,
+  E42 ΓΦ-93 with its type, E41 «Nativity») by P1, its keeper (E74) by P50, its
+  conditions (E3) by P44, its image (E36) by P138, its production (E12
+  «Painting of the Icon of Nativity», with its date, place and makers) by P108,
+  the HC4 it carries by HP5, its 3D model (HC8) by HP21 and its digital twin
+  (HC2) by HP1. The icon's **strata** (lower and upper preparation, original
+  paint, inpaint) are **US**, parts of the HC3, with their relations
+  (*overlies*); the **decorations** (gilding) stay **UL** (E25). Everything else
+  becomes a **CIDOC entity** of its own class, drawn with the glyph of its CIDOC
+  family. Where the records are silent (the E12, the HC4, the HC8, the HC2, the
+  appellation «Nativity», the type «other») the mapping states the value, as
+  the figure does, and marks it *to validate*.
 - **Measures with their unit**: 34 × 23 × 6 cm arrive as three properties
-  (length, width, thickness), each with its unit.
+  (length, width, thickness), each with its unit; in RDF each is an E54
+  Dimension with its type (P2), its value (P90) and its unit (P91).
 - **Files meet by key**: the same record in different files is recognised by
   its `IdentificationNumber` (written as its *alternative label*) before its
   name.

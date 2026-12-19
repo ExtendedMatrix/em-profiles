@@ -69,7 +69,7 @@ def test_every_mapping_holds_the_contract_and_says_its_doubts(name):
     # every column of every record carries a note (its state on the desk)
     cols = [(w, e) for w, c, e in entries(m) if ".column_mappings." in w]
     assert cols and all(notes_of(e) for _w, e in cols), [w for w, e in cols if not notes_of(e)]
-    assert m["_validated_against"]["schema_version"] >= "1.4"
+    assert m["_validated_against"]["schema_version"] >= "1.5"
 
 
 def test_the_decorations_of_derynia_are_e25_not_e26():
@@ -160,9 +160,13 @@ def test_derynia_reads_the_repeated_siblings_and_the_e25(session):
     # a stratum of the icon is a US of the object (PT72, decision 2), not a UL
     dec = next(n for n in g.nodes if n.name == "Pictorial - original layer")
     assert dec.node_type == "US"
-    # the icon: a heritage entity and, beside it, the physical object (PT72, decision 1)
+    # the icon: ONE HC3 Tangible Heritage Entity, as ECHOES D7.1 Fig. 11 draws it
+    # (MICRO-PT75; PT72's Special Find beside an HC1 is gone)
     obj = [n for n in g.nodes if n.name == "Test icon"]
-    assert sorted(n.node_type for n in obj) == ["SF", "heritage_entity"], [n.node_type for n in obj]
+    assert [n.node_type for n in obj] == ["hdto:HC3_Tangible_Heritage_Entity"], [n.node_type for n in obj]
+    # the stratum is a part of the HC3
+    assert any(e.edge_type == "crm:P46i_forms_part_of" and e.edge_source == dec.node_id
+               and e.edge_target == obj[0].node_id for e in g.edges)
     # the materials on the package's vocabulary (value_terms → data.concept)
     concepts = _concepts(g)
     assert "https://w3id.org/extendedmatrix/profile/starc/vocab/materials/lead-white" in concepts

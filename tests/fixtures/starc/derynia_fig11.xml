@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- MICRO-PT75 (E.D., 19 Dec 2026). A SYNTHETIC record in the shape of Derynia's Object1.xml
+     carrying the values ECHOES D7.1 Fig. 11 draws (not the partner's file: no partner data here).
+     The test test_starc_fig11.py imports it with derynia_object.json and compares the graph and
+     its RDF projection with derynia_fig11.expected.json, node by node and edge by edge. -->
+<root>
+	<Object>
+		<ObjectIdentification>
+			<IdentificationNumber sps_fixed="">Object/1</IdentificationNumber>
+			<ObjectCodeNumber>
+				<Value>A.296</Value>
+				<Category sps_id="" sps_vocabulary=""/>
+			</ObjectCodeNumber>
+			<OtherNumber>
+				<Code>ΓΦ-93</Code>
+				<Category sps_id="" sps_vocabulary=""/>
+			</OtherNumber>
+			<OriginatorOfReference sps_id="2" sps_type="Organization">Bishopcry of Constantia and Amochostos</OriginatorOfReference>
+			<ObjectKind sps_id="1" sps_vocabulary="ObjectKind.xml">religious icon</ObjectKind>
+			<MainObjectName>Icon of Nativity of Church of Virgin Mary, Derynia, Cyprus</MainObjectName>
+			<RepresentativeImage sps_browse="">nativity.png</RepresentativeImage>
+			<Condition>
+				<GeneralCondition sps_id="3" sps_vocabulary="GeneralCondition.xml">Deteriorated (mild)</GeneralCondition>
+				<GeneralCondition sps_id="1" sps_vocabulary="GeneralCondition.xml">Craqueleurs</GeneralCondition>
+			</Condition>
+			<ObjectDimensions>
+				<Dimensions>
+					<Dimension sps_id="1" sps_vocabulary="Dimension.xml">Length</Dimension>
+					<Value>34</Value>
+					<MeasurementUnit sps_id="1" sps_vocabulary="MeasurementUnit.xml">cm</MeasurementUnit>
+				</Dimensions>
+				<Dimensions>
+					<Dimension sps_id="2" sps_vocabulary="Dimension.xml">Width</Dimension>
+					<Value>23</Value>
+					<MeasurementUnit sps_id="1" sps_vocabulary="MeasurementUnit.xml">cm</MeasurementUnit>
+				</Dimensions>
+				<Dimensions>
+					<Dimension sps_id="3" sps_vocabulary="Dimension.xml">Thickness</Dimension>
+					<Value>6</Value>
+					<MeasurementUnit sps_id="1" sps_vocabulary="MeasurementUnit.xml">cm</MeasurementUnit>
+				</Dimensions>
+			</ObjectDimensions>
+		</ObjectIdentification>
+		<ObjectDetailedDocumentation>
+			<ObjectHistory>
+				<ObjectCreation>
+					<CreationPhase>
+						<Creator>
+							<Person sps_id="" sps_type=""/>
+							<Organisation sps_id="1" sps_type="Organization">Cretans</Organisation>
+						</Creator>
+						<CreationDate x="" y="">17th Century</CreationDate>
+						<CreationPlace sps_id="1" sps_type="Location">Cyprus</CreationPlace>
+					</CreationPhase>
+				</ObjectCreation>
+			</ObjectHistory>
+		</ObjectDetailedDocumentation>
+	</Object>
+</root>

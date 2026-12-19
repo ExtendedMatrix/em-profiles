@@ -14,7 +14,7 @@
    "column_mappings": {
     "ObjectIdentification/MainObjectName": {
      "source_path": "ObjectIdentification/MainObjectName",
-     "cidoc": "crm:E19_Physical_Object",
+     "cidoc": "hdto:HC3_Tangible_Heritage_Entity",
      "is_id": true,
      "notes": [
       {
@@ -35,7 +35,14 @@
        "author": "MICRO-PT72 (Claude Code, for E.D.)",
        "date": "2026-12-19",
        "transient": true,
-       "about": "cidoc"
+       "about": "cidoc",
+       "closed": "2026-12-19"
+      },
+      {
+       "text": "The icon is ONE node, the HC3 Tangible Heritage Entity of ECHOES D7.1 Fig. 11 (hdto:HC3 ⊂ HC1, crm:E18; TangibleHeritageEntityNode, nodes 1.6.81). The Special Find of PT72 and the HC1 beside it are gone: the physical relations and the qualia are on the HC3 (E.D., 19 Dec 2026, MICRO-PT75).",
+       "status": "certain",
+       "author": "MICRO-PT75 (Claude Code, for E.D.)",
+       "date": "2026-12-19"
       }
      ]
     },
@@ -59,21 +66,6 @@
       }
      ]
     },
-    "ObjectIdentification/MainObjectName#heritage": {
-     "source_path": "ObjectIdentification/MainObjectName",
-     "cidoc": "hdto:HC1_Heritage_Entity",
-     "is_linked_entity": true,
-     "link_edge_type": "identified_with",
-     "link_reverse": true,
-     "notes": [
-      {
-       "text": "The heritage entity (HC1, E70): the recognition of the icon as heritage, with no physical property and no has_property; it is IDENTIFIED WITH the object (identified_with, HC1 → SF, connections 1.6.75; link_reverse, grammar 1.4). Found by name: the valuation (Derynia-Valuation.xml) names the same HC1 (E.D., 19 Dec 2026, decision 1).",
-       "status": "certain",
-       "author": "MICRO-PT72 (Claude Code, for E.D.)",
-       "date": "2026-12-19"
-      }
-     ]
-    },
     "ObjectIdentification/Description": {
      "source_path": "ObjectIdentification/Description",
      "is_description": true,
@@ -89,21 +81,74 @@
     },
     "ObjectIdentification/ObjectCodeNumber/Value": {
      "source_path": "ObjectIdentification/ObjectCodeNumber/Value",
-     "property_name": "inventory_number",
-     "cidoc_property": "crm:P1_is_identified_by",
      "notes": [
       {
        "text": "A.296 read as the inventory number (quale inventory_number). Is it the number of the Department of Antiquities or of the Bishopric? Its Category is empty.",
        "status": "to_validate",
        "author": "MICRO-PT67 (Claude Code, for E.D.)",
        "date": "2026-12-18",
-       "transient": true
+       "transient": true,
+       "closed": "2026-12-19"
       },
       {
        "text": "On the object (SF): has_property is allowed there, no longer a generic connection from the HC1 (E.D., 19 Dec 2026, decision 1).",
        "status": "certain",
        "author": "MICRO-PT72 (Claude Code, for E.D.)",
        "date": "2026-12-19"
+      },
+      {
+       "text": "A.296 is an E42 Identifier the icon is identified by (P1), as ECHOES D7.1 Fig. 11 draws it — no longer the quale inventory_number (MICRO-PT75).",
+       "status": "certain",
+       "author": "MICRO-PT75 (Claude Code, for E.D.)",
+       "date": "2026-12-19"
+      }
+     ],
+     "cidoc": "crm:E42_Identifier",
+     "is_linked_entity": true,
+     "link_cidoc": "crm:P1_is_identified_by"
+    },
+    "ObjectIdentification/OtherNumber/Code": {
+     "source_path": "ObjectIdentification/OtherNumber/Code",
+     "cidoc": "crm:E42_Identifier",
+     "is_linked_entity": true,
+     "link_cidoc": "crm:P1_is_identified_by",
+     "notes": [
+      {
+       "text": "ГФ-93, the other number of the icon: an E42 Identifier (P1), as ECHOES D7.1 Fig. 11 draws it (written there ΓΦ-93, in Greek letters; the source has Cyrillic ГФ: the source's characters are kept).",
+       "status": "certain",
+       "author": "MICRO-PT75 (Claude Code, for E.D.)",
+       "date": "2026-12-19"
+      }
+     ]
+    },
+    "ObjectIdentification/OtherNumber/Code#type": {
+     "constant": "other",
+     "cidoc": "crm:E55_Type",
+     "is_linked_entity": true,
+     "link_from": "ObjectIdentification/OtherNumber/Code",
+     "link_cidoc": "crm:P2_has_type",
+     "notes": [
+      {
+       "text": "The type of the other number, «other» (E42 P2 → E55), stated by the mapping as ECHOES D7.1 Fig. 11 draws it: OtherNumber/Category is empty in the file (constant, grammar 1.5).",
+       "status": "to_validate",
+       "author": "MICRO-PT75 (Claude Code, for E.D.)",
+       "date": "2026-12-19",
+       "transient": true
+      }
+     ]
+    },
+    "#appellation": {
+     "constant": "Nativity",
+     "cidoc": "crm:E41_Appellation",
+     "is_linked_entity": true,
+     "link_cidoc": "crm:P1_is_identified_by",
+     "notes": [
+      {
+       "text": "«Nativity», the short name of the icon (E41, P1), stated by the mapping as ECHOES D7.1 Fig. 11 draws it: Object1.xml does not carry it; the other CyI files cite the icon by it (Examinations, Conservations, RestorationWorks).",
+       "status": "to_validate",
+       "author": "MICRO-PT75 (Claude Code, for E.D.)",
+       "date": "2026-12-19",
+       "transient": true
       }
      ]
     },
@@ -111,7 +156,7 @@
      "source_path": "ObjectIdentification/OriginatorOfReference",
      "cidoc": "crm:E74_Group",
      "is_linked_entity": true,
-     "link_cidoc": "crm:P49_has_former_or_current_keeper",
+     "link_cidoc": "crm:P50_has_current_keeper",
      "notes": [
       {
        "text": "The Bishopric as keeper (P49). P49 wants an E18 Physical Thing: s3Dgraphy's HC1 is an E70 Thing, so the link falls back on generic_connection (the question of PT65: HC1 as E18 for a material heritage).",
@@ -140,6 +185,12 @@
        "text": "The record cited is recognised by its KEY (Organization/<sps_id>, mapping grammar 1.4, key) before its name: the names of the two files may differ (E.D., 19 Dec 2026, decision 5).",
        "status": "certain",
        "author": "MICRO-PT72 (Claude Code, for E.D.)",
+       "date": "2026-12-19"
+      },
+      {
+       "text": "The Bishopric is the CURRENT KEEPER of the icon (P50, E18 → E39), as ECHOES D7.1 Fig. 11 draws it (was P49, former or current keeper). The node keeps the name of the record of Organizations.xml, «Bishopcry …», the CyI spelling (E.D., 19 Dec 2026).",
+       "status": "certain",
+       "author": "MICRO-PT75 (Claude Code, for E.D.)",
        "date": "2026-12-19"
       }
      ],
@@ -227,7 +278,7 @@
     },
     "ObjectIdentification/RepresentativeImage": {
      "source_path": "ObjectIdentification/RepresentativeImage",
-     "cidoc": "crmdig:D1_Digital_Object",
+     "cidoc": "crm:E36_Visual_Item",
      "is_linked_entity": true,
      "link_cidoc": "crm:P138i_has_representation",
      "notes": [
@@ -236,7 +287,8 @@
        "status": "to_validate",
        "author": "MICRO-PT67 (Claude Code, for E.D.)",
        "date": "2026-12-18",
-       "transient": true
+       "transient": true,
+       "closed": "2026-12-19"
       },
       {
        "text": "No EM edge and no CIDOC relation from the object to a resource file (P138i wants an E36 Visual Item, the file is a D1): still generic_connection.",
@@ -244,7 +296,14 @@
        "author": "MICRO-PT72 (Claude Code, for E.D.)",
        "date": "2026-12-19",
        "transient": true,
-       "about": "link_cidoc"
+       "about": "link_cidoc",
+       "closed": "2026-12-19"
+      },
+      {
+       "text": "The image of the icon is a resource file that is ALSO an E36 Visual Item (its media_role frontispiece, nodes 1.6.81: ResourceFileNode.properties.media_role.mapping.cidoc_by_value): the icon has representation (P138i) it, as ECHOES D7.1 Fig. 11 draws it. The file itself is not in the folder received.",
+       "status": "certain",
+       "author": "MICRO-PT75 (Claude Code, for E.D.)",
+       "date": "2026-12-19"
       }
      ]
     },
@@ -331,30 +390,62 @@
       }
      ]
     },
+    "#production": {
+     "constant": "Painting of the Icon of Nativity",
+     "cidoc": "crm:E12_Production",
+     "is_linked_entity": true,
+     "link_cidoc": "crm:P108i_was_produced_by",
+     "notes": [
+      {
+       "text": "The PRODUCTION of the icon (E12, P108i was produced by), stated by the mapping with the name ECHOES D7.1 Fig. 11 gives it: the source has a CreationPhase with no name of its own (constant, grammar 1.5). Its date, place and makers hang from it (link_from). P108i is admitted on an HC3 by the datamodel (nodes 1.6.81, admitted_properties).",
+       "status": "to_validate",
+       "author": "MICRO-PT75 (Claude Code, for E.D.)",
+       "date": "2026-12-19",
+       "transient": true
+      }
+     ]
+    },
     "ObjectDetailedDocumentation/ObjectHistory/ObjectCreation/CreationPhase/CreationDate": {
      "source_path": "ObjectDetailedDocumentation/ObjectHistory/ObjectCreation/CreationPhase/CreationDate",
-     "property_name": "period_attribution",
      "notes": [
       {
        "text": "«17th century» is an attribution of a period to the icon: quale period_attribution (round 3; round 1–2 made it a catalogue period E4, out of the lanes). The x/y attributes (104861840, 111398864) look like a time-span in CyI's encoding: to ask.",
        "status": "to_validate",
        "author": "MICRO-PT67 (Claude Code, for E.D.)",
        "date": "2026-12-18",
-       "transient": true
+       "transient": true,
+       "closed": "2026-12-19"
       },
       {
        "text": "On the object (SF): has_property is allowed there, no longer a generic connection from the HC1 (E.D., 19 Dec 2026, decision 1).",
        "status": "certain",
        "author": "MICRO-PT72 (Claude Code, for E.D.)",
        "date": "2026-12-19"
+      },
+      {
+       "text": "«17th century» is the TIME-SPAN of the production of the icon (E12 P4 → E52), as ECHOES D7.1 Fig. 11 draws it — no longer the quale period_attribution on the icon (link_from, grammar 1.5).",
+       "status": "certain",
+       "author": "MICRO-PT75 (Claude Code, for E.D.)",
+       "date": "2026-12-19"
+      },
+      {
+       "text": "The x/y attributes (104861840, 111398864) look like a time-span in CyI's encoding: to ask.",
+       "status": "to_validate",
+       "author": "MICRO-PT75 (Claude Code, for E.D.)",
+       "date": "2026-12-19",
+       "transient": true
       }
-     ]
+     ],
+     "cidoc": "crm:E52_Time-Span",
+     "is_linked_entity": true,
+     "link_from": "#production",
+     "link_cidoc": "crm:P4_has_time-span"
     },
     "ObjectDetailedDocumentation/ObjectHistory/ObjectCreation/CreationPhase/CreationPlace": {
      "source_path": "ObjectDetailedDocumentation/ObjectHistory/ObjectCreation/CreationPhase/CreationPlace",
      "cidoc": "crm:E53_Place",
      "is_linked_entity": true,
-     "link_cidoc": "crm:P53_has_former_or_current_location",
+     "link_cidoc": "crm:P7_took_place_at",
      "notes": [
       {
        "text": "Where the icon was made. It belongs to the creation (E12 Production P7 took place at), not to the icon: CreationPhase has no name of its own, so it cannot be a record (a record needs a name).",
@@ -376,37 +467,58 @@
        "status": "certain",
        "author": "MICRO-PT72 (Claude Code, for E.D.)",
        "date": "2026-12-19"
+      },
+      {
+       "text": "Cyprus is where the PRODUCTION took place (E12 P7 → E53), as ECHOES D7.1 Fig. 11 draws it — no longer a location of the icon (link_from, grammar 1.5).",
+       "status": "certain",
+       "author": "MICRO-PT75 (Claude Code, for E.D.)",
+       "date": "2026-12-19"
       }
      ],
      "key": {
       "path": "ObjectDetailedDocumentation/ObjectHistory/ObjectCreation/CreationPhase/CreationPlace/@sps_id",
       "scope": "Location"
-     }
+     },
+     "link_from": "#production"
     },
     "ObjectDetailedDocumentation/ObjectHistory/ObjectCreation/CreationPhase/Creator/Organisation": {
      "source_path": "ObjectDetailedDocumentation/ObjectHistory/ObjectCreation/CreationPhase/Creator/Organisation",
-     "property_name": "school",
      "notes": [
       {
        "text": "«Cretan» is the painting school (Organizations.xml: «Artistic context, school, cretan»): quale school (round 3). Rounds 1–2 made it an E74 Group linked by generic_connection (P108i wants an E24).",
        "status": "to_validate",
        "author": "MICRO-PT67 (Claude Code, for E.D.)",
        "date": "2026-12-18",
-       "transient": true
+       "transient": true,
+       "closed": "2026-12-19"
       },
       {
        "text": "On the object (SF): has_property is allowed there, no longer a generic connection from the HC1 (E.D., 19 Dec 2026, decision 1).",
        "status": "certain",
        "author": "MICRO-PT72 (Claude Code, for E.D.)",
        "date": "2026-12-19"
+      },
+      {
+       "text": "The Cretans (the Cretan school, Organizations.xml «Artistic context, school, cretan») CARRIED OUT the production (E12 P14 → E74), as ECHOES D7.1 Fig. 11 draws it — no longer the quale school. The figure writes «Cretans», the source «Cretan»: the source's word is kept.",
+       "status": "certain",
+       "author": "MICRO-PT75 (Claude Code, for E.D.)",
+       "date": "2026-12-19"
       }
-     ]
+     ],
+     "cidoc": "crm:E74_Group",
+     "is_linked_entity": true,
+     "link_from": "#production",
+     "link_cidoc": "crm:P14_carried_out_by",
+     "key": {
+      "path": "ObjectDetailedDocumentation/ObjectHistory/ObjectCreation/CreationPhase/Creator/Organisation/@sps_id",
+      "scope": "Organization"
+     }
     },
     "ObjectDetailedDocumentation/ObjectManagment/StorageLocations/StorageLocation/Location": {
      "source_path": "ObjectDetailedDocumentation/ObjectManagment/StorageLocations/StorageLocation/Location",
      "cidoc": "crm:E53_Place",
      "is_linked_entity": true,
-     "link_cidoc": "crm:P55_has_current_location",
+     "link_cidoc": "crm:P53_has_former_or_current_location",
      "notes": [
       {
        "text": "«Archive»: where the icon is kept today. P55 wants an E19 Physical Object.",
@@ -419,6 +531,12 @@
        "text": "P55 has current location from the object (E19 ⊂ E18): a CIDOC relation.",
        "status": "certain",
        "author": "MICRO-PT72 (Claude Code, for E.D.)",
+       "date": "2026-12-19"
+      },
+      {
+       "text": "The storage place as a location of the icon (P53, E18): P55 has current location wants an E19 Physical Object, which an HC3 is not by its declared classes (MICRO-PT75).",
+       "status": "certain",
+       "author": "MICRO-PT75 (Claude Code, for E.D.)",
        "date": "2026-12-19"
       }
      ]
@@ -480,6 +598,51 @@
       "path": "ObjectDetailedDocumentation/ObjectHistory/ObjectConservations/ObjectConservation/@sps_id",
       "scope": "Conservation"
      }
+    },
+    "#intangible": {
+     "constant": "Orthodox beliefs and faith symbolic representations",
+     "cidoc": "hdto:HC4_Intangible_Heritage_Entity",
+     "is_linked_entity": true,
+     "link_cidoc": "hdto:HP5_has_intangible_heritage_entity",
+     "notes": [
+      {
+       "text": "The intangible heritage the icon carries (HC4, HP5 has intangible heritage entity), stated by the mapping as ECHOES D7.1 Fig. 11 draws it: the CyI record does not carry it (constant, grammar 1.5).",
+       "status": "to_validate",
+       "author": "MICRO-PT75 (Claude Code, for E.D.)",
+       "date": "2026-12-19",
+       "transient": true
+      }
+     ]
+    },
+    "#model3d": {
+     "constant": "3D Model of the Icon of Nativity",
+     "cidoc": "hdto:HC8_3D_Model",
+     "is_linked_entity": true,
+     "link_cidoc": "hdto:HP21i_has_3D_representation",
+     "notes": [
+      {
+       "text": "The 3D model of the icon (HC8, HP21 has 3D representation), stated by the mapping as ECHOES D7.1 Fig. 11 draws it: no model is in the files received; the node says it exists (constant, grammar 1.5).",
+       "status": "to_validate",
+       "author": "MICRO-PT75 (Claude Code, for E.D.)",
+       "date": "2026-12-19",
+       "transient": true
+      }
+     ]
+    },
+    "#twin": {
+     "constant": "The HDT of the Derynia Icon",
+     "cidoc": "hdto:HC2_Heritage_Digital_Twin",
+     "is_linked_entity": true,
+     "link_edge_type": "has_digital_twin",
+     "notes": [
+      {
+       "text": "The digital twin of the icon (HC2, HP1 has digital twin — the EM edge has_digital_twin to an HDTNode), stated by the mapping as ECHOES D7.1 Fig. 11 draws it («The HDT of the Derynia Icon with URI \"ECHOES/HDT/...\"»: the URI is not given; constant, grammar 1.5).",
+       "status": "to_validate",
+       "author": "MICRO-PT75 (Claude Code, for E.D.)",
+       "date": "2026-12-19",
+       "transient": true
+      }
+     ]
     }
    }
   },
@@ -797,7 +960,7 @@
    "source": "decoration",
    "target": "object",
    "by": "tree",
-   "cidoc": "crm:P56i_is_found_on",
+   "cidoc": "crm:P46i_forms_part_of",
    "notes": [
     {
      "text": "A decoration is found on the icon (P56i). P56i wants an E19 Physical Object as range: HC1 is E70 → generic_connection.",
@@ -812,6 +975,12 @@
      "text": "A decoration or a stratum is found on the object (P56i, E26 → E19): a CIDOC relation, no longer generic.",
      "status": "certain",
      "author": "MICRO-PT72 (Claude Code, for E.D.)",
+     "date": "2026-12-19"
+    },
+    {
+     "text": "A stratum (US) or a decoration (UL) of the icon FORMS PART of the HC3 (P46i, E18 → E18): the strata are our enrichment, D7.1 does not go down there (E.D., 19 Dec 2026, MICRO-PT75). P56i is found on wants an E19 Physical Object, which an HC3 is not.",
+     "status": "certain",
+     "author": "MICRO-PT75 (Claude Code, for E.D.)",
      "date": "2026-12-19"
     }
    ]
@@ -835,6 +1004,12 @@
      "text": "The inscription is CARRIED BY the object (P128i: E90 → E18) — P65i wants an E24, and the SF is an E19.",
      "status": "certain",
      "author": "MICRO-PT72 (Claude Code, for E.D.)",
+     "date": "2026-12-19"
+    },
+    {
+     "text": "P128i is carried by from an HC3 (E18): unchanged.",
+     "status": "certain",
+     "author": "MICRO-PT75 (Claude Code, for E.D.)",
      "date": "2026-12-19"
     }
    ]
@@ -889,17 +1064,6 @@
     }
    ],
    "hypothesis": "E13 P4 → E52"
-  },
-  "/root/Object/ObjectIdentification/OtherNumber/Code": {
-   "notes": [
-    {
-     "text": "Holds 'ГФ-93'; not mapped yet.",
-     "status": "missing",
-     "author": "MICRO-PT67 (Claude Code, for E.D.)",
-     "date": "2026-12-18",
-     "transient": true
-    }
-   ]
   },
   "/root/Object/ObjectIdentification/OtherNumber/Category": {
    "notes": [
@@ -1924,13 +2088,19 @@
    "status": "certain",
    "author": "MICRO-PT72 (Claude Code, for E.D.)",
    "date": "2026-12-19"
+  },
+  {
+   "text": "Round of MICRO-PT75 (19 Dec 2026): Derynia as ECHOES D7.1 Fig. 11 — one HC3 node; identifiers and appellation as E42/E41 by P1; the production E12 with its time-span, place and makers; the keeper by P50; the image as an E36 resource; HC4, HC8 and HC2 stated by the mapping where the files are silent (constant, grammar 1.5). The residual differences from the figure are listed in the report of PT75 and in the test of the figure.",
+   "status": "certain",
+   "author": "MICRO-PT75 (Claude Code, for E.D.)",
+   "date": "2026-12-19"
   }
  ],
  "_validated_against": {
-  "s3dgraphy": "1.6.0.dev198",
-  "schema_version": "1.4",
-  "node_datamodel": "1.6.79",
-  "connections_datamodel": "1.6.75",
+  "s3dgraphy": "1.6.0.dev200",
+  "schema_version": "1.5",
+  "node_datamodel": "1.6.81",
+  "connections_datamodel": "1.6.76",
   "on": "2026-12-19"
  }
 }

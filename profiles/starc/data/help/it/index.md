@@ -1,6 +1,6 @@
 # STARC · The Cyprus Institute
 
-*Versione 0.2.0, 19 dicembre 2026.*
+*Versione 0.3.0, 19 dicembre 2026.*
 
 Il pacchetto porta nel grafo di Extended Matrix le schede XML del Cyprus
 Institute: le schede **STARC** (caso di studio CS03) e gli otto file del caso
@@ -15,16 +15,23 @@ strumenti, i luoghi, gli enti e la valutazione). L'XML è solo letto.
 - **Un solo gesto.** In EMStudio *Porta dentro…* (o il pannello del pacchetto
   *XML del Cyprus Institute*) riconosce quale mapping è il file, dai record che
   contiene, e lo importa nel grafo aperto come un solo atto (un solo annulla).
-- **Prima CIDOC.** Ciò che ha un tipo di nodo di EM diventa quel nodo: l'icona
-  è **due nodi**, il bene (HC1, E70) e l'**oggetto fisico** (SF, E19) legati da
-  *identificato con*; i legami materiali (materiali, stato, luogo, misure) e le
-  qualia (inventario, attribuzione, scuola) stanno sull'oggetto. Gli **strati**
-  dell'icona (preparazione inferiore e superiore, pittura originale, ritocco)
-  sono **US** dell'oggetto con i loro rapporti (*copre*); le **decorazioni**
-  (doratura) restano **UL** (E25). Il resto diventa un'**entità CIDOC** della
-  sua classe, disegnata con il glifo della sua famiglia.
+- **Prima CIDOC, come lo disegna ECHOES D7.1 Fig. 11.** Ciò che ha un tipo di
+  nodo di EM diventa quel nodo. L'icona è **un solo nodo**, un **HC3 Tangible
+  Heritage Entity** (⊂ HC1 ed E18): i suoi identificatori (E42 A.296, E42 ΓΦ-93
+  con il suo tipo, E41 «Nativity») per P1, il detentore (E74) per P50, gli stati
+  (E3) per P44, l'immagine (E36) per P138, la produzione (E12 «Painting of the
+  Icon of Nativity», con data, luogo e autori) per P108, l'HC4 che porta per
+  HP5, il modello 3D (HC8) per HP21 e il gemello digitale (HC2) per HP1. Gli
+  **strati** dell'icona (preparazione inferiore e superiore, pittura originale,
+  ritocco) sono **US**, parti dell'HC3, con i loro rapporti (*copre*); le
+  **decorazioni** (doratura) restano **UL** (E25). Il resto diventa
+  un'**entità CIDOC** della sua classe, disegnata con il glifo della sua
+  famiglia. Dove i record tacciono (l'E12, l'HC4, l'HC8, l'HC2, la
+  denominazione «Nativity», il tipo «other») il mapping dichiara il valore, come
+  fa la figura, e lo segna *da validare*.
 - **Misure con la loro unità**: 34 × 23 × 6 cm arrivano come tre proprietà
-  (lunghezza, larghezza, spessore) con l'unità.
+  (lunghezza, larghezza, spessore) con l'unità; in RDF ognuna è un E54
+  Dimension con il tipo (P2), il valore (P90) e l'unità (P91).
 - **I file si incontrano per chiave**: lo stesso record in file diversi è
   riconosciuto dal suo `IdentificationNumber` (scritto come *etichetta
   alternativa*), prima che dal nome.
