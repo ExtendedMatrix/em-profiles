@@ -1,6 +1,6 @@
 # STARC · The Cyprus Institute
 
-*For Valentina Vassallo and Sorin Hermon (The Cyprus Institute). Version 0.4.2, 19 December 2026.*
+*For Valentina Vassallo and Sorin Hermon (The Cyprus Institute). Version 0.4.3, 19 December 2026.*
 
 This package brings the XML records of The Cyprus Institute into an Extended
 Matrix graph: the **STARC** records (case study CS03) and the eight files of
@@ -41,7 +41,9 @@ nothing is written back to it.
   the canvas stay plain US. Since 0.4.2 what says so is EM's **nature of the
   layer** (the quale `layer_nature`, «pictorial»), which the mapping writes
   beside the STARC terms: the terms stay yours, the drawing rule reads only the
-  EM term. What your data say is *certain*; the rest is *to validate*. The
+  EM term. Since 0.4.3 the support and the canvas have their nature too,
+  «support» (the body the painting is laid on, not a layer of it). What your
+  data say is *certain*; the rest is *to validate*. The
   narrative the HC4 has (the DLN Narrative «The orthodox story of Nativity»,
   HP2) and its narration («Theological Narration of Nativity», HP4) are
   stated as in Fig. 11, *to validate*. Everything else

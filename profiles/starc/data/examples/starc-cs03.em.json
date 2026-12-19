@@ -5,7 +5,7 @@
   "schema_version": 3,
   "generator": {
    "tool": "example of the starc package: STARC CS03 imported with mappings/starc_cs03.json",
-   "version": "0.4.2"
+   "version": "0.4.3"
   },
   "datamodel_versions": {
    "nodes": "1.6.82",
@@ -26,7 +26,7 @@
   "profiles": [
    {
     "iri": "https://w3id.org/extendedmatrix/profile/starc",
-    "version": "0.4.2"
+    "version": "0.4.3"
    }
   ]
  },

@@ -1,6 +1,6 @@
 # STARC · The Cyprus Institute
 
-*Versione 0.4.2, 19 dicembre 2026.*
+*Versione 0.4.3, 19 dicembre 2026.*
 
 Il pacchetto porta nel grafo di Extended Matrix le schede XML del Cyprus
 Institute: le schede **STARC** (caso di studio CS03) e gli otto file del caso
@@ -37,7 +37,9 @@ strumenti, i luoghi, gli enti e la valutazione). L'XML è solo letto.
   supporto ligneo e la tela restano US semplici. Dalla 0.4.2 a dirlo è la
   **natura dello strato** di EM (la qualia `layer_nature`, «pittorico»), che
   il mapping scrive accanto ai termini STARC: i termini restano i vostri, la
-  regola del disegno legge solo il termine EM.
+  regola del disegno legge solo il termine EM. Dalla 0.4.3 anche il supporto
+  ligneo e la tela hanno la loro natura, «supporto» (il corpo su cui la
+  pittura è stesa, non uno strato della pittura).
   Ciò che i dati dicono è *certo*; il resto è *da validare*. La narrativa
   dell'HC4 (la Narrative DLN «The orthodox story of Nativity», HP2) e la sua
   narrazione («Theological Narration of Nativity», HP4) sono dichiarate come

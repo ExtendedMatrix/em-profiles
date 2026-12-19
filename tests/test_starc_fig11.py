@@ -142,7 +142,13 @@ def _rdf_match(rdf, spec):
                 kinds = [str(o) for t in rdf.objects(s, CRM.P2_has_type) for o in rdf.objects(t, LABEL)]
                 if em["quale"] not in kinds:
                     continue
-            out.append(s)
+            # MICRO-PT82 (s3Dgraphy qualia 1.6.32) · a property that carries a
+            # term is typed by it, and the unit has THE TERM as its type: the
+            # figure's E55 is the term (<icon> P2 <term>)
+            terms = [t for t in rdf.objects(s, CRM.P2_has_type)
+                     if isinstance(t, rdflib.URIRef) and (t, rdflib.RDF.type, cls) in rdf
+                     and "unit" not in em]
+            out.append(terms[0] if len(terms) == 1 else s)
         return out, False
     return [], False
 
@@ -212,3 +218,31 @@ def test_pt81_the_bole_is_pictorial_the_support_and_the_canvas_are_not(produced)
     assert not is_pictorial(g, units["Canvas"])
     # one bole, its nature a property beside its technique (no second stratum)
     assert sum(1 for n in g.nodes if n.name == "Red bole (preparation of the gilding)") == 1
+
+
+# ── MICRO-PT82 (E.D., 19 Dec 2026) · the support and the canvas: «support» ───
+
+SUPPORT = "https://w3id.org/extendedmatrix/vocab/layer-nature/support"
+
+
+def _natures(g, unit_id):
+    out = []
+    for e in g.edges:
+        if e.edge_type == "has_property" and e.edge_source == unit_id:
+            p = g.find_node_by_id(e.edge_target)
+            if getattr(p, "property_type", None) == "layer_nature":
+                out.append(((p.data or {}).get("concept") or {}).get("concept"))
+    return out
+
+
+def test_pt82_the_support_and_the_canvas_carry_the_nature_support(produced):
+    g, rdf = produced
+    units = {n.name: n.node_id for n in g.nodes if n.node_type == "US"}
+    for name in ("Wooden support (pine panel)", "Canvas"):
+        assert _natures(g, units[name]) == [SUPPORT], name
+        assert sum(1 for n in g.nodes if n.name == name) == 1   # the same stratum
+    # in RDF the support has the term as its type (qualia 1.6.32)
+    from s3dgraphy.pictorial import is_pictorial
+    assert not is_pictorial(g, units["Canvas"])
+    supports = set(rdf.subjects(CRM.P2_has_type, rdflib.URIRef(SUPPORT)))
+    assert len(supports) >= 2

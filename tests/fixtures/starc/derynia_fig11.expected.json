@@ -260,7 +260,7 @@
   {
    "node": "type_icon",
    "where": "rdf-label",
-   "reason": "the object kind is a quale `type` on the HC3 (PT72: a type is a concept, not a thing); in RDF it is an E55 reached by P2 whose term is the P90 value «religious icon» and whose rdfs:label is the quale's name, not the term."
+   "reason": "the object kind is a quale `type` on the HC3 (PT72: a type is a concept, not a thing); in RDF the icon has THE TERM of its property as its type (<icon> P2 <the starc-types term>, an E55; s3Dgraphy qualia 1.6.32, MICRO-PT82), the property keeps the P90 value «religious icon» and is typed by the term; the term carries no rdfs:label (it belongs to its vocabulary)."
   },
   {
    "node": "dim_length",

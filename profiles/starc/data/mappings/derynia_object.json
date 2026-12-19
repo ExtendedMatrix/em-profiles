@@ -755,12 +755,64 @@
      ],
      "value_terms": {
       "vocabulary": "em-layer-nature",
-      "version": "1.6.31",
+      "version": "0.1.0",
       "quale": "layer_nature",
       "terms": {
        "Red bole (preparation of the gilding)": {
         "concept": "https://w3id.org/extendedmatrix/vocab/layer-nature/pictorial",
         "label": "Pictorial",
+        "lang": "en"
+       }
+      }
+     }
+    },
+    "#stratum_support_nature": {
+     "constant": "Wooden support (pine panel)",
+     "node_type": "US",
+     "is_linked_entity": true,
+     "link": false,
+     "notes": [
+      {
+       "text": "The NATURE OF THE LAYER of the wooden panel: support (the EM quale layer_nature, em_qualia_types 1.6.32, term https://w3id.org/extendedmatrix/vocab/layer-nature/support, module em-layer-nature 0.1.0) — the body the painting is laid on, not a layer of it (E.D., 19 Dec 2026, MICRO-PT82: «supporto ligneo e tela lo prendono»). `link: false` and the same constant as the stratum: the column finds the stratum made above (by its name) and only adds the property, as #stratum_bole_nature. Not pictorial: no brush in the corner.",
+       "author": "MICRO-PT82 (Claude Code, for E.D.)",
+       "date": "2026-12-19",
+       "status": "certain"
+      }
+     ],
+     "value_terms": {
+      "vocabulary": "em-layer-nature",
+      "version": "0.1.0",
+      "quale": "layer_nature",
+      "terms": {
+       "Wooden support (pine panel)": {
+        "concept": "https://w3id.org/extendedmatrix/vocab/layer-nature/support",
+        "label": "Support",
+        "lang": "en"
+       }
+      }
+     }
+    },
+    "#stratum_canvas_nature": {
+     "constant": "Canvas",
+     "node_type": "US",
+     "is_linked_entity": true,
+     "link": false,
+     "notes": [
+      {
+       "text": "The NATURE OF THE LAYER of the canvas glued on the panel: support (the EM quale layer_nature, em_qualia_types 1.6.32, term https://w3id.org/extendedmatrix/vocab/layer-nature/support, module em-layer-nature 0.1.0) — the body the painting is laid on, not a layer of it (E.D., 19 Dec 2026, MICRO-PT82: «supporto ligneo e tela lo prendono»). `link: false` and the same constant as the stratum: the column finds the stratum made above (by its name) and only adds the property, as #stratum_bole_nature. Not pictorial: no brush in the corner.",
+       "author": "MICRO-PT82 (Claude Code, for E.D.)",
+       "date": "2026-12-19",
+       "status": "certain"
+      }
+     ],
+     "value_terms": {
+      "vocabulary": "em-layer-nature",
+      "version": "0.1.0",
+      "quale": "layer_nature",
+      "terms": {
+       "Canvas": {
+        "concept": "https://w3id.org/extendedmatrix/vocab/layer-nature/support",
+        "label": "Support",
         "lang": "en"
        }
       }
@@ -1057,7 +1109,7 @@
      "source_path": "DecorationPosition",
      "notes": [
       {
-       "text": "The NATURE OF THE LAYER of each decoration of the icon, read from its position in the CyI list (DecorationPosition): the five positions of a painted icon — the lower and upper preparations, the original paint, the inpaint, the gilding — are PICTORIAL layers, the EM term of the quale layer_nature (em_qualia_types 1.6.31). The value stays the source's word (the position), data.concept the EM term: the STARC terms stay here, aligned to the language, and the core rule US:pictorial reads only the EM term (visual rules 1.6.74; E.D., 19 Dec 2026, MICRO-PT81). The wooden support and the canvas are not decorations: they carry no nature and stay plain US.",
+       "text": "The NATURE OF THE LAYER of each decoration of the icon, read from its position in the CyI list (DecorationPosition): the five positions of a painted icon — the lower and upper preparations, the original paint, the inpaint, the gilding — are PICTORIAL layers, the EM term of the quale layer_nature (em_qualia_types 1.6.31). The value stays the source's word (the position), data.concept the EM term: the STARC terms stay here, aligned to the language, and the core rule US:pictorial reads only the EM term (visual rules 1.6.74; E.D., 19 Dec 2026, MICRO-PT81). The wooden support and the canvas are not decorations: their nature, support, is written by the object record (#stratum_support_nature, #stratum_canvas_nature; MICRO-PT82, E.D. 19 Dec 2026).",
        "author": "MICRO-PT81 (Claude Code, for E.D.)",
        "date": "2026-12-19",
        "status": "certain"
@@ -1066,7 +1118,7 @@
      "property_name": "layer_nature",
      "value_terms": {
       "vocabulary": "em-layer-nature",
-      "version": "1.6.31",
+      "version": "0.1.0",
       "terms": {
        "Preparation - lower layer": {
         "concept": "https://w3id.org/extendedmatrix/vocab/layer-nature/pictorial",
