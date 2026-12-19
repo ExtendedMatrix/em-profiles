@@ -78,9 +78,10 @@ def test_the_decorations_of_derynia_are_e25_not_e26():
     col = dec["column_mappings"]["DecorationPosition"]
     assert col["cidoc"] == "crm:E25_Human-Made_Feature"
     assert any("E26" in n["text"] and n["status"] == "to_validate" for n in col["notes"])
-    # the strata are US by value (PT72, decision 2); the gilding stays UL
+    # the strata are US by value (PT72, decision 2); the gilding is a stratum
+    # too since MICRO-PT77 (E.D., 19 Dec 2026: «doratura … come US dell'HC3»)
     assert set(col["class_by_value"].values()) == {"US"}
-    assert "Gilding" not in col["class_by_value"]
+    assert col["class_by_value"]["Gilding"] == "US"
 
 
 def test_a_file_is_recognised_by_its_records():
@@ -195,3 +196,34 @@ def test_bring_in_takes_an_xml_straight_away(session):
     readers = [c for c in PL.readers_for(str(FIX / "starc_min.xml"), False) if c.plugin == "starc"]
     assert [c.id for c in readers] == ["starc.read"]
     assert readers[0].panel == ""
+
+
+def test_the_stratigraphy_of_the_icon_is_a_matrix():
+    """MICRO-PT77 · the stratigraphy of the icon (proposal, to discuss with
+    CyI): the support, the canvas, the bole and the losses stated by the
+    mapping, the five strata of the record, the two epochs with dates, the
+    documents of the analyses — on the synthetic record with decorations."""
+    from s3dgraphy import api
+    from s3dgraphy.graph import Graph
+    m = _maps()["derynia_object"]
+    g = Graph(graph_id="icon")
+    r = api.mapping_apply(m, str(FIX / "derynia_min.xml"), graph=g, mode="bake")
+    assert r["ok"], r["errors"]
+    by_id = {n.node_id: n for n in g.nodes}
+    named = {n.name: n for n in g.nodes}
+    edges = {(by_id[e.edge_source].name, e.edge_type, by_id[e.edge_target].name) for e in g.edges}
+    for name in ("Wooden support (pine panel)", "Canvas", "Red bole (preparation of the gilding)"):
+        assert named[name].node_type == "US"
+    assert named["Losses of the original paint"].node_type == "USN"
+    paint = named["Painting of the icon (16th–17th century)"]
+    assert paint.node_type == "EpochNode" and (paint.start_time, paint.end_time) == (1500, 1699)
+    assert ("Canvas", "overlies", "Wooden support (pine panel)") in edges
+    assert ("Wooden support (pine panel)", "has_first_epoch", paint.name) in edges
+    # the epochs are linked by the value relations, not to the object
+    assert not any(t == paint.name and s.startswith("Icon") for s, _e, t in edges)
+    # every relation of the proposal says whether the data carry it
+    dec = next(x for x in m["records"] if x["key"] == "decoration")
+    assert all(n["status"] in ("certain", "to_validate")
+               for rel in dec["value_relations"] for n in rel["notes"])
+    assert not [w for w in r.get("warnings", []) if "value relation" in w and "Gilding" not in w
+                and "Pictorial" not in w and "Preparation" not in w]

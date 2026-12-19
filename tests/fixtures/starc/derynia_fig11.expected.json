@@ -1,5 +1,5 @@
 {
- "_about": "MICRO-PT75 (E.D., 19 Dec 2026): ECHOES D7.1 Fig. 11 — «the icon of the Nativity of Derynia as an HC3» — written as the graph a mapping must produce. Node keys are the test's own; class and label are the figure's (spellings as drawn: Craqueleurs, Cretans, Bishopcry … Amochostos, 17th Century, ΓΦ-93). `em` says how the node is carried in the EM graph when it is not a CIDOC entity of that class (a quale, an EM node type). Edges are the figure's properties; `em` is the EM edge when it is not the property itself. `residuals` are the differences the test accepts, one per line, with the reason; any other difference fails.",
+ "_about": "MICRO-PT75 (E.D., 19 Dec 2026): ECHOES D7.1 Fig. 11 — «the icon of the Nativity of Derynia as an HC3» — written as the graph a mapping must produce. Node keys are the test's own; class and label are the figure's (spellings as drawn: Craqueleurs, Cretans, Bishopcry … Amochostos, 17th Century, ΓΦ-93). `em` says how the node is carried in the EM graph when it is not a CIDOC entity of that class (a quale, an EM node type). Edges are the figure's properties; `em` is the EM edge when it is not the property itself. `residuals` are the differences the test accepts, one per line, with the reason; any other difference fails. MICRO-PT77 (E.D., 19 Dec 2026): DLN is a family of the registry; the Narrative and the Narration are declared by the mapping (constants, to validate), HP2 from the HC4 and HP4 narrates from the Narration — their four residuals are gone.",
  "source": "ECHOES D7.1 (Hermon et al. 2026, doi.org/10.5281/zenodo.20445938), §3, Fig. 11",
  "mapping": "profiles/starc/data/mappings/derynia_object.json",
  "record": "tests/fixtures/starc/derynia_fig11.xml",
@@ -257,34 +257,6 @@
   }
  ],
  "residuals": [
-  {
-   "node": "narrative",
-   "where": "graph+rdf",
-   "reason": "dln:Narrative is outside HDT-O 1.1 and outside the registry (HP2's range is the DLN ontology); the CyI record does not carry the story: not produced."
-  },
-  {
-   "node": "narration",
-   "where": "graph+rdf",
-   "reason": "dln:Narration is outside HDT-O 1.1 and outside the registry; not produced."
-  },
-  {
-   "edge": [
-    "intangible",
-    "hdto:HP2_has_story",
-    "narrative"
-   ],
-   "where": "graph+rdf",
-   "reason": "its target is not produced (see narrative)."
-  },
-  {
-   "edge": [
-    "narration",
-    "hdto:HP4_narrates",
-    "narrative"
-   ],
-   "where": "graph+rdf",
-   "reason": "neither end is produced. The figure writes it «HP4 is narrated through» from the Narrative; HDT-O 1.1 has HP4 narrates (Narration → Narrative)."
-  },
   {
    "node": "type_icon",
    "where": "rdf-label",

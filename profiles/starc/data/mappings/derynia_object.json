@@ -1,6 +1,6 @@
 {
  "name": "derynia_object",
- "version": "0.3.0",
+ "version": "0.4.0",
  "description": "Derynia use case (The Cyprus Institute) · Object1.xml — the icon of the Nativity, its dimensions, decorations and markings. One package, one XML.",
  "source_settings": {
   "format_type": "xml"
@@ -614,6 +614,39 @@
       }
      ]
     },
+    "#narrative": {
+     "constant": "The orthodox story of Nativity",
+     "cidoc": "dln:Narrative",
+     "is_linked_entity": true,
+     "link_from": "#intangible",
+     "link_cidoc": "hdto:HP2_has_story",
+     "notes": [
+      {
+       "text": "The story the intangible heritage has (dln:Narrative of the Narrative Ontology of dlnarratives.eu, reached from the HC4 by HP2 has story), stated by the mapping as ECHOES D7.1 Fig. 11 draws it: the CyI record does not carry it (constant, grammar 1.5). DLN is a family of the CIDOC registry since MICRO-PT77 (E.D. 19 Dec 2026).",
+       "status": "to_validate",
+       "author": "MICRO-PT77 (Claude Code, for E.D.)",
+       "date": "2026-12-19",
+       "transient": true
+      }
+     ]
+    },
+    "#narration": {
+     "constant": "Theological Narration of Nativity",
+     "cidoc": "dln:Narration",
+     "is_linked_entity": true,
+     "link_from": "#narrative",
+     "link_reverse": true,
+     "link_cidoc": "hdto:HP4_narrates",
+     "notes": [
+      {
+       "text": "The narration that tells the story (dln:Narration, an FRBRoo individual work), linked by HP4 narrates (Narration → Narrative) as HDT-O 1.1 declares it; the figure writes the arrow from the Narrative as «HP4 is narrated through» (HP4i). Stated by the mapping as Fig. 11 draws it: the record does not carry it (constant, grammar 1.5).",
+       "status": "to_validate",
+       "author": "MICRO-PT77 (Claude Code, for E.D.)",
+       "date": "2026-12-19",
+       "transient": true
+      }
+     ]
+    },
     "#model3d": {
      "constant": "3D Model of the Icon of Nativity",
      "cidoc": "hdto:HC8_3D_Model",
@@ -639,6 +672,160 @@
        "text": "The digital twin of the icon (HC2, HP1 has digital twin — the EM edge has_digital_twin to an HDTNode), stated by the mapping as ECHOES D7.1 Fig. 11 draws it («The HDT of the Derynia Icon with URI \"ECHOES/HDT/...\"»: the URI is not given; constant, grammar 1.5).",
        "status": "to_validate",
        "author": "MICRO-PT75 (Claude Code, for E.D.)",
+       "date": "2026-12-19",
+       "transient": true
+      }
+     ]
+    },
+    "#stratum_support": {
+     "constant": "Wooden support (pine panel)",
+     "node_type": "US",
+     "is_linked_entity": true,
+     "link_cidoc": "crm:P46i_forms_part_of",
+     "link_reverse": true,
+     "notes": [
+      {
+       "text": "The wooden panel the icon is painted on is its first stratum, a US of the HC3 (P46i forms part of): the record says «Tempera and gold on wooden panel», the CyI presentation «Heritage science-based art historical investigation of the Derynia icon» (R. Moreau, S. Hermon et al.) says pine. Stated by the mapping: the CyI record has no position for it.",
+       "status": "certain",
+       "author": "MICRO-PT77 (Claude Code, for E.D.)",
+       "date": "2026-12-19"
+      }
+     ]
+    },
+    "#stratum_canvas": {
+     "constant": "Canvas",
+     "node_type": "US",
+     "is_linked_entity": true,
+     "link_cidoc": "crm:P46i_forms_part_of",
+     "link_reverse": true,
+     "notes": [
+      {
+       "text": "A canvas glued on the panel, under the gypsum ground: the cross-section in the CyI presentation «Heritage science-based art historical investigation of the Derynia icon» (R. Moreau, S. Hermon et al.) reads «Gypsum / Canvas». Stated by the mapping.",
+       "status": "certain",
+       "author": "MICRO-PT77 (Claude Code, for E.D.)",
+       "date": "2026-12-19"
+      }
+     ]
+    },
+    "#stratum_bole": {
+     "constant": "Red bole (preparation of the gilding)",
+     "node_type": "US",
+     "is_linked_entity": true,
+     "link_cidoc": "crm:P46i_forms_part_of",
+     "link_reverse": true,
+     "notes": [
+      {
+       "text": "The red bole under the gold leaf: the Gilding record says «Gold leaves on red preparation layer», the CyI presentation «Heritage science-based art historical investigation of the Derynia icon» (R. Moreau, S. Hermon et al.) says red bole laid on the gypsum where the gold goes. Stated by the mapping (MICRO-PT72 had left it out: no record carries it).",
+       "status": "certain",
+       "author": "MICRO-PT77 (Claude Code, for E.D.)",
+       "date": "2026-12-19"
+      }
+     ]
+    },
+    "#stratum_losses": {
+     "constant": "Losses of the original paint",
+     "node_type": "USN",
+     "is_linked_entity": true,
+     "link_cidoc": "crm:P46i_forms_part_of",
+     "link_reverse": true,
+     "notes": [
+      {
+       "text": "The losses of the original paint the restorers filled («filling gaps», the CyI presentation «Heritage science-based art historical investigation of the Derynia icon» (R. Moreau, S. Hermon et al.)): a negative unit (USN) cutting the original paint, filled by the inpaint. Hypothesis of the mapping: whether the inpaint fills losses everywhere or also lies on sound paint (retouch) is for the conservators of CyI.",
+       "status": "to_validate",
+       "author": "MICRO-PT77 (Claude Code, for E.D.)",
+       "date": "2026-12-19",
+       "transient": true
+      }
+     ]
+    },
+    "#epoch_painting": {
+     "constant": "Painting of the icon (16th–17th century)",
+     "node_type": "EpochNode",
+     "is_linked_entity": true,
+     "start": 1500,
+     "end": 1699,
+     "link": false,
+     "notes": [
+      {
+       "text": "The epoch of the painting: D7.1 dates the icon to the 16th century by its style, the CyI record says «17th century» (CreationDate). The mapping states 1500–1699 until the dendrochronology or the art historians settle it. The strata of the making (support → original paint, gilding) have it as first epoch (value relations of the decoration record).",
+       "status": "to_validate",
+       "author": "MICRO-PT77 (Claude Code, for E.D.)",
+       "date": "2026-12-19",
+       "transient": true
+      }
+     ]
+    },
+    "#epoch_restoration": {
+     "constant": "Recent restoration (20th century)",
+     "node_type": "EpochNode",
+     "is_linked_entity": true,
+     "start": 1900,
+     "end": 1999,
+     "link": false,
+     "notes": [
+      {
+       "text": "The epoch of the inpainting: cadmium red, chromium red and brown and barium white are modern pigments (cadmium red is sold from the 1910s), so the restoration is recent; RestorationWorks.xml gives no date. The mapping states 1900–1999: to validate with CyI (a dated restoration report?).",
+       "status": "to_validate",
+       "author": "MICRO-PT77 (Claude Code, for E.D.)",
+       "date": "2026-12-19",
+       "transient": true
+      }
+     ]
+    },
+    "#doc_cross_section": {
+     "constant": "Cross-section micrograph (Hirox KH8700)",
+     "node_type": "DocumentNode",
+     "is_linked_entity": true,
+     "link": false,
+     "notes": [
+      {
+       "text": "The cross-section seen with the digital microscope (Hirox KH8700) in the CyI presentation «Heritage science-based art historical investigation of the Derynia icon» (R. Moreau, S. Hermon et al.): the document of the ground (gypsum on canvas) and of the thin flesh layers. A document (paradata) of the strata it shows (has_documentation, value relations of the decoration record).",
+       "status": "certain",
+       "author": "MICRO-PT77 (Claude Code, for E.D.)",
+       "date": "2026-12-19"
+      }
+     ]
+    },
+    "#doc_ma_xrf": {
+     "constant": "MA-XRF elemental maps",
+     "node_type": "DocumentNode",
+     "is_linked_entity": true,
+     "link": false,
+     "notes": [
+      {
+       "text": "The macro-XRF maps of the Examination MA-XRF (Examinations.xml, sps_id 3): Hg and Fe of the original paint, Au of the gilding, Ba, Cd and Cr of the inpaint, Pb of the lead-white ground. The document of those strata; which map shows which stratum is to validate with CyI.",
+       "status": "to_validate",
+       "author": "MICRO-PT77 (Claude Code, for E.D.)",
+       "date": "2026-12-19",
+       "transient": true
+      }
+     ]
+    },
+    "#doc_ftir": {
+     "constant": "FTIR spectra",
+     "node_type": "DocumentNode",
+     "is_linked_entity": true,
+     "link": false,
+     "notes": [
+      {
+       "text": "The FTIR spectra of the Examination FTIR (Examinations.xml, sps_id 2): the binder and the gypsum of the ground. Which sample, which stratum: to validate with CyI.",
+       "status": "to_validate",
+       "author": "MICRO-PT77 (Claude Code, for E.D.)",
+       "date": "2026-12-19",
+       "transient": true
+      }
+     ]
+    },
+    "#doc_irr": {
+     "constant": "Infrared reflectography (Osiris)",
+     "node_type": "DocumentNode",
+     "is_linked_entity": true,
+     "link": false,
+     "notes": [
+      {
+       "text": "The infrared reflectography (Osiris) of the CyI presentation «Heritage science-based art historical investigation of the Derynia icon» (R. Moreau, S. Hermon et al.): the carbon underdrawing on the lead-white ground, under the original paint. The document of the upper preparation and of the drawing.",
+       "status": "to_validate",
+       "author": "MICRO-PT77 (Claude Code, for E.D.)",
        "date": "2026-12-19",
        "transient": true
       }
@@ -670,13 +857,20 @@
        "status": "certain",
        "author": "MICRO-PT72 (Claude Code, for E.D.)",
        "date": "2026-12-19"
+      },
+      {
+       "text": "The GILDING is a stratum too (US of the HC3), as the preparations and the paints: it lies on the red bole and the painted areas abut it (E.D., 19 Dec 2026, MICRO-PT77: «supporto ligneo, preparazioni, pittura originale, doratura, ritocchi/restauri come US dell'HC3»). The decision of PT72 (decorations stay UL) is closed for the Gilding.",
+       "status": "certain",
+       "author": "MICRO-PT77 (Claude Code, for E.D.)",
+       "date": "2026-12-19"
       }
      ],
      "class_by_value": {
       "Preparation - lower layer": "US",
       "Preparation - upper layer": "US",
       "Pictorial - original layer": "US",
-      "Pictorial - inpaint layer": "US"
+      "Pictorial - inpaint layer": "US",
+      "Gilding": "US"
      }
     },
     "Description": {
@@ -874,6 +1068,13 @@
      "author": "MICRO-PT72 (Claude Code, for E.D.)",
      "date": "2026-12-19",
      "transient": true
+    },
+    {
+     "text": "The stratigraphy of the icon, proposal of MICRO-PT77 (to discuss with Valentina Vassallo and Sorin Hermon): wooden support ← canvas ← gypsum ground ← red bole ← gilding, and gypsum ← lead-white ground ← original paint ← inpaint (filling the losses); the support, the canvas, the bole, the losses, the two epochs and the documents of the analyses are stated by the object record (constants), the relations here (value_relations, mapping grammar 1.6). The relations the data say are certain, the others to_validate. See brain/progetti/stratigraph/design/em-tavolo-valentina-derynia-20261219.md, «The stratigraphy of the icon — proposal».",
+     "status": "to_validate",
+     "author": "MICRO-PT77 (Claude Code, for E.D.)",
+     "date": "2026-12-19",
+     "transient": true
     }
    ],
    "value_relations": [
@@ -901,6 +1102,12 @@
        "author": "MICRO-PT72 (Claude Code, for E.D.)",
        "date": "2026-12-19",
        "transient": true
+      },
+      {
+       "text": "the CyI presentation «Heritage science-based art historical investigation of the Derynia icon» (R. Moreau, S. Hermon et al.): the drawing is laid on the lead-white ground, then the paint (flesh: brown ochre, then cinnabar and lead white, ~25 µm): the original paint lies on the upper preparation.",
+       "status": "certain",
+       "author": "MICRO-PT77 (Claude Code, for E.D.)",
+       "date": "2026-12-19"
       }
      ]
     },
@@ -913,6 +1120,322 @@
        "text": "The inpaint lies on the original paint (a retouch); where it fills a loss it may lie on the preparation too — to validate with CyI.",
        "status": "to_validate",
        "author": "MICRO-PT72 (Claude Code, for E.D.)",
+       "date": "2026-12-19",
+       "transient": true
+      }
+     ]
+    },
+    {
+     "source": "Canvas",
+     "target": "Wooden support (pine panel)",
+     "edge_type": "overlies",
+     "notes": [
+      {
+       "text": "The canvas is glued on the wooden panel (the cross-section: gypsum on canvas, the panel below).",
+       "status": "certain",
+       "author": "MICRO-PT77 (Claude Code, for E.D.)",
+       "date": "2026-12-19"
+      }
+     ]
+    },
+    {
+     "source": "Preparation - lower layer",
+     "target": "Canvas",
+     "edge_type": "overlies",
+     "notes": [
+      {
+       "text": "The gypsum ground (lower preparation) lies on the canvas: the cross-section reads «Gypsum / Canvas».",
+       "status": "certain",
+       "author": "MICRO-PT77 (Claude Code, for E.D.)",
+       "date": "2026-12-19"
+      }
+     ]
+    },
+    {
+     "source": "Red bole (preparation of the gilding)",
+     "target": "Preparation - lower layer",
+     "edge_type": "overlies",
+     "notes": [
+      {
+       "text": "The red bole is laid on the gypsum where the gold goes (the presentation of CyI).",
+       "status": "certain",
+       "author": "MICRO-PT77 (Claude Code, for E.D.)",
+       "date": "2026-12-19"
+      }
+     ]
+    },
+    {
+     "source": "Gilding",
+     "target": "Red bole (preparation of the gilding)",
+     "edge_type": "overlies",
+     "notes": [
+      {
+       "text": "The gold leaves lie «on red preparation layer» (the description of the Gilding record).",
+       "status": "certain",
+       "author": "MICRO-PT77 (Claude Code, for E.D.)",
+       "date": "2026-12-19"
+      }
+     ]
+    },
+    {
+     "source": "Preparation - upper layer",
+     "target": "Red bole (preparation of the gilding)",
+     "edge_type": "abuts",
+     "notes": [
+      {
+       "text": "The lead-white ground is laid on the gypsum where the paint goes, beside the bole (the presentation: «at the same level, alternated»): the two abut. Which came first (bole and gold before the paint, as usual) is to validate.",
+       "status": "to_validate",
+       "author": "MICRO-PT77 (Claude Code, for E.D.)",
+       "date": "2026-12-19",
+       "transient": true
+      }
+     ]
+    },
+    {
+     "source": "Losses of the original paint",
+     "target": "Pictorial - original layer",
+     "edge_type": "cuts",
+     "notes": [
+      {
+       "text": "The losses cut the original paint (hypothesis: the presentation speaks of «filling gaps»).",
+       "status": "to_validate",
+       "author": "MICRO-PT77 (Claude Code, for E.D.)",
+       "date": "2026-12-19",
+       "transient": true
+      }
+     ]
+    },
+    {
+     "source": "Pictorial - inpaint layer",
+     "target": "Losses of the original paint",
+     "edge_type": "fills",
+     "notes": [
+      {
+       "text": "The inpaint fills the losses (hypothesis; where it lies on sound paint the relation above, inpaint overlies original, holds).",
+       "status": "to_validate",
+       "author": "MICRO-PT77 (Claude Code, for E.D.)",
+       "date": "2026-12-19",
+       "transient": true
+      }
+     ]
+    },
+    {
+     "source": "Wooden support (pine panel)",
+     "target": "Painting of the icon (16th–17th century)",
+     "edge_type": "has_first_epoch",
+     "notes": [
+      {
+       "text": "A stratum of the making of the icon: its first epoch is the painting (dates to validate).",
+       "status": "to_validate",
+       "author": "MICRO-PT77 (Claude Code, for E.D.)",
+       "date": "2026-12-19",
+       "transient": true
+      }
+     ]
+    },
+    {
+     "source": "Canvas",
+     "target": "Painting of the icon (16th–17th century)",
+     "edge_type": "has_first_epoch",
+     "notes": [
+      {
+       "text": "A stratum of the making of the icon: its first epoch is the painting (dates to validate).",
+       "status": "to_validate",
+       "author": "MICRO-PT77 (Claude Code, for E.D.)",
+       "date": "2026-12-19",
+       "transient": true
+      }
+     ]
+    },
+    {
+     "source": "Preparation - lower layer",
+     "target": "Painting of the icon (16th–17th century)",
+     "edge_type": "has_first_epoch",
+     "notes": [
+      {
+       "text": "A stratum of the making of the icon: its first epoch is the painting (dates to validate).",
+       "status": "to_validate",
+       "author": "MICRO-PT77 (Claude Code, for E.D.)",
+       "date": "2026-12-19",
+       "transient": true
+      }
+     ]
+    },
+    {
+     "source": "Preparation - upper layer",
+     "target": "Painting of the icon (16th–17th century)",
+     "edge_type": "has_first_epoch",
+     "notes": [
+      {
+       "text": "A stratum of the making of the icon: its first epoch is the painting (dates to validate).",
+       "status": "to_validate",
+       "author": "MICRO-PT77 (Claude Code, for E.D.)",
+       "date": "2026-12-19",
+       "transient": true
+      }
+     ]
+    },
+    {
+     "source": "Red bole (preparation of the gilding)",
+     "target": "Painting of the icon (16th–17th century)",
+     "edge_type": "has_first_epoch",
+     "notes": [
+      {
+       "text": "A stratum of the making of the icon: its first epoch is the painting (dates to validate).",
+       "status": "to_validate",
+       "author": "MICRO-PT77 (Claude Code, for E.D.)",
+       "date": "2026-12-19",
+       "transient": true
+      }
+     ]
+    },
+    {
+     "source": "Gilding",
+     "target": "Painting of the icon (16th–17th century)",
+     "edge_type": "has_first_epoch",
+     "notes": [
+      {
+       "text": "A stratum of the making of the icon: its first epoch is the painting (dates to validate).",
+       "status": "to_validate",
+       "author": "MICRO-PT77 (Claude Code, for E.D.)",
+       "date": "2026-12-19",
+       "transient": true
+      }
+     ]
+    },
+    {
+     "source": "Pictorial - original layer",
+     "target": "Painting of the icon (16th–17th century)",
+     "edge_type": "has_first_epoch",
+     "notes": [
+      {
+       "text": "A stratum of the making of the icon: its first epoch is the painting (dates to validate).",
+       "status": "to_validate",
+       "author": "MICRO-PT77 (Claude Code, for E.D.)",
+       "date": "2026-12-19",
+       "transient": true
+      }
+     ]
+    },
+    {
+     "source": "Pictorial - inpaint layer",
+     "target": "Recent restoration (20th century)",
+     "edge_type": "has_first_epoch",
+     "notes": [
+      {
+       "text": "The inpaint belongs to the recent restoration (modern pigments; date to validate).",
+       "status": "to_validate",
+       "author": "MICRO-PT77 (Claude Code, for E.D.)",
+       "date": "2026-12-19",
+       "transient": true
+      }
+     ]
+    },
+    {
+     "source": "Canvas",
+     "target": "Cross-section micrograph (Hirox KH8700)",
+     "edge_type": "has_documentation",
+     "notes": [
+      {
+       "text": "The cross-section shows the canvas.",
+       "status": "certain",
+       "author": "MICRO-PT77 (Claude Code, for E.D.)",
+       "date": "2026-12-19"
+      }
+     ]
+    },
+    {
+     "source": "Preparation - lower layer",
+     "target": "Cross-section micrograph (Hirox KH8700)",
+     "edge_type": "has_documentation",
+     "notes": [
+      {
+       "text": "The cross-section shows the gypsum ground.",
+       "status": "certain",
+       "author": "MICRO-PT77 (Claude Code, for E.D.)",
+       "date": "2026-12-19"
+      }
+     ]
+    },
+    {
+     "source": "Pictorial - original layer",
+     "target": "Cross-section micrograph (Hirox KH8700)",
+     "edge_type": "has_documentation",
+     "notes": [
+      {
+       "text": "The cross-section measured the flesh layers (~25 µm): which sample, to validate.",
+       "status": "to_validate",
+       "author": "MICRO-PT77 (Claude Code, for E.D.)",
+       "date": "2026-12-19",
+       "transient": true
+      }
+     ]
+    },
+    {
+     "source": "Preparation - lower layer",
+     "target": "FTIR spectra",
+     "edge_type": "has_documentation",
+     "notes": [
+      {
+       "text": "FTIR on the ground (gypsum, binder): which sample, to validate.",
+       "status": "to_validate",
+       "author": "MICRO-PT77 (Claude Code, for E.D.)",
+       "date": "2026-12-19",
+       "transient": true
+      }
+     ]
+    },
+    {
+     "source": "Preparation - upper layer",
+     "target": "Infrared reflectography (Osiris)",
+     "edge_type": "has_documentation",
+     "notes": [
+      {
+       "text": "The IRR shows the carbon underdrawing on the lead-white ground.",
+       "status": "to_validate",
+       "author": "MICRO-PT77 (Claude Code, for E.D.)",
+       "date": "2026-12-19",
+       "transient": true
+      }
+     ]
+    },
+    {
+     "source": "Pictorial - original layer",
+     "target": "MA-XRF elemental maps",
+     "edge_type": "has_documentation",
+     "notes": [
+      {
+       "text": "The MA-XRF maps of the original pigments (Hg, Fe, Cu, Pb).",
+       "status": "to_validate",
+       "author": "MICRO-PT77 (Claude Code, for E.D.)",
+       "date": "2026-12-19",
+       "transient": true
+      }
+     ]
+    },
+    {
+     "source": "Pictorial - inpaint layer",
+     "target": "MA-XRF elemental maps",
+     "edge_type": "has_documentation",
+     "notes": [
+      {
+       "text": "The MA-XRF maps of the inpaint pigments (Ba, Cd, Cr).",
+       "status": "to_validate",
+       "author": "MICRO-PT77 (Claude Code, for E.D.)",
+       "date": "2026-12-19",
+       "transient": true
+      }
+     ]
+    },
+    {
+     "source": "Gilding",
+     "target": "MA-XRF elemental maps",
+     "edge_type": "has_documentation",
+     "notes": [
+      {
+       "text": "The MA-XRF map of the gold (Au).",
+       "status": "to_validate",
+       "author": "MICRO-PT77 (Claude Code, for E.D.)",
        "date": "2026-12-19",
        "transient": true
       }
@@ -2097,10 +2620,10 @@
   }
  ],
  "_validated_against": {
-  "s3dgraphy": "1.6.0.dev200",
-  "schema_version": "1.5",
-  "node_datamodel": "1.6.81",
-  "connections_datamodel": "1.6.76",
+  "s3dgraphy": "1.6.0.dev202",
+  "schema_version": "1.6",
+  "node_datamodel": "1.6.82",
+  "connections_datamodel": "1.6.77",
   "on": "2026-12-19"
  }
 }

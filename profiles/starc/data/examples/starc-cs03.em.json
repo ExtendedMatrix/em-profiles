@@ -5,11 +5,11 @@
   "schema_version": 3,
   "generator": {
    "tool": "example of the starc package: STARC CS03 imported with mappings/starc_cs03.json",
-   "version": "0.3.0"
+   "version": "0.4.0"
   },
   "datamodel_versions": {
-   "nodes": "1.6.81",
-   "connections": "1.6.76",
+   "nodes": "1.6.82",
+   "connections": "1.6.77",
    "qualia": "1.6.29"
   },
   "ontology_versions": {
@@ -26,7 +26,7 @@
   "profiles": [
    {
     "iri": "https://w3id.org/extendedmatrix/profile/starc",
-    "version": "0.3.0"
+    "version": "0.4.0"
    }
   ]
  },

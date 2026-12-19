@@ -1,6 +1,6 @@
 # STARC · The Cyprus Institute
 
-*For Valentina Vassallo and Sorin Hermon (The Cyprus Institute). Version 0.3.0, 19 December 2026.*
+*For Valentina Vassallo and Sorin Hermon (The Cyprus Institute). Version 0.4.0, 19 December 2026.*
 
 This package brings the XML records of The Cyprus Institute into an Extended
 Matrix graph: the **STARC** records (case study CS03) and the eight files of
@@ -28,7 +28,16 @@ nothing is written back to it.
   the HC4 it carries by HP5, its 3D model (HC8) by HP21 and its digital twin
   (HC2) by HP1. The icon's **strata** (lower and upper preparation, original
   paint, inpaint) are **US**, parts of the HC3, with their relations
-  (*overlies*); the **decorations** (gilding) stay **UL** (E25). Everything else
+  (*overlies*). Since 0.4.0 the **gilding** is a US too, and the mapping
+  proposes the whole **stratigraphy of the icon** (to discuss with you): the
+  wooden support, the canvas, the red bole and the losses of the original
+  paint are stated by the mapping, the two epochs (the painting, 1500–1699;
+  the recent restoration, 1900–1999) carry their dates, and the documents of
+  the analyses (cross-section, MA-XRF maps, FTIR, IRR) document the strata
+  they show. What your data say is *certain*; the rest is *to validate*. The
+  narrative the HC4 has (the DLN Narrative «The orthodox story of Nativity»,
+  HP2) and its narration («Theological Narration of Nativity», HP4) are
+  stated as in Fig. 11, *to validate*. Everything else
   becomes a **CIDOC entity** of its own class, drawn with the glyph of its CIDOC
   family. Where the records are silent (the E12, the HC4, the HC8, the HC2, the
   appellation «Nativity», the type «other») the mapping states the value, as

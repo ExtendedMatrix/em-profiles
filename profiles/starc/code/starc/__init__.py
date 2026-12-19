@@ -4,7 +4,10 @@
 physical object beside the heritage entity, strata as US, measures, records
 linked across files by key, mapping grammar 1.4); 0.3.0 (MICRO-PT75, 19 Dec 2026:
 the icon as ECHOES D7.1 Fig. 11 draws it — one HC3, its E12 production, HC4,
-HC8, HC2, identifiers E42/E41, mapping grammar 1.5). The package's weight is in its DATA: the
+HC8, HC2, identifiers E42/E41, mapping grammar 1.5); 0.4.0 (MICRO-PT77, 19 Dec
+2026: the DLN narrative and narration of Fig. 11, the stratigraphy of the icon
+proposed — support, canvas, bole, gilding as US, losses, two dated epochs, the
+documents of the analyses — mapping grammar 1.6). The package's weight is in its DATA: the
 import mappings of STARC CS03 and of the eight XMLs of the Derynia use case,
 standardised on CIDOC (s3Dgraphy's mapping grammar 1.3: packages of records,
 linked entities, repeated siblings, notes), and the vocabularies of the terms
@@ -23,7 +26,7 @@ The import is s3Dgraphy's (``api.mapping_apply``), never rewritten here: the
 reader of an XML is the core's, the mapping is data.
 """
 
-__version__ = "0.3.0"
+__version__ = "0.4.0"
 
 _ctx = None
 

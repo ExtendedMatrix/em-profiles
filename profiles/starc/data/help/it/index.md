@@ -1,6 +1,6 @@
 # STARC · The Cyprus Institute
 
-*Versione 0.3.0, 19 dicembre 2026.*
+*Versione 0.4.0, 19 dicembre 2026.*
 
 Il pacchetto porta nel grafo di Extended Matrix le schede XML del Cyprus
 Institute: le schede **STARC** (caso di studio CS03) e gli otto file del caso
@@ -23,8 +23,17 @@ strumenti, i luoghi, gli enti e la valutazione). L'XML è solo letto.
   Icon of Nativity», con data, luogo e autori) per P108, l'HC4 che porta per
   HP5, il modello 3D (HC8) per HP21 e il gemello digitale (HC2) per HP1. Gli
   **strati** dell'icona (preparazione inferiore e superiore, pittura originale,
-  ritocco) sono **US**, parti dell'HC3, con i loro rapporti (*copre*); le
-  **decorazioni** (doratura) restano **UL** (E25). Il resto diventa
+  ritocco) sono **US**, parti dell'HC3, con i loro rapporti (*copre*). Dalla
+  0.4.0 anche la **doratura** è una US, e il mapping propone l'intera
+  **stratigrafia dell'icona** (da discutere con il CyI): il supporto ligneo, la
+  tela, il bolo rosso e le lacune della pittura originale li dichiara il
+  mapping, le due epoche (la pittura, 1500–1699; il restauro recente,
+  1900–1999) hanno le loro date, e i documenti delle analisi (sezione
+  stratigrafica, mappe MA-XRF, FTIR, IRR) documentano gli strati che mostrano.
+  Ciò che i dati dicono è *certo*; il resto è *da validare*. La narrativa
+  dell'HC4 (la Narrative DLN «The orthodox story of Nativity», HP2) e la sua
+  narrazione («Theological Narration of Nativity», HP4) sono dichiarate come
+  nella Fig. 11, *da validare*. Il resto diventa
   un'**entità CIDOC** della sua classe, disegnata con il glifo della sua
   famiglia. Dove i record tacciono (l'E12, l'HC4, l'HC8, l'HC2, la
   denominazione «Nativity», il tipo «other») il mapping dichiara il valore, come
