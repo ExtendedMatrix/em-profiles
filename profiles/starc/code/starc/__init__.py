@@ -12,7 +12,7 @@ the term of their position as definition, the bole its water-gilding technique �
 pictorial units of Derynia, the brush of visual rules 1.6.73); 0.4.2 (MICRO-PT81, E.D. 19 Dec 2026: the
 pictorial layers carry the EM quale layer_nature «pictorial» — the core rule reads only the
 EM term, the STARC terms stay here, aligned to it); 0.4.3 (MICRO-PT82, E.D. 19 Dec 2026: the wooden
-support and the canvas carry layer_nature «support», the seventh EM term). The package's weight is in its DATA: the
+support and the canvas carry layer_nature «support», the seventh EM term); 0.4.4 (MICRO-PT85, E.D. 19 Dec 2026: the nine mappings stamped with s3Dgraphy's mapping grammar 1.8, contents unchanged). The package's weight is in its DATA: the
 import mappings of STARC CS03 and of the eight XMLs of the Derynia use case,
 standardised on CIDOC (s3Dgraphy's mapping grammar 1.3: packages of records,
 linked entities, repeated siblings, notes), and the vocabularies of the terms
@@ -31,7 +31,7 @@ The import is s3Dgraphy's (``api.mapping_apply``), never rewritten here: the
 reader of an XML is the core's, the mapping is data.
 """
 
-__version__ = "0.4.3"
+__version__ = "0.4.4"
 
 _ctx = None
 
