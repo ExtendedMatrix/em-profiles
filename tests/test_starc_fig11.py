@@ -182,3 +182,33 @@ def test_every_residual_says_why():
     for r in EXPECTED["residuals"]:
         assert r.get("reason") and len(r["reason"]) > 20, r
         assert r["where"] in ("graph+rdf", "rdf-label", "graph", "rdf"), r
+
+
+# ── MICRO-PT81 (E.D., 19 Dec 2026) · the nature of the layer, an EM quale ────
+
+NATURE = "https://w3id.org/extendedmatrix/vocab/layer-nature/pictorial"
+
+
+def test_pt81_the_mapping_aligns_the_starc_positions_to_the_em_term():
+    """The five positions of a painted icon (STARC terms, here) are aligned to
+    the EM term pictorial of the quale layer_nature; the core lists none."""
+    m = json.loads(MAPPING.read_text(encoding="utf-8"))
+    col = m["records"][1]["column_mappings"]["LayerNature"]
+    assert col["property_name"] == "layer_nature" and col["source_path"] == "DecorationPosition"
+    terms = col["value_terms"]["terms"]
+    assert set(terms) == {"Preparation - lower layer", "Preparation - upper layer",
+                          "Pictorial - original layer", "Pictorial - inpaint layer", "Gilding"}
+    assert {t["concept"] for t in terms.values()} == {NATURE}
+    bole = m["records"][0]["column_mappings"]["#stratum_bole_nature"]
+    assert bole["link"] is False and bole["value_terms"]["quale"] == "layer_nature"
+
+
+def test_pt81_the_bole_is_pictorial_the_support_and_the_canvas_are_not(produced):
+    g, _rdf = produced
+    from s3dgraphy.pictorial import is_pictorial
+    units = {n.name: n.node_id for n in g.nodes if n.node_type == "US"}
+    assert is_pictorial(g, units["Red bole (preparation of the gilding)"])
+    assert not is_pictorial(g, units["Wooden support (pine panel)"])
+    assert not is_pictorial(g, units["Canvas"])
+    # one bole, its nature a property beside its technique (no second stratum)
+    assert sum(1 for n in g.nodes if n.name == "Red bole (preparation of the gilding)") == 1

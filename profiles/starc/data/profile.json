@@ -4,7 +4,7 @@
   "iri": "https://w3id.org/extendedmatrix/profile/starc",
   "name": "starc",
   "prefix": "starc",
-  "version": "0.4.1",
+  "version": "0.4.2",
   "lifecycle": "proposed",
   "title": {
     "it": "STARC · The Cyprus Institute: le schede XML in Extended Matrix",
@@ -37,7 +37,7 @@
   "datamodel_checked": {
     "nodes": "1.6.82",
     "connections": "1.6.78",
-    "qualia": "1.6.30"
+    "qualia": "1.6.31"
   },
   "requires": {
     "core": {

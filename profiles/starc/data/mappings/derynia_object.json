@@ -1,6 +1,6 @@
 {
  "name": "derynia_object",
- "version": "0.4.1",
+ "version": "0.4.2",
  "description": "Derynia use case (The Cyprus Institute) · Object1.xml — the icon of the Nativity, its dimensions, decorations and markings. One package, one XML.",
  "source_settings": {
   "format_type": "xml"
@@ -727,7 +727,7 @@
      },
      "notes": [
       {
-       "text": "The bole is the preparation of a WATER GILDING (the gold leaf laid with water on the bole, the Gilding record's technique): its construction_technique is that term (starc.types). It makes the bole a PICTORIAL unit, the brush in the corner of the US (visual rules 1.6.73, variant US:pictorial; E.D., 19 Dec 2026, MICRO-PT79).",
+       "text": "The bole is the preparation of a WATER GILDING (the gold leaf laid with water on the bole, the Gilding record's technique): its construction_technique is that term (starc.types). It makes the bole a PICTORIAL unit, the brush in the corner of the US (visual rules 1.6.73, variant US:pictorial; E.D., 19 Dec 2026, MICRO-PT79). — MICRO-PT81 (E.D., 19 Dec 2026): the brush is no longer drawn from this STARC term but from the EM quale layer_nature the mapping writes beside it (#stratum_bole_nature); the term stays as the source's.",
        "status": "certain",
        "author": "MICRO-PT79 (Claude Code, for E.D.)",
        "date": "2026-12-19"
@@ -739,6 +739,32 @@
        "date": "2026-12-19"
       }
      ]
+    },
+    "#stratum_bole_nature": {
+     "constant": "Red bole (preparation of the gilding)",
+     "node_type": "US",
+     "is_linked_entity": true,
+     "link": false,
+     "notes": [
+      {
+       "text": "The NATURE OF THE LAYER of the red bole: pictorial (the EM quale layer_nature, em_qualia_types 1.6.31, term https://w3id.org/extendedmatrix/vocab/layer-nature/pictorial). The bole is the preparation of the water gilding: a layer of the painting. `link: false` and the same constant as #stratum_bole: the column finds the stratum made above (by its name) and only adds the property; its construction technique (water gilding, a STARC term) stays as it is. It is what draws the brush in the corner of the US (visual rules 1.6.74, US:pictorial; E.D., 19 Dec 2026, MICRO-PT81: «i termini STARC restano nel mapping, non nel core»).",
+       "author": "MICRO-PT81 (Claude Code, for E.D.)",
+       "date": "2026-12-19",
+       "status": "certain"
+      }
+     ],
+     "value_terms": {
+      "vocabulary": "em-layer-nature",
+      "version": "1.6.31",
+      "quale": "layer_nature",
+      "terms": {
+       "Red bole (preparation of the gilding)": {
+        "concept": "https://w3id.org/extendedmatrix/vocab/layer-nature/pictorial",
+        "label": "Pictorial",
+        "lang": "en"
+       }
+      }
+     }
     },
     "#stratum_losses": {
      "constant": "Losses of the original paint",
@@ -988,7 +1014,7 @@
      "source_path": "DecorationPosition",
      "notes": [
       {
-       "text": "The DEFINITION of each layer of the icon is the term of its position in the CyI list (DecorationPosition, starc.types): what the unit is — a lower or upper preparation, the original paint, the inpaint, the gilding. A property definition with its term (node datamodel PropertyNode definition, data.concept), no field in data. It is what makes the preparations recognisable as PICTORIAL units (their DecorationType is empty in Object1.xml): the brush in the corner of the US, visual rules 1.6.73, variant US:pictorial (E.D., 19 Dec 2026, MICRO-PT79: «a Derynia sono pittoriche le preparazioni, il bolo, la doratura, la pittura originale e i ritocchi; il supporto ligneo e la tela restano US semplici»).",
+       "text": "The DEFINITION of each layer of the icon is the term of its position in the CyI list (DecorationPosition, starc.types): what the unit is — a lower or upper preparation, the original paint, the inpaint, the gilding. A property definition with its term (node datamodel PropertyNode definition, data.concept), no field in data. It is what makes the preparations recognisable as PICTORIAL units (their DecorationType is empty in Object1.xml): the brush in the corner of the US, visual rules 1.6.73, variant US:pictorial (E.D., 19 Dec 2026, MICRO-PT79: «a Derynia sono pittoriche le preparazioni, il bolo, la doratura, la pittura originale e i ritocchi; il supporto ligneo e la tela restano US semplici»). — MICRO-PT81 (E.D., 19 Dec 2026): the brush is no longer drawn from this STARC term but from the EM quale layer_nature the mapping writes beside it (LayerNature); the term stays as the source's.",
        "status": "certain",
        "author": "MICRO-PT79 (Claude Code, for E.D.)",
        "date": "2026-12-19"
@@ -1022,6 +1048,49 @@
        "Gilding": {
         "concept": "https://w3id.org/extendedmatrix/profile/starc/vocab/types/decorationposition/gilding",
         "label": "Gilding",
+        "lang": "en"
+       }
+      }
+     }
+    },
+    "LayerNature": {
+     "source_path": "DecorationPosition",
+     "notes": [
+      {
+       "text": "The NATURE OF THE LAYER of each decoration of the icon, read from its position in the CyI list (DecorationPosition): the five positions of a painted icon — the lower and upper preparations, the original paint, the inpaint, the gilding — are PICTORIAL layers, the EM term of the quale layer_nature (em_qualia_types 1.6.31). The value stays the source's word (the position), data.concept the EM term: the STARC terms stay here, aligned to the language, and the core rule US:pictorial reads only the EM term (visual rules 1.6.74; E.D., 19 Dec 2026, MICRO-PT81). The wooden support and the canvas are not decorations: they carry no nature and stay plain US.",
+       "author": "MICRO-PT81 (Claude Code, for E.D.)",
+       "date": "2026-12-19",
+       "status": "certain"
+      }
+     ],
+     "property_name": "layer_nature",
+     "value_terms": {
+      "vocabulary": "em-layer-nature",
+      "version": "1.6.31",
+      "terms": {
+       "Preparation - lower layer": {
+        "concept": "https://w3id.org/extendedmatrix/vocab/layer-nature/pictorial",
+        "label": "Pictorial",
+        "lang": "en"
+       },
+       "Preparation - upper layer": {
+        "concept": "https://w3id.org/extendedmatrix/vocab/layer-nature/pictorial",
+        "label": "Pictorial",
+        "lang": "en"
+       },
+       "Pictorial - original layer": {
+        "concept": "https://w3id.org/extendedmatrix/vocab/layer-nature/pictorial",
+        "label": "Pictorial",
+        "lang": "en"
+       },
+       "Pictorial - inpaint layer": {
+        "concept": "https://w3id.org/extendedmatrix/vocab/layer-nature/pictorial",
+        "label": "Pictorial",
+        "lang": "en"
+       },
+       "Gilding": {
+        "concept": "https://w3id.org/extendedmatrix/vocab/layer-nature/pictorial",
+        "label": "Pictorial",
         "lang": "en"
        }
       }

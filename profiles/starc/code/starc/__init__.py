@@ -9,7 +9,9 @@ HC8, HC2, identifiers E42/E41, mapping grammar 1.5); 0.4.0 (MICRO-PT77, 19 Dec
 proposed — support, canvas, bole, gilding as US, losses, two dated epochs, the
 documents of the analyses — mapping grammar 1.6); 0.4.1 (MICRO-PT79, 19 Dec 2026: the layers of the icon carry
 the term of their position as definition, the bole its water-gilding technique — the
-pictorial units of Derynia, the brush of visual rules 1.6.73). The package's weight is in its DATA: the
+pictorial units of Derynia, the brush of visual rules 1.6.73); 0.4.2 (MICRO-PT81, E.D. 19 Dec 2026: the
+pictorial layers carry the EM quale layer_nature «pictorial» — the core rule reads only the
+EM term, the STARC terms stay here, aligned to it). The package's weight is in its DATA: the
 import mappings of STARC CS03 and of the eight XMLs of the Derynia use case,
 standardised on CIDOC (s3Dgraphy's mapping grammar 1.3: packages of records,
 linked entities, repeated siblings, notes), and the vocabularies of the terms
@@ -28,7 +30,7 @@ The import is s3Dgraphy's (``api.mapping_apply``), never rewritten here: the
 reader of an XML is the core's, the mapping is data.
 """
 
-__version__ = "0.4.1"
+__version__ = "0.4.2"
 
 _ctx = None
 
