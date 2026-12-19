@@ -69,7 +69,7 @@ def test_every_mapping_holds_the_contract_and_says_its_doubts(name):
     # every column of every record carries a note (its state on the desk)
     cols = [(w, e) for w, c, e in entries(m) if ".column_mappings." in w]
     assert cols and all(notes_of(e) for _w, e in cols), [w for w, e in cols if not notes_of(e)]
-    assert m["_validated_against"]["schema_version"] >= "1.3"
+    assert m["_validated_against"]["schema_version"] >= "1.4"
 
 
 def test_the_decorations_of_derynia_are_e25_not_e26():
@@ -78,6 +78,9 @@ def test_the_decorations_of_derynia_are_e25_not_e26():
     col = dec["column_mappings"]["DecorationPosition"]
     assert col["cidoc"] == "crm:E25_Human-Made_Feature"
     assert any("E26" in n["text"] and n["status"] == "to_validate" for n in col["notes"])
+    # the strata are US by value (PT72, decision 2); the gilding stays UL
+    assert set(col["class_by_value"].values()) == {"US"}
+    assert "Gilding" not in col["class_by_value"]
 
 
 def test_a_file_is_recognised_by_its_records():
@@ -154,8 +157,12 @@ def test_derynia_reads_the_repeated_siblings_and_the_e25(session):
     assert mats == ["Lead white", "Red ochre"]
     conds = sorted(n.name for n in g.nodes if getattr(n, "node_type", "") == "crm:E3_Condition_State")
     assert conds == ["Craqueleurs", "Yellowish varnish aging"]
+    # a stratum of the icon is a US of the object (PT72, decision 2), not a UL
     dec = next(n for n in g.nodes if n.name == "Pictorial - original layer")
-    assert dec.node_type == "UL"
+    assert dec.node_type == "US"
+    # the icon: a heritage entity and, beside it, the physical object (PT72, decision 1)
+    obj = [n for n in g.nodes if n.name == "Test icon"]
+    assert sorted(n.node_type for n in obj) == ["SF", "heritage_entity"], [n.node_type for n in obj]
     # the materials on the package's vocabulary (value_terms → data.concept)
     concepts = _concepts(g)
     assert "https://w3id.org/extendedmatrix/profile/starc/vocab/materials/lead-white" in concepts

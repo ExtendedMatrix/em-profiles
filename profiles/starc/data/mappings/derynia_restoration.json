@@ -25,6 +25,92 @@
        "transient": true
       }
      ]
+    },
+    "IdentificationNumber": {
+     "source_path": "IdentificationNumber",
+     "is_key": true,
+     "notes": [
+      {
+       "text": "The record's id in CyI's system (Object/1, Examination/2, an IRI): the KEY the other files use (sps_id). Not a property of the thing: it is what a package over several files would join on.",
+       "status": "to_validate",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true,
+       "closed": "2026-12-19"
+      },
+      {
+       "text": "The record's KEY (mapping grammar 1.4, is_key): its stable identifier in the CyI database, written on the node as alternative_label; another file that cites this record by sps_id finds it by this key before its name (E.D., 19 Dec 2026, decision 5).",
+       "status": "certain",
+       "author": "MICRO-PT72 (Claude Code, for E.D.)",
+       "date": "2026-12-19"
+      }
+     ]
+    },
+    "Object": {
+     "source_path": "Object",
+     "cidoc": "crm:E19_Physical_Object",
+     "is_linked_entity": true,
+     "link_cidoc": "crm:P31_has_modified",
+     "key": {
+      "path": "Object/@sps_id",
+      "scope": "Object"
+     },
+     "notes": [
+      {
+       "text": "Holds '.../Object/1, Nativity'; not mapped yet.",
+       "status": "missing",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true,
+       "closed": "2026-12-19"
+      },
+      {
+       "text": "The restoration modified the object (P31, E11 → E18), cited by key.",
+       "status": "uncertain",
+       "author": "MICRO-PT72 (Claude Code, for E.D.)",
+       "date": "2026-12-19",
+       "transient": true
+      },
+      {
+       "text": "The record cited is recognised by its KEY (Object/<sps_id>, mapping grammar 1.4, key) before its name: the names of the two files may differ (E.D., 19 Dec 2026, decision 5).",
+       "status": "certain",
+       "author": "MICRO-PT72 (Claude Code, for E.D.)",
+       "date": "2026-12-19"
+      }
+     ]
+    },
+    "ConservationName": {
+     "source_path": "ConservationName",
+     "cidoc": "crm:E11_Modification",
+     "is_linked_entity": true,
+     "link_cidoc": "crm:P9i_forms_part_of",
+     "key": {
+      "path": "ConservationName/@sps_id",
+      "scope": "Conservation"
+     },
+     "notes": [
+      {
+       "text": "Holds '.../Conservation/2, Nativity icon conservation'; not mapped yet.",
+       "status": "missing",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true,
+       "closed": "2026-12-19"
+      },
+      {
+       "text": "The restoration is part of the conservation it names (P9i), cited by key.",
+       "status": "uncertain",
+       "author": "MICRO-PT72 (Claude Code, for E.D.)",
+       "date": "2026-12-19",
+       "transient": true
+      },
+      {
+       "text": "The record cited is recognised by its KEY (Conservation/<sps_id>, mapping grammar 1.4, key) before its name: the names of the two files may differ (E.D., 19 Dec 2026, decision 5).",
+       "status": "certain",
+       "author": "MICRO-PT72 (Claude Code, for E.D.)",
+       "date": "2026-12-19"
+      }
+     ]
     }
    }
   },
@@ -76,7 +162,7 @@
      "link_cidoc": "crm:P126_employed",
      "repeated": true,
      "value_terms": {
-      "vocabulary": "starc-materials",
+      "vocabulary": "starc.materials",
       "version": "0.1.0",
       "terms": {
        "Vermillion / cinnabar": {
@@ -177,40 +263,6 @@
   }
  ],
  "excluded_columns": {
-  "/root/RestorationWork/IdentificationNumber": {
-   "notes": [
-    {
-     "text": "The record's id in CyI's system (Object/1, Examination/2, an IRI): the KEY the other files use (sps_id). Not a property of the thing: it is what a package over several files would join on.",
-     "status": "to_validate",
-     "author": "MICRO-PT67 (Claude Code, for E.D.)",
-     "date": "2026-12-18",
-     "transient": true
-    }
-   ],
-   "hypothesis": "record_links by key across files (grammar: a package reads one XML)"
-  },
-  "/root/RestorationWork/ConservationName": {
-   "notes": [
-    {
-     "text": "Holds '.../Conservation/2, Nativity icon conservation'; not mapped yet.",
-     "status": "missing",
-     "author": "MICRO-PT67 (Claude Code, for E.D.)",
-     "date": "2026-12-18",
-     "transient": true
-    }
-   ]
-  },
-  "/root/RestorationWork/Object": {
-   "notes": [
-    {
-     "text": "Holds '.../Object/1, Nativity'; not mapped yet.",
-     "status": "missing",
-     "author": "MICRO-PT67 (Claude Code, for E.D.)",
-     "date": "2026-12-18",
-     "transient": true
-    }
-   ]
-  },
   "/root/RestorationWork/Annotation": {
    "notes": [
     {
@@ -446,13 +498,25 @@
    "status": "certain",
    "author": "MICRO-PT67 (Claude Code, for E.D.)",
    "date": "2026-12-18"
+  },
+  {
+   "text": "Round 4 (19 Dec 2026, MICRO-PT72, E.D., 19 Dec 2026, decision 5): the records are recognised across files by their key (IdentificationNumber, is_key) before their name; a reference by sps_id names its record by key.",
+   "status": "certain",
+   "author": "MICRO-PT72 (Claude Code, for E.D.)",
+   "date": "2026-12-19"
+  },
+  {
+   "text": "The package's vocabularies are named as the vocabulary manager installs them (starc.types, starc.materials, starc.condition: <package>.<file>), the ids the mapper writes when a term is chosen with «Terms…» (MICRO-PT72).",
+   "status": "certain",
+   "author": "MICRO-PT72 (Claude Code, for E.D.)",
+   "date": "2026-12-19"
   }
  ],
  "_validated_against": {
-  "s3dgraphy": "1.6.0.dev197",
-  "schema_version": "1.3",
-  "node_datamodel": "1.6.78",
-  "connections_datamodel": "1.6.73",
-  "on": "2026-12-18"
+  "s3dgraphy": "1.6.0.dev198",
+  "schema_version": "1.4",
+  "node_datamodel": "1.6.79",
+  "connections_datamodel": "1.6.75",
+  "on": "2026-12-19"
  }
 }

@@ -14,7 +14,7 @@
    "column_mappings": {
     "ObjectIdentification/MainObjectName": {
      "source_path": "ObjectIdentification/MainObjectName",
-     "cidoc": "hdto:HC1_Heritage_Entity",
+     "cidoc": "crm:E19_Physical_Object",
      "is_id": true,
      "notes": [
       {
@@ -22,6 +22,55 @@
        "status": "certain",
        "author": "MICRO-PT67 (Claude Code, for E.D.)",
        "date": "2026-12-18"
+      },
+      {
+       "text": "The icon as a MATERIAL thing: the movable object of the design table of 13 Dec — the EM Special Find (SF, crm:E19_Physical_Object) — carries the physical relations and the qualia of the icon. The heritage entity (HC1, E70) is a linked entity identified with it (E.D., 19 Dec 2026, decision 1).",
+       "status": "certain",
+       "author": "MICRO-PT72 (Claude Code, for E.D.)",
+       "date": "2026-12-19"
+      },
+      {
+       "text": "E.D. wrote «classe CIDOC E22 Human-Made Object»: the datamodel's movable object (SF) is E19; E22 (⊂ E19, E24) would be the narrower class of a human-made find. Kept on the SF as the datamodel offers it; asked of E.D. in the report of PT72.",
+       "status": "to_validate",
+       "author": "MICRO-PT72 (Claude Code, for E.D.)",
+       "date": "2026-12-19",
+       "transient": true,
+       "about": "cidoc"
+      }
+     ]
+    },
+    "ObjectIdentification/IdentificationNumber": {
+     "source_path": "ObjectIdentification/IdentificationNumber",
+     "is_key": true,
+     "notes": [
+      {
+       "text": "The record's id in CyI's system (Object/1, Examination/2, an IRI): the KEY the other files use (sps_id). Not a property of the thing: it is what a package over several files would join on.",
+       "status": "to_validate",
+       "author": "MICRO-PT67 (Claude Code, for E.D.)",
+       "date": "2026-12-18",
+       "transient": true,
+       "closed": "2026-12-19"
+      },
+      {
+       "text": "The record's KEY (mapping grammar 1.4, is_key): its stable identifier in the CyI database, written on the node as alternative_label; another file that cites this record by sps_id finds it by this key before its name (E.D., 19 Dec 2026, decision 5).",
+       "status": "certain",
+       "author": "MICRO-PT72 (Claude Code, for E.D.)",
+       "date": "2026-12-19"
+      }
+     ]
+    },
+    "ObjectIdentification/MainObjectName#heritage": {
+     "source_path": "ObjectIdentification/MainObjectName",
+     "cidoc": "hdto:HC1_Heritage_Entity",
+     "is_linked_entity": true,
+     "link_edge_type": "identified_with",
+     "link_reverse": true,
+     "notes": [
+      {
+       "text": "The heritage entity (HC1, E70): the recognition of the icon as heritage, with no physical property and no has_property; it is IDENTIFIED WITH the object (identified_with, HC1 → SF, connections 1.6.75; link_reverse, grammar 1.4). Found by name: the valuation (Derynia-Valuation.xml) names the same HC1 (E.D., 19 Dec 2026, decision 1).",
+       "status": "certain",
+       "author": "MICRO-PT72 (Claude Code, for E.D.)",
+       "date": "2026-12-19"
       }
      ]
     },
@@ -49,6 +98,12 @@
        "author": "MICRO-PT67 (Claude Code, for E.D.)",
        "date": "2026-12-18",
        "transient": true
+      },
+      {
+       "text": "On the object (SF): has_property is allowed there, no longer a generic connection from the HC1 (E.D., 19 Dec 2026, decision 1).",
+       "status": "certain",
+       "author": "MICRO-PT72 (Claude Code, for E.D.)",
+       "date": "2026-12-19"
       }
      ]
     },
@@ -64,22 +119,37 @@
        "author": "MICRO-PT67 (Claude Code, for E.D.)",
        "date": "2026-12-18",
        "transient": true,
-       "about": "link_cidoc"
+       "about": "link_cidoc",
+       "closed": "2026-12-19"
       },
       {
        "text": "Organizations.xml writes it «Bishopcry of Constantia and Ammochostos, Cyprus»: a typo in one of the two files makes two groups (round 2).",
        "status": "to_validate",
        "author": "MICRO-PT67 (Claude Code, for E.D.)",
        "date": "2026-12-18",
-       "transient": true
+       "transient": true,
+       "closed": "2026-12-19"
+      },
+      {
+       "text": "P49 has former or current keeper from the object (E19 ⊂ E18): a CIDOC relation, no longer generic.",
+       "status": "certain",
+       "author": "MICRO-PT72 (Claude Code, for E.D.)",
+       "date": "2026-12-19"
+      },
+      {
+       "text": "The record cited is recognised by its KEY (Organization/<sps_id>, mapping grammar 1.4, key) before its name: the names of the two files may differ (E.D., 19 Dec 2026, decision 5).",
+       "status": "certain",
+       "author": "MICRO-PT72 (Claude Code, for E.D.)",
+       "date": "2026-12-19"
       }
-     ]
+     ],
+     "key": {
+      "path": "ObjectIdentification/OriginatorOfReference/@sps_id",
+      "scope": "Organization"
+     }
     },
     "ObjectIdentification/ObjectKind": {
      "source_path": "ObjectIdentification/ObjectKind",
-     "cidoc": "crm:E55_Type",
-     "is_linked_entity": true,
-     "link_cidoc": "crm:P2_has_type",
      "notes": [
       {
        "text": "The kind of object, a type (E55) by P2.",
@@ -93,9 +163,28 @@
        "author": "MICRO-PT67 (Claude Code, for E.D.)",
        "date": "2026-12-18",
        "transient": true,
-       "request": "property"
+       "request": "property",
+       "closed": "2026-12-19"
+      },
+      {
+       "text": "The kind of object is the quale «type» (qualia 1.6.29): the source's word as value, the term of starc-types in data.concept — no E55 node that could not carry it (E.D., 19 Dec 2026, decision 3).",
+       "status": "certain",
+       "author": "MICRO-PT72 (Claude Code, for E.D.)",
+       "date": "2026-12-19"
       }
-     ]
+     ],
+     "property_name": "type",
+     "value_terms": {
+      "vocabulary": "starc.types",
+      "version": "0.1.0",
+      "terms": {
+       "Religious icon": {
+        "concept": "https://w3id.org/extendedmatrix/profile/starc/vocab/types/objectkind/religious-icon",
+        "label": "Religious icon",
+        "lang": "en"
+       }
+      }
+     }
     },
     "ObjectIdentification/MonumentOfOrigin/OtherMonument/MonumentName": {
      "source_path": "ObjectIdentification/MonumentOfOrigin/OtherMonument/MonumentName",
@@ -108,6 +197,14 @@
        "status": "uncertain",
        "author": "MICRO-PT67 (Claude Code, for E.D.)",
        "date": "2026-12-18",
+       "transient": true,
+       "about": "cidoc"
+      },
+      {
+       "text": "P53 from the object (E19 ⊂ E18) is now a CIDOC relation; whether the church is a place or an HC1 of its own stays open.",
+       "status": "uncertain",
+       "author": "MICRO-PT72 (Claude Code, for E.D.)",
+       "date": "2026-12-19",
        "transient": true,
        "about": "cidoc"
       }
@@ -140,6 +237,14 @@
        "author": "MICRO-PT67 (Claude Code, for E.D.)",
        "date": "2026-12-18",
        "transient": true
+      },
+      {
+       "text": "No EM edge and no CIDOC relation from the object to a resource file (P138i wants an E36 Visual Item, the file is a D1): still generic_connection.",
+       "status": "missing",
+       "author": "MICRO-PT72 (Claude Code, for E.D.)",
+       "date": "2026-12-19",
+       "transient": true,
+       "about": "link_cidoc"
       }
      ]
     },
@@ -150,7 +255,7 @@
      "link_cidoc": "crm:P44_has_condition",
      "repeated": true,
      "value_terms": {
-      "vocabulary": "starc-condition",
+      "vocabulary": "starc.condition",
       "version": "0.1.0",
       "terms": {
        "Craqueleurs": {
@@ -178,13 +283,51 @@
        "author": "MICRO-PT67 (Claude Code, for E.D.)",
        "date": "2026-12-18",
        "transient": true,
-       "about": "link_cidoc"
+       "about": "link_cidoc",
+       "closed": "2026-12-19"
       },
       {
        "text": "Round 1 read only the first of the three GeneralCondition (Craqueleurs): `repeated` reads all.",
        "status": "certain",
        "author": "MICRO-PT67 (Claude Code, for E.D.)",
        "date": "2026-12-18"
+      },
+      {
+       "text": "P44 has condition from the object (E19 ⊂ E18): a CIDOC relation, no longer generic.",
+       "status": "certain",
+       "author": "MICRO-PT72 (Claude Code, for E.D.)",
+       "date": "2026-12-19"
+      }
+     ]
+    },
+    "ObjectIdentification/ObjectDimensions/Dimensions": {
+     "source_path": "ObjectIdentification/ObjectDimensions/Dimensions",
+     "measures": {
+      "name": "Dimension",
+      "value": "Value",
+      "unit": "MeasurementUnit",
+      "qualia": {
+       "Length": "length",
+       "Width": "width",
+       "Thickness": "thickness",
+       "Height": "height",
+       "Depth": "depth",
+       "Diameter": "diameter"
+      }
+     },
+     "notes": [
+      {
+       "text": "The dimensions of the icon: each <Dimensions> is ONE measure, sent to the dimension quale its name says (Length → length, Width → width, Thickness → thickness), the number as value and MeasurementUnit in data.unit (mapping grammar 1.4, measures; node datamodel 1.6.79). 34 × 23 × 6 cm arrive as three measures with their unit, on the object (E.D., 19 Dec 2026, decision 4).",
+       "status": "certain",
+       "author": "MICRO-PT72 (Claude Code, for E.D.)",
+       "date": "2026-12-19"
+      },
+      {
+       "text": "Dimension and MeasurementUnit are CyI list values (Dimension.xml, MeasurementUnit.xml): the names are mapped here, not their terms.",
+       "status": "uncertain",
+       "author": "MICRO-PT72 (Claude Code, for E.D.)",
+       "date": "2026-12-19",
+       "transient": true
       }
      ]
     },
@@ -198,6 +341,12 @@
        "author": "MICRO-PT67 (Claude Code, for E.D.)",
        "date": "2026-12-18",
        "transient": true
+      },
+      {
+       "text": "On the object (SF): has_property is allowed there, no longer a generic connection from the HC1 (E.D., 19 Dec 2026, decision 1).",
+       "status": "certain",
+       "author": "MICRO-PT72 (Claude Code, for E.D.)",
+       "date": "2026-12-19"
       }
      ]
     },
@@ -213,9 +362,26 @@
        "author": "MICRO-PT67 (Claude Code, for E.D.)",
        "date": "2026-12-18",
        "transient": true,
-       "request": "class"
+       "request": "class",
+       "closed": "2026-12-19"
+      },
+      {
+       "text": "P53 from the object (E19 ⊂ E18): a CIDOC relation, no longer generic.",
+       "status": "certain",
+       "author": "MICRO-PT72 (Claude Code, for E.D.)",
+       "date": "2026-12-19"
+      },
+      {
+       "text": "The record cited is recognised by its KEY (Location/<sps_id>, mapping grammar 1.4, key) before its name: the names of the two files may differ (E.D., 19 Dec 2026, decision 5).",
+       "status": "certain",
+       "author": "MICRO-PT72 (Claude Code, for E.D.)",
+       "date": "2026-12-19"
       }
-     ]
+     ],
+     "key": {
+      "path": "ObjectDetailedDocumentation/ObjectHistory/ObjectCreation/CreationPhase/CreationPlace/@sps_id",
+      "scope": "Location"
+     }
     },
     "ObjectDetailedDocumentation/ObjectHistory/ObjectCreation/CreationPhase/Creator/Organisation": {
      "source_path": "ObjectDetailedDocumentation/ObjectHistory/ObjectCreation/CreationPhase/Creator/Organisation",
@@ -227,6 +393,12 @@
        "author": "MICRO-PT67 (Claude Code, for E.D.)",
        "date": "2026-12-18",
        "transient": true
+      },
+      {
+       "text": "On the object (SF): has_property is allowed there, no longer a generic connection from the HC1 (E.D., 19 Dec 2026, decision 1).",
+       "status": "certain",
+       "author": "MICRO-PT72 (Claude Code, for E.D.)",
+       "date": "2026-12-19"
       }
      ]
     },
@@ -242,6 +414,12 @@
        "author": "MICRO-PT67 (Claude Code, for E.D.)",
        "date": "2026-12-18",
        "transient": true
+      },
+      {
+       "text": "P55 has current location from the object (E19 ⊂ E18): a CIDOC relation.",
+       "status": "certain",
+       "author": "MICRO-PT72 (Claude Code, for E.D.)",
+       "date": "2026-12-19"
       }
      ]
     },
@@ -258,8 +436,18 @@
        "author": "MICRO-PT67 (Claude Code, for E.D.)",
        "date": "2026-12-18",
        "transient": true
+      },
+      {
+       "text": "The record cited is recognised by its KEY (Examination/<sps_id>, mapping grammar 1.4, key) before its name: the names of the two files may differ (E.D., 19 Dec 2026, decision 5).",
+       "status": "certain",
+       "author": "MICRO-PT72 (Claude Code, for E.D.)",
+       "date": "2026-12-19"
       }
-     ]
+     ],
+     "key": {
+      "path": "ObjectDetailedDocumentation/ObjectHistory/ObjectExaminations/ObjectExamination/@sps_id",
+      "scope": "Examination"
+     }
     },
     "ObjectDetailedDocumentation/ObjectHistory/ObjectConservations/ObjectConservation": {
      "source_path": "ObjectDetailedDocumentation/ObjectHistory/ObjectConservations/ObjectConservation",
@@ -272,42 +460,28 @@
        "status": "missing",
        "author": "MICRO-PT67 (Claude Code, for E.D.)",
        "date": "2026-12-18",
-       "transient": true
+       "transient": true,
+       "closed": "2026-12-19"
+      },
+      {
+       "text": "P31i was modified by from the object (E19 ⊂ E18 ⊂ … the range of P31): a CIDOC relation.",
+       "status": "certain",
+       "author": "MICRO-PT72 (Claude Code, for E.D.)",
+       "date": "2026-12-19"
+      },
+      {
+       "text": "The record cited is recognised by its KEY (Conservation/<sps_id>, mapping grammar 1.4, key) before its name: the names of the two files may differ (E.D., 19 Dec 2026, decision 5).",
+       "status": "certain",
+       "author": "MICRO-PT72 (Claude Code, for E.D.)",
+       "date": "2026-12-19"
       }
-     ]
+     ],
+     "key": {
+      "path": "ObjectDetailedDocumentation/ObjectHistory/ObjectConservations/ObjectConservation/@sps_id",
+      "scope": "Conservation"
+     }
     }
    }
-  },
-  {
-   "key": "dimension",
-   "label": "Dimensions",
-   "record_path": "/root/Object/ObjectIdentification/ObjectDimensions/Dimensions",
-   "column_mappings": {
-    "Dimension": {
-     "source_path": "Dimension",
-     "cidoc": "crm:E54_Dimension",
-     "is_id": true,
-     "notes": [
-      {
-       "text": "One E54 per dimension, named by its kind (Length, Width, Thickness). Two objects in one file would share «Length»: the name should be the object's and the kind's together (a name template, which the XML importer lacks).",
-       "status": "uncertain",
-       "author": "MICRO-PT67 (Claude Code, for E.D.)",
-       "date": "2026-12-18",
-       "transient": true
-      }
-     ]
-    }
-   },
-   "notes": [
-    {
-     "text": "34 × 23 × 6 cm do not travel: Value and MeasurementUnit have no quale (P90/P91 on an E54). See the excluded columns.",
-     "status": "missing",
-     "author": "MICRO-PT67 (Claude Code, for E.D.)",
-     "date": "2026-12-18",
-     "transient": true,
-     "request": "property"
-    }
-   ]
   },
   {
    "key": "decoration",
@@ -325,9 +499,22 @@
        "author": "MICRO-PT67 (Claude Code, for E.D.)",
        "date": "2026-12-18",
        "transient": true,
-       "about": "cidoc"
+       "about": "cidoc",
+       "closed": "2026-12-19"
+      },
+      {
+       "text": "The STRATA of the icon (lower and upper preparation, original paint, inpaint) are US of the object, as the faces of the statues; the DECORATIONS stay UL (crm:E25_Human-Made_Feature): the class by value (mapping grammar 1.4, class_by_value) (E.D., 19 Dec 2026, decision 2).",
+       "status": "certain",
+       "author": "MICRO-PT72 (Claude Code, for E.D.)",
+       "date": "2026-12-19"
       }
-     ]
+     ],
+     "class_by_value": {
+      "Preparation - lower layer": "US",
+      "Preparation - upper layer": "US",
+      "Pictorial - original layer": "US",
+      "Pictorial - inpaint layer": "US"
+     }
     },
     "Description": {
      "source_path": "Description",
@@ -344,9 +531,6 @@
     },
     "DecorationType": {
      "source_path": "DecorationType",
-     "cidoc": "crm:E55_Type",
-     "is_linked_entity": true,
-     "link_cidoc": "crm:P2_has_type",
      "notes": [
       {
        "text": "Painting, Gilding: a type (E55) by P2.",
@@ -360,15 +544,36 @@
        "author": "MICRO-PT67 (Claude Code, for E.D.)",
        "date": "2026-12-18",
        "transient": true,
-       "request": "property"
+       "request": "property",
+       "closed": "2026-12-19"
+      },
+      {
+       "text": "The type of a decoration is the quale «type» with its starc-types term (E.D., 19 Dec 2026, decision 3).",
+       "status": "certain",
+       "author": "MICRO-PT72 (Claude Code, for E.D.)",
+       "date": "2026-12-19"
       }
-     ]
+     ],
+     "property_name": "type",
+     "value_terms": {
+      "vocabulary": "starc.types",
+      "version": "0.1.0",
+      "terms": {
+       "Painting": {
+        "concept": "https://w3id.org/extendedmatrix/profile/starc/vocab/types/decorationtype/painting",
+        "label": "Painting",
+        "lang": "en"
+       },
+       "Gilding": {
+        "concept": "https://w3id.org/extendedmatrix/profile/starc/vocab/types/decorationtype/gilding",
+        "label": "Gilding",
+        "lang": "en"
+       }
+      }
+     }
     },
     "DecorationTechnique": {
      "source_path": "DecorationTechnique",
-     "cidoc": "crm:E55_Type",
-     "is_linked_entity": true,
-     "link_cidoc": "crm:P32_used_general_technique",
      "notes": [
       {
        "text": "Tempera, Water gilding: P32 belongs to the activity that made the decoration (E7), not to the decoration: generic_connection.",
@@ -376,9 +581,33 @@
        "author": "MICRO-PT67 (Claude Code, for E.D.)",
        "date": "2026-12-18",
        "transient": true,
-       "about": "link_cidoc"
+       "about": "link_cidoc",
+       "closed": "2026-12-19"
+      },
+      {
+       "text": "The technique of a layer or decoration is the quale construction_technique (technical), with its starc-types term: P32 is the activity's, not the feature's, and fell to a generic connection.",
+       "status": "certain",
+       "author": "MICRO-PT72 (Claude Code, for E.D.)",
+       "date": "2026-12-19"
       }
-     ]
+     ],
+     "property_name": "construction_technique",
+     "value_terms": {
+      "vocabulary": "starc.types",
+      "version": "0.1.0",
+      "terms": {
+       "Tempera": {
+        "concept": "https://w3id.org/extendedmatrix/profile/starc/vocab/types/decorationtechnique/tempera",
+        "label": "Tempera",
+        "lang": "en"
+       },
+       "Water gilding": {
+        "concept": "https://w3id.org/extendedmatrix/profile/starc/vocab/types/decorationtechnique/water-gilding",
+        "label": "Water gilding",
+        "lang": "en"
+       }
+      }
+     }
     },
     "PaintingSurface/Materials": {
      "source_path": "PaintingSurface/Materials",
@@ -387,7 +616,7 @@
      "link_cidoc": "crm:P45_consists_of",
      "repeated": true,
      "value_terms": {
-      "vocabulary": "starc-materials",
+      "vocabulary": "starc.materials",
       "version": "0.1.0",
       "terms": {
        "Vermillion / cinnabar": {
@@ -475,6 +704,56 @@
      "status": "certain",
      "author": "MICRO-PT67 (Claude Code, for E.D.)",
      "date": "2026-12-18"
+    },
+    {
+     "text": "The stratigraphic relations the records say, as value_relations (grammar 1.4): lower ← upper preparation ← original paint ← inpaint. The gilding lies «on red preparation layer» (its description), a layer no record has: no relation invented (E.D., 19 Dec 2026, decision 2).",
+     "status": "to_validate",
+     "author": "MICRO-PT72 (Claude Code, for E.D.)",
+     "date": "2026-12-19",
+     "transient": true
+    }
+   ],
+   "value_relations": [
+    {
+     "source": "Preparation - upper layer",
+     "target": "Preparation - lower layer",
+     "edge_type": "overlies",
+     "notes": [
+      {
+       "text": "The upper preparation covers the lower one: the order the position names say.",
+       "status": "certain",
+       "author": "MICRO-PT72 (Claude Code, for E.D.)",
+       "date": "2026-12-19"
+      }
+     ]
+    },
+    {
+     "source": "Pictorial - original layer",
+     "target": "Preparation - upper layer",
+     "edge_type": "overlies",
+     "notes": [
+      {
+       "text": "The original paint lies on the upper preparation (the order of the names); whether it touches it everywhere is for the conservators.",
+       "status": "to_validate",
+       "author": "MICRO-PT72 (Claude Code, for E.D.)",
+       "date": "2026-12-19",
+       "transient": true
+      }
+     ]
+    },
+    {
+     "source": "Pictorial - inpaint layer",
+     "target": "Pictorial - original layer",
+     "edge_type": "overlies",
+     "notes": [
+      {
+       "text": "The inpaint lies on the original paint (a retouch); where it fills a loss it may lie on the preparation too — to validate with CyI.",
+       "status": "to_validate",
+       "author": "MICRO-PT72 (Claude Code, for E.D.)",
+       "date": "2026-12-19",
+       "transient": true
+      }
+     ]
     }
    ]
   },
@@ -515,20 +794,6 @@
  ],
  "record_links": [
   {
-   "source": "dimension",
-   "target": "object",
-   "by": "tree",
-   "cidoc": "crm:P43i_is_dimension_of",
-   "notes": [
-    {
-     "text": "Each dimension belongs to the icon it sits under.",
-     "status": "certain",
-     "author": "MICRO-PT67 (Claude Code, for E.D.)",
-     "date": "2026-12-18"
-    }
-   ]
-  },
-  {
    "source": "decoration",
    "target": "object",
    "by": "tree",
@@ -540,7 +805,14 @@
      "author": "MICRO-PT67 (Claude Code, for E.D.)",
      "date": "2026-12-18",
      "transient": true,
-     "about": "cidoc"
+     "about": "cidoc",
+     "closed": "2026-12-19"
+    },
+    {
+     "text": "A decoration or a stratum is found on the object (P56i, E26 → E19): a CIDOC relation, no longer generic.",
+     "status": "certain",
+     "author": "MICRO-PT72 (Claude Code, for E.D.)",
+     "date": "2026-12-19"
     }
    ]
   },
@@ -548,7 +820,7 @@
    "source": "marking",
    "target": "object",
    "by": "tree",
-   "cidoc": "crm:P65i_is_shown_by",
+   "cidoc": "crm:P128i_is_carried_by",
    "notes": [
     {
      "text": "The inscription is shown by the icon (P65i: E36 → E24). E34 ⊂ E37 ⊂ E36, but HC1 is not an E24: generic_connection.",
@@ -556,24 +828,19 @@
      "author": "MICRO-PT67 (Claude Code, for E.D.)",
      "date": "2026-12-18",
      "transient": true,
-     "about": "cidoc"
+     "about": "cidoc",
+     "closed": "2026-12-19"
+    },
+    {
+     "text": "The inscription is CARRIED BY the object (P128i: E90 → E18) — P65i wants an E24, and the SF is an E19.",
+     "status": "certain",
+     "author": "MICRO-PT72 (Claude Code, for E.D.)",
+     "date": "2026-12-19"
     }
    ]
   }
  ],
  "excluded_columns": {
-  "/root/Object/ObjectIdentification/IdentificationNumber": {
-   "notes": [
-    {
-     "text": "The record's id in CyI's system (Object/1, Examination/2, an IRI): the KEY the other files use (sps_id). Not a property of the thing: it is what a package over several files would join on.",
-     "status": "to_validate",
-     "author": "MICRO-PT67 (Claude Code, for E.D.)",
-     "date": "2026-12-18",
-     "transient": true
-    }
-   ],
-   "hypothesis": "record_links by key across files (grammar: a package reads one XML)"
-  },
   "/root/Object/ObjectIdentification/ObjectCodeNumber/Category": {
    "notes": [
     {
@@ -816,28 +1083,6 @@
     }
    ],
    "hypothesis": "E14 Condition Assessment P4 → E52"
-  },
-  "/root/Object/ObjectIdentification/ObjectDimensions/Dimensions/Value": {
-   "notes": [
-    {
-     "text": "Holds '34', '23', '6'; not mapped yet.",
-     "status": "missing",
-     "author": "MICRO-PT67 (Claude Code, for E.D.)",
-     "date": "2026-12-18",
-     "transient": true
-    }
-   ]
-  },
-  "/root/Object/ObjectIdentification/ObjectDimensions/Dimensions/MeasurementUnit": {
-   "notes": [
-    {
-     "text": "Holds 'cm', 'cm', 'cm'; not mapped yet.",
-     "status": "missing",
-     "author": "MICRO-PT67 (Claude Code, for E.D.)",
-     "date": "2026-12-18",
-     "transient": true
-    }
-   ]
   },
   "/root/Object/ObjectIdentification/ObjectDimensions/Dimensions/MeasurementInstrument": {
    "notes": [
@@ -1667,13 +1912,25 @@
    "author": "MICRO-PT67 (Claude Code, for E.D.)",
    "date": "2026-12-18",
    "transient": true
+  },
+  {
+   "text": "Round 4 (19 Dec 2026, MICRO-PT72, E.D., 19 Dec 2026): the icon is a movable object (SF) and the HC1 is identified with it; strata US and decorations UL with their sequence; types and techniques as qualia with their terms; the measures with their unit; the files joined by key.",
+   "status": "certain",
+   "author": "MICRO-PT72 (Claude Code, for E.D.)",
+   "date": "2026-12-19"
+  },
+  {
+   "text": "The package's vocabularies are named as the vocabulary manager installs them (starc.types, starc.materials, starc.condition: <package>.<file>), the ids the mapper writes when a term is chosen with «Terms…» (MICRO-PT72).",
+   "status": "certain",
+   "author": "MICRO-PT72 (Claude Code, for E.D.)",
+   "date": "2026-12-19"
   }
  ],
  "_validated_against": {
-  "s3dgraphy": "1.6.0.dev197",
-  "schema_version": "1.3",
-  "node_datamodel": "1.6.78",
-  "connections_datamodel": "1.6.73",
-  "on": "2026-12-18"
+  "s3dgraphy": "1.6.0.dev198",
+  "schema_version": "1.4",
+  "node_datamodel": "1.6.79",
+  "connections_datamodel": "1.6.75",
+  "on": "2026-12-19"
  }
 }

@@ -1,6 +1,8 @@
 """starc — the plugin of the «starc» package (The Cyprus Institute), GPL-3.0-or-later.
 
-0.1.0 (MICRO-PT67, 18 Dec 2026). The package's weight is in its DATA: the
+0.1.0 (MICRO-PT67, 18 Dec 2026); 0.2.0 (MICRO-PT72, 19 Dec 2026: the icon as a
+physical object beside the heritage entity, strata as US, measures, records
+linked across files by key, mapping grammar 1.4). The package's weight is in its DATA: the
 import mappings of STARC CS03 and of the eight XMLs of the Derynia use case,
 standardised on CIDOC (s3Dgraphy's mapping grammar 1.3: packages of records,
 linked entities, repeated siblings, notes), and the vocabularies of the terms
@@ -19,7 +21,7 @@ The import is s3Dgraphy's (``api.mapping_apply``), never rewritten here: the
 reader of an XML is the core's, the mapping is data.
 """
 
-__version__ = "0.1.0"
+__version__ = "0.2.0"
 
 _ctx = None
 

@@ -1,6 +1,6 @@
 # STARC · The Cyprus Institute
 
-*For Valentina Vassallo and Sorin Hermon (The Cyprus Institute). Version 0.1.0, 18 December 2026.*
+*For Valentina Vassallo and Sorin Hermon (The Cyprus Institute). Version 0.2.0, 19 December 2026.*
 
 This package brings the XML records of The Cyprus Institute into an Extended
 Matrix graph: the **STARC** records (case study CS03) and the eight files of
@@ -20,12 +20,20 @@ nothing is written back to it.
   *Cyprus Institute XML*) recognises which mapping a file is, by the records it
   contains, and imports it into the open graph as a single act (one undo).
 - **CIDOC first.** Elements that Extended Matrix has a node type for become
-  that node (the icon a heritage entity, a decoration a *working unit* — UL,
-  the traces of a human working on a surface, CIDOC E25; a device, a valuation,
-  a heritage declaration). Everything else becomes a **CIDOC entity** of its
-  own class (E55 Type, E57 Material, E3 Condition State, E74 Group, E54
-  Dimension, E11 Modification, S4 Observation…), drawn in the graph with the
-  glyph of its CIDOC family.
+  that node. The icon is **two nodes**: the heritage entity (HC1, E70) and the
+  **physical object** (SF, E19), linked by *identified with*; the material
+  links (materials, condition, location, measures) and the qualia (inventory
+  number, period attribution, school) are on the object. The icon's **strata**
+  (lower and upper preparation, original paint, inpaint) are **US** of the
+  object with their relations (*overlies*); the **decorations** (gilding) stay
+  **UL** (E25). Everything else becomes a **CIDOC entity** of its own class
+  (E55 Type, E57 Material, E3 Condition State, E74 Group, E11 Modification, S4
+  Observation…), drawn with the glyph of its CIDOC family.
+- **Measures with their unit**: 34 × 23 × 6 cm arrive as three properties
+  (length, width, thickness), each with its unit.
+- **Files meet by key**: the same record in different files is recognised by
+  its `IdentificationNumber` (written as its *alternative label*) before its
+  name.
 - **Three small vocabularies** (SKOS): *materials*, *condition states*,
   *types*. The records cite CyI's controlled lists by file and id
   (`sps_vocabulary="Materials.xml" sps_id="4"`), but the lists were not in the
@@ -49,24 +57,17 @@ testing), then *Install* «STARC · The Cyprus Institute» (data and code).
    `GeneralCondition.xml`, `DecorationPosition.xml` and the other
    `sps_vocabulary` files, with their licence: the provisional vocabularies are
    then replaced by yours, and the terms get your URIs.
-2. **Identifiers across files.** Object1.xml cites the other files by
-   `sps_id`; an import reads one XML at a time, so for now the files meet by
-   **name**. Names that differ (a typo such as *Bishopcry*, a short title
-   against a long one, a reference written as a sentence) leave two nodes
-   where there is one thing. A stable identifier written the same way in every
-   file would solve it.
-3. **The icon as a physical object.** In Extended Matrix a heritage entity is
-   CIDOC E70 (a thing), not E18/E19 (a physical thing): so *consists of*,
-   *has condition*, *has current location*, *is found on* cannot yet be said
-   of the icon and are kept as generic links (23 in the Derynia graph), each
-   with its note. This is a decision for the Extended Matrix data model.
-4. **Measures.** Dimensions arrive as E54 entities with their name; value and
-   unit (e.g. 34 × 23 × 6 cm) do not travel yet.
-5. **Empty rows.** A decoration with no position and an inscription marked
+2. **Identifiers across files.** Where a file cites another by `sps_id`, the
+   records now meet by that key; where a citation carries no key, they still
+   meet by **name** (each such column says so in its note). A stable
+   identifier per record, written the same way wherever it is cited, would
+   close the rest.
+3. **Empty rows.** A decoration with no position and an inscription marked
    *Illegible* have no name to be identified by and are skipped (the importer
    says so).
-6. **Your review.** Every note marked *to validate* or *uncertain* is a
+4. **Your review.** Every note marked *to validate* or *uncertain* is a
    question for you; the mapper desk lists them.
 
-Curator of the package: Emanuel Demetrescu (CNR-ISPC). The data in this
+Curators of the package: Emanuel Demetrescu (CNR-ISPC), Valentina Vassallo and
+Sorin Hermon (The Cyprus Institute). The data in this
 package are CC BY 4.0, the code GPL-3.0-or-later.
