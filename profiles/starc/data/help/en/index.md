@@ -1,6 +1,6 @@
 # STARC · The Cyprus Institute
 
-*For Valentina Vassallo and Sorin Hermon (The Cyprus Institute). Version 0.4.0, 19 December 2026.*
+*For Valentina Vassallo and Sorin Hermon (The Cyprus Institute). Version 0.4.1, 19 December 2026.*
 
 This package brings the XML records of The Cyprus Institute into an Extended
 Matrix graph: the **STARC** records (case study CS03) and the eight files of
@@ -34,7 +34,11 @@ nothing is written back to it.
   paint are stated by the mapping, the two epochs (the painting, 1500–1699;
   the recent restoration, 1900–1999) carry their dates, and the documents of
   the analyses (cross-section, MA-XRF maps, FTIR, IRR) document the strata
-  they show. What your data say is *certain*; the rest is *to validate*. The
+  they show. Since 0.4.1 each layer carries the term of its position as its
+  definition, and the bole the water-gilding technique: the **pictorial**
+  layers (the preparations, the bole, the gilding, the original paint, the
+  inpaint) are drawn with a brush in the corner of their box, the support and
+  the canvas stay plain US. What your data say is *certain*; the rest is *to validate*. The
   narrative the HC4 has (the DLN Narrative «The orthodox story of Nativity»,
   HP2) and its narration («Theological Narration of Nativity», HP4) are
   stated as in Fig. 11, *to validate*. Everything else
