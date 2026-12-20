@@ -42,6 +42,12 @@ from quote_core import surface as _QS  # noqa: E402
 from quote import boreholes as _QB  # noqa: E402
 from quote import paleo as _QP  # noqa: E402
 
+
+def _ver(s):
+    """MICRO-PT89 · s3Dgraphy's datamodels move on: these tests pin the version
+    that brought what they read, at least, not the version of the day."""
+    return tuple(int(x) for x in str(s).split(".") if x.isdigit())
+
 P = _types.SimpleNamespace()
 for _m in (_QS, _QK, _QC, _G, _QB, _QP):
     for _k in dir(_m):
@@ -108,7 +114,7 @@ def _georef(g, sx=1000.0, sy=2000.0, sz=0.0):
 
 def test_the_datamodel_declares_the_three_properties_and_the_world_point():
     dm = load_json_mapping("s3Dgraphy_node_datamodel.json")
-    assert dm["s3Dgraphy_data_model_version"] == "1.6.69"  # 1.6.69 MICRO-PT21; 1.6.68 MICRO-PT18; 1.6.67 MICRO-PT16
+    assert _ver(dm["s3Dgraphy_data_model_version"]) >= (1, 6, 69)  # 1.6.69 MICRO-PT21; 1.6.68 MICRO-PT18; 1.6.67 MICRO-PT16
     sub = dm["paradata_nodes"]["ParadataNode"]["subtypes"]
     assert sub["ExtractorNode"]["properties"]["spot_height"]["em_json"] == "data.spot_height"
     sh = json.dumps(sub["ExtractorNode"]["properties"]["spot_height"]["shape"])
@@ -121,20 +127,20 @@ def test_the_datamodel_declares_the_three_properties_and_the_world_point():
     assert "1.6.64" in ar["geometry_kinds"]["point"] and "WORLD" in ar["coords"]["frame"]
     # no new class, no new edge
     reg = load_json_mapping("node_registry.generated.json")
-    assert reg["s3Dgraphy_data_model_version"] == "1.6.69"  # 1.6.69 MICRO-PT21; 1.6.68 MICRO-PT18; 1.6.67 MICRO-PT16
+    assert _ver(reg["s3Dgraphy_data_model_version"]) >= (1, 6, 69)  # 1.6.69 MICRO-PT21; 1.6.68 MICRO-PT18; 1.6.67 MICRO-PT16
 
 
 def test_the_quale_palaeosurface_and_the_dtc_kind_interpolation():
     q = load_json_mapping("em_qualia_types.json")
-    assert q["metadata"]["version"] == "1.6.26"  # 1.6.26 MICRO-PT21; 1.6.25 MICRO-PT18
+    assert _ver(q["metadata"]["version"]) >= (1, 6, 26)  # 1.6.26 MICRO-PT21; 1.6.25 MICRO-PT18
     spatial = q["qualia_categories"][1]["subcategories"]["spatial"]["qualia"]
     pal = next(x for x in spatial if x["id"] == "palaeosurface")
     assert pal["applies_to"][0]["node_type"] == "StructuralVirtualStratigraphicUnit"
     assert P.SURFACE_PROPERTY == "palaeosurface" and P.LEGACY_SURFACE_PROPERTY == "surface"
     rules = load_json_mapping("em_visual_rules.json")
-    assert rules["version"] in ("1.6.57", "1.6.58", "1.6.59", "1.6.60", "1.6.61", "1.6.62", "1.6.63", "1.6.64") and "interpolation" in rules["dtc_kinds"]["process"]
+    assert _ver(rules["version"]) >= (1, 6, 57) and "interpolation" in rules["dtc_kinds"]["process"]
     tr = load_json_mapping("datamodel_translations.json")
-    assert tr["version"] in ("1.29", "1.30")  # 1.30 MICRO-PT13
+    assert _ver(tr["version"]) >= (1, 29)  # 1.30 MICRO-PT13
     assert tr["qualia"]["palaeosurface"]["label"]["it"] == "Paleosuperficie"
     assert tr["dtc_kinds"]["interpolation"]["label"]["it"] == "Interpolazione"
 

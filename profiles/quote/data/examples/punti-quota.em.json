@@ -5,12 +5,12 @@
     "schema_version": 2,
     "generator": {
       "tool": "hand-written example of the quote package",
-      "version": "0.1.0"
+      "version": "0.1.1"
     },
     "profiles": [
       {
         "iri": "https://w3id.org/extendedmatrix/profile/quote",
-        "version": "0.1.0"
+        "version": "0.1.1"
       }
     ]
   },

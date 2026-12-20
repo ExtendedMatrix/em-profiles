@@ -4,8 +4,9 @@
   "iri": "https://w3id.org/extendedmatrix/profile/geofisica",
   "name": "geofisica",
   "prefix": "geof",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "lifecycle": "proposed",
+  "scope": "community",
   "title": {
     "it": "Geofisica: fette e sezioni come documenti",
     "en": "Geophysics: slices and sections as documents"

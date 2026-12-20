@@ -36,6 +36,12 @@ from quote_core import surface as _QS  # noqa: E402
 from quote import boreholes as _QB  # noqa: E402
 from quote import paleo as _QP  # noqa: E402
 
+
+def _ver(s):
+    """MICRO-PT89 · s3Dgraphy's datamodels move on: these tests pin the version
+    that brought what they read, at least, not the version of the day."""
+    return tuple(int(x) for x in str(s).split(".") if x.isdigit())
+
 P = _types.SimpleNamespace()
 for _m in (_QS, _QK, _QC, _G, _QB, _QP):
     for _k in dir(_m):
@@ -124,14 +130,14 @@ def _surfaces(g):
 
 def test_the_datamodels_declare_what_pt13_writes():
     dm = load_json_mapping("s3Dgraphy_node_datamodel.json")
-    assert dm["s3Dgraphy_data_model_version"] == "1.6.69"  # 1.6.69 MICRO-PT21; 1.6.68 MICRO-PT18; 1.6.67 MICRO-PT16
+    assert _ver(dm["s3Dgraphy_data_model_version"]) >= (1, 6, 69)  # 1.6.69 MICRO-PT21; 1.6.68 MICRO-PT18; 1.6.67 MICRO-PT16
     comb = dm["paradata_nodes"]["ParadataNode"]["subtypes"]["CombinerNode"]["properties"] \
         if "subtypes" in dm["paradata_nodes"].get("ParadataNode", {}) else None
     text = json.dumps(dm)
     assert '"burial_map"' in text and "params_origin" in text and '"record"' in text and '"campaign"' in text
     del comb
     rules = load_json_mapping("em_visual_rules.json")
-    assert rules["version"] in ("1.6.58", "1.6.59", "1.6.60", "1.6.61", "1.6.62", "1.6.63", "1.6.64")  # 1.6.59 MICRO-PT14
+    assert _ver(rules["version"]) >= (1, 6, 58)  # 1.6.59 MICRO-PT14
     assert "map_algebra" in rules["dtc_kinds"]["process"]
     cor = rules["dtc_kinds"]["acquisition"]["coring"]
     assert cor["family"] == "capture" and cor["mapping"]["cidoc"] == "crm:E65_Creation"
@@ -141,10 +147,10 @@ def test_the_datamodels_declare_what_pt13_writes():
     assert ramps["ramps"]["sequential"]["burial"]["colors"] == rules["render_modes"]["fill_map"]["ramp"]
     assert P.burial_ramp() == ramps["ramps"]["sequential"]["burial"]["colors"]
     cdm = load_json_mapping("s3Dgraphy_connections_datamodel.json")
-    assert cdm["s3Dgraphy_connections_model_version"] == "1.6.65"
+    assert _ver(cdm["s3Dgraphy_connections_model_version"]) >= (1, 6, 65)
     assert cdm["declared_source_assertion"]["also"][0]["edges"] == ["overlies"]
     tr = load_json_mapping("datamodel_translations.json")
-    assert tr["version"] == "1.30"
+    assert _ver(tr["version"]) >= (1, 30)
     assert tr["dtc_kinds"]["map_algebra"]["label"]["it"] == "Algebra di mappe"
     assert tr["dtc_kinds"]["coring"]["label"]["it"] == "Campagna di carotaggio"
 

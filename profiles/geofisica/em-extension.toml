@@ -1,6 +1,6 @@
 schema_version = "1.0.0"
 id = "geofisica"
-version = "0.1.0"
+version = "0.1.1"
 name = "Geofisica"
 tagline = "Geophysical slices as documents: GPR, ERT and more"
 maintainer = "Emanuel Demetrescu (CNR-ISPC)"
@@ -12,7 +12,7 @@ type = "mixed"
 core = { em = ">=1.6,<1.7" }
 
 [data]
-version = "0.1.0"
+version = "0.1.1"
 root = "data/"
 profile = "profile.json"
   [[data.vocabularies]]

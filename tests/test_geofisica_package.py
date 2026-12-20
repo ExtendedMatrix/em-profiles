@@ -43,7 +43,7 @@ def test_the_partition_and_the_head():
     assert all(f.startswith(("data/", "code/")) or f in ("em-extension.toml", "LICENSE") for f in files), files
     assert not any(f.endswith(".py") for f in files if f.startswith("data/"))
     profile = json.loads((PKG / "data" / "profile.json").read_text(encoding="utf-8"))
-    assert profile["name"] == "geofisica" and profile["prefix"] == "geof" and profile["version"] == "0.1.0"
+    assert profile["name"] == "geofisica" and profile["prefix"] == "geof" and profile["version"] == "0.1.1"
     assert {t["id"] for t in profile["extractor_types"]} == {"geof:anomalia_punto", "geof:anomalia_linea",
                                                             "geof:anomalia_area"}
     assert {t["id"] for t in profile["document_types"]} == {"geof:fetta", "geof:sezione"}
@@ -59,7 +59,7 @@ def test_two_builds_are_the_same_bytes(tmp_path):
     a = X.build(PKG, output_dir=tmp_path / "a")
     b = X.build(PKG, output_dir=tmp_path / "b")
     assert a["ok"] and b["ok"], a["errors"] + b["errors"]
-    assert a["file"] == "geofisica-0.1.0.zip" and a["type"] == "mixed"
+    assert a["file"] == "geofisica-0.1.1.zip" and a["type"] == "mixed"
     da = hashlib.sha256(Path(a["path"]).read_bytes()).hexdigest()
     db = hashlib.sha256(Path(b["path"]).read_bytes()).hexdigest()
     assert da == db and a["archive_hash"] == b["archive_hash"] and a["digests"] == b["digests"]
@@ -79,14 +79,14 @@ def test_the_archive_installs_from_disk_and_loads(machine):
     cores = list((machine / "machine" / "plugins").rglob("geofisica_core/manifest.py"))
     assert len(cores) == 1 and (cores[0].parent.parent / "geofisica" / "__init__.py").is_file()
     from s3dgraphy import profiles as P
-    prof = P.find("geofisica", "0.1.0")
-    assert prof is not None and prof.version == "0.1.0"
+    prof = P.find("geofisica", "0.1.1")
+    assert prof is not None and prof.version == "0.1.1"
     PL.reset()
     try:
         for host in ("emstudio", "blender"):
             got = [p for p in PL.sync(host) if p.id == "geofisica"]
             assert got and got[0].state == "loaded", got and got[0].problems
-            assert got[0].ctx.package and got[0].ctx.package.version == "0.1.0"
+            assert got[0].ctx.package and got[0].ctx.package.version == "0.1.1"
             assert set(got[0].ctx.package.extractor_types()) >= {"geof:anomalia_linea"}
         assert em.API_VERSION >= "1.2"                                   # ctx.stamp is there (G-5)
         assert PL.sync("server") == [] or all(p.id != "geofisica" for p in PL.sync("server"))

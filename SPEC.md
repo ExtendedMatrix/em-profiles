@@ -73,6 +73,7 @@ know»). A 0.1 manifest is still read by every 0.2 tool.
 | licences | one `license` | `license` + **`parts`** (§4.4) |
 | distribution | the folder | the folder **and** the archive with its envelope `em-extension.toml` (§6) |
 | the core checked against | — | **`datamodel_checked`** (§4.2) |
+| whose package it is | — | **`scope`**: `community` or `project` (§4.2) |
 
 ## 3. A profile in PROF terms
 
@@ -141,6 +142,7 @@ envelope, `em-extension.toml` (§6).
 | `example` | `true` for a profile that only illustrates this specification; never cited by real data |
 | `languages` | **0.2** — the languages the profile speaks: a label is **required** in each of them, for every type |
 | `unverified_languages` | **0.2** — the declared languages no person has reviewed yet (a subset of `languages`) |
+| `scope` | **0.2**, MICRO-PT89 — whose package this is: `community` (the dialect of a scientific community: its qualia, vocabularies, extractor and document types) or `project` (the package of one project or partner, mapping its records into EM). Tools list the community profiles under «Other communities» and the projects apart. Absent, a tool computes it — `community` when the profile declares `qualia`, `qualia_vocabularies`, `extractor_types` or `document_types`, `project` otherwise — and the validator warns (`scope_missing`) |
 | `datamodel_checked` | **0.2** — the core datamodel versions the profile was checked against (`{"nodes": "1.6.49", "connections": "1.6.55", "qualia": "1.6.13"}`, from `s3dgraphy.datamodel.datamodel_fingerprint`) |
 | `requires` | **0.2** — dependencies (§4.3) |
 | `parts` | **0.2** — licences per part (§4.4) |
@@ -965,6 +967,11 @@ package in `profiles/`.
 
 ## 15. Changes
 
+- **0.2, addition — 20 December 2026 (MICRO-PT89).** The optional key
+  `scope` (`community` | `project`, §4.2): whose package a profile is. Additive:
+  a profile without it is read as before, its scope computed from its content,
+  with a warning. geofisica 0.1.1 and quote 0.1.1 say `community`, starc 0.4.5
+  says `project`.
 - **0.2 — 18 November 2026 (Editor's Draft).** The specification moves from
   ExtendedMatrix/vocabularies to its own repository (decision D-2). New:
   `languages`, `datamodel_checked`, `requires`, `parts`; a profile's own

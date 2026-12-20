@@ -40,6 +40,12 @@ from quote_core import surface as _QS  # noqa: E402
 from quote import boreholes as _QB  # noqa: E402
 from quote import paleo as _QP  # noqa: E402
 
+
+def _ver(s):
+    """MICRO-PT89 · s3Dgraphy's datamodels move on: these tests pin the version
+    that brought what they read, at least, not the version of the day."""
+    return tuple(int(x) for x in str(s).split(".") if x.isdigit())
+
 P = _types.SimpleNamespace()
 for _m in (_QS, _QK, _QC, _G, _QB, _QP):
     for _k in dir(_m):
@@ -113,7 +119,7 @@ def bench():
 
 def test_render_modes_in_the_visual_rules():
     rules = load_json_mapping("em_visual_rules.json")
-    assert rules["version"] in ("1.6.55", "1.6.56", "1.6.57", "1.6.58", "1.6.59", "1.6.60", "1.6.61", "1.6.62", "1.6.63", "1.6.64") and "1.6.55" in rules["_changelog"]  # 1.6.56 MICRO-PT10
+    assert _ver(rules["version"]) >= (1, 6, 55) and "1.6.55" in rules["_changelog"]  # 1.6.56 MICRO-PT10
     rm = rules["render_modes"]
     assert set(rm) >= {"binary", "evidence_gradient", "point_glyph", "spot_glyphs", "core", "fill_map"}
     eg = rm["evidence_gradient"]
@@ -135,7 +141,7 @@ def test_render_modes_in_the_visual_rules():
 
 def test_the_datamodel_declares_the_spot_height():
     dm = load_json_mapping("s3Dgraphy_node_datamodel.json")
-    assert dm["s3Dgraphy_data_model_version"] == "1.6.69"  # 1.6.69 MICRO-PT21; 1.6.68 MICRO-PT18;  1.6.67 dal 8 dic 2026 (MICRO-PT16: i punti quota dall'import mappato, spot_height allargato); 1.6.66 dal 8 dic 2026 (MICRO-PT14: l'epoca a cui si riferisce l'estrattore, ExtractorNode data.refers_to); 1.6.65 dal 8 dic 2026 (MICRO-PT13: le origini dei parametri, la carta degli interri, la campagna di carotaggio); 1.6.64 MICRO-PT12: proposed in PT9, declared in PT12
+    assert _ver(dm["s3Dgraphy_data_model_version"]) >= (1, 6, 69)  # 1.6.69 MICRO-PT21; 1.6.68 MICRO-PT18;  1.6.67 dal 8 dic 2026 (MICRO-PT16: i punti quota dall'import mappato, spot_height allargato); 1.6.66 dal 8 dic 2026 (MICRO-PT14: l'epoca a cui si riferisce l'estrattore, ExtractorNode data.refers_to); 1.6.65 dal 8 dic 2026 (MICRO-PT13: le origini dei parametri, la carta degli interri, la campagna di carotaggio); 1.6.64 MICRO-PT12: proposed in PT9, declared in PT12
     ext = dm["paradata_nodes"]["ParadataNode"]["subtypes"]["ExtractorNode"]["properties"]
     assert P.SPOT_KEY in ext and "position" not in json.dumps(ext[P.SPOT_KEY]["shape"])
 
