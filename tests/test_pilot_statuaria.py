@@ -44,7 +44,7 @@ def test_the_head_is_generated_the_same_every_time(tmp_path):
     assert doc["license"] == "CC0-1.0" and "SYNTHETIC" in doc["_note"]
     em = json.loads((tmp_path / "testa-canonica.em.json").read_text(encoding="utf-8"))
     assert em["header"]["profiles"] == [{"iri": "https://w3id.org/extendedmatrix/profile/esempio-statuaria",
-                                         "version": "0.1.0"}]
+                                         "version": "0.1.1"}]
 
 
 @pytest.mark.parametrize("variant,yaw,shift,predicted_mm", [
@@ -92,6 +92,14 @@ def test_the_whole_road_in_the_two_forms(tmp_path):
     assert mix["install"]["update"]["state"]["data"]["version"] == "0.1.0"
     assert mix["install"]["update"]["state"]["code"]["version"] == "0.2.0"
     assert mix["install"]["after_update_same_process"][0]["state"] == "restart"
+    # MICRO-PT90 · 0.1.1 → 0.1.2: only the data (scope: community), the code's trust kept
+    assert mix["install"]["preview_data_only"]["trust_needed"] is False
+    assert mix["install"]["update_data_only"]["state"]["data"]["version"] == "0.1.1"
+    assert mix["install"]["update_data_only"]["state"]["code"]["version"] == "0.2.0"
+    assert mix["install"]["scope_after"] == "community"
+    assert [e["version"] for e in mix["install"]["installed"]] == ["0.1.2"]
+    assert sep["install"]["install_data"]["state"]["data"]["version"] == "0.1.1"
+    assert not any("scope" in w for w in sep["install"]["install_data"]["state"].get("warnings") or [])
     for form in (sep, mix):
         for h in form["heads"]["heads"]:
             assert h["proposals"]["count"] == 6

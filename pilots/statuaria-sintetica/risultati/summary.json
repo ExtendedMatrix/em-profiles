@@ -4,21 +4,21 @@
  "tolerance_mm": 0.5,
  "heads": {
   "canonica": {
-   "ms": 131.0,
+   "ms": 135.0,
    "vertices": 19481,
    "triangles": 38400,
    "digest": "sha256:633b4577cbacfd7f702b14420ba4d2fa54fbb1f54bb8fafba464507df89e3d93",
    "bytes": 929508
   },
   "girata": {
-   "ms": 126.4,
+   "ms": 129.3,
    "vertices": 19481,
    "triangles": 38400,
    "digest": "sha256:5c1ec66c799f68f17603f6d28a4f49104f983c960fe0ebb346593895b9886592",
    "bytes": 929500
   },
   "fuori-misura": {
-   "ms": 127.3,
+   "ms": 134.2,
    "vertices": 19481,
    "triangles": 38400,
    "digest": "sha256:0e7e91dbc5f0b70cfab3abf7544ab8b418d9fe397c3c8c5da12132a004003d15",
@@ -30,10 +30,10 @@
    "install": {
     "form": "separata",
     "build": {
-     "ms": 62.5,
+     "ms": 55.9,
      "data": {
-      "file": "esempio-statuaria-0.1.0.zip",
-      "size": 12176,
+      "file": "esempio-statuaria-0.1.1.zip",
+      "size": 12193,
       "ok": true
      },
      "code": {
@@ -56,7 +56,7 @@
      ]
     },
     "install_code_first": {
-     "ms": 2.1,
+     "ms": 3.4,
      "state": {
       "data": {},
       "code": {
@@ -78,30 +78,30 @@
       "area": 0.00023
      },
      "ms": {
-      "open": 6.6,
+      "open": 9.7,
       "propose": 0.1
      },
      "overlay_has_set": false,
      "propose_refused": {
-      "en": "«facemesh_fit/facemesh.propose» did not succeed: manca l'insieme di punti stat:volto (i dati di esempio-statuaria)",
+      "en": "«facemesh_fit/facemesh.propose» did not succeed: the landmark set stat:volto is missing (the data of esempio-statuaria)",
       "it": "«facemesh_fit/facemesh.propose» non è riuscito: manca l'insieme di punti stat:volto (i dati di esempio-statuaria)"
      },
      "propose_reason": "handler-failed"
     },
     "install_data": {
-     "ms": 58.3,
+     "ms": 73.9,
      "state": {
       "data": {
-       "version": "0.1.0"
+       "version": "0.1.1"
       },
       "code": {},
-      "version": "0.1.0"
+      "version": "0.1.1"
      }
     },
     "installed": [
      {
       "id": "esempio-statuaria",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "kind": "community-package"
      },
      {
@@ -110,7 +110,7 @@
       "kind": "plugin"
      }
     ],
-    "process_ms": 203.0
+    "process_ms": 235.3
    },
    "heads": {
     "form": "separata",
@@ -124,13 +124,13 @@
        "area": 0.00023
       },
       "ms": {
-       "open": 36.5,
-       "propose": 151.9,
-       "confirm_and_compute": 4.0,
-       "correct": 3.0,
+       "open": 31.4,
+       "propose": 156.5,
+       "confirm_and_compute": 4.4,
+       "correct": 3.1,
        "infill_and_terms": 3.2,
-       "save": 9.1,
-       "sheet": 12.7
+       "save": 11.3,
+       "sheet": 12.6
       },
       "overlay_has_set": true,
       "proposals": {
@@ -291,11 +291,11 @@
        "profiles": [
         {
          "iri": "https://w3id.org/extendedmatrix/profile/esempio-statuaria",
-         "version": "0.1.0"
+         "version": "0.1.1"
         }
        ],
-       "nodes": 32,
-       "edges": 44,
+       "nodes": 33,
+       "edges": 45,
        "volatile_nodes": 0,
        "proposal_nodes": 0,
        "landmarks": 6,
@@ -354,12 +354,12 @@
        "area": 0.00023
       },
       "ms": {
-       "open": 0.4,
-       "propose": 144.6,
-       "confirm_and_compute": 3.3,
-       "correct": 3.0,
-       "infill_and_terms": 3.1,
-       "save": 9.0,
+       "open": 0.8,
+       "propose": 148.2,
+       "confirm_and_compute": 3.6,
+       "correct": 3.1,
+       "infill_and_terms": 3.2,
+       "save": 14.4,
        "sheet": 0.6
       },
       "overlay_has_set": true,
@@ -521,11 +521,11 @@
        "profiles": [
         {
          "iri": "https://w3id.org/extendedmatrix/profile/esempio-statuaria",
-         "version": "0.1.0"
+         "version": "0.1.1"
         }
        ],
-       "nodes": 32,
-       "edges": 44,
+       "nodes": 33,
+       "edges": 45,
        "volatile_nodes": 0,
        "proposal_nodes": 0,
        "landmarks": 6,
@@ -584,13 +584,13 @@
        "area": 0.000231
       },
       "ms": {
-       "open": 0.3,
-       "propose": 144.9,
-       "confirm_and_compute": 3.4,
-       "correct": 3.2,
-       "infill_and_terms": 3.2,
-       "save": 9.2,
-       "sheet": 0.7
+       "open": 0.8,
+       "propose": 150.2,
+       "confirm_and_compute": 3.6,
+       "correct": 3.3,
+       "infill_and_terms": 3.3,
+       "save": 11.2,
+       "sheet": 0.6
       },
       "overlay_has_set": true,
       "proposals": {
@@ -752,11 +752,11 @@
        "profiles": [
         {
          "iri": "https://w3id.org/extendedmatrix/profile/esempio-statuaria",
-         "version": "0.1.0"
+         "version": "0.1.1"
         }
        ],
-       "nodes": 33,
-       "edges": 45,
+       "nodes": 34,
+       "edges": 46,
        "volatile_nodes": 0,
        "proposal_nodes": 0,
        "landmarks": 6,
@@ -807,14 +807,14 @@
       }
      }
     ],
-    "process_ms": 645.5
+    "process_ms": 687.2
    }
   },
   "mista": {
    "install": {
     "form": "mista",
     "build": {
-     "ms": 71.6,
+     "ms": 75.1,
      "old": {
       "file": "esempio-statuaria-0.1.0.zip",
       "size": 12942
@@ -822,10 +822,14 @@
      "new": {
       "file": "esempio-statuaria-0.1.1.zip",
       "size": 22012
+     },
+     "data_only": {
+      "file": "esempio-statuaria-0.1.2.zip",
+      "size": 22029
      }
     },
     "install_old": {
-     "ms": 59.4,
+     "ms": 72.3,
      "state": {
       "data": {
        "version": "0.1.0"
@@ -833,7 +837,10 @@
       "code": {
        "version": "0.1.0"
       },
-      "version": "0.1.0"
+      "version": "0.1.0",
+      "warnings": [
+       "data/profile.json: scope non è dichiarato: letto come 'community' dal contenuto (comunità quando il profilo dichiara qualia, qualia_vocabularies, extractor_types o document_types) — scrivi scope: community o project"
+      ]
      }
     },
     "old_loaded": "loaded",
@@ -856,7 +863,7 @@
      }
     },
     "update": {
-     "ms": 14.0,
+     "ms": 17.0,
      "state": {
       "data": {
        "version": "0.1.0"
@@ -866,6 +873,7 @@
       },
       "version": "0.1.1",
       "warnings": [
+       "data/profile.json: scope non è dichiarato: letto come 'community' dal contenuto (comunità quando il profilo dichiara qualia, qualia_vocabularies, extractor_types o document_types) — scrivi scope: community o project",
        "codice aggiornato 0.1.0 → 0.2.0"
       ]
      }
@@ -878,14 +886,38 @@
       ]
      }
     ],
+    "preview_data_only": {
+     "trust_needed": false,
+     "trust_changes": [],
+     "code_updated": null,
+     "data": {
+      "version": "0.1.1"
+     }
+    },
+    "update_data_only": {
+     "ms": 26.0,
+     "state": {
+      "data": {
+       "version": "0.1.1"
+      },
+      "code": {
+       "version": "0.2.0"
+      },
+      "version": "0.1.2",
+      "warnings": [
+       "dati 0.1.1 installati accanto a 0.1.0: ogni file tiene la versione che dichiara"
+      ]
+     }
+    },
+    "scope_after": "community",
     "installed": [
      {
       "id": "esempio-statuaria",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "kind": "mixed"
      }
     ],
-    "process_ms": 236.6
+    "process_ms": 337.2
    },
    "heads": {
     "form": "mista",
@@ -899,13 +931,13 @@
        "area": 0.00023
       },
       "ms": {
-       "open": 37.7,
-       "propose": 150.9,
-       "confirm_and_compute": 4.0,
-       "correct": 3.0,
-       "infill_and_terms": 3.1,
-       "save": 9.1,
-       "sheet": 12.8
+       "open": 32.7,
+       "propose": 155.6,
+       "confirm_and_compute": 4.5,
+       "correct": 3.2,
+       "infill_and_terms": 3.3,
+       "save": 11.4,
+       "sheet": 12.7
       },
       "overlay_has_set": true,
       "proposals": {
@@ -1066,11 +1098,11 @@
        "profiles": [
         {
          "iri": "https://w3id.org/extendedmatrix/profile/esempio-statuaria",
-         "version": "0.1.0"
+         "version": "0.1.1"
         }
        ],
-       "nodes": 32,
-       "edges": 44,
+       "nodes": 33,
+       "edges": 45,
        "volatile_nodes": 0,
        "proposal_nodes": 0,
        "landmarks": 6,
@@ -1129,12 +1161,12 @@
        "area": 0.00023
       },
       "ms": {
-       "open": 0.4,
-       "propose": 145.7,
-       "confirm_and_compute": 3.4,
-       "correct": 2.9,
-       "infill_and_terms": 3.0,
-       "save": 9.0,
+       "open": 0.8,
+       "propose": 148.6,
+       "confirm_and_compute": 3.6,
+       "correct": 3.1,
+       "infill_and_terms": 3.2,
+       "save": 14.3,
        "sheet": 0.6
       },
       "overlay_has_set": true,
@@ -1296,11 +1328,11 @@
        "profiles": [
         {
          "iri": "https://w3id.org/extendedmatrix/profile/esempio-statuaria",
-         "version": "0.1.0"
+         "version": "0.1.1"
         }
        ],
-       "nodes": 32,
-       "edges": 44,
+       "nodes": 33,
+       "edges": 45,
        "volatile_nodes": 0,
        "proposal_nodes": 0,
        "landmarks": 6,
@@ -1359,13 +1391,13 @@
        "area": 0.000231
       },
       "ms": {
-       "open": 0.3,
-       "propose": 142.1,
-       "confirm_and_compute": 3.3,
-       "correct": 3.2,
-       "infill_and_terms": 3.2,
-       "save": 9.1,
-       "sheet": 0.7
+       "open": 0.8,
+       "propose": 150.1,
+       "confirm_and_compute": 3.6,
+       "correct": 3.3,
+       "infill_and_terms": 3.3,
+       "save": 11.4,
+       "sheet": 0.6
       },
       "overlay_has_set": true,
       "proposals": {
@@ -1527,11 +1559,11 @@
        "profiles": [
         {
          "iri": "https://w3id.org/extendedmatrix/profile/esempio-statuaria",
-         "version": "0.1.0"
+         "version": "0.1.1"
         }
        ],
-       "nodes": 33,
-       "edges": 45,
+       "nodes": 34,
+       "edges": 46,
        "volatile_nodes": 0,
        "proposal_nodes": 0,
        "landmarks": 6,
@@ -1582,7 +1614,7 @@
       }
      }
     ],
-    "process_ms": 648.7
+    "process_ms": 698.3
    }
   }
  },

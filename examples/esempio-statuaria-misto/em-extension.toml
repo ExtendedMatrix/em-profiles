@@ -1,6 +1,6 @@
 schema_version = "1.0.0"
 id = "esempio-statuaria"
-version = "0.1.1"
+version = "0.1.2"
 name = "Statuaria antica (ESEMPIO)"
 tagline = "Vocabolari, punti del volto e loro proposta automatica"
 maintainer = "Curatori di esempio (ESEMPIO)"
@@ -9,7 +9,7 @@ em_api_min = "1.0"
 type = "mixed"
 
 [data]
-version = "0.1.0"
+version = "0.1.1"
 root = "data/"
 profile = "profile.json"
   [[data.vocabularies]]

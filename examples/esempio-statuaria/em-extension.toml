@@ -1,6 +1,6 @@
 schema_version = "1.0.0"
 id = "esempio-statuaria"
-version = "0.1.0"
+version = "0.1.1"
 name = "Statuaria antica (ESEMPIO)"
 tagline = "Vocabolari e punti del volto per la statuaria"
 maintainer = "Curatori di esempio (ESEMPIO)"

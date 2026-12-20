@@ -236,7 +236,7 @@ def em_json(name: str, title: str) -> Dict:
     return {
         "header": {"format": "em.json", "version": "1.1", "schema_version": 2,
                    "generator": {"tool": "em-profiles pilots/statuaria-sintetica/make_head.py", "version": "0.1"},
-                   "profiles": [{"iri": IRI, "version": "0.1.0"}]},
+                   "profiles": [{"iri": IRI, "version": "0.1.1"}]},
         "graphs": {"testa": {
             "graph_id": "testa", "name": title,
             "nodes": [

@@ -917,7 +917,7 @@ All invented, marked as such in their texts, not to be cited:
   four qualia, three extractors (point, polyline, surface), the landmark set
   `stat:volto`, three combiners, a document type, a file type, a recording
   sheet with its compiled form, a colour scheme, strings and help in two
-  languages, an example document.
+  languages, an example document; `scope: community` from 0.1.1.
 - [`examples/facemesh_fit/`](examples/facemesh_fit/) — a plugin alone that
   requires the data of `esempio-statuaria` (`part = "data"`): from 0.3.0 it
   proposes the six points of `stat:volto` on a model, from its geometry only
@@ -925,8 +925,9 @@ All invented, marked as such in their texts, not to be cited:
   the person confirms with the pose tool.
 - [`examples/esempio-statuaria-misto/`](examples/esempio-statuaria-misto/) —
   the two in **one** archive, `data/` and `code/` (a mixed package): 0.1.1
-  carries the data 0.1.0 unchanged and the code 0.2.0, the same Python as
-  `facemesh_fit` 0.3.0.
+  carried the data 0.1.0 unchanged and the code 0.2.0, the same Python as
+  `facemesh_fit` 0.3.0; 0.1.2 carries the data 0.1.1 (`scope: community`)
+  and the same code 0.2.0.
 - [`pilots/statuaria-sintetica/`](pilots/statuaria-sintetica/) — the pilot of
   the two forms on **generated** heads whose points are known by construction
   (D-5): installation, the plugin's proposals, the pose, the combiners, the
@@ -971,7 +972,8 @@ package in `profiles/`.
   `scope` (`community` | `project`, §4.2): whose package a profile is. Additive:
   a profile without it is read as before, its scope computed from its content,
   with a warning. geofisica 0.1.1 and quote 0.1.1 say `community`, starc 0.4.5
-  says `project`.
+  says `project`; the examples esempio-statuaria 0.1.1 and
+  esempio-statuaria-misto 0.1.2 (its data 0.1.1) say `community` (MICRO-PT90).
 - **0.2 — 18 November 2026 (Editor's Draft).** The specification moves from
   ExtendedMatrix/vocabularies to its own repository (decision D-2). New:
   `languages`, `datamodel_checked`, `requires`, `parts`; a profile's own

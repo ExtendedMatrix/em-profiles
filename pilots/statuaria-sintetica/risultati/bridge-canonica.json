@@ -2,9 +2,9 @@
  "bridge": {
   "health": {
    "ok": true,
-   "bridge_level": 84
+   "bridge_level": 104
   },
-  "up_ms": 117,
+  "up_ms": 629,
   "stopped": true
  },
  "install": {
@@ -14,7 +14,7 @@
  },
  "plugins": {
   "status": 200,
-  "ms": 13,
+  "ms": 5,
   "plugins": [
    {
     "id": "esempio-statuaria",
@@ -39,7 +39,7 @@
   "status": 200,
   "run": "error",
   "messages": {
-   "en": "«esempio-statuaria/facemesh.propose» did not succeed: testa-canonica.glb: percorso relativo, e l'ospite non dice dove sta il documento",
+   "en": "«esempio-statuaria/facemesh.propose» did not succeed: testa-canonica.glb: a relative path, and the host does not say where the document is",
    "it": "«esempio-statuaria/facemesh.propose» non è riuscito: testa-canonica.glb: percorso relativo, e l'ospite non dice dove sta il documento"
   },
   "steps": 0
@@ -47,13 +47,13 @@
  "absolute_url": {
   "status": 200,
   "run": "done",
-  "ms": 151,
+  "ms": 155,
   "messages": null,
   "steps": 1,
   "volatile_steps": 1,
   "dtc": [
    {
-    "dtc": "88f15c4d-0a85-591c-a501-0ccfe5737e80",
+    "dtc": "a9aa0284-f49c-5ef6-8c86-5a58175306d9",
     "process": {},
     "dtc_node": {
      "name": "Proposta dei punti del volto (facemesh_fit 0.2.0)",
@@ -68,7 +68,7 @@
        },
        {
         "name": "s3dgraphy.em",
-        "version": "1.1.0"
+        "version": "1.2.0"
        }
       ],
       "parameters": {
@@ -100,7 +100,7 @@
       "lang": "und",
       "aux_volatile": "connector:esempio-statuaria/facemesh_fit",
       "created_by": "0000-0002-1825-0097",
-      "created_at": "2026-11-19T02:35:22Z"
+      "created_at": "2026-12-20T18:53:48Z"
      }
     }
    }
@@ -117,7 +117,7 @@
   }
  },
  "pose": {
-  "ms": 29,
+  "ms": 40,
   "complete": true,
   "computed": [
    {

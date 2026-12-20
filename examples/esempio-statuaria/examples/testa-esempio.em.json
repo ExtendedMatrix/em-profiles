@@ -10,7 +10,7 @@
     "profiles": [
       {
         "iri": "https://w3id.org/extendedmatrix/profile/esempio-statuaria",
-        "version": "0.1.0"
+        "version": "0.1.1"
       }
     ]
   },

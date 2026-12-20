@@ -12,7 +12,10 @@ plugins, the pose and the combiners; stratigraph-templates for the sheet):
   measured, then the data;
 * **mista** — ``esempio-statuaria`` 0.1.0 as ONE archive with its code (the
   stub of before), then updated to 0.1.1: the data stay 0.1.0, the code
-  0.1.0 → 0.2.0, the trust question asked again (its permission changed).
+  0.1.0 → 0.2.0, the trust question asked again (its permission changed);
+  then updated to 0.1.2 (MICRO-PT90): only the data 0.1.0 → 0.1.1 (the
+  profile says ``scope: community``), the code 0.2.0 the same, no trust
+  question (the code's digest has not changed).
 
 On every head, in each form: the plugin proposes the six points (volatile);
 the person confirms them (the pose tool's road: ``place_landmark`` with her
@@ -110,11 +113,14 @@ def _num(v: Any) -> Optional[float]:
 # carries the stub of its code, the «before» of the update. HEAD was right only
 # while the pilot's own change was uncommitted.
 OLD_REF = "3cf61af"
+# the pilot's own commit (MICRO-PL20): the mixed package 0.1.1 (data 0.1.0 without
+# scope, code 0.2.0), the «middle» since 0.1.2 (MICRO-PT90) changed only the data
+MID_REF = "a53b9ee"
 
 
-def _git_archive_folder(rel: str, dest: Path) -> Path:
-    """The folder ``rel`` as it is at OLD_REF (the stub of before), unpacked in ``dest``."""
-    raw = subprocess.run(["git", "-C", str(REPO), "archive", OLD_REF, rel], check=True,
+def _git_archive_folder(rel: str, dest: Path, ref: str = OLD_REF) -> Path:
+    """The folder ``rel`` as it is at ``ref`` (OLD_REF: the stub of before), unpacked in ``dest``."""
+    raw = subprocess.run(["git", "-C", str(REPO), "archive", ref, rel], check=True,
                          capture_output=True).stdout
     with tarfile.open(fileobj=io.BytesIO(raw)) as tar:
         tar.extractall(dest)
@@ -156,11 +162,14 @@ def install_mista(work: Path, heads_dir: Path) -> Dict[str, Any]:
     out: Dict[str, Any] = {"form": "mista"}
     zips = work / "zips"
     old = _git_archive_folder("examples/esempio-statuaria-misto", work / "head")
+    mid = _git_archive_folder("examples/esempio-statuaria-misto", work / "mid", MID_REF)
     t0 = time.perf_counter()
     b_old = X.build(old, output_dir=zips / "old")
-    b_new = X.build(EX / "esempio-statuaria-misto", output_dir=zips)
+    b_new = X.build(mid, output_dir=zips / "mid")
+    b_now = X.build(EX / "esempio-statuaria-misto", output_dir=zips)
     out["build"] = {"ms": _ms(t0), "old": {"file": b_old["file"], "size": b_old["size"]},
-                    "new": {"file": b_new["file"], "size": b_new["size"]}}
+                    "new": {"file": b_new["file"], "size": b_new["size"]},
+                    "data_only": {"file": b_now["file"], "size": b_now["size"]}}
     t0 = time.perf_counter()
     r = X.install(b_old["path"], trust=True)
     out["install_old"] = {"ms": _ms(t0), "state": _state(r)}
@@ -186,6 +195,18 @@ def install_mista(work: Path, heads_dir: Path) -> Dict[str, Any]:
     out["update"] = {"ms": _ms(t0), "state": _state(r)}
     plugs = PL.sync("emstudio")
     out["after_update_same_process"] = [{"state": q.state, "problems": [x.get("it") for x in q.problems]} for q in plugs]
+    # MICRO-PT90 · 0.1.1 → 0.1.2: only the data change (scope: community); the code
+    # 0.2.0 keeps its digest, so its trust: no question asked
+    pv = X.preview(b_now["path"])
+    code = pv.get("code") or {}
+    out["preview_data_only"] = {"trust_needed": code.get("trust_needed"), "trust_changes": code.get("trust_changes"),
+                                "code_updated": code.get("updated"), "data": _short(pv.get("data"))}
+    t0 = time.perf_counter()
+    r = X.update(b_now["path"])
+    out["update_data_only"] = {"ms": _ms(t0), "state": _state(r)}
+    from s3dgraphy.profiles import find
+    prof = find("esempio-statuaria", "0.1.1")
+    out["scope_after"] = getattr(prof, "scope", None) if prof else None
     out["installed"] = [{"id": e.get("id"), "version": e.get("version"), "kind": e.get("kind")} for e in X.installed()]
     return out
 
@@ -419,7 +440,7 @@ def sheet(g: Any, out_dir: Path, name: str) -> Dict[str, Any]:
     term as its concept and label), then drawn."""
     from s3dgraphy.profiles import find
     loader, model, render = _templates()
-    prof = find("esempio-statuaria", "0.1.0")
+    prof = find("esempio-statuaria", "0.1.1")
     form = next(f for f in prof.manifest["forms"] if f["id"] == "stat-scheda-superficie")
     compiled = json.loads((Path(prof.root) / form["compiled"]).read_text(encoding="utf-8"))
     t = loader.template_from_compiled(compiled)

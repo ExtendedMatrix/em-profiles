@@ -17,8 +17,8 @@ forme** (D-20), con le sole librerie che ogni strumento usa:
 
 | forma | archivi | che cosa si misura in più |
 |---|---|---|
-| **separata** | `esempio-statuaria` 0.1.0 (dati) + `facemesh_fit` 0.3.0 (codice) | il plugin installato **prima** dei dati: «incompleto», e il suo comando dice che cosa manca |
-| **mista** | `esempio-statuaria` 0.1.0 (lo stub di prima, da `HEAD`) → 0.1.1 | l'aggiornamento cambia **solo il codice** (0.1.0 → 0.2.0), i dati restano 0.1.0; nello stesso processo: «riavvia» |
+| **separata** | `esempio-statuaria` 0.1.1 (dati) + `facemesh_fit` 0.3.0 (codice) | il plugin installato **prima** dei dati: «incompleto», e il suo comando dice che cosa manca |
+| **mista** | `esempio-statuaria` 0.1.0 (lo stub di prima, da `3cf61af`) → 0.1.1 (da `a53b9ee`) → 0.1.2 | il primo aggiornamento cambia **solo il codice** (0.1.0 → 0.2.0), i dati restano 0.1.0; nello stesso processo: «riavvia». Il secondo (MICRO-PT90) cambia **solo i dati** (0.1.0 → 0.1.1, `scope: community`): il codice 0.2.0 tiene il suo digest, nessuna domanda di fiducia |
 
 Su tre teste — **canonica** (proporzioni vicine al riferimento dell'insieme),
 **girata** (35° attorno a y, spostata), **fuori-misura** (occhi più larghi e
