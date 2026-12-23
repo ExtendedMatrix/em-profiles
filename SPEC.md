@@ -623,9 +623,10 @@ Licences are read **per record** where a source says so (`effective_terms`,
 archive's), `root`, `license`, `entry` (`module:object`), `hosts`
 (`emstudio`, `blender`, `server`), `platforms` and the **wheels** of its
 dependencies inside the archive (never `pip` at install time),
-`[code.permissions]` — `files`, `network`, `clipboard`, `processes` — **each
-with its short reason** (≤ 64 characters, no final period, shown when
-installing: decision D-14), `[code.descriptor]` and `[[code.commands]]`. Its
+`[code.permissions]` — `files`, `network`, `clipboard`, `processes`,
+`models` (may send text to the language models through the host, `em.ai`:
+decided by E.D. on 22 Dec 2026, MICRO-PT101) — **each with its short reason**
+(≤ 64 characters, no final period, shown when installing: decision D-14), `[code.descriptor]` and `[[code.commands]]`. Its
 full form belongs to the specification of EM plugins; this specification
 only fixes how it sits beside the data: its own root, its own version, its
 own question of trust.
@@ -968,6 +969,10 @@ package in `profiles/`.
 
 ## 15. Changes
 
+- **0.2, alignment — 23 December 2026 (MICRO-PT102).** §6.4 lists the
+  permission `models` (may send text to the language models through the host,
+  `em.ai`), decided by E.D. on 22 December 2026 (MICRO-PT101) and already in
+  the closed set of the library (`s3dgraphy.profiles.package.PERMISSIONS`).
 - **0.2, addition — 20 December 2026 (MICRO-PT89).** The optional key
   `scope` (`community` | `project`, §4.2): whose package a profile is. Additive:
   a profile without it is read as before, its scope computed from its content,
