@@ -1,6 +1,7 @@
 {
  "name": "derynia_devices",
- "version": "0.3.0",
+ "version": "1.6.0",
+ "version_equivalences": {"0.3.0": "1.6.0"},
  "description": "Derynia use case · Devices.xml — the instruments.",
  "source_settings": {
   "format_type": "xml"

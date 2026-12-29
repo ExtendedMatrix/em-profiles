@@ -1,6 +1,7 @@
 {
  "name": "derynia_object",
- "version": "0.4.2",
+ "version": "1.6.0",
+ "version_equivalences": {"0.4.2": "1.6.0"},
  "description": "Derynia use case (The Cyprus Institute) · Object1.xml — the icon of the Nativity, its dimensions, decorations and markings. One package, one XML.",
  "source_settings": {
   "format_type": "xml"

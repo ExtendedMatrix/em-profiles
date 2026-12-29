@@ -1,6 +1,7 @@
 {
  "name": "derynia_conservation",
- "version": "0.3.0",
+ "version": "1.6.0",
+ "version_equivalences": {"0.3.0": "1.6.0"},
  "description": "Derynia use case · Conservations2.xml — the conservation of the icon.",
  "source_settings": {
   "format_type": "xml"

@@ -1,6 +1,7 @@
 {
  "name": "derynia_valuation",
- "version": "0.3.0",
+ "version": "1.6.0",
+ "version_equivalences": {"0.3.0": "1.6.0"},
  "description": "Derynia use case · Derynia-Valuation.xml — the valuation of the icon and its declaration (1935).",
  "source_settings": {
   "format_type": "xml"

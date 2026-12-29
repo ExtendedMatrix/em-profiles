@@ -1,6 +1,6 @@
 # STARC · The Cyprus Institute
 
-*For Valentina Vassallo and Sorin Hermon (The Cyprus Institute). Version 0.4.5, 20 December 2026.*
+*For Valentina Vassallo and Sorin Hermon (The Cyprus Institute). Version 0.4.6, 29 December 2026.*
 
 This package brings the XML records of The Cyprus Institute into an Extended
 Matrix graph: the **STARC** records (case study CS03) and the eight files of
@@ -46,7 +46,9 @@ nothing is written back to it.
   stamps the nine mappings with s3Dgraphy's grammar 1.8, their contents
   unchanged. 0.4.5 says the package is a **project's** (`scope: project`), not
   a community's dialect, and stamps the nine mappings with the node datamodel
-  1.6.83, their contents unchanged. What your
+  1.6.83, their contents unchanged. 0.4.6 brings the version numbers of the
+  nine mappings back to the s3Dgraphy series (1.6.0; they were 0.3.0 and
+  0.4.2), their contents unchanged. What your
   data say is *certain*; the rest is *to validate*. The
   narrative the HC4 has (the DLN Narrative «The orthodox story of Nativity»,
   HP2) and its narration («Theological Narration of Nativity», HP4) are

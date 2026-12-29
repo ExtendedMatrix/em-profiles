@@ -1,6 +1,6 @@
 # STARC · The Cyprus Institute
 
-*Versione 0.4.5, 20 dicembre 2026.*
+*Versione 0.4.6, 29 dicembre 2026.*
 
 Il pacchetto porta nel grafo di Extended Matrix le schede XML del Cyprus
 Institute: le schede **STARC** (caso di studio CS03) e gli otto file del caso
@@ -43,7 +43,9 @@ strumenti, i luoghi, gli enti e la valutazione). L'XML è solo letto.
   mapping con la grammatica 1.8 di s3Dgraphy, senza cambiarne il contenuto. La
   0.4.5 dice che il pacchetto è di un **progetto** (`scope: project`), non il
   dialetto di una comunità, e ristampa i nove mapping con il datamodel dei
-  nodi 1.6.83, senza cambiarne il contenuto.
+  nodi 1.6.83, senza cambiarne il contenuto. La 0.4.6 riporta i numeri di
+  versione dei nove mapping alla serie di s3Dgraphy (1.6.0; erano 0.3.0 e
+  0.4.2), senza cambiarne il contenuto.
   Ciò che i dati dicono è *certo*; il resto è *da validare*. La narrativa
   dell'HC4 (la Narrative DLN «The orthodox story of Nativity», HP2) e la sua
   narrazione («Theological Narration of Nativity», HP4) sono dichiarate come

@@ -1,6 +1,7 @@
 {
  "name": "starc_cs03",
- "version": "0.3.0",
+ "version": "1.6.0",
+ "version_equivalences": {"0.3.0": "1.6.0"},
  "description": "STARC (The Cyprus Institute) · CS03 Ayios Ioannis Lampadistis — collection, object, 3D PDF, acquisition activity, camera. One package, one XML.",
  "source_settings": {
   "format_type": "xml"

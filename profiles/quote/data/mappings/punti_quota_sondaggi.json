@@ -2,7 +2,8 @@
  "name": "punti_quota_sondaggi",
  "display_name": "Punti quota · sondaggi (Metro C, Amba Aradam)",
  "description": "La tabella dei carotaggi della linea C (Amba Aradam, 2011; carotaggi_asinaria_fori_v2): per ogni foro il boccaforo e, per categoria, la quota massima e minima con i codici PQ. Un gruppo di colonne ripetuto (la tripletta MAX/codici/MIN) dichiarato una volta; 0.00 = assente. Le epoche sono una proposta, confermata o cambiata all'import.",
- "version": "1.0",
+ "version": "1.6.0",
+ "version_equivalences": {"1.0": "1.6.0"},
  "kind": "spot_heights",
  "source_settings": {
   "format_type": "shp"

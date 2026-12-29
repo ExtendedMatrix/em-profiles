@@ -1,6 +1,6 @@
 schema_version = "1.0.0"
 id = "starc"
-version = "0.4.5"
+version = "0.4.6"
 name = "STARC · The Cyprus Institute"
 tagline = "STARC and Derynia XML records into EM, mapped on CIDOC"
 maintainer = "Emanuel Demetrescu (CNR-ISPC); Valentina Vassallo, Sorin Hermon (The Cyprus Institute)"
@@ -12,7 +12,7 @@ type = "mixed"
 core = { em = ">=1.6,<1.7" }
 
 [data]
-version = "0.4.5"
+version = "0.4.6"
 root = "data/"
 profile = "profile.json"
   [[data.vocabularies]]

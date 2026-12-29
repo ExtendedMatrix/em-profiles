@@ -2,7 +2,8 @@
  "name": "punti_quota_testimonianze",
  "display_name": "Punti quota · testimonianze (Celio, 2011)",
  "description": "I punti quota del Celio (2011): una riga è un punto letto in una fonte (una pianta, una relazione, una testimonianza «-3,50 dal piano del nuovo fabbricato»), con la quota archeologica, il suo codice PQ, la quota attuale e il riferimento relativo. Il documento di una riga è la sua fonte bibliografica; la categoria è la cronologia scritta nella riga; senza coordinate nel foglio, le letture restano non collocate.",
- "version": "1.0",
+ "version": "1.6.0",
+ "version_equivalences": {"1.0": "1.6.0"},
  "kind": "spot_heights",
  "source_settings": {
   "format_type": "ods",
