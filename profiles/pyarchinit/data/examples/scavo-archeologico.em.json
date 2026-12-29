@@ -5187,7 +5187,7 @@
    {
     "iri": "https://w3id.org/extendedmatrix/profile/pyarchinit",
     "name": "pyarchinit",
-    "version": "0.3.0",
+    "version": "0.4.0",
     "prefix": "pyarchinit"
    }
   ]

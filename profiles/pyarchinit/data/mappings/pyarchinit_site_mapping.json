@@ -1,7 +1,7 @@
 {
   "name": "pyArchInit sites",
   "description": "site_table → the place of the site (LocationNodeGroup, level sito) in its administrative places, where the study took place: the nodes the sync makes (MICRO-PYA2, E.D. 29 Dec 2026).",
-  "version": "1.6.14",
+  "version": "1.6.15",
   "table_settings": {
     "format_type": "sqlite",
     "table_name": "site_table",

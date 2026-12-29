@@ -21,11 +21,11 @@ def test_the_package_declares_the_mapping_as_a_database_one():
     assert "Enzo Cocca" in prof["curators"][0]
 
 
-def test_the_mapping_is_1_6_14_and_keeps_the_contract():
+def test_the_mapping_is_1_6_15_and_keeps_the_contract():
     from s3dgraphy.mappings import annotations, contract
     from s3dgraphy.mappings.authoring import validate_mapping
     m = _json(MAPPING)
-    assert m["version"] == "1.6.14" and m["version_equivalences"] == {"1.7.0": "1.6.11"}
+    assert m["version"] == "1.6.15" and m["version_equivalences"] == {"1.7.0": "1.6.11"}
     assert contract.validate_file(str(MAPPING))["ok"]
     assert validate_mapping(m)["ok"] and annotations.check_notes(m) == []
 
@@ -85,7 +85,7 @@ DRAFTS = sorted((PKG / "data" / "drafts").glob("*.json"))
 def test_the_other_tables_keep_the_contract():
     from s3dgraphy.mappings import annotations, contract
     from s3dgraphy.mappings.authoring import validate_mapping
-    assert len(OTHERS) == 13 and len(DRAFTS) == 5
+    assert len(OTHERS) == 13 and len(DRAFTS) == 8
     for path in OTHERS + DRAFTS:
         m = _json(path)
         assert contract.validate_file(str(path))["ok"], path.name
@@ -100,7 +100,7 @@ def test_every_column_has_the_note_of_enzo_and_a_state():
         assert not set(m["column_mappings"]) & set(m["excluded_columns"]), path.name
         for name, col in {**m["column_mappings"], **m["excluded_columns"]}.items():
             said = any("E. Cocca, 2026" in n["text"] for n in col["notes"])
-            assert said or name == "valuta", (path.name, name)      # a stated constant
+            assert said or "constant" in col, (path.name, name)      # a stated value
 
 
 def test_a_draft_is_open_and_is_not_offered():
@@ -110,7 +110,7 @@ def test_a_draft_is_open_and_is_not_offered():
         assert "DRAFT" in m["description"] and path.name not in declared
         for name, col in m["column_mappings"].items():
             assert name in ("sito", "area") or any(
-                n["status"] == "uncertain" for n in col["notes"]), (path.name, name)
+                n["status"] in ("uncertain", "to_validate") for n in col["notes"]), (path.name, name)
 
 
 def test_no_personal_data_leaves_the_database():
@@ -122,11 +122,63 @@ def test_no_personal_data_leaves_the_database():
 
 
 def test_a_link_names_a_mapping_of_this_package():
-    names = {p.stem for p in MAPPING.parent.glob("*.json")}
+    decided = {p.stem: p for p in MAPPING.parent.glob("*.json")}
+    drafts = {p.stem: p for p in DRAFTS}
     for path in OTHERS + DRAFTS:
         for name, col in _json(path)["column_mappings"].items():
             link = col.get("row_link")
             if link:
-                target = _json(MAPPING.parent / f"{link['mapping']}.json")
+                # a decided table never waits for a draft
+                names = {**decided, **drafts} if path in DRAFTS else decided
                 assert link["mapping"] in names, (path.name, name)
+                target = _json(names[link["mapping"]])
                 assert target["table_settings"]["table_name"] == link["table"], (path.name, name)
+
+
+# ── MICRO-PYA6 (E.D., 29 Dec 2026): the answers on the tables ────────────────
+
+def _cols(name, folder="mappings"):
+    return _json(PKG / "data" / folder / f"pyarchinit_{name}_mapping.json")["column_mappings"]
+
+
+def test_the_rim_is_not_the_find():
+    finds = _cols("inventario_materiali")
+    assert finds["diametro_orlo"]["property_name"] == "rim_diameter"
+    assert finds["misurazioni"]["measures"]["qualia"]["Diametro"] == "diameter"
+    assert _cols("pottery", "drafts")["diametro_rim"]["property_name"] == "rim_diameter"
+
+
+def test_a_count_says_what_which_part_and_how_many():
+    for cols, names in ((_cols("tma_ripetibili"), ("macc", "macl", "macd", "macq")),
+                        (_cols("pottery_conteggi", "drafts"), ("material", "ware", "specific_form", "qty"))):
+        what, kind, part, number = (cols[n] for n in names)
+        assert [c["property_element"] for c in (what, kind, part)] == ["find_class", "concept", "find_part"]
+        assert number["property_part"] == "value"
+        keys = {t["concept"].rsplit("/", 1)[1] for t in part["value_terms"]["terms"].values()}
+        assert keys == {"rim", "base", "body", "handle"}
+    # E.D.'s own question: «quanti orli di ceramica comune»
+    assert "Ceramica comune" in _cols("tma_ripetibili")["macl"]["value_terms"]["terms"]
+
+
+def test_a_proposal_is_signed_and_a_question_is_asked_to_the_curator():
+    said = {}
+    for path in [MAPPING] + OTHERS + DRAFTS:
+        m = _json(path)
+        for name, col in {**m["column_mappings"], **m["excluded_columns"]}.items():
+            for n in col["notes"]:
+                if "MICRO-PYA6" in n["text"]:
+                    said.setdefault(n["status"], []).append((path.stem, name))
+                    if n["status"] == "to_validate":
+                        assert n["author"] == "Emanuel Demetrescu", (path.stem, name)
+                    if n["status"] == "uncertain":
+                        assert "question for E. Cocca" in n["text"] and "?" in n["text"]
+    asked = {name for _path, name in said["uncertain"]}
+    assert {"criterio_schedatura", "tipo", "nr_campione", "campioni", "id_number"} <= asked
+
+
+def test_the_drafts_follow_the_decisions():
+    assert _cols("fauna", "drafts")["id_fauna"]["node_type"] == "FindsBagNode"
+    assert _cols("tomba", "drafts")["rito"]["cidoc"] == "crm:E7_Activity"
+    assert _cols("individui", "drafts")["nr_individuo"]["cidoc"] == "crm:E20_Biological_Object"
+    person = _cols("individui_persone", "drafts")
+    assert person["nr_individuo"]["cidoc"] == "crm:E21_Person" and {"sesso", "classi_eta"} <= set(person)

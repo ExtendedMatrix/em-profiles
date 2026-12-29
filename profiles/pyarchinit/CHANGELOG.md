@@ -1,5 +1,28 @@
 # pyarchinit — changes
 
+## 0.4.0 — 29 December 2026 · what, which part, how many; 1.6.15
+
+The answers of E.D. on the tables (MICRO-PYA6). They are **proposals** for the curator,
+Enzo Cocca: each is written on its column with the state «to_validate», and he confirms
+or changes it with a pull request. The questions left to him have the state «uncertain».
+
+- **The rim**: `diametro_orlo` is the new quale `rim_diameter`, no longer the diameter of
+  the find. «Diametro» in `misurazioni` is the diameter of the find.
+- **The counts of the bags** (`tma_materiali_ripetibili`): category, class, part and number
+  are apart. Ceramica, Vetro and Metallo are keys of `em-find-class`; rim, base, body and
+  handle of `em-find-part`; the class (`macl`), which stayed in the database, is now the
+  concept of list 10.11, or of 3.2 for a word that is only there («Ceramica comune»).
+- **Questions**, on the columns: the type of a find (`criterio_schedatura` or `tipo`), the
+  code of a sample («CS-001» and «1»), a row of the pottery table (a sherd or a group).
+- **Drafts**: the faunal remains of a unit are a set (FindsBagNode) with its count; the
+  burial is the grave (E25) and its event (E7); an individual is two nodes, the remains
+  (E20) and the person (E21); the pottery is a group with its count. Three new files,
+  `pottery_conteggi`, `fauna_conteggi`, `individui_persone`.
+- **Changed for whoever imports**: a graph imported with 0.3.0 has the old diameter and
+  the counts in words. Import those tables again into a new graph.
+- **Needs** a version of s3Dgraphy with the quale `rim_diameter` (qualia 1.6.41, after
+  1.6.0.dev251).
+
 ## 0.3.0 — 29 December 2026 · the lists become concepts, 1.6.14
 
 The six answers of E.D. (MICRO-PYA5). All the mappings of the package, drafts

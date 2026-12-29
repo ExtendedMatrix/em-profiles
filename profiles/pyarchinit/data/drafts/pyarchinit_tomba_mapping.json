@@ -1,7 +1,7 @@
 {
   "name": "pyArchInit burials (draft)",
-  "description": "DRAFT, not decided (MICRO-PYA2). tomba_table → crm:E25_Human-Made_Feature, part of the work of the same number; no EM type.",
-  "version": "1.6.14",
+  "description": "DRAFT, not decided (MICRO-PYA2; proposal of E.D., MICRO-PYA6). tomba_table: the sheet describes the WHOLE, the thing and the event. The grave is a crm:E25_Human-Made_Feature, the burial a crm:E7_Activity that took place in it (P8); no EM type.",
+  "version": "1.6.15",
   "table_settings": {
     "format_type": "sqlite",
     "table_name": "tomba_table",
@@ -47,9 +47,10 @@
           "transient": false
         },
         {
-          "text": "1.6.13 (MICRO-PYA2): the grave as a feature. The burial is also an EVENT (the rite, the deposition): is the sheet the thing, the event or both?",
-          "status": "uncertain",
-          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "text": "1.6.15 (MICRO-PYA6, proposal of E.D. for the curator, E. Cocca, to confirm or change): the sheet describes the whole of the burial: this node is the thing (the grave, E25), and the event hangs from it, from the column rito.",
+          "status": "to_validate",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
           "date": "2026-12-29",
           "transient": false
         }
@@ -94,9 +95,9 @@
           "transient": false
         },
         {
-          "text": "1.6.13 (MICRO-PYA2): the work the grave is. Is it a part of it, or the work itself (one node)?",
+          "text": "1.6.15 (MICRO-PYA6), question for E. Cocca: is the grave a part of the work of that number, as here, or is it the work itself (one node and not two)?",
           "status": "uncertain",
-          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "author": "MICRO-PYA6 (Claude Code, for E.D.)",
           "date": "2026-12-29",
           "transient": false
         }
@@ -191,6 +192,62 @@
           "transient": false
         }
       ]
+    },
+    "rito": {
+      "is_linked_entity": true,
+      "is_own": true,
+      "cidoc": "crm:E7_Activity",
+      "link_cidoc": "crm:P8i_witnessed",
+      "source_list": {
+        "code": "7.1",
+        "name": "Tipo rituale",
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/tomba/7.1/"
+      },
+      "notes": [
+        {
+          "text": "«Rito funerario (inumazione, cremazione…).» Uso: Si sceglie dalla tendina del thesaurus. Serve alla ricerca e al PDF della scheda. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.15 (MICRO-PYA6, proposal of E.D. for the curator, E. Cocca, to confirm or change): the EVENT of the burial, one for each grave, named by its rite (Inumazione, Cremazione). A sheet with no rite makes no event.",
+          "status": "to_validate",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "tipo_deposizione": {
+      "is_linked_entity": true,
+      "link_from": "rito",
+      "cidoc": "crm:E55_Type",
+      "link_cidoc": "crm:P2_has_type",
+      "source_list": {
+        "code": "7.6",
+        "name": "Tipo deposizione",
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/tomba/7.6/"
+      },
+      "notes": [
+        {
+          "text": "«Deposizione primaria o secondaria.» Uso: Si sceglie dalla tendina del thesaurus. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.15 (MICRO-PYA6, proposal of E.D. for the curator, E. Cocca, to confirm or change): primary or secondary: a type of the event, not of the grave.",
+          "status": "to_validate",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
     }
   },
   "_validated_against": {
@@ -254,29 +311,6 @@
         {
           "text": "1.6.13 (MICRO-PYA2): the individuals: said from their own sheet.",
           "status": "uncertain",
-          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
-          "date": "2026-12-29",
-          "transient": false
-        }
-      ]
-    },
-    "rito": {
-      "source_list": {
-        "code": "7.1",
-        "name": "Tipo rituale",
-        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/tomba/7.1/"
-      },
-      "notes": [
-        {
-          "text": "«Rito funerario (inumazione, cremazione…).» Uso: Si sceglie dalla tendina del thesaurus. Serve alla ricerca e al PDF della scheda. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
-          "status": "certain",
-          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
-          "date": "2026-12-29",
-          "transient": false
-        },
-        {
-          "text": "1.6.13 (MICRO-PYA2): a characteristic of the burial with no quale.",
-          "status": "missing",
           "author": "MICRO-PYA2 (Claude Code, for E.D.)",
           "date": "2026-12-29",
           "transient": false
@@ -354,29 +388,6 @@
       "notes": [
         {
           "text": "«Tipo di copertura della tomba.» Uso: Si sceglie dalla tendina del thesaurus. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
-          "status": "certain",
-          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
-          "date": "2026-12-29",
-          "transient": false
-        },
-        {
-          "text": "1.6.13 (MICRO-PYA2): a characteristic of the burial with no quale.",
-          "status": "missing",
-          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
-          "date": "2026-12-29",
-          "transient": false
-        }
-      ]
-    },
-    "tipo_deposizione": {
-      "source_list": {
-        "code": "7.6",
-        "name": "Tipo deposizione",
-        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/tomba/7.6/"
-      },
-      "notes": [
-        {
-          "text": "«Deposizione primaria o secondaria.» Uso: Si sceglie dalla tendina del thesaurus. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
           "status": "certain",
           "author": "MICRO-PYA2 (Claude Code, for E.D.)",
           "date": "2026-12-29",

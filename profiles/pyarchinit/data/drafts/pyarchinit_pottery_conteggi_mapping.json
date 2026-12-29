@@ -1,0 +1,293 @@
+{
+  "name": "pyArchInit counts of the pottery (draft)",
+  "description": "DRAFT, not decided (MICRO-PYA6, E.D. 29 Dec 2026). pottery_table read a second time → a count of the group of its row, as those of the bags (TMA): the class, the typology, the part, the number, each apart. To be read after pyarchinit_pottery_mapping, in the same graph.",
+  "version": "1.6.15",
+  "table_settings": {
+    "format_type": "sqlite",
+    "table_name": "pottery_table",
+    "reader": "records",
+    "record_id": "pottery_count::{sito:slug}::{id_number}"
+  },
+  "column_mappings": {
+    "sito": {
+      "is_filter": true,
+      "filter_required": true,
+      "display_name": "Site",
+      "notes": [
+        {
+          "text": "«Sito archeologico di provenienza della ceramica.» Uso: Si sceglie dall'elenco dei siti; con ID Number forma la chiave univoca. Decide anche l'elenco delle datazioni proposte. Filtra «Visualizza tutti» sul sito attivo. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "id_number": {
+      "node_type": "PropertyNode",
+      "property_name": "finds_count",
+      "is_id": true,
+      "unit": "n",
+      "row_link": {
+        "table": "pottery_table",
+        "mapping": "pyarchinit_pottery_mapping",
+        "target_column": "id_number",
+        "match": {
+          "sito": "sito"
+        },
+        "edge_type": "has_property",
+        "reverse": true,
+        "required": true
+      },
+      "notes": [
+        {
+          "text": "«Numero identificativo del frammento o del gruppo ceramico. Obbligatorio.» Uso: Si scrive a mano; con il sito forma la chiave univoca. Collega la scheda ai media (foto e disegni, tipo «CERAMICA»), al filtro per ID Number e alla ricerca per somiglianza delle immagini. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.15 (MICRO-PYA6, proposal of E.D. for the curator, E. Cocca, to confirm or change): one count for each row, of the group the same row makes.",
+          "status": "to_validate",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "qty": {
+      "property_part": "value",
+      "required": true,
+      "notes": [
+        {
+          "text": "«Numero di frammenti/pezzi registrati nella scheda.» Uso: Si scrive a mano; usato nei conteggi e nelle statistiche. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.15 (MICRO-PYA6, proposal of E.D. for the curator, E. Cocca, to confirm or change): the number of pieces.",
+          "status": "to_validate",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.15 (MICRO-PYA6), question for E. Cocca: is a row one sherd or a GROUP of sherds (qty)? The dictionary says «del frammento o del gruppo ceramico», and in the example database six rows in ten have qty over 1. ",
+          "status": "uncertain",
+          "author": "MICRO-PYA6 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "material": {
+      "property_element": "find_class",
+      "value_terms": {
+        "vocabulary": "em-find-class",
+        "terms": {
+          "Ceramica": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/find-class/pottery",
+            "label": "Ceramica",
+            "lang": "it"
+          },
+          "Ceramic": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/find-class/pottery",
+            "label": "Ceramic",
+            "lang": "en"
+          }
+        }
+      },
+      "source_list": {
+        "code": "11.3",
+        "name": "Materiale",
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/pottery/11.3/"
+      },
+      "notes": [
+        {
+          "text": "«Materiale del pezzo.» Uso: Si sceglie dalla tendina (voci del thesaurus della ceramica, nome tabella «Pottery»); compare nella scheda PDF e nelle statistiche. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.15 (MICRO-PYA6, proposal of E.D. for the curator, E. Cocca, to confirm or change): the class: Ceramica is pottery; Pietra stays a word, em-find-class has no stone.",
+          "status": "to_validate",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "ware": {
+      "property_element": "concept",
+      "value_terms": {
+        "terms": {
+          "Grossa": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/pyarchinit/pottery/11.6/cs",
+            "label": "Grossa",
+            "lang": "it",
+            "vocabulary": "pyarchinit-pottery"
+          },
+          "Coarse": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/pyarchinit/pottery/11.6/cs",
+            "label": "Coarse",
+            "lang": "en",
+            "vocabulary": "pyarchinit-pottery"
+          },
+          "Fine": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/pyarchinit/pottery/11.6/fn",
+            "label": "Fine",
+            "lang": "it",
+            "vocabulary": "pyarchinit-pottery"
+          },
+          "Media": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/pyarchinit/pottery/11.6/md",
+            "label": "Media",
+            "lang": "it",
+            "vocabulary": "pyarchinit-pottery"
+          },
+          "Medium": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/pyarchinit/pottery/11.6/md",
+            "label": "Medium",
+            "lang": "en",
+            "vocabulary": "pyarchinit-pottery"
+          },
+          "Maiolica": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/pyarchinit/tma/10.11/mai",
+            "label": "Maiolica",
+            "lang": "it",
+            "vocabulary": "pyarchinit-tma"
+          },
+          "Invetriata": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/pyarchinit/tma/10.11/cin",
+            "label": "Invetriata",
+            "lang": "it",
+            "vocabulary": "pyarchinit-tma"
+          },
+          "Terra sigillata": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/pyarchinit/tma/10.11/ter",
+            "label": "Terra sigillata",
+            "lang": "it",
+            "vocabulary": "pyarchinit-tma"
+          }
+        }
+      },
+      "source_list": {
+        "code": "11.6",
+        "name": "Tipo ceramica",
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/pottery/11.6/"
+      },
+      "notes": [
+        {
+          "text": "«Classe/tipo di ceramica per grado di finezza.» Uso: Si sceglie dalla tendina (voci del thesaurus della ceramica, nome tabella «Pottery»); compare nella scheda PDF e nelle statistiche. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.15 (MICRO-PYA6, proposal of E.D. for the curator, E. Cocca, to confirm or change): the typology. The list 11.6 is a grade (fine, medium, coarse), the example database writes Maiolica and Invetriata: these take the concept of the TMA list 10.11. Which of the two is it?",
+          "status": "to_validate",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "specific_form": {
+      "property_element": "find_part",
+      "value_terms": {
+        "vocabulary": "em-find-part",
+        "terms": {
+          "Orlo": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/find-part/rim",
+            "label": "Orlo",
+            "lang": "it"
+          },
+          "Rim": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/find-part/rim",
+            "label": "Rim",
+            "lang": "en"
+          },
+          "Fondo": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/find-part/base",
+            "label": "Fondo",
+            "lang": "it"
+          },
+          "Base": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/find-part/base",
+            "label": "Base",
+            "lang": "en"
+          },
+          "Parete": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/find-part/body",
+            "label": "Parete",
+            "lang": "it"
+          },
+          "Wall": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/find-part/body",
+            "label": "Wall",
+            "lang": "en"
+          },
+          "Ansa": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/find-part/handle",
+            "label": "Ansa",
+            "lang": "it"
+          },
+          "Handle": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/find-part/handle",
+            "label": "Handle",
+            "lang": "en"
+          }
+        }
+      },
+      "source_list": {
+        "code": "11.5",
+        "name": "Forma specifica",
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/pottery/11.5/"
+      },
+      "notes": [
+        {
+          "text": "«Parte del vaso rappresentata dal frammento (orlo, ansa, fondo…).» Uso: Si sceglie dalla tendina (voci del thesaurus della ceramica, nome tabella «Pottery»); compare nella scheda PDF e nelle statistiche. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.15 (MICRO-PYA6, proposal of E.D. for the curator, E. Cocca, to confirm or change): the part: Orlo, Fondo, Parete and Ansa are keys of em-find-part; Collo, Labbro, Beccuccio and Piede stay words.",
+          "status": "to_validate",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    }
+  },
+  "_validated_against": {
+    "s3dgraphy": "1.6.0.dev251",
+    "schema_version": "1.11",
+    "node_datamodel": "1.6.108",
+    "connections_datamodel": "1.6.94",
+    "on": "2026-12-29"
+  },
+  "excluded_columns": {},
+  "notes": [
+    {
+      "text": "1.6.15 (MICRO-PYA6): every other column of the table is read, or left out with its reason, by pyarchinit_pottery_mapping, which comes first.",
+      "status": "certain",
+      "author": "MICRO-PYA6 (Claude Code, for E.D.)",
+      "date": "2026-12-29",
+      "transient": false
+    }
+  ]
+}

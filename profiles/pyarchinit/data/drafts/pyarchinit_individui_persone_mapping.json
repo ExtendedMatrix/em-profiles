@@ -1,0 +1,131 @@
+{
+  "name": "pyArchInit individuals: the persons (draft)",
+  "description": "DRAFT, not decided (proposal of E.D., MICRO-PYA6, 29 Dec 2026). individui_table read a second time → crm:E21_Person, who the remains were, with sex and class of age. To be read after pyarchinit_individui_mapping, in the same graph.",
+  "version": "1.6.15",
+  "table_settings": {
+    "format_type": "sqlite",
+    "table_name": "individui_table",
+    "reader": "records",
+    "record_id": "individual_person::{sito:slug}::{nr_individuo}",
+    "name_compose": {
+      "parts": [
+        {
+          "text": "Individuo"
+        },
+        {
+          "column": "nr_individuo"
+        }
+      ],
+      "separator": " "
+    }
+  },
+  "column_mappings": {
+    "sito": {
+      "is_filter": true,
+      "filter_required": true,
+      "display_name": "Site",
+      "notes": [
+        {
+          "text": "«Sito archeologico di provenienza della ceramica.» Uso: Si sceglie dall'elenco dei siti; con ID Number forma la chiave univoca. Decide anche l'elenco delle datazioni proposte. Filtra «Visualizza tutti» sul sito attivo. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "nr_individuo": {
+      "cidoc": "crm:E21_Person",
+      "cidoc_direct": true,
+      "is_id": true,
+      "row_link": {
+        "table": "individui_table",
+        "mapping": "pyarchinit_individui_mapping",
+        "target_column": "nr_individuo",
+        "match": {
+          "sito": "sito"
+        },
+        "cidoc": "crm:P46_is_composed_of",
+        "required": true
+      },
+      "notes": [
+        {
+          "text": "«Numero progressivo dell'individuo nel sito.» Uso: Obbligatorio e numerico. Con il sito identifica l'individuo; è richiamato dalla scheda Tomba (Nr individuo), dal corredo e dalle schede di stima del sesso e dell'età. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.15 (MICRO-PYA6, proposal of E.D. for the curator, E. Cocca, to confirm or change): the person. The remains are what is left of them: crm:P46_is_composed_of, the relation CIDOC allows between E21 and E20 (a person is also a biological object). CIDOC has none that says «the remains of».",
+          "status": "to_validate",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "sesso": {
+      "is_linked_entity": true,
+      "cidoc": "crm:E55_Type",
+      "link_cidoc": "crm:P2_has_type",
+      "notes": [
+        {
+          "text": "«Sesso stimato dell'individuo.» Uso: Si sceglie dalla tendina (modificabile). Entra nel PDF della scheda e nelle statistiche antropologiche. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.15 (MICRO-PYA6, proposal of E.D. for the curator, E. Cocca, to confirm or change): the estimated sex. No quale says it: until there is one, it is a type of the person (P2, E55).",
+          "status": "to_validate",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "classi_eta": {
+      "is_linked_entity": true,
+      "cidoc": "crm:E55_Type",
+      "link_cidoc": "crm:P2_has_type",
+      "notes": [
+        {
+          "text": "«Classe di età dell'individuo.» Uso: Si sceglie dalla tendina o si scrive (es. Bambino, Giovane adulto). (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.15 (MICRO-PYA6, proposal of E.D. for the curator, E. Cocca, to confirm or change): the class of age at death. No quale says it: until there is one, it is a type of the person (P2, E55).",
+          "status": "to_validate",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    }
+  },
+  "_validated_against": {
+    "s3dgraphy": "1.6.0.dev251",
+    "schema_version": "1.11",
+    "node_datamodel": "1.6.108",
+    "connections_datamodel": "1.6.94",
+    "on": "2026-12-29"
+  },
+  "excluded_columns": {},
+  "notes": [
+    {
+      "text": "1.6.15 (MICRO-PYA6): every other column of the table is read, or left out with its reason, by pyarchinit_individui_mapping, which comes first.",
+      "status": "certain",
+      "author": "MICRO-PYA6 (Claude Code, for E.D.)",
+      "date": "2026-12-29",
+      "transient": false
+    }
+  ]
+}

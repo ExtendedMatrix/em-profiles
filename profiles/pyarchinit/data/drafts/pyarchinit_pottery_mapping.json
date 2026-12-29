@@ -1,7 +1,7 @@
 {
   "name": "pyArchInit pottery (draft)",
-  "description": "DRAFT, not decided (MICRO-PYA2). pottery_table → SpecialFindUnit with the qualia of pottery.",
-  "version": "1.6.14",
+  "description": "DRAFT, not decided (MICRO-PYA2, MICRO-PYA6). pottery_table → FindsBagNode, a group of sherds collected from its unit, with the qualia of pottery; how many, of which class and part, in pyarchinit_pottery_conteggi_mapping. If a row is ONE sherd it is a SpecialFindUnit instead.",
+  "version": "1.6.15",
   "table_settings": {
     "format_type": "sqlite",
     "table_name": "pottery_table",
@@ -24,7 +24,7 @@
       ]
     },
     "id_number": {
-      "node_type": "SpecialFindUnit",
+      "node_type": "FindsBagNode",
       "is_id": true,
       "notes": [
         {
@@ -35,9 +35,17 @@
           "transient": false
         },
         {
-          "text": "1.6.13 (MICRO-PYA2): a find. Is a row one sherd or a GROUP of sherds (qty)? A group is not a special find.",
+          "text": "1.6.15 (MICRO-PYA6), question for E. Cocca: is a row one sherd or a GROUP of sherds (qty)? The dictionary says «del frammento o del gruppo ceramico», and in the example database six rows in ten have qty over 1. ",
           "status": "uncertain",
-          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "author": "MICRO-PYA6 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.15 (MICRO-PYA6, proposal of E.D. for the curator, E. Cocca, to confirm or change): read as a group, the form that holds both: a group is not a special find, and only a FindsBagNode has counts. If a row is always one sherd, the class goes back to SpecialFindUnit and us to is_part_of.",
+          "status": "to_validate",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
           "date": "2026-12-29",
           "transient": false
         }
@@ -78,7 +86,7 @@
           "sito": "sito",
           "area": "area"
         },
-        "edge_type": "is_part_of"
+        "edge_type": "collected_from"
       },
       "notes": [
         {
@@ -89,9 +97,9 @@
           "transient": false
         },
         {
-          "text": "1.6.13 (MICRO-PYA2): part of its unit.",
+          "text": "1.6.15 (MICRO-PYA6), question for E. Cocca: is a row one sherd or a GROUP of sherds (qty)? The dictionary says «del frammento o del gruppo ceramico», and in the example database six rows in ten have qty over 1. A group is collected_from its unit, a single find is_part_of it.",
           "status": "uncertain",
-          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "author": "MICRO-PYA6 (Claude Code, for E.D.)",
           "date": "2026-12-29",
           "transient": false
         }
@@ -248,7 +256,7 @@
       ]
     },
     "note": {
-      "node_type": "SpecialFindUnit",
+      "node_type": "FindsBagNode",
       "is_description": true,
       "notes": [
         {
@@ -366,6 +374,34 @@
           "text": "1.6.13 (MICRO-PYA2): as drawing_id of the finds.",
           "status": "uncertain",
           "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "diametro_rim": {
+      "node_type": "PropertyNode",
+      "property_name": "rim_diameter",
+      "notes": [
+        {
+          "text": "«Diametro dell'orlo.» Uso: Si scrive a mano in centimetri; compare nella scheda PDF ceramica. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.15 (MICRO-PYA6, proposal of E.D. for the curator, E. Cocca, to confirm or change): the diameter of the rim, quale rim_diameter (qualia 1.6.41): not the diameter of the vessel.",
+          "status": "to_validate",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.15 (MICRO-PYA6), question for E. Cocca: in which unit of measure? The table does not say it.",
+          "status": "uncertain",
+          "author": "MICRO-PYA6 (Claude Code, for E.D.)",
           "date": "2026-12-29",
           "transient": false
         }
@@ -495,9 +531,9 @@
           "transient": false
         },
         {
-          "text": "1.6.13 (MICRO-PYA2): no quale of pottery says it.",
-          "status": "missing",
-          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "text": "1.6.15 (MICRO-PYA6): the part of the vessel: read by pyarchinit_pottery_conteggi_mapping.",
+          "status": "certain",
+          "author": "MICRO-PYA6 (Claude Code, for E.D.)",
           "date": "2026-12-29",
           "transient": false
         }
@@ -615,27 +651,16 @@
           "transient": false
         },
         {
-          "text": "1.6.13 (MICRO-PYA2): no quale of pottery says it.",
-          "status": "missing",
-          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
-          "date": "2026-12-29",
-          "transient": false
-        }
-      ]
-    },
-    "diametro_rim": {
-      "notes": [
-        {
-          "text": "«Diametro dell'orlo.» Uso: Si scrive a mano in centimetri; compare nella scheda PDF ceramica. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "text": "1.6.15 (MICRO-PYA6): read by pyarchinit_pottery_conteggi_mapping: the number of pieces is the value of a count, not a property of the group.",
           "status": "certain",
-          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "author": "MICRO-PYA6 (Claude Code, for E.D.)",
           "date": "2026-12-29",
           "transient": false
         },
         {
-          "text": "1.6.13 (MICRO-PYA2): no quale of pottery says it.",
-          "status": "missing",
-          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "text": "1.6.15 (MICRO-PYA6), question for E. Cocca: is a row one sherd or a GROUP of sherds (qty)? The dictionary says «del frammento o del gruppo ceramico», and in the example database six rows in ten have qty over 1. ",
+          "status": "uncertain",
+          "author": "MICRO-PYA6 (Claude Code, for E.D.)",
           "date": "2026-12-29",
           "transient": false
         }

@@ -1,7 +1,7 @@
 {
   "name": "pyArchInit counts of the bags (TMA)",
-  "description": "tma_materiali_ripetibili → a count of the bag it belongs to: PropertyNode finds_count, with the class and the part (MICRO-PYA2, E.D. 29 Dec 2026). To be read after tma_materiali_archeologici, in the same graph.",
-  "version": "1.6.14",
+  "description": "tma_materiali_ripetibili → a count of the bag it belongs to, a PropertyNode finds_count with three separate things: WHAT (find_class, the category, a key of em-find-class where there is one, and the typology, the concept of pyArchInit's list 10.11), WHICH PART (find_part, a key of em-find-part) and HOW MANY (the value, a number). So s3dgraphy.sampling.sum_counts answers «how many rims of cooking ware», and adds across bags and excavations (MICRO-PYA2 and MICRO-PYA6, E.D. 29 Dec 2026). To be read after tma_materiali_archeologici, in the same graph.",
+  "version": "1.6.15",
   "table_settings": {
     "format_type": "sqlite",
     "table_name": "tma_materiali_ripetibili",
@@ -92,8 +92,8 @@
           "transient": false
         },
         {
-          "text": "1.6.13 (MICRO-PYA2): the number of pieces.",
-          "status": "certain",
+          "text": "1.6.15 (MICRO-PYA6, proposal of E.D. for the curator, E. Cocca, to confirm or change): the number of pieces, written as a number. A value that is not one («10-50») stays a text, and is never added to a sum.",
+          "status": "to_validate",
           "author": "Emanuel Demetrescu",
           "orcid": "0000-0002-5065-7970",
           "date": "2026-12-29",
@@ -103,6 +103,41 @@
     },
     "macc": {
       "property_element": "find_class",
+      "value_terms": {
+        "vocabulary": "em-find-class",
+        "terms": {
+          "Ceramica": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/find-class/pottery",
+            "label": "Ceramica",
+            "lang": "it"
+          },
+          "Pottery": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/find-class/pottery",
+            "label": "Pottery",
+            "lang": "en"
+          },
+          "Vetro": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/find-class/glass",
+            "label": "Vetro",
+            "lang": "it"
+          },
+          "Glass": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/find-class/glass",
+            "label": "Glass",
+            "lang": "en"
+          },
+          "Metallo": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/find-class/metal",
+            "label": "Metallo",
+            "lang": "it"
+          },
+          "Metal": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/find-class/metal",
+            "label": "Metal",
+            "lang": "en"
+          }
+        }
+      },
       "source_list": {
         "code": "10.10",
         "name": "Categoria",
@@ -118,9 +153,10 @@
           "transient": false
         },
         {
-          "text": "1.6.13 (MICRO-PYA2): the class of the finds, with the word of the source; the library's keys are those of em-find-class: is a correspondence of the nine words wanted?",
+          "text": "1.6.15 (MICRO-PYA6, proposal of E.D. for the curator, E. Cocca, to confirm or change): the category of the material is the class of the count. Ceramica, Vetro and Metallo are the keys pottery, glass and metal of em-find-class. The other six stay the words of the sheet, because the module has no such class: Intonaco, Laterizio, Malta, Materiale organico, Pietra, and Osso (em-find-class has animal_bone only, and the sheet does not say whose bone it is).",
           "status": "to_validate",
-          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
           "date": "2026-12-29",
           "transient": false
         }
@@ -128,6 +164,51 @@
     },
     "macd": {
       "property_element": "find_part",
+      "value_terms": {
+        "vocabulary": "em-find-part",
+        "terms": {
+          "Frammento di orlo": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/find-part/rim",
+            "label": "Frammento di orlo",
+            "lang": "it"
+          },
+          "Rim fragment": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/find-part/rim",
+            "label": "Rim fragment",
+            "lang": "en"
+          },
+          "Frammento di fondo": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/find-part/base",
+            "label": "Frammento di fondo",
+            "lang": "it"
+          },
+          "Base fragment": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/find-part/base",
+            "label": "Base fragment",
+            "lang": "en"
+          },
+          "Frammento di parete": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/find-part/body",
+            "label": "Frammento di parete",
+            "lang": "it"
+          },
+          "Wall sherd": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/find-part/body",
+            "label": "Wall sherd",
+            "lang": "en"
+          },
+          "Frammento di ansa": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/find-part/handle",
+            "label": "Frammento di ansa",
+            "lang": "it"
+          },
+          "Handle fragment": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/find-part/handle",
+            "label": "Handle fragment",
+            "lang": "en"
+          }
+        }
+      },
       "source_list": {
         "code": "10.13",
         "name": "Definizione",
@@ -143,9 +224,262 @@
           "transient": false
         },
         {
-          "text": "1.6.13 (MICRO-PYA2): the part, with the word of the source (em-find-part).",
+          "text": "1.6.15 (MICRO-PYA6, proposal of E.D. for the curator, E. Cocca, to confirm or change): the part counted: rim, base, body and handle of em-find-part. The other words of the list stay as they are; four of them are not parts but objects or states (Chiodo, Lamina, Scoria, Esemplare integro): should they be in this column?",
           "status": "to_validate",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "macl": {
+      "property_element": "concept",
+      "value_terms": {
+        "terms": {
+          "Anfore": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/pyarchinit/tma/10.11/anf",
+            "label": "Anfore",
+            "lang": "it",
+            "vocabulary": "pyarchinit-tma"
+          },
+          "Amphorae": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/pyarchinit/tma/10.11/anf",
+            "label": "Amphorae",
+            "lang": "en",
+            "vocabulary": "pyarchinit-tma"
+          },
+          "Ceramica fine": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/pyarchinit/tma/10.11/cer",
+            "label": "Ceramica fine",
+            "lang": "it",
+            "vocabulary": "pyarchinit-tma"
+          },
+          "Fine ware": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/pyarchinit/tma/10.11/cer",
+            "label": "Fine ware",
+            "lang": "en",
+            "vocabulary": "pyarchinit-tma"
+          },
+          "Ceramica da fuoco": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/pyarchinit/tma/10.11/cfu",
+            "label": "Ceramica da fuoco",
+            "lang": "it",
+            "vocabulary": "pyarchinit-tma"
+          },
+          "Cooking ware": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/pyarchinit/tma/10.11/cfu",
+            "label": "Cooking ware",
+            "lang": "en",
+            "vocabulary": "pyarchinit-tma"
+          },
+          "Ceramica grezza": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/pyarchinit/tma/10.11/cgr",
+            "label": "Ceramica grezza",
+            "lang": "it",
+            "vocabulary": "pyarchinit-tma"
+          },
+          "Coarse ware": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/pyarchinit/tma/10.11/cgr",
+            "label": "Coarse ware",
+            "lang": "en",
+            "vocabulary": "pyarchinit-tma"
+          },
+          "Ceramica invetriata": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/pyarchinit/tma/10.11/cin",
+            "label": "Ceramica invetriata",
+            "lang": "it",
+            "vocabulary": "pyarchinit-tma"
+          },
+          "Lead-glazed ware": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/pyarchinit/tma/10.11/cin",
+            "label": "Lead-glazed ware",
+            "lang": "en",
+            "vocabulary": "pyarchinit-tma"
+          },
+          "Laterizi da copertura": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/pyarchinit/tma/10.11/lat",
+            "label": "Laterizi da copertura",
+            "lang": "it",
+            "vocabulary": "pyarchinit-tma"
+          },
+          "Roof tiles": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/pyarchinit/tma/10.11/lat",
+            "label": "Roof tiles",
+            "lang": "en",
+            "vocabulary": "pyarchinit-tma"
+          },
+          "Maiolica": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/pyarchinit/tma/10.11/mai",
+            "label": "Maiolica",
+            "lang": "it",
+            "vocabulary": "pyarchinit-tma"
+          },
+          "Metallo da costruzione": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/pyarchinit/tma/10.11/met",
+            "label": "Metallo da costruzione",
+            "lang": "it",
+            "vocabulary": "pyarchinit-tma"
+          },
+          "Building metalwork": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/pyarchinit/tma/10.11/met",
+            "label": "Building metalwork",
+            "lang": "en",
+            "vocabulary": "pyarchinit-tma"
+          },
+          "Terra sigillata": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/pyarchinit/tma/10.11/ter",
+            "label": "Terra sigillata",
+            "lang": "it",
+            "vocabulary": "pyarchinit-tma"
+          },
+          "Vetro da mensa": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/pyarchinit/tma/10.11/vet",
+            "label": "Vetro da mensa",
+            "lang": "it",
+            "vocabulary": "pyarchinit-tma"
+          },
+          "Glass tableware": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/pyarchinit/tma/10.11/vet",
+            "label": "Glass tableware",
+            "lang": "en",
+            "vocabulary": "pyarchinit-tma"
+          },
+          "Anforacei": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/pyarchinit/inventario-materiali/3.2/anf",
+            "label": "Anforacei",
+            "lang": "it",
+            "vocabulary": "pyarchinit-inventario-materiali"
+          },
+          "Ceramica comune": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/pyarchinit/inventario-materiali/3.2/cc",
+            "label": "Ceramica comune",
+            "lang": "it",
+            "vocabulary": "pyarchinit-inventario-materiali"
+          },
+          "Common ware": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/pyarchinit/inventario-materiali/3.2/cc",
+            "label": "Common ware",
+            "lang": "en",
+            "vocabulary": "pyarchinit-inventario-materiali"
+          },
+          "Ceramica ad impasto grezzo": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/pyarchinit/inventario-materiali/3.2/cig",
+            "label": "Ceramica ad impasto grezzo",
+            "lang": "it",
+            "vocabulary": "pyarchinit-inventario-materiali"
+          },
+          "Coarse impasto ware": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/pyarchinit/inventario-materiali/3.2/cig",
+            "label": "Coarse impasto ware",
+            "lang": "en",
+            "vocabulary": "pyarchinit-inventario-materiali"
+          },
+          "Marmo": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/pyarchinit/inventario-materiali/3.2/mar",
+            "label": "Marmo",
+            "lang": "it",
+            "vocabulary": "pyarchinit-inventario-materiali"
+          },
+          "Marble": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/pyarchinit/inventario-materiali/3.2/mar",
+            "label": "Marble",
+            "lang": "en",
+            "vocabulary": "pyarchinit-inventario-materiali"
+          },
+          "Medioadriatica": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/pyarchinit/inventario-materiali/3.2/med",
+            "label": "Medioadriatica",
+            "lang": "it",
+            "vocabulary": "pyarchinit-inventario-materiali"
+          },
+          "Mid-Adriatic ware": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/pyarchinit/inventario-materiali/3.2/med",
+            "label": "Mid-Adriatic ware",
+            "lang": "en",
+            "vocabulary": "pyarchinit-inventario-materiali"
+          },
+          "Pareti sottili": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/pyarchinit/inventario-materiali/3.2/ps",
+            "label": "Pareti sottili",
+            "lang": "it",
+            "vocabulary": "pyarchinit-inventario-materiali"
+          },
+          "Thin-walled ware": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/pyarchinit/inventario-materiali/3.2/ps",
+            "label": "Thin-walled ware",
+            "lang": "en",
+            "vocabulary": "pyarchinit-inventario-materiali"
+          },
+          "Terra Sigillata Africana": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/pyarchinit/inventario-materiali/3.2/tsa",
+            "label": "Terra Sigillata Africana",
+            "lang": "it",
+            "vocabulary": "pyarchinit-inventario-materiali"
+          },
+          "African Terra Sigillata": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/pyarchinit/inventario-materiali/3.2/tsa",
+            "label": "African Terra Sigillata",
+            "lang": "en",
+            "vocabulary": "pyarchinit-inventario-materiali"
+          },
+          "Terra Sigillata Italica": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/pyarchinit/inventario-materiali/3.2/tsi",
+            "label": "Terra Sigillata Italica",
+            "lang": "it",
+            "vocabulary": "pyarchinit-inventario-materiali"
+          },
+          "Italian Terra Sigillata": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/pyarchinit/inventario-materiali/3.2/tsi",
+            "label": "Italian Terra Sigillata",
+            "lang": "en",
+            "vocabulary": "pyarchinit-inventario-materiali"
+          },
+          "Vetro": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/pyarchinit/inventario-materiali/3.2/vet",
+            "label": "Vetro",
+            "lang": "it",
+            "vocabulary": "pyarchinit-inventario-materiali"
+          },
+          "Glass": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/pyarchinit/inventario-materiali/3.2/vet",
+            "label": "Glass",
+            "lang": "en",
+            "vocabulary": "pyarchinit-inventario-materiali"
+          },
+          "Vernice Nera": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/pyarchinit/inventario-materiali/3.2/vn",
+            "label": "Vernice Nera",
+            "lang": "it",
+            "vocabulary": "pyarchinit-inventario-materiali"
+          },
+          "Black Gloss Ware": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/pyarchinit/inventario-materiali/3.2/vn",
+            "label": "Black Gloss Ware",
+            "lang": "en",
+            "vocabulary": "pyarchinit-inventario-materiali"
+          }
+        }
+      },
+      "source_list": {
+        "code": "10.11",
+        "name": "Classe",
+        "open": true,
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/tma/10.11/"
+      },
+      "notes": [
+        {
+          "text": "«Classe del materiale (MACL ICCD), all'interno della categoria.» Uso: Seconda colonna della tabellina; tendina dal thesaurus, modificabile. Compare nella scheda PDF e, raggruppata, nella lista casse. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
           "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.15 (MICRO-PYA6, proposal of E.D. for the curator, E. Cocca, to confirm or change): the class inside the category is the TYPOLOGY of what is counted: the concept of list 10.11, in data.concept of the count. A word that is not in 10.11 but is in the classes of production of the finds (3.2) takes that concept: «Ceramica comune» is only there. A word in neither has no concept: it stays in the database, and the import says it.",
+          "status": "to_validate",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
           "date": "2026-12-29",
           "transient": false
         }
@@ -178,30 +512,6 @@
         }
       ]
     },
-    "macl": {
-      "source_list": {
-        "code": "10.11",
-        "name": "Classe",
-        "open": true,
-        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/tma/10.11/"
-      },
-      "notes": [
-        {
-          "text": "«Classe del materiale (MACL ICCD), all'interno della categoria.» Uso: Seconda colonna della tabellina; tendina dal thesaurus, modificabile. Compare nella scheda PDF e, raggruppata, nella lista casse. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
-          "status": "certain",
-          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
-          "date": "2026-12-29",
-          "transient": false
-        },
-        {
-          "text": "1.6.13 (MICRO-PYA2): a class inside the category: finds_count has one class.",
-          "status": "missing",
-          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
-          "date": "2026-12-29",
-          "transient": false
-        }
-      ]
-    },
     "macp": {
       "source_list": {
         "code": "10.12",
@@ -218,11 +528,12 @@
           "transient": false
         },
         {
-          "text": "1.6.13 (MICRO-PYA2): the typological term: finds_count has none.",
+          "text": "1.6.15 (MICRO-PYA6): the form (Olla, Anfora, Piatto): a count has one typology, taken by macl. Proposed: an element find_form of finds_count.",
           "status": "missing",
-          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "author": "MICRO-PYA6 (Claude Code, for E.D.)",
           "date": "2026-12-29",
-          "transient": false
+          "transient": false,
+          "request": "property"
         }
       ]
     },
@@ -241,11 +552,12 @@
           "transient": false
         },
         {
-          "text": "1.6.13 (MICRO-PYA2): the chronology of a count: a property has no property of its own.",
+          "text": "1.6.15 (MICRO-PYA6): the chronology of a count: a property has no property of its own. Proposed: an element of finds_count.",
           "status": "missing",
-          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "author": "MICRO-PYA6 (Claude Code, for E.D.)",
           "date": "2026-12-29",
-          "transient": false
+          "transient": false,
+          "request": "property"
         }
       ]
     },
@@ -259,11 +571,12 @@
           "transient": false
         },
         {
-          "text": "1.6.13 (MICRO-PYA2): the weight of the counted pieces, in grams: finds_count has no weight. Proposed as an element of the count.",
+          "text": "1.6.15 (MICRO-PYA6): the weight of the counted pieces, in grams: finds_count has no weight. Proposed: an element of finds_count, so number and weight of one row stay together.",
           "status": "missing",
-          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "author": "MICRO-PYA6 (Claude Code, for E.D.)",
           "date": "2026-12-29",
-          "transient": false
+          "transient": false,
+          "request": "property"
         }
       ]
     },

@@ -329,10 +329,12 @@ instead:
 1. leave the column in `excluded_columns`, with a note whose `status` is
    `missing` and whose `request` is `property` or `class`. Your data stay safe in
    your database, and the question stays beside the column;
-2. open an [issue in s3Dgraphy](https://github.com/ExtendedMatrix/s3Dgraphy/issues),
-   or a pull request if you can write the entry: the definition in one sentence,
-   two or three real values, the CIDOC CRM class if you know it, and why the
-   existing qualia do not serve;
+2. open an issue in s3Dgraphy with one of its two forms,
+   [for a quale](https://github.com/ExtendedMatrix/s3Dgraphy/issues/new?template=quale_request.yml) or
+   [for a class or a relation](https://github.com/ExtendedMatrix/s3Dgraphy/issues/new?template=class_or_relation_request.yml).
+   They ask for the definition, two or three real values, the CIDOC CRM class if you
+   know it, and why the existing words do not serve. What belongs in s3Dgraphy is in
+   its [CONTRIBUTING](https://github.com/ExtendedMatrix/s3Dgraphy/blob/main/CONTRIBUTING.md);
 3. the editor of EM decides. When the word exists, the column moves from
    `excluded_columns` to `column_mappings`.
 

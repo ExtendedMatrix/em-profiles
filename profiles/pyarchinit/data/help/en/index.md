@@ -1,6 +1,6 @@
 # pyArchInit
 
-*Version 0.3.0, 29 December 2026 · all the mappings 1.6.14.*
+*Version 0.4.0, 29 December 2026 · all the mappings 1.6.15.*
 
 The package says how the SU sheet of pyArchInit (the table `us_table`) becomes an
 Extended Matrix graph, and how the graph goes back into the sheet. Since version
@@ -73,8 +73,28 @@ unit.
 Of the staff only the name enters the graph. Tax code, bank details, addresses, date
 of birth, pay, leave and sickness stay in the database.
 
-The folder `drafts/` holds five **drafts**, not decided and not offered for import:
-pottery, stone elements, fauna, burials, individuals.
+## The counts of the bags
+
+Each row of `tma_materiali_ripetibili` says three separate things: **what** (the category,
+and inside it the class), **which part** (rim, base, body, handle) and **how many**. So one
+can ask how many rims of cooking ware there are, and add across bags and excavations.
+Category and part become keys of the EM vocabularies where these have the word; the class
+becomes the concept of pyArchInit's own list. A class that is in no list stays in the
+database, and the import says it.
+
+## Proposals and open questions
+
+A note «to validate» signed by Emanuel Demetrescu is a **proposal**: Enzo Cocca, who keeps
+these mappings, confirms it or changes it with a pull request. A note «uncertain» that
+begins «question for E. Cocca» waits for an answer. Three are open: whether the type of a
+find comes from `criterio_schedatura` or from `tipo`; whether the sample «CS-001» of the SU
+is the sample «1» of `campioni_table`; whether a row of the pottery table is a sherd or a
+group.
+
+The folder `drafts/` holds the **drafts** of five tables, not decided and not offered for
+import: pottery, stone elements, fauna, burials, individuals. Pottery, fauna and
+individuals have two files each, because a row makes two nodes: a group and its count, or
+the human remains and the person.
 
 ## There and back
 

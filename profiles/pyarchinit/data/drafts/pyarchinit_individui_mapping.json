@@ -1,7 +1,7 @@
 {
   "name": "pyArchInit individuals (draft)",
-  "description": "DRAFT, not decided (MICRO-PYA2). individui_table → crm:E20_Biological_Object, the skeleton of an individual; no EM type.",
-  "version": "1.6.14",
+  "description": "DRAFT, not decided (MICRO-PYA2; proposal of E.D., MICRO-PYA6). individui_table gives TWO nodes: here the REMAINS (crm:E20_Biological_Object), with position and completeness; the PERSON (crm:E21_Person), with sex and age, is in pyarchinit_individui_persone_mapping.",
+  "version": "1.6.15",
   "table_settings": {
     "format_type": "sqlite",
     "table_name": "individui_table",
@@ -10,7 +10,7 @@
     "name_compose": {
       "parts": [
         {
-          "text": "Individuo"
+          "text": "Resti dell'individuo"
         },
         {
           "column": "nr_individuo"
@@ -47,9 +47,10 @@
           "transient": false
         },
         {
-          "text": "1.6.13 (MICRO-PYA2): the REMAINS (E20) or the PERSON (E21)? Sex and age are of the person, position and completeness of the remains.",
-          "status": "uncertain",
-          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "text": "1.6.15 (MICRO-PYA6, proposal of E.D. for the curator, E. Cocca, to confirm or change): the remains, a node of their own; the person is another node, linked by crm:P46_is_composed_of.",
+          "status": "to_validate",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
           "date": "2026-12-29",
           "transient": false
         }
@@ -148,9 +149,9 @@
           "transient": false
         },
         {
-          "text": "1.6.13 (MICRO-PYA2): the grave: the work of that number, or the burial of tomba_table?",
+          "text": "1.6.15 (MICRO-PYA6), question for E. Cocca: the grave: the work of that number, as here, or the burial of tomba_table?",
           "status": "uncertain",
-          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "author": "MICRO-PYA6 (Claude Code, for E.D.)",
           "date": "2026-12-29",
           "transient": false
         }
@@ -178,7 +179,7 @@
     },
     "completo_si_no": {
       "node_type": "PropertyNode",
-      "property_name": "integrity",
+      "property_name": "completeness",
       "source_list": {
         "code": "801.801",
         "name": "Valori sì/no"
@@ -192,9 +193,17 @@
           "transient": false
         },
         {
-          "text": "1.6.13 (MICRO-PYA2): yes or no: integrity wants a term.",
+          "text": "1.6.15 (MICRO-PYA6, proposal of E.D. for the curator, E. Cocca, to confirm or change): how much of the skeleton is left is its completeness, not its integrity.",
+          "status": "to_validate",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.15 (MICRO-PYA6), question for E. Cocca: completeness is a percentage, the sheet says yes or no: is «Si» 100, and «No» nothing?",
           "status": "uncertain",
-          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "author": "MICRO-PYA6 (Claude Code, for E.D.)",
           "date": "2026-12-29",
           "transient": false
         }
@@ -241,6 +250,33 @@
           "text": "1.6.13 (MICRO-PYA2): the axis of the body, in words.",
           "status": "uncertain",
           "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "posizione_scheletro": {
+      "is_linked_entity": true,
+      "cidoc": "crm:E55_Type",
+      "link_cidoc": "crm:P2_has_type",
+      "source_list": {
+        "code": "8.2",
+        "name": "Posizione dello scheletro",
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/individui/8.2/"
+      },
+      "notes": [
+        {
+          "text": "«Posizione del corpo (supino, prono, sul fianco…).» Uso: Si sceglie dalla tendina del thesaurus. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.15 (MICRO-PYA6, proposal of E.D. for the curator, E. Cocca, to confirm or change): the position of the body is of the remains. No quale says it: until there is one, it is a type of the remains.",
+          "status": "to_validate",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
           "date": "2026-12-29",
           "transient": false
         }
@@ -319,9 +355,9 @@
           "transient": false
         },
         {
-          "text": "1.6.13 (MICRO-PYA2): a characteristic of the skeleton with no quale.",
-          "status": "missing",
-          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "text": "1.6.15 (MICRO-PYA6): of the person: read by pyarchinit_individui_persone_mapping.",
+          "status": "certain",
+          "author": "MICRO-PYA6 (Claude Code, for E.D.)",
           "date": "2026-12-29",
           "transient": false
         }
@@ -337,11 +373,12 @@
           "transient": false
         },
         {
-          "text": "1.6.13 (MICRO-PYA2): a characteristic of the skeleton with no quale.",
+          "text": "1.6.15 (MICRO-PYA6): of the person, the two limits of one age at death, in years: no quale. Proposed: age_at_death (E54), with its limits.",
           "status": "missing",
-          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "author": "MICRO-PYA6 (Claude Code, for E.D.)",
           "date": "2026-12-29",
-          "transient": false
+          "transient": false,
+          "request": "property"
         }
       ]
     },
@@ -355,11 +392,12 @@
           "transient": false
         },
         {
-          "text": "1.6.13 (MICRO-PYA2): a characteristic of the skeleton with no quale.",
+          "text": "1.6.15 (MICRO-PYA6): of the person, the two limits of one age at death, in years: no quale. Proposed: age_at_death (E54), with its limits.",
           "status": "missing",
-          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "author": "MICRO-PYA6 (Claude Code, for E.D.)",
           "date": "2026-12-29",
-          "transient": false
+          "transient": false,
+          "request": "property"
         }
       ]
     },
@@ -373,9 +411,9 @@
           "transient": false
         },
         {
-          "text": "1.6.13 (MICRO-PYA2): a characteristic of the skeleton with no quale.",
-          "status": "missing",
-          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "text": "1.6.15 (MICRO-PYA6): of the person: read by pyarchinit_individui_persone_mapping.",
+          "status": "certain",
+          "author": "MICRO-PYA6 (Claude Code, for E.D.)",
           "date": "2026-12-29",
           "transient": false
         }
@@ -425,29 +463,6 @@
         }
       ]
     },
-    "posizione_scheletro": {
-      "source_list": {
-        "code": "8.2",
-        "name": "Posizione dello scheletro",
-        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/individui/8.2/"
-      },
-      "notes": [
-        {
-          "text": "«Posizione del corpo (supino, prono, sul fianco…).» Uso: Si sceglie dalla tendina del thesaurus. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
-          "status": "certain",
-          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
-          "date": "2026-12-29",
-          "transient": false
-        },
-        {
-          "text": "1.6.13 (MICRO-PYA2): a characteristic of the skeleton with no quale.",
-          "status": "missing",
-          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
-          "date": "2026-12-29",
-          "transient": false
-        }
-      ]
-    },
     "posizione_cranio": {
       "source_list": {
         "code": "8.1",
@@ -463,11 +478,12 @@
           "transient": false
         },
         {
-          "text": "1.6.13 (MICRO-PYA2): a characteristic of the skeleton with no quale.",
+          "text": "1.6.15 (MICRO-PYA6): the position of a part of the body, of the remains: no quale, and a type would not say of which part. Proposed: a quale of the position, with the part.",
           "status": "missing",
-          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "author": "MICRO-PYA6 (Claude Code, for E.D.)",
           "date": "2026-12-29",
-          "transient": false
+          "transient": false,
+          "request": "property"
         }
       ]
     },
@@ -486,11 +502,12 @@
           "transient": false
         },
         {
-          "text": "1.6.13 (MICRO-PYA2): a characteristic of the skeleton with no quale.",
+          "text": "1.6.15 (MICRO-PYA6): the position of a part of the body, of the remains: no quale, and a type would not say of which part. Proposed: a quale of the position, with the part.",
           "status": "missing",
-          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "author": "MICRO-PYA6 (Claude Code, for E.D.)",
           "date": "2026-12-29",
-          "transient": false
+          "transient": false,
+          "request": "property"
         }
       ]
     },
@@ -509,11 +526,12 @@
           "transient": false
         },
         {
-          "text": "1.6.13 (MICRO-PYA2): a characteristic of the skeleton with no quale.",
+          "text": "1.6.15 (MICRO-PYA6): the position of a part of the body, of the remains: no quale, and a type would not say of which part. Proposed: a quale of the position, with the part.",
           "status": "missing",
-          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "author": "MICRO-PYA6 (Claude Code, for E.D.)",
           "date": "2026-12-29",
-          "transient": false
+          "transient": false,
+          "request": "property"
         }
       ]
     },

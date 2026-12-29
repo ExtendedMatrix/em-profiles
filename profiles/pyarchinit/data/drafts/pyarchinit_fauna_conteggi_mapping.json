@@ -1,0 +1,118 @@
+{
+  "name": "pyArchInit counts of the faunal remains (draft)",
+  "description": "DRAFT, not decided (MICRO-PYA6, E.D. 29 Dec 2026). fauna_table read a second time → the estimated number of remains, a count finds_count of the set of its row, class animal_bone. To be read after pyarchinit_fauna_mapping, in the same graph.",
+  "version": "1.6.15",
+  "table_settings": {
+    "format_type": "sqlite",
+    "table_name": "fauna_table",
+    "reader": "records",
+    "record_id": "fauna_count::{sito:slug}::{id_fauna}"
+  },
+  "column_mappings": {
+    "sito": {
+      "is_filter": true,
+      "filter_required": true,
+      "display_name": "Site",
+      "notes": [
+        {
+          "text": "«Sito archeologico di provenienza della ceramica.» Uso: Si sceglie dall'elenco dei siti; con ID Number forma la chiave univoca. Decide anche l'elenco delle datazioni proposte. Filtra «Visualizza tutti» sul sito attivo. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "id_fauna": {
+      "node_type": "PropertyNode",
+      "property_name": "finds_count",
+      "is_id": true,
+      "unit": "n",
+      "row_link": {
+        "table": "fauna_table",
+        "mapping": "pyarchinit_fauna_mapping",
+        "target_column": "id_fauna",
+        "match": {
+          "sito": "sito"
+        },
+        "edge_type": "has_property",
+        "reverse": true,
+        "required": true
+      },
+      "notes": [
+        {
+          "text": "«Identificativo interno del record, assegnato automaticamente dal database.» Uso: Non si compila (casella in sola lettura); serve ai collegamenti interni. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.15 (MICRO-PYA6, proposal of E.D. for the curator, E. Cocca, to confirm or change): one count for each set.",
+          "status": "to_validate",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "numero_stimato_resti": {
+      "property_part": "value",
+      "required": true,
+      "source_list": {
+        "code": "13.16",
+        "name": "Numero Stimato Resti",
+        "open": true
+      },
+      "notes": [
+        {
+          "text": "«Stima del numero di resti (frammenti) presenti nell'insieme, anche per classi.» Uso: Tendina modificabile: si sceglie una voce del thesaurus o si scrive un valore nuovo. Salvato come testo, quindi ammette sia un numero sia una classe. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.15 (MICRO-PYA6, proposal of E.D. for the curator, E. Cocca, to confirm or change): the estimated number of remains. The column also takes a class («10-50»), which stays a text and is never added.",
+          "status": "to_validate",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "find_class": {
+      "constant": "animal_bone",
+      "property_element": "find_class",
+      "notes": [
+        {
+          "text": "1.6.15 (MICRO-PYA6, proposal of E.D. for the curator, E. Cocca, to confirm or change): not a column: the class is stated here, animal_bone of em-find-class, because the table is of faunal remains.",
+          "status": "to_validate",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    }
+  },
+  "_validated_against": {
+    "s3dgraphy": "1.6.0.dev251",
+    "schema_version": "1.11",
+    "node_datamodel": "1.6.108",
+    "connections_datamodel": "1.6.94",
+    "on": "2026-12-29"
+  },
+  "excluded_columns": {},
+  "notes": [
+    {
+      "text": "1.6.15 (MICRO-PYA6): every other column of the table is read, or left out with its reason, by pyarchinit_fauna_mapping, which comes first.",
+      "status": "certain",
+      "author": "MICRO-PYA6 (Claude Code, for E.D.)",
+      "date": "2026-12-29",
+      "transient": false
+    }
+  ]
+}

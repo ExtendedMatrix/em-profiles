@@ -1,7 +1,7 @@
 {
   "name": "pyArchInit finds",
   "description": "inventario_materiali_table → SpecialFindUnit with the light field sheet (the minimum fields of the ICCD RA sheet), part of its unit (MICRO-PYA2, E.D. 29 Dec 2026).",
-  "version": "1.6.14",
+  "version": "1.6.15",
   "table_settings": {
     "format_type": "sqlite",
     "table_name": "inventario_materiali_table",
@@ -139,9 +139,9 @@
           "transient": false
         },
         {
-          "text": "1.6.13 (MICRO-PYA2): the class of production is the type of the find. In the example database the column holds «Per classe» and «Per reperto singolo», which are not terms of list 3.2.",
-          "status": "to_validate",
-          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "text": "1.6.15 (MICRO-PYA6), question for E. Cocca: does the type of the find come from criterio_schedatura or from tipo? Today criterio_schedatura gives the quale type and tipo stays in the database; in the example database criterio_schedatura says «Per classe» and «Per reperto singolo» (how the sheet was made) and tipo says «Ceramica», «Metallo», «Moneta».",
+          "status": "uncertain",
+          "author": "MICRO-PYA6 (Claude Code, for E.D.)",
           "date": "2026-12-29",
           "transient": false
         }
@@ -307,7 +307,9 @@
           "Width": "width",
           "Length": "length",
           "Thickness": "thickness",
-          "Depth": "depth"
+          "Depth": "depth",
+          "Diametro": "diameter",
+          "Diameter": "diameter"
         }
       },
       "source_list": {
@@ -324,9 +326,10 @@
           "transient": false
         },
         {
-          "text": "1.6.13 (MICRO-PYA2): each row of the table is a measure with its unit. A name with no quale here is counted and stays in the database; the diameter is the one of diametro_orlo.",
+          "text": "1.6.15 (MICRO-PYA6, proposal of E.D. for the curator, E. Cocca, to confirm or change): each row of the table is a measure with its unit. «Diametro» is the diameter of the find; the one of the rim is in diametro_orlo. A name with no quale here is counted and stays in the database.",
           "status": "to_validate",
-          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
           "date": "2026-12-29",
           "transient": false
         }
@@ -354,7 +357,7 @@
     },
     "diametro_orlo": {
       "node_type": "PropertyNode",
-      "property_name": "diameter",
+      "property_name": "rim_diameter",
       "unit": "cm",
       "notes": [
         {
@@ -365,9 +368,10 @@
           "transient": false
         },
         {
-          "text": "1.6.13 (MICRO-PYA2): the diameter of the rim is written as the diameter of the find: no quale says of which part.",
+          "text": "1.6.15 (MICRO-PYA6, proposal of E.D. for the curator, E. Cocca, to confirm or change): the diameter of the RIM has a quale of its own, rim_diameter (qualia 1.6.41); until 1.6.14 it was written as the diameter of the find, which is another measure.",
           "status": "to_validate",
-          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
           "date": "2026-12-29",
           "transient": false
         }
@@ -771,9 +775,9 @@
           "transient": false
         },
         {
-          "text": "1.6.13 (MICRO-PYA2): the typological term (10.12); type already takes the class of production. Which of the two is the type of the find?",
+          "text": "1.6.15 (MICRO-PYA6), question for E. Cocca: does the type of the find come from criterio_schedatura or from tipo? Today criterio_schedatura gives the quale type and tipo stays in the database; in the example database criterio_schedatura says «Per classe» and «Per reperto singolo» (how the sheet was made) and tipo says «Ceramica», «Metallo», «Moneta».",
           "status": "uncertain",
-          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "author": "MICRO-PYA6 (Claude Code, for E.D.)",
           "date": "2026-12-29",
           "transient": false
         }

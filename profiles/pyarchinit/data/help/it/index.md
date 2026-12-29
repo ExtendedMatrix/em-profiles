@@ -1,6 +1,6 @@
 # pyArchInit
 
-*Versione 0.3.0, 29 dicembre 2026 · tutte le mappature 1.6.14.*
+*Versione 0.4.0, 29 dicembre 2026 · tutte le mappature 1.6.15.*
 
 Il pacchetto dice come la scheda US di pyArchInit (la tabella `us_table`) diventa
 un grafo di Extended Matrix, e come il grafo torna nella scheda. Dalla versione
@@ -73,8 +73,28 @@ un'unità stratigrafica.
 Del personale entra nel grafo solo il nome. Codice fiscale, IBAN, recapiti, data di
 nascita, compensi, ferie e malattie restano nel database.
 
-La cartella `drafts/` contiene cinque **bozze**, non decise e non offerte
-all'importazione: ceramica, lapidei, fauna, tombe, individui.
+## I conteggi delle cassette
+
+Ogni riga di `tma_materiali_ripetibili` dice tre cose distinte: **che cosa** (la categoria,
+e al suo interno la classe), **quale parte** (orlo, fondo, parete, ansa) e **quanti**. Così
+si può chiedere quanti orli di ceramica da fuoco ci sono, e sommare fra cassette e fra
+scavi. Categoria e parte diventano chiavi dei vocabolari EM dove questi hanno la parola; la
+classe diventa il concetto della lista di pyArchInit. Una classe che non sta in nessuna
+lista resta nel database, e l'importazione lo dice.
+
+## Proposte e domande aperte
+
+Una nota «to validate» firmata da Emanuel Demetrescu è una **proposta**: Enzo Cocca, che
+mantiene queste mappature, la conferma o la cambia con una pull request. Una nota
+«uncertain» che comincia con «question for E. Cocca» aspetta una risposta. Le domande
+aperte sono tre: se il tipo del reperto viene da `criterio_schedatura` o da `tipo`; se il
+campione «CS-001» della US è il campione «1» di `campioni_table`; se una riga della tabella
+della ceramica è un frammento o un gruppo.
+
+La cartella `drafts/` contiene le **bozze** di cinque tabelle, non decise e non offerte
+all'importazione: ceramica, lapidei, fauna, tombe, individui. Ceramica, fauna e individui
+hanno due file ciascuna, perché una riga fa due nodi: un gruppo e il suo conteggio, oppure
+i resti umani e la persona.
 
 ## Andata e ritorno
 

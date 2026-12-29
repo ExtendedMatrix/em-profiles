@@ -1,7 +1,7 @@
 {
   "name": "pyArchInit samples",
   "description": "campioni_table → SampleNode (CRMsci S13), sampled_from its unit and, when the sheet names one, from its find (MICRO-PYA2, E.D. 29 Dec 2026).",
-  "version": "1.6.14",
+  "version": "1.6.15",
   "table_settings": {
     "format_type": "sqlite",
     "table_name": "campioni_table",
@@ -35,9 +35,17 @@
           "transient": false
         },
         {
-          "text": "1.6.13 (MICRO-PYA2): the identity is site and number, the one us_table.campioni gives its codes: the same code is one sample. In the example database us_table writes «CS-001» where this table writes «1»: they stay two samples until the two sheets write the same code.",
+          "text": "1.6.15 (MICRO-PYA6), question for E. Cocca: is the sample written «CS-001» in us_table.campioni the same as the one written «1» in campioni_table.nr_campione? The identity is site and number, the one us_table.campioni gives its codes.",
+          "status": "uncertain",
+          "author": "MICRO-PYA6 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.15 (MICRO-PYA6, proposal of E.D. for the curator, E. Cocca, to confirm or change): a proposed RULE, applied by nobody yet: the full code of a sample is a prefix and a number, «CS-» and the number on three digits, so 1 is CS-001. To be confirmed: the prefix, how many digits, and whether every site uses the same. Until then the two stay two samples.",
           "status": "to_validate",
-          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
           "date": "2026-12-29",
           "transient": false
         }

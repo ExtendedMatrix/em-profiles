@@ -1,12 +1,12 @@
 {
   "name": "pyArchInit faunal remains (draft)",
-  "description": "DRAFT, not decided (MICRO-PYA2). fauna_table → crm:E20_Biological_Object, the faunal remains of a unit; no EM type.",
-  "version": "1.6.14",
+  "description": "DRAFT, not decided (MICRO-PYA2; proposal of E.D., MICRO-PYA6). fauna_table → FindsBagNode: the faunal remains of a unit are a SET (crm:E78), as a bag is. The estimated number is in pyarchinit_fauna_conteggi_mapping. A single faunal find, when there is one, is a SpecialFindUnit of its own, from inventario_materiali_table.",
+  "version": "1.6.15",
   "table_settings": {
     "format_type": "sqlite",
     "table_name": "fauna_table",
     "reader": "records",
-    "record_id": "fauna::{sito:slug}::{id_fauna}",
+    "record_id": "bag::fauna::{sito:slug}::{id_fauna}",
     "name_compose": {
       "parts": [
         {
@@ -35,8 +35,7 @@
       ]
     },
     "id_fauna": {
-      "cidoc_direct": true,
-      "cidoc": "crm:E20_Biological_Object",
+      "node_type": "FindsBagNode",
       "is_id": true,
       "notes": [
         {
@@ -47,16 +46,17 @@
           "transient": false
         },
         {
-          "text": "1.6.13 (MICRO-PYA2): the remains of one unit are many bones: E20 says one object, E78 Curated Holding a collection. Which?",
-          "status": "uncertain",
-          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "text": "1.6.15 (MICRO-PYA6, proposal of E.D. for the curator, E. Cocca, to confirm or change): the remains of a unit are a set (E78), on the model of the bag of finds, and not one biological object (E20). A single faunal find is a find (SF) of its own: this table has none; one recorded in the inventory is taken_out_of this set, by hand.",
+          "status": "to_validate",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
           "date": "2026-12-29",
           "transient": false
         }
       ]
     },
     "entity_uuid": {
-      "cidoc_direct": true,
+      "node_type": "FindsBagNode",
       "is_passthrough": true,
       "notes": [
         {
@@ -67,9 +67,10 @@
           "transient": false
         },
         {
-          "text": "1.6.13 (MICRO-PYA2): the identity.",
-          "status": "uncertain",
-          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "text": "1.6.15 (MICRO-PYA6, proposal of E.D. for the curator, E. Cocca, to confirm or change): the identity of the set.",
+          "status": "to_validate",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
           "date": "2026-12-29",
           "transient": false
         }
@@ -105,7 +106,7 @@
           "sito": "sito",
           "area": "area"
         },
-        "cidoc": "crm:P46i_forms_part_of"
+        "edge_type": "collected_from"
       },
       "notes": [
         {
@@ -116,9 +117,10 @@
           "transient": false
         },
         {
-          "text": "1.6.13 (MICRO-PYA2): part of its unit.",
-          "status": "uncertain",
-          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "text": "1.6.15 (MICRO-PYA6, proposal of E.D. for the curator, E. Cocca, to confirm or change): the unit the remains were collected from.",
+          "status": "to_validate",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
           "date": "2026-12-29",
           "transient": false
         }
@@ -241,6 +243,29 @@
           "transient": false
         }
       ]
+    },
+    "documentazione_fotografica": {
+      "node_type": "DocumentNode",
+      "is_linked_entity": true,
+      "link_edge_type": "has_documentation",
+      "separator": ";",
+      "notes": [
+        {
+          "text": "«Riferimenti alle foto dei resti (nomi dei file o numeri di negativo/scatto).» Uso: Testo libero; più riferimenti separati da punto e virgola. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.15 (MICRO-PYA6, proposal of E.D. for the curator, E. Cocca, to confirm or change): each file name is a document of the set, as photo_id of the finds.",
+          "status": "to_validate",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
     }
   },
   "_validated_against": {
@@ -334,24 +359,6 @@
         },
         {
           "text": "1.6.13 (MICRO-PYA2): see responsabile_scheda.",
-          "status": "uncertain",
-          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
-          "date": "2026-12-29",
-          "transient": false
-        }
-      ]
-    },
-    "documentazione_fotografica": {
-      "notes": [
-        {
-          "text": "«Riferimenti alle foto dei resti (nomi dei file o numeri di negativo/scatto).» Uso: Testo libero; più riferimenti separati da punto e virgola. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
-          "status": "certain",
-          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
-          "date": "2026-12-29",
-          "transient": false
-        },
-        {
-          "text": "1.6.13 (MICRO-PYA2): documents: P70i from the CIDOC entity.",
           "status": "uncertain",
           "author": "MICRO-PYA2 (Claude Code, for E.D.)",
           "date": "2026-12-29",
@@ -464,9 +471,9 @@
           "transient": false
         },
         {
-          "text": "1.6.13 (MICRO-PYA2): a characteristic of the faunal remains with no quale.",
-          "status": "missing",
-          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "text": "1.6.15 (MICRO-PYA6): read by pyarchinit_fauna_conteggi_mapping: it is a count of the set.",
+          "status": "certain",
+          "author": "MICRO-PYA6 (Claude Code, for E.D.)",
           "date": "2026-12-29",
           "transient": false
         }
@@ -482,11 +489,12 @@
           "transient": false
         },
         {
-          "text": "1.6.13 (MICRO-PYA2): a characteristic of the faunal remains with no quale.",
+          "text": "1.6.15 (MICRO-PYA6): the minimum number of individuals: not a count of pieces, so not finds_count. Proposed as a quale.",
           "status": "missing",
-          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "author": "MICRO-PYA6 (Claude Code, for E.D.)",
           "date": "2026-12-29",
-          "transient": false
+          "transient": false,
+          "request": "property"
         }
       ]
     },
@@ -500,11 +508,12 @@
           "transient": false
         },
         {
-          "text": "1.6.13 (MICRO-PYA2): a characteristic of the faunal remains with no quale.",
+          "text": "1.6.15 (MICRO-PYA6): species and skeletal part: a count has find_class (animal_bone) and find_part, and em-find-part has no bones. The table gives species and parts without a number for each.",
           "status": "missing",
-          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "author": "MICRO-PYA6 (Claude Code, for E.D.)",
           "date": "2026-12-29",
-          "transient": false
+          "transient": false,
+          "request": "property"
         }
       ]
     },
@@ -518,11 +527,12 @@
           "transient": false
         },
         {
-          "text": "1.6.13 (MICRO-PYA2): a characteristic of the faunal remains with no quale.",
+          "text": "1.6.15 (MICRO-PYA6): species and skeletal part: a count has find_class (animal_bone) and find_part, and em-find-part has no bones. The table gives species and parts without a number for each.",
           "status": "missing",
-          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "author": "MICRO-PYA6 (Claude Code, for E.D.)",
           "date": "2026-12-29",
-          "transient": false
+          "transient": false,
+          "request": "property"
         }
       ]
     },
@@ -542,11 +552,12 @@
           "transient": false
         },
         {
-          "text": "1.6.13 (MICRO-PYA2): a characteristic of the faunal remains with no quale.",
+          "text": "1.6.15 (MICRO-PYA6): species and skeletal part: a count has find_class (animal_bone) and find_part, and em-find-part has no bones. The table gives species and parts without a number for each.",
           "status": "missing",
-          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "author": "MICRO-PYA6 (Claude Code, for E.D.)",
           "date": "2026-12-29",
-          "transient": false
+          "transient": false,
+          "request": "property"
         }
       ]
     },

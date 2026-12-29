@@ -328,10 +328,12 @@ Fai così:
 1. lascia la colonna in `excluded_columns`, con una nota che ha `status` `missing` e
    `request` `property` o `class`. I dati restano al sicuro nel tuo database, e la
    domanda resta accanto alla colonna;
-2. apri una [issue in s3Dgraphy](https://github.com/ExtendedMatrix/s3Dgraphy/issues), o
-   una pull request se sai scrivere la voce: la definizione in una frase, due o tre
-   valori veri, la classe del CIDOC CRM se la conosci, e perché i qualia che ci sono non
-   bastano;
+2. apri una issue in s3Dgraphy con uno dei suoi due moduli (in inglese),
+   [per un quale](https://github.com/ExtendedMatrix/s3Dgraphy/issues/new?template=quale_request.yml) o
+   [per una classe o una relazione](https://github.com/ExtendedMatrix/s3Dgraphy/issues/new?template=class_or_relation_request.yml).
+   Chiedono la definizione, due o tre valori veri, la classe del CIDOC CRM se la conosci,
+   e perché le parole che ci sono non bastano. Che cosa sta in s3Dgraphy è scritto nel suo
+   [CONTRIBUTING](https://github.com/ExtendedMatrix/s3Dgraphy/blob/main/CONTRIBUTING.md);
 3. decide il responsabile di EM. Quando la parola esiste, la colonna passa da
    `excluded_columns` a `column_mappings`.
 
