@@ -1,7 +1,7 @@
 {
   "name": "pyArchInit bags (TMA)",
   "description": "tma_materiali_archeologici → FindsBagNode, collected_from its unit; the finds it holds are taken_out_of it. Its counts are in pyarchinit_tma_ripetibili_mapping (MICRO-PYA2, E.D. 29 Dec 2026).",
-  "version": "1.6.13",
+  "version": "1.6.14",
   "table_settings": {
     "format_type": "sqlite",
     "table_name": "tma_materiali_archeologici",
@@ -155,7 +155,8 @@
       "property_name": "period_attribution",
       "source_list": {
         "code": "10.4",
-        "name": "Fascia Cronologica"
+        "name": "Fascia Cronologica",
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/tma/10.4/"
       },
       "notes": [
         {
@@ -198,8 +199,8 @@
   },
   "_validated_against": {
     "s3dgraphy": "1.6.0.dev251",
-    "schema_version": "1.10",
-    "node_datamodel": "1.6.107",
+    "schema_version": "1.11",
+    "node_datamodel": "1.6.108",
     "connections_datamodel": "1.6.94",
     "on": "2026-12-29"
   },
@@ -287,7 +288,8 @@
     "ldct": {
       "source_list": {
         "code": "10.2",
-        "name": "Tipologia Collocazione"
+        "name": "Tipologia Collocazione",
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/tma/10.2/"
       },
       "notes": [
         {
@@ -309,7 +311,8 @@
     "ldcn": {
       "source_list": {
         "code": "10.1",
-        "name": "Denominazione collocazione"
+        "name": "Denominazione collocazione",
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/tma/10.1/"
       },
       "notes": [
         {
@@ -349,7 +352,8 @@
     "scan": {
       "source_list": {
         "code": "10.5",
-        "name": "Denominazione Scavo"
+        "name": "Denominazione Scavo",
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/tma/10.5/"
       },
       "notes": [
         {
@@ -461,7 +465,8 @@
     "aint": {
       "source_list": {
         "code": "10.6",
-        "name": "Tipologia Acquisizione"
+        "name": "Tipologia Acquisizione",
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/tma/10.6/"
       },
       "notes": [
         {
@@ -520,7 +525,8 @@
       "source_list": {
         "code": "10.9",
         "name": "ftap",
-        "open": true
+        "open": true,
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/tma/10.9/"
       },
       "notes": [
         {

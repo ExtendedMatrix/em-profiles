@@ -1,7 +1,7 @@
 {
   "name": "pyArchInit burials (draft)",
   "description": "DRAFT, not decided (MICRO-PYA2). tomba_table → crm:E25_Human-Made_Feature, part of the work of the same number; no EM type.",
-  "version": "1.6.13",
+  "version": "1.6.14",
   "table_settings": {
     "format_type": "sqlite",
     "table_name": "tomba_table",
@@ -147,7 +147,8 @@
       "property_name": "conservation_state",
       "source_list": {
         "code": "7.2",
-        "name": "Stato di conservazione"
+        "name": "Stato di conservazione",
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/tomba/7.2/"
       },
       "notes": [
         {
@@ -171,7 +172,8 @@
       "property_name": "type",
       "source_list": {
         "code": "7.4",
-        "name": "Tipo tomba"
+        "name": "Tipo tomba",
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/tomba/7.4/"
       },
       "notes": [
         {
@@ -193,8 +195,8 @@
   },
   "_validated_against": {
     "s3dgraphy": "1.6.0.dev251",
-    "schema_version": "1.10",
-    "node_datamodel": "1.6.107",
+    "schema_version": "1.11",
+    "node_datamodel": "1.6.108",
     "connections_datamodel": "1.6.94",
     "on": "2026-12-29"
   },
@@ -261,7 +263,8 @@
     "rito": {
       "source_list": {
         "code": "7.1",
-        "name": "Tipo rituale"
+        "name": "Tipo rituale",
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/tomba/7.1/"
       },
       "notes": [
         {
@@ -345,7 +348,8 @@
     "copertura_tipo": {
       "source_list": {
         "code": "7.3",
-        "name": "Tipo copertura"
+        "name": "Tipo copertura",
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/tomba/7.3/"
       },
       "notes": [
         {
@@ -367,7 +371,8 @@
     "tipo_deposizione": {
       "source_list": {
         "code": "7.6",
-        "name": "Tipo deposizione"
+        "name": "Tipo deposizione",
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/tomba/7.6/"
       },
       "notes": [
         {
@@ -390,7 +395,8 @@
       "source_list": {
         "code": "7.7",
         "name": "Tipo sepoltura",
-        "open": true
+        "open": true,
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/tomba/7.7/"
       },
       "notes": [
         {

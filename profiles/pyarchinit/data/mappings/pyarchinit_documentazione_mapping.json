@@ -1,7 +1,7 @@
 {
   "name": "pyArchInit documents",
   "description": "documentazione_table → DocumentNode (MICRO-PYA2, E.D. 29 Dec 2026).",
-  "version": "1.6.13",
+  "version": "1.6.14",
   "table_settings": {
     "format_type": "sqlite",
     "table_name": "documentazione_table",
@@ -92,7 +92,8 @@
       "source_list": {
         "code": "9.1",
         "name": "Tipo Documentazione",
-        "open": true
+        "open": true,
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/documentazione/9.1/"
       },
       "notes": [
         {
@@ -118,7 +119,8 @@
       "source_list": {
         "code": "9.2",
         "name": "Sorgente",
-        "open": true
+        "open": true,
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/documentazione/9.2/"
       },
       "notes": [
         {
@@ -182,8 +184,8 @@
   },
   "_validated_against": {
     "s3dgraphy": "1.6.0.dev251",
-    "schema_version": "1.10",
-    "node_datamodel": "1.6.107",
+    "schema_version": "1.11",
+    "node_datamodel": "1.6.108",
     "connections_datamodel": "1.6.94",
     "on": "2026-12-29"
   },

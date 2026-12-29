@@ -1,7 +1,7 @@
 {
   "name": "pyArchInit individuals (draft)",
   "description": "DRAFT, not decided (MICRO-PYA2). individui_table → crm:E20_Biological_Object, the skeleton of an individual; no EM type.",
-  "version": "1.6.13",
+  "version": "1.6.14",
   "table_settings": {
     "format_type": "sqlite",
     "table_name": "individui_table",
@@ -226,7 +226,8 @@
       "property_name": "orientation",
       "source_list": {
         "code": "8.3",
-        "name": "Orientamento dell'asse"
+        "name": "Orientamento dell'asse",
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/individui/8.3/"
       },
       "notes": [
         {
@@ -248,8 +249,8 @@
   },
   "_validated_against": {
     "s3dgraphy": "1.6.0.dev251",
-    "schema_version": "1.10",
-    "node_datamodel": "1.6.107",
+    "schema_version": "1.11",
+    "node_datamodel": "1.6.108",
     "connections_datamodel": "1.6.94",
     "on": "2026-12-29"
   },
@@ -427,7 +428,8 @@
     "posizione_scheletro": {
       "source_list": {
         "code": "8.2",
-        "name": "Posizione dello scheletro"
+        "name": "Posizione dello scheletro",
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/individui/8.2/"
       },
       "notes": [
         {
@@ -449,7 +451,8 @@
     "posizione_cranio": {
       "source_list": {
         "code": "8.1",
-        "name": "Posizione del cranio"
+        "name": "Posizione del cranio",
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/individui/8.1/"
       },
       "notes": [
         {
@@ -471,7 +474,8 @@
     "posizione_arti_superiori": {
       "source_list": {
         "code": "8.4",
-        "name": "Posizione degli arti superiori"
+        "name": "Posizione degli arti superiori",
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/individui/8.4/"
       },
       "notes": [
         {
@@ -493,7 +497,8 @@
     "posizione_arti_inferiori": {
       "source_list": {
         "code": "8.5",
-        "name": "Posizione degli arti inferiori"
+        "name": "Posizione degli arti inferiori",
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/individui/8.5/"
       },
       "notes": [
         {

@@ -1,6 +1,6 @@
 # pyArchInit
 
-*Version 0.2.0, 29 December 2026 · US mapping 1.6.12, other tables 1.6.13.*
+*Version 0.3.0, 29 December 2026 · all the mappings 1.6.14.*
 
 The package says how the SU sheet of pyArchInit (the table `us_table`) becomes an
 Extended Matrix graph, and how the graph goes back into the sheet. Since version
@@ -14,7 +14,34 @@ Extended Matrix graph, and how the graph goes back into the sheet. Since version
 - `notes`: on every column the description of the field by Enzo Cocca and the state
   of the decision (certain, uncertain, to validate, missing).
 - `source_list`: the thesaurus list the entry is chosen from. The lists are the SKOS
-  modules `pyarchinit-us` of the EM vocabularies; here there is only the pointer.
+  modules `pyarchinit-*` of the EM vocabularies; here there is only the pointer.
+
+## Three rules to know
+
+- **Interpretation without definition.** `d_stratigrafica` is the definition of the
+  unit, `interpretazione` its description. When the definition is missing, the text of
+  the interpretation is read as the definition: it is not lost.
+- **The older fields of the components.** `organici` and `inorganici` are read only
+  when `componenti_organici` and `componenti_inorganici` are empty. The way back writes
+  the new fields; the old ones stay as they are.
+- **The structure.** `struttura` is a functional unit the SU is part of, not a place.
+  The optional grouping of the sync follows the same rule. An older graph, with the
+  structure as a place, is still read.
+
+## The entries of the lists
+
+With the vocabulary installed, an entry of the list becomes a concept, with its address
+and its translations. An entry outside the list stays text, as it is written:
+«Antropico» does not become «Antropica». A withdrawn concept leads to the one that
+replaces it.
+
+The vocabularies are under the GPL and the package does not contain them: it carries
+their address and digest. They are downloaded to your computer when you install the
+package with online access, or later, one by one. Without them the import works all the
+same, and the entries stay text.
+
+On the way back you can state the language of the destination database: if the concept
+has a label in that language, it is the one written; otherwise the original entry stays.
 
 ## The other tables
 
@@ -39,8 +66,9 @@ person. Import `us_table` first, then the others **into the same graph**, so tha
 find meets its unit. The order of the table above is a good one. A unit that is not
 there is counted and said, never invented.
 
-It needs a version of s3Dgraphy later than 1.6.0.dev251: an older one does not know
-these mappings and would read every row as a stratigraphic unit.
+It needs a version of s3Dgraphy later than 1.6.0.dev251, with the mapping grammar 1.11:
+an older one does not know these mappings and would read every row as a stratigraphic
+unit.
 
 Of the staff only the name enters the graph. Tax code, bank details, addresses, date
 of birth, pay, leave and sickness stay in the database.

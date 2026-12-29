@@ -1,7 +1,7 @@
 {
   "name": "pyArchInit attendance",
   "description": "presenze_table → crm:E7_Activity, a day of work: carried out by the person (P14), on its day (P4), part of the study (P9). Leave, sickness and rest make no activity (MICRO-PYA2, E.D. 29 Dec 2026).",
-  "version": "1.6.13",
+  "version": "1.6.14",
   "table_settings": {
     "format_type": "sqlite",
     "table_name": "presenze_table",
@@ -166,8 +166,8 @@
   },
   "_validated_against": {
     "s3dgraphy": "1.6.0.dev251",
-    "schema_version": "1.10",
-    "node_datamodel": "1.6.107",
+    "schema_version": "1.11",
+    "node_datamodel": "1.6.108",
     "connections_datamodel": "1.6.94",
     "on": "2026-12-29"
   },

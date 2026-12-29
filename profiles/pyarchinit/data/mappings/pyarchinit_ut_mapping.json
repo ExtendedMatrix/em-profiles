@@ -1,7 +1,7 @@
 {
   "name": "pyArchInit topographic units",
   "description": "ut_table → TopographicUnitNode, the unit of a surface survey (MICRO-PYA2, E.D. 29 Dec 2026).",
-  "version": "1.6.13",
+  "version": "1.6.14",
   "table_settings": {
     "format_type": "sqlite",
     "table_name": "ut_table",
@@ -82,7 +82,8 @@
       "source_list": {
         "code": "12.7",
         "name": "Definizione UT",
-        "open": true
+        "open": true,
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/ut/12.7/"
       },
       "notes": [
         {
@@ -377,7 +378,8 @@
       "source_list": {
         "code": "12.5",
         "name": "Accessibilità",
-        "open": true
+        "open": true,
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/ut/12.5/"
       },
       "notes": [
         {
@@ -407,8 +409,8 @@
   ],
   "_validated_against": {
     "s3dgraphy": "1.6.0.dev251",
-    "schema_version": "1.10",
-    "node_datamodel": "1.6.107",
+    "schema_version": "1.11",
+    "node_datamodel": "1.6.108",
     "connections_datamodel": "1.6.94",
     "on": "2026-12-29"
   },
@@ -885,7 +887,8 @@
       "source_list": {
         "code": "12.2",
         "name": "Copertura vegetazione",
-        "open": true
+        "open": true,
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/ut/12.2/"
       },
       "notes": [
         {
@@ -908,7 +911,8 @@
       "source_list": {
         "code": "12.3",
         "name": "Metodo GPS",
-        "open": true
+        "open": true,
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/ut/12.3/"
       },
       "notes": [
         {
@@ -949,7 +953,8 @@
       "source_list": {
         "code": "12.1",
         "name": "Tipo ricognizione",
-        "open": true
+        "open": true,
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/ut/12.1/"
       },
       "notes": [
         {
@@ -972,7 +977,8 @@
       "source_list": {
         "code": "12.4",
         "name": "Condizione superficie",
-        "open": true
+        "open": true,
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/ut/12.4/"
       },
       "notes": [
         {
@@ -1013,7 +1019,8 @@
       "source_list": {
         "code": "12.6",
         "name": "Condizioni meteo",
-        "open": true
+        "open": true,
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/ut/12.6/"
       },
       "notes": [
         {

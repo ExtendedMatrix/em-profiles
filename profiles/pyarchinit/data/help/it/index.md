@@ -1,6 +1,6 @@
 # pyArchInit
 
-*Versione 0.2.0, 29 dicembre 2026 · mappatura US 1.6.12, altre tabelle 1.6.13.*
+*Versione 0.3.0, 29 dicembre 2026 · tutte le mappature 1.6.14.*
 
 Il pacchetto dice come la scheda US di pyArchInit (la tabella `us_table`) diventa
 un grafo di Extended Matrix, e come il grafo torna nella scheda. Dalla versione
@@ -14,7 +14,34 @@ un grafo di Extended Matrix, e come il grafo torna nella scheda. Dalla versione
 - `notes`: su ogni colonna la descrizione del campo di Enzo Cocca e lo stato della
   decisione (certa, incerta, da validare, mancante).
 - `source_list`: la lista del thesaurus da cui si sceglie la voce. Le liste sono i
-  moduli SKOS `pyarchinit-us` dei vocabolari EM; qui c'è solo il puntatore.
+  moduli SKOS `pyarchinit-*` dei vocabolari EM; qui c'è solo il puntatore.
+
+## Tre regole da conoscere
+
+- **Interpretazione senza definizione.** `d_stratigrafica` è la definizione
+  dell'unità, `interpretazione` la sua descrizione. Se la definizione manca, il testo
+  dell'interpretazione viene letto come definizione: non va perso.
+- **I vecchi campi dei componenti.** `organici` e `inorganici` si leggono solo quando
+  `componenti_organici` e `componenti_inorganici` sono vuoti. Il ritorno scrive i
+  campi nuovi; quelli vecchi restano come sono.
+- **La struttura.** `struttura` è un'unità funzionale di cui la US fa parte, non un
+  luogo. Vale anche per il raggruppamento facoltativo della sincronizzazione. Un grafo
+  più vecchio, con la struttura come luogo, si legge ancora.
+
+## Le voci delle liste
+
+Se il vocabolario è installato, una voce della lista diventa un concetto, con il suo
+indirizzo e le sue traduzioni. Una voce fuori lista resta testo, com'è scritta:
+«Antropico» non diventa «Antropica». Un concetto ritirato porta a quello che lo
+sostituisce.
+
+I vocabolari hanno licenza GPL e il pacchetto non li contiene: ne porta l'indirizzo e
+l'impronta. Si scaricano sul tuo computer quando installi il pacchetto con l'accesso
+in rete, oppure dopo, uno per uno. Senza vocabolari l'importazione funziona lo stesso
+e le voci restano testo.
+
+Al ritorno puoi indicare la lingua del database di destinazione: se il concetto ha
+un'etichetta in quella lingua, si scrive quella; altrimenti resta la voce di partenza.
 
 ## Le altre tabelle
 
@@ -39,8 +66,9 @@ una persona. Si importa prima `us_table`, poi le altre **nello stesso grafo**: u
 reperto trova così la sua US. L'ordine della tabella qui sopra va bene. Una US che
 non c'è viene contata e detta, mai inventata.
 
-Serve una versione di s3Dgraphy successiva alla 1.6.0.dev251: una più vecchia non
-conosce queste mappature e leggerebbe ogni riga come un'unità stratigrafica.
+Serve una versione di s3Dgraphy successiva alla 1.6.0.dev251, con la grammatica delle
+mappature 1.11: una più vecchia non conosce queste mappature e leggerebbe ogni riga come
+un'unità stratigrafica.
 
 Del personale entra nel grafo solo il nome. Codice fiscale, IBAN, recapiti, data di
 nascita, compensi, ferie e malattie restano nel database.

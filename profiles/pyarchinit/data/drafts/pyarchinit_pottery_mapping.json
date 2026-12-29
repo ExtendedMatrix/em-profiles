@@ -1,7 +1,7 @@
 {
   "name": "pyArchInit pottery (draft)",
   "description": "DRAFT, not decided (MICRO-PYA2). pottery_table → SpecialFindUnit with the qualia of pottery.",
-  "version": "1.6.13",
+  "version": "1.6.14",
   "table_settings": {
     "format_type": "sqlite",
     "table_name": "pottery_table",
@@ -102,7 +102,8 @@
       "property_name": "texture",
       "source_list": {
         "code": "11.1",
-        "name": "Impasto"
+        "name": "Impasto",
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/pottery/11.1/"
       },
       "notes": [
         {
@@ -126,7 +127,8 @@
       "property_name": "material_type",
       "source_list": {
         "code": "11.3",
-        "name": "Materiale"
+        "name": "Materiale",
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/pottery/11.3/"
       },
       "notes": [
         {
@@ -150,7 +152,8 @@
       "property_name": "type",
       "source_list": {
         "code": "11.6",
-        "name": "Tipo ceramica"
+        "name": "Tipo ceramica",
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/pottery/11.6/"
       },
       "notes": [
         {
@@ -174,7 +177,8 @@
       "property_name": "definition",
       "source_list": {
         "code": "11.12",
-        "name": "Forma specifica"
+        "name": "Forma specifica",
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/pottery/11.12/"
       },
       "notes": [
         {
@@ -198,7 +202,8 @@
       "property_name": "color",
       "source_list": {
         "code": "11.7",
-        "name": "Colore Munsell"
+        "name": "Colore Munsell",
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/pottery/11.7/"
       },
       "notes": [
         {
@@ -222,7 +227,8 @@
       "property_name": "surface_treatment",
       "source_list": {
         "code": "11.8",
-        "name": "Trattamento superficie"
+        "name": "Trattamento superficie",
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/pottery/11.8/"
       },
       "notes": [
         {
@@ -368,8 +374,8 @@
   },
   "_validated_against": {
     "s3dgraphy": "1.6.0.dev251",
-    "schema_version": "1.10",
-    "node_datamodel": "1.6.107",
+    "schema_version": "1.11",
+    "node_datamodel": "1.6.108",
     "connections_datamodel": "1.6.94",
     "on": "2026-12-29"
   },
@@ -431,7 +437,8 @@
     "percent": {
       "source_list": {
         "code": "11.2",
-        "name": "Percentuale"
+        "name": "Percentuale",
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/pottery/11.2/"
       },
       "notes": [
         {
@@ -453,7 +460,8 @@
     "form": {
       "source_list": {
         "code": "11.4",
-        "name": "Forma"
+        "name": "Forma",
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/pottery/11.4/"
       },
       "notes": [
         {
@@ -475,7 +483,8 @@
     "specific_form": {
       "source_list": {
         "code": "11.5",
-        "name": "Forma specifica"
+        "name": "Forma specifica",
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/pottery/11.5/"
       },
       "notes": [
         {
@@ -833,7 +842,8 @@
     "decoration_type": {
       "source_list": {
         "code": "11.14",
-        "name": "Tipo decorazione"
+        "name": "Tipo decorazione",
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/pottery/11.14/"
       },
       "notes": [
         {
@@ -855,7 +865,8 @@
     "decoration_motif": {
       "source_list": {
         "code": "11.15",
-        "name": "Motivo decorazione"
+        "name": "Motivo decorazione",
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/pottery/11.15/"
       },
       "notes": [
         {
@@ -877,7 +888,8 @@
     "decoration_position": {
       "source_list": {
         "code": "11.16",
-        "name": "Posizione decorazione"
+        "name": "Posizione decorazione",
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/pottery/11.16/"
       },
       "notes": [
         {

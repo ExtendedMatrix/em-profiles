@@ -1,7 +1,7 @@
 {
   "name": "pyArchInit counts of the bags (TMA)",
   "description": "tma_materiali_ripetibili → a count of the bag it belongs to: PropertyNode finds_count, with the class and the part (MICRO-PYA2, E.D. 29 Dec 2026). To be read after tma_materiali_archeologici, in the same graph.",
-  "version": "1.6.13",
+  "version": "1.6.14",
   "table_settings": {
     "format_type": "sqlite",
     "table_name": "tma_materiali_ripetibili",
@@ -106,7 +106,8 @@
       "source_list": {
         "code": "10.10",
         "name": "Categoria",
-        "open": true
+        "open": true,
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/tma/10.10/"
       },
       "notes": [
         {
@@ -130,7 +131,8 @@
       "source_list": {
         "code": "10.13",
         "name": "Definizione",
-        "open": true
+        "open": true,
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/tma/10.13/"
       },
       "notes": [
         {
@@ -152,8 +154,8 @@
   },
   "_validated_against": {
     "s3dgraphy": "1.6.0.dev251",
-    "schema_version": "1.10",
-    "node_datamodel": "1.6.107",
+    "schema_version": "1.11",
+    "node_datamodel": "1.6.108",
     "connections_datamodel": "1.6.94",
     "on": "2026-12-29"
   },
@@ -180,7 +182,8 @@
       "source_list": {
         "code": "10.11",
         "name": "Classe",
-        "open": true
+        "open": true,
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/tma/10.11/"
       },
       "notes": [
         {
@@ -203,7 +206,8 @@
       "source_list": {
         "code": "10.12",
         "name": "Precisazione tipologica",
-        "open": true
+        "open": true,
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/tma/10.12/"
       },
       "notes": [
         {
@@ -225,7 +229,8 @@
     "cronologia_mac": {
       "source_list": {
         "code": "10.4",
-        "name": "Fascia Cronologica"
+        "name": "Fascia Cronologica",
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/tma/10.4/"
       },
       "notes": [
         {

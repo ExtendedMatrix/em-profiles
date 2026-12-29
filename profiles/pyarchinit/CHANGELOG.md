@@ -1,5 +1,23 @@
 # pyarchinit — changes
 
+## 0.3.0 — 29 December 2026 · the lists become concepts, 1.6.14
+
+The six answers of E.D. (MICRO-PYA5). All the mappings of the package, drafts
+included, have the same number, 1.6.14.
+
+- **Curator**: Enzo Cocca (`@enzococca`), confirmed, with CNR-ISPC. He reviews what
+  touches this folder (`.github/CODEOWNERS`).
+- **The older fields** `organici` and `inorganici` are read when
+  `componenti_organici` / `componenti_inorganici` are empty, to the same qualia.
+  The way back writes the new field; the old one is never touched.
+- **The lists are concepts**: `source_list.scheme` names the SKOS scheme of each
+  list that has one in the tag `pyarchinit-5.33.5` of the vocabularies. With the
+  vocabulary installed, a word of the list becomes a concept.
+- **Eight vocabularies are pointed to, not carried** (tier C: address, digest,
+  licence GPL-2.0-or-later). They are downloaded on this computer on request.
+- Grammar of the mappings 1.11. The columns and their destinations do not change.
+- **Needs** a version of s3Dgraphy with the grammar 1.11 (after 1.6.0.dev251).
+
 ## 0.2.0 — 29 December 2026 · the other tables, 1.6.13
 
 Thirteen mappings beside the one of the units (MICRO-PYA2, decisions of E.D., 29

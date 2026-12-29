@@ -1,7 +1,7 @@
 {
   "name": "pyArchInit finds",
   "description": "inventario_materiali_table → SpecialFindUnit with the light field sheet (the minimum fields of the ICCD RA sheet), part of its unit (MICRO-PYA2, E.D. 29 Dec 2026).",
-  "version": "1.6.13",
+  "version": "1.6.14",
   "table_settings": {
     "format_type": "sqlite",
     "table_name": "inventario_materiali_table",
@@ -101,7 +101,8 @@
       "property_name": "material_type",
       "source_list": {
         "code": "3.1",
-        "name": "Tipo reperto"
+        "name": "Tipo reperto",
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/inventario-materiali/3.1/"
       },
       "notes": [
         {
@@ -126,7 +127,8 @@
       "property_name": "type",
       "source_list": {
         "code": "3.2",
-        "name": "Classe materiale"
+        "name": "Classe materiale",
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/inventario-materiali/3.2/"
       },
       "notes": [
         {
@@ -151,7 +153,8 @@
       "source_list": {
         "code": "3.3",
         "name": "Definizione reperto",
-        "open": true
+        "open": true,
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/inventario-materiali/3.3/"
       },
       "notes": [
         {
@@ -267,7 +270,8 @@
       "source_list": {
         "code": "10.4",
         "name": "Fascia cronologica",
-        "open": true
+        "open": true,
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/tma/10.4/"
       },
       "notes": [
         {
@@ -308,7 +312,8 @@
       },
       "source_list": {
         "code": "3.5",
-        "name": "Tipo di misura"
+        "name": "Tipo di misura",
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/inventario-materiali/3.5/"
       },
       "notes": [
         {
@@ -532,8 +537,8 @@
   },
   "_validated_against": {
     "s3dgraphy": "1.6.0.dev251",
-    "schema_version": "1.10",
-    "node_datamodel": "1.6.107",
+    "schema_version": "1.11",
+    "node_datamodel": "1.6.108",
     "connections_datamodel": "1.6.94",
     "on": "2026-12-29"
   },
@@ -617,7 +622,8 @@
     "elementi_reperto": {
       "source_list": {
         "code": "3.4",
-        "name": "Elemento rinvenuto"
+        "name": "Elemento rinvenuto",
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/inventario-materiali/3.4/"
       },
       "notes": [
         {
@@ -657,7 +663,8 @@
     "tecnologie": {
       "source_list": {
         "code": "3.7",
-        "name": "Tipo tecnologia"
+        "name": "Tipo tecnologia",
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/inventario-materiali/3.7/"
       },
       "notes": [
         {
@@ -752,7 +759,8 @@
       "source_list": {
         "code": "10.12",
         "name": "Precisazione tipologica",
-        "open": true
+        "open": true,
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/tma/10.12/"
       },
       "notes": [
         {

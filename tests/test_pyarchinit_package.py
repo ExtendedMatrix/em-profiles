@@ -21,11 +21,11 @@ def test_the_package_declares_the_mapping_as_a_database_one():
     assert "Enzo Cocca" in prof["curators"][0]
 
 
-def test_the_mapping_is_1_6_12_and_keeps_the_contract():
+def test_the_mapping_is_1_6_14_and_keeps_the_contract():
     from s3dgraphy.mappings import annotations, contract
     from s3dgraphy.mappings.authoring import validate_mapping
     m = _json(MAPPING)
-    assert m["version"] == "1.6.12" and m["version_equivalences"] == {"1.7.0": "1.6.11"}
+    assert m["version"] == "1.6.14" and m["version_equivalences"] == {"1.7.0": "1.6.11"}
     assert contract.validate_file(str(MAPPING))["ok"]
     assert validate_mapping(m)["ok"] and annotations.check_notes(m) == []
 
@@ -45,6 +45,18 @@ def test_the_lists_are_cited_and_not_carried():
     assert cited and all(s.startswith("https://w3id.org/extendedmatrix/vocab/pyarchinit/")
                          for s in cited)
     assert not list(PKG.rglob("*.ttl"))
+    # GPL lists: pointers with a digest, never the content (tier C)
+    carried = env["data"]["vocabularies"]
+    assert carried and all(v["tier"] == "C" and v["fetch"]["digest"].startswith("sha256:")
+                           for v in carried)
+
+
+def test_the_older_components_are_read_when_the_new_ones_are_empty():
+    cols = _json(MAPPING)["column_mappings"]
+    assert cols["componenti_organici"]["when_empty"] == ["organici"]
+    assert cols["componenti_inorganici"]["when_empty"] == ["inorganici"]
+    assert cols["colore"]["source_list"]["scheme"].startswith(
+        "https://w3id.org/extendedmatrix/vocab/pyarchinit/")
 
 
 def test_the_example_has_no_undeclared_data():

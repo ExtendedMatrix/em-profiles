@@ -1,7 +1,7 @@
 {
   "name": "pyArchInit samples",
   "description": "campioni_table → SampleNode (CRMsci S13), sampled_from its unit and, when the sheet names one, from its find (MICRO-PYA2, E.D. 29 Dec 2026).",
-  "version": "1.6.13",
+  "version": "1.6.14",
   "table_settings": {
     "format_type": "sqlite",
     "table_name": "campioni_table",
@@ -49,7 +49,8 @@
       "source_list": {
         "code": "4.1",
         "name": "Tipo campione",
-        "open": true
+        "open": true,
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/campioni/4.1/"
       },
       "notes": [
         {
@@ -171,8 +172,8 @@
   },
   "_validated_against": {
     "s3dgraphy": "1.6.0.dev251",
-    "schema_version": "1.10",
-    "node_datamodel": "1.6.107",
+    "schema_version": "1.11",
+    "node_datamodel": "1.6.108",
     "connections_datamodel": "1.6.94",
     "on": "2026-12-29"
   },

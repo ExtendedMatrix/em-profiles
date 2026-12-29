@@ -1,7 +1,7 @@
 {
   "name": "pyArchInit faunal remains (draft)",
   "description": "DRAFT, not decided (MICRO-PYA2). fauna_table → crm:E20_Biological_Object, the faunal remains of a unit; no EM type.",
-  "version": "1.6.13",
+  "version": "1.6.14",
   "table_settings": {
     "format_type": "sqlite",
     "table_name": "fauna_table",
@@ -130,7 +130,8 @@
       "source_list": {
         "code": "13.1",
         "name": "Contesto",
-        "open": true
+        "open": true,
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/fauna/13.1/"
       },
       "notes": [
         {
@@ -155,7 +156,8 @@
       "source_list": {
         "code": "13.6",
         "name": "Stato Conservazione",
-        "open": true
+        "open": true,
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/fauna/13.6/"
       },
       "notes": [
         {
@@ -220,7 +222,8 @@
       "source_list": {
         "code": "13.2",
         "name": "Metodologia Recupero",
-        "open": true
+        "open": true,
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/fauna/13.2/"
       },
       "notes": [
         {
@@ -242,8 +245,8 @@
   },
   "_validated_against": {
     "s3dgraphy": "1.6.0.dev251",
-    "schema_version": "1.10",
-    "node_datamodel": "1.6.107",
+    "schema_version": "1.11",
+    "node_datamodel": "1.6.108",
     "connections_datamodel": "1.6.94",
     "on": "2026-12-29"
   },
@@ -378,7 +381,8 @@
       "source_list": {
         "code": "13.10",
         "name": "Connessione Anatomica",
-        "open": true
+        "open": true,
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/fauna/13.10/"
       },
       "notes": [
         {
@@ -401,7 +405,8 @@
       "source_list": {
         "code": "13.3",
         "name": "Tipologia Accumulo",
-        "open": true
+        "open": true,
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/fauna/13.3/"
       },
       "notes": [
         {
@@ -424,7 +429,8 @@
       "source_list": {
         "code": "13.4",
         "name": "Deposizione",
-        "open": true
+        "open": true,
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/fauna/13.4/"
       },
       "notes": [
         {
@@ -524,7 +530,8 @@
       "source_list": {
         "code": "13.11",
         "name": "Specie",
-        "open": true
+        "open": true,
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/fauna/13.11/"
       },
       "notes": [
         {
@@ -546,7 +553,8 @@
     "misure_ossa": {
       "source_list": {
         "code": "13.13",
-        "name": "Elemento Anatomico"
+        "name": "Elemento Anatomico",
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/fauna/13.13/"
       },
       "notes": [
         {
@@ -569,7 +577,8 @@
       "source_list": {
         "code": "13.5",
         "name": "Stato Frammentazione",
-        "open": true
+        "open": true,
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/fauna/13.5/"
       },
       "notes": [
         {
@@ -592,7 +601,8 @@
       "source_list": {
         "code": "13.8",
         "name": "Tracce Combustione",
-        "open": true
+        "open": true,
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/fauna/13.8/"
       },
       "notes": [
         {
@@ -633,7 +643,8 @@
       "source_list": {
         "code": "13.9",
         "name": "Tipo Combustione",
-        "open": true
+        "open": true,
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/fauna/13.9/"
       },
       "notes": [
         {
@@ -756,7 +767,8 @@
       "source_list": {
         "code": "13.7",
         "name": "Affidabilità Stratigrafica",
-        "open": true
+        "open": true,
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/fauna/13.7/"
       },
       "notes": [
         {

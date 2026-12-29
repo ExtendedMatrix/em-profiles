@@ -1,7 +1,7 @@
 {
   "name": "pyArchInit structures",
   "description": "struttura_table → FunctionalUnitNodeGroup, the work: the same node the units and the finds name with SIGLA-NUMERO (MICRO-PYA2, E.D. 29 Dec 2026).",
-  "version": "1.6.13",
+  "version": "1.6.14",
   "table_settings": {
     "format_type": "sqlite",
     "table_name": "struttura_table",
@@ -39,7 +39,8 @@
       "source_list": {
         "code": "6.1",
         "name": "Sigla struttura",
-        "open": true
+        "open": true,
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/struttura/6.1/"
       },
       "notes": [
         {
@@ -86,7 +87,8 @@
       "source_list": {
         "code": "6.3",
         "name": "Tipologia",
-        "open": true
+        "open": true,
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/struttura/6.3/"
       },
       "notes": [
         {
@@ -112,7 +114,8 @@
       "source_list": {
         "code": "6.4",
         "name": "Definizione",
-        "open": true
+        "open": true,
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/struttura/6.4/"
       },
       "notes": [
         {
@@ -173,7 +176,8 @@
       "cell_format": "list",
       "source_list": {
         "code": "6.5",
-        "name": "Materiali impiegati"
+        "name": "Materiali impiegati",
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/struttura/6.5/"
       },
       "notes": [
         {
@@ -219,7 +223,8 @@
       "property_name": "feature_shape",
       "source_list": {
         "code": "6.15",
-        "name": "Sviluppo planimetrico"
+        "name": "Sviluppo planimetrico",
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/struttura/6.15/"
       },
       "notes": [
         {
@@ -305,8 +310,8 @@
   ],
   "_validated_against": {
     "s3dgraphy": "1.6.0.dev251",
-    "schema_version": "1.10",
-    "node_datamodel": "1.6.107",
+    "schema_version": "1.11",
+    "node_datamodel": "1.6.108",
     "connections_datamodel": "1.6.94",
     "on": "2026-12-29"
   },
@@ -333,7 +338,8 @@
       "source_list": {
         "code": "6.2",
         "name": "Categoria",
-        "open": true
+        "open": true,
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/struttura/6.2/"
       },
       "notes": [
         {
@@ -373,7 +379,8 @@
     "elementi_strutturali": {
       "source_list": {
         "code": "6.6",
-        "name": "Tipologia elemento strutturale"
+        "name": "Tipologia elemento strutturale",
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/struttura/6.6/"
       },
       "notes": [
         {
@@ -413,7 +420,8 @@
     "misure_struttura": {
       "source_list": {
         "code": "6.9",
-        "name": "Elementi architettonici AR"
+        "name": "Elementi architettonici AR",
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/struttura/6.9/"
       },
       "notes": [
         {
@@ -597,7 +605,8 @@
     "stato_conservazione": {
       "source_list": {
         "code": "6.10",
-        "name": "Fattori agenti"
+        "name": "Fattori agenti",
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/struttura/6.10/"
       },
       "notes": [
         {
@@ -637,7 +646,8 @@
     "prospetto_ingresso": {
       "source_list": {
         "code": "6.11",
-        "name": "Prospetto ingresso"
+        "name": "Prospetto ingresso",
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/struttura/6.11/"
       },
       "notes": [
         {
@@ -731,7 +741,8 @@
     "elementi_costitutivi": {
       "source_list": {
         "code": "6.12",
-        "name": "Elementi costitutivi"
+        "name": "Elementi costitutivi",
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/struttura/6.12/"
       },
       "notes": [
         {
@@ -789,7 +800,8 @@
     "manufatti": {
       "source_list": {
         "code": "6.13",
-        "name": "Manufatti"
+        "name": "Manufatti",
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/struttura/6.13/"
       },
       "notes": [
         {
@@ -829,7 +841,8 @@
     "fasi_funzionali": {
       "source_list": {
         "code": "6.14",
-        "name": "Definizione fasi funzionali"
+        "name": "Definizione fasi funzionali",
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/struttura/6.14/"
       },
       "notes": [
         {

@@ -4,7 +4,7 @@
   "iri": "https://w3id.org/extendedmatrix/profile/pyarchinit",
   "name": "pyarchinit",
   "prefix": "pyarchinit",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "lifecycle": "proposed",
   "scope": "project",
   "title": {
@@ -12,15 +12,15 @@
     "en": "pyArchInit: the sheets into Extended Matrix"
   },
   "description": {
-    "en": "The tables of pyArchInit read into an Extended Matrix graph, and written back from it: the stratigraphic units (us_table) and, since 0.2.0, sites, periods, structures, finds, samples, bags, documents, topographic units and the management of the site. The package carries the MAPPINGS: for every column of each table, where it goes in the graph or why it stays in the database, with the description of the field by Enzo Cocca, the thesaurus list it is chosen from and the state of each decision (certain, uncertain, to validate, missing). The way back is not a second list: s3Dgraphy derives the columns it may rewrite from these files. The thesaurus lists are the SKOS modules pyarchinit-* of the EM vocabularies: the package points to them and does not carry them.",
-    "it": "Le tabelle di pyArchInit lette in un grafo di Extended Matrix, e riscritte a partire da esso: le unità stratigrafiche (us_table) e, dalla 0.2.0, siti, periodi, strutture, reperti, campioni, cassette, documenti, unità topografiche e gestione del cantiere. Il pacchetto porta le MAPPATURE: per ogni colonna di ogni tabella, dove va nel grafo o perché resta nel database, con la descrizione del campo di Enzo Cocca, la lista del thesaurus da cui si sceglie e lo stato di ogni decisione (certa, incerta, da validare, mancante). Il ritorno non è una seconda lista: s3Dgraphy ricava da questi file le colonne che può riscrivere. Le liste del thesaurus sono i moduli SKOS pyarchinit-* dei vocabolari EM: il pacchetto li indica e non li contiene."
+    "en": "The tables of pyArchInit read into an Extended Matrix graph, and written back from it: the stratigraphic units (us_table) and, since 0.2.0, sites, periods, structures, finds, samples, bags, documents, topographic units and the management of the site. The package carries the MAPPINGS: for every column of each table, where it goes in the graph or why it stays in the database, with the description of the field by Enzo Cocca, the thesaurus list it is chosen from and the state of each decision (certain, uncertain, to validate, missing). The way back is not a second list: s3Dgraphy derives the columns it may rewrite from these files. The thesaurus lists are the SKOS modules pyarchinit-* of the EM vocabularies: the package points to them and does not carry them; once they are downloaded, a value chosen from a list is tied to its concept.",
+    "it": "Le tabelle di pyArchInit lette in un grafo di Extended Matrix, e riscritte a partire da esso: le unità stratigrafiche (us_table) e, dalla 0.2.0, siti, periodi, strutture, reperti, campioni, cassette, documenti, unità topografiche e gestione del cantiere. Il pacchetto porta le MAPPATURE: per ogni colonna di ogni tabella, dove va nel grafo o perché resta nel database, con la descrizione del campo di Enzo Cocca, la lista del thesaurus da cui si sceglie e lo stato di ogni decisione (certa, incerta, da validare, mancante). Il ritorno non è una seconda lista: s3Dgraphy ricava da questi file le colonne che può riscrivere. Le liste del thesaurus sono i moduli SKOS pyarchinit-* dei vocabolari EM: il pacchetto li indica e non li contiene; una volta scaricati, un valore scelto da una lista è legato al suo concetto."
   },
   "languages": [
     "en",
     "it"
   ],
   "curators": [
-    "Enzo Cocca (pyArchInit) — declared on 29 December 2026, to be confirmed",
+    "Enzo Cocca (pyArchInit) — GitHub @enzococca",
     "Emanuel Demetrescu (CNR-ISPC) — ORCID 0000-0002-5065-7970, GitHub @zalmoxes-laran"
   ],
   "license": "CC-BY-4.0",
@@ -35,7 +35,7 @@
     }
   ],
   "datamodel_checked": {
-    "nodes": "1.6.107",
+    "nodes": "1.6.108",
     "connections": "1.6.94",
     "qualia": "1.6.40"
   },

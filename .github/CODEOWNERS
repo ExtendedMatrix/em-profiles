@@ -19,6 +19,6 @@
 # Community packages
 # /profiles/<id>/   @<curator> @<curator>   ← one line per package
 /profiles/geofisica/   @zalmoxes-laran
-/profiles/pyarchinit/  @zalmoxes-laran
+/profiles/pyarchinit/  @enzococca @zalmoxes-laran
 /profiles/quote/       @zalmoxes-laran
 /profiles/starc/       @zalmoxes-laran
