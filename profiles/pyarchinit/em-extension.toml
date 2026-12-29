@@ -1,0 +1,36 @@
+schema_version = "1.0.0"
+id = "pyarchinit"
+version = "0.1.0"
+name = "pyArchInit"
+tagline = "The SU sheets of pyArchInit into EM, and back"
+maintainer = "Enzo Cocca (pyArchInit), Emanuel Demetrescu (CNR-ISPC)"
+license = ["SPDX:CC-BY-4.0"]
+em_api_min = "1.2"
+type = "community-package"
+
+[requires]
+core = { em = ">=1.6,<1.7" }
+# the lists the columns are chosen from (source_list): the SKOS modules
+# pyarchinit-us of ExtendedMatrix/vocabularies, cited and not carried
+vocabularies = [
+  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.3/", version = ">=5.21.0-alpha" },
+  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.4/", version = ">=5.21.0-alpha" },
+  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.6/", version = ">=5.21.0-alpha" },
+  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.7/", version = ">=5.21.0-alpha" },
+  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.8/", version = ">=5.21.0-alpha" },
+  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.9/", version = ">=5.21.0-alpha" },
+  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.10/", version = ">=5.21.0-alpha" },
+  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.11/", version = ">=5.21.0-alpha" },
+  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.12/", version = ">=5.21.0-alpha" },
+  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.13/", version = ">=5.21.0-alpha" },
+  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.14/", version = ">=5.21.0-alpha" },
+  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.15/", version = ">=5.21.0-alpha" },
+  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.19/", version = ">=5.21.0-alpha" },
+  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/us/201.201/", version = ">=5.21.0-alpha" },
+  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/us/202.202/", version = ">=5.21.0-alpha" }
+]
+
+[data]
+version = "0.1.0"
+root = "data/"
+profile = "profile.json"

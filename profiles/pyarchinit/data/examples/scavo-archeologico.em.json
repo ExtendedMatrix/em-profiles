@@ -1,0 +1,5210 @@
+{
+ "active_graph_id": "scavo-archeologico",
+ "graphs": {
+  "scavo-archeologico": {
+   "edges": [
+    {
+     "edge_type": "has_property",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_has_property_29b7ce4a-50ed-5375-85c2-03583ad1c0c1_definition",
+     "source": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1",
+     "target": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_definition"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_has_property_29b7ce4a-50ed-5375-85c2-03583ad1c0c1_Interpretation",
+     "source": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1",
+     "target": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_Interpretation"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_has_property_29b7ce4a-50ed-5375-85c2-03583ad1c0c1_Length",
+     "source": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1",
+     "target": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_Length"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_has_property_29b7ce4a-50ed-5375-85c2-03583ad1c0c1_Width",
+     "source": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1",
+     "target": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_Width"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_has_property_29b7ce4a-50ed-5375-85c2-03583ad1c0c1_Height",
+     "source": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1",
+     "target": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_Height"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_has_property_29b7ce4a-50ed-5375-85c2-03583ad1c0c1_Depth",
+     "source": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1",
+     "target": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_Depth"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_has_property_29b7ce4a-50ed-5375-85c2-03583ad1c0c1_Color",
+     "source": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1",
+     "target": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_Color"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_has_property_29b7ce4a-50ed-5375-85c2-03583ad1c0c1_texture",
+     "source": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1",
+     "target": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_texture"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_has_property_29b7ce4a-50ed-5375-85c2-03583ad1c0c1_inclusions_ghiaia",
+     "source": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1",
+     "target": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_inclusions_ghiaia"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_has_property_29b7ce4a-50ed-5375-85c2-03583ad1c0c1_inclusions_frammenti_di_laterizio",
+     "source": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1",
+     "target": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_inclusions_frammenti_di_laterizio"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_has_property_29b7ce4a-50ed-5375-85c2-03583ad1c0c1_organic_components_carboni_radici_frammenti_ossei_animali",
+     "source": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1",
+     "target": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_organic_components_carboni_radici_frammenti_ossei_animali"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_has_property_29b7ce4a-50ed-5375-85c2-03583ad1c0c1_inorganic_components_ghiaia_frammenti_di_laterizio_malta_di_calce",
+     "source": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1",
+     "target": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_inorganic_components_ghiaia_frammenti_di_laterizio_malta_di_calce"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_has_property_29b7ce4a-50ed-5375-85c2-03583ad1c0c1_Conservation State",
+     "source": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1",
+     "target": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_Conservation State"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_has_property_29b7ce4a-50ed-5375-85c2-03583ad1c0c1_certainty_level",
+     "source": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1",
+     "target": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_certainty_level"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_has_property_29b7ce4a-50ed-5375-85c2-03583ad1c0c1_observations",
+     "source": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1",
+     "target": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_observations"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_has_property_29b7ce4a-50ed-5375-85c2-03583ad1c0c1_origin_type",
+     "source": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1",
+     "target": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_origin_type"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_has_property_29b7ce4a-50ed-5375-85c2-03583ad1c0c1_formation_mode",
+     "source": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1",
+     "target": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_formation_mode"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_has_property_29b7ce4a-50ed-5375-85c2-03583ad1c0c1_criteria_of_distinction",
+     "source": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1",
+     "target": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_criteria_of_distinction"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_has_property_29b7ce4a-50ed-5375-85c2-03583ad1c0c1_elevation",
+     "source": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1",
+     "target": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_elevation"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_has_property_29b7ce4a-50ed-5375-85c2-03583ad1c0c1_elevation_relative",
+     "source": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1",
+     "target": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_elevation_relative"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_has_property_29b7ce4a-50ed-5375-85c2-03583ad1c0c1_elevation_min_absolute",
+     "source": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1",
+     "target": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_elevation_min_absolute"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_has_property_29b7ce4a-50ed-5375-85c2-03583ad1c0c1_elevation_max_absolute",
+     "source": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1",
+     "target": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_elevation_max_absolute"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_has_property_29b7ce4a-50ed-5375-85c2-03583ad1c0c1_elevation_min_relative",
+     "source": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1",
+     "target": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_elevation_min_relative"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_has_property_29b7ce4a-50ed-5375-85c2-03583ad1c0c1_elevation_max_relative",
+     "source": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1",
+     "target": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_elevation_max_relative"
+    },
+    {
+     "edge_type": "is_in_location",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_is_in_location_loc::area::study::1",
+     "source": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1",
+     "target": "loc::area::study::1"
+    },
+    {
+     "edge_type": "is_in_location",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_is_in_location_loc::settore::study::1",
+     "source": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1",
+     "target": "loc::settore::study::1"
+    },
+    {
+     "edge_type": "is_in_location",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_is_in_location_loc::saggio::study::II",
+     "source": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1",
+     "target": "loc::saggio::study::II"
+    },
+    {
+     "edge_type": "is_in_location",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_is_in_location_loc::quad_par::study::Q1",
+     "source": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1",
+     "target": "loc::quad_par::study::Q1"
+    },
+    {
+     "edge_type": "is_in_location",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_is_in_location_loc::ambient::functional::Ambiente 1",
+     "source": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1",
+     "target": "loc::ambient::functional::Ambiente 1"
+    },
+    {
+     "edge_type": "has_first_epoch",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_has_first_epoch_epoch::Scavo archeologico::1::1",
+     "source": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1",
+     "target": "epoch::Scavo archeologico::1::1"
+    },
+    {
+     "edge_type": "survive_in_epoch",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_survive_in_epoch_epoch::Scavo archeologico::1::1",
+     "source": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1",
+     "target": "epoch::Scavo archeologico::1::1"
+    },
+    {
+     "edge_type": "has_documentation",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_has_documentation_29b7ce4a-50ed-5375-85c2-03583ad1c0c1_doc_fotografie",
+     "source": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1",
+     "target": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_doc_fotografie"
+    },
+    {
+     "edge_type": "has_documentation",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_has_documentation_29b7ce4a-50ed-5375-85c2-03583ad1c0c1_doc_planimetrie",
+     "source": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1",
+     "target": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_doc_planimetrie"
+    },
+    {
+     "edge_type": "has_documentation",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_has_documentation_29b7ce4a-50ed-5375-85c2-03583ad1c0c1_doc_sezioni",
+     "source": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1",
+     "target": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_doc_sezioni"
+    },
+    {
+     "edge_type": "is_in_activity",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_is_in_activity_act::recording::29b7ce4a-50ed-5375-85c2-03583ad1c0c1",
+     "source": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1",
+     "target": "act::recording::29b7ce4a-50ed-5375-85c2-03583ad1c0c1"
+    },
+    {
+     "edge_type": "has_author",
+     "id": "act::recording::29b7ce4a-50ed-5375-85c2-03583ad1c0c1_has_author_author::luca_mandolesi",
+     "source": "act::recording::29b7ce4a-50ed-5375-85c2-03583ad1c0c1",
+     "target": "author::luca_mandolesi"
+    },
+    {
+     "edge_type": "is_in_activity",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_is_in_activity_act::excavation::scavo_archeologico::2012::enzo_cocca",
+     "source": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1",
+     "target": "act::excavation::scavo_archeologico::2012::enzo_cocca"
+    },
+    {
+     "edge_type": "has_author",
+     "id": "act::excavation::scavo_archeologico::2012::enzo_cocca_has_author_author::enzo_cocca",
+     "source": "act::excavation::scavo_archeologico::2012::enzo_cocca",
+     "target": "author::enzo_cocca"
+    },
+    {
+     "edge_type": "is_in_activity",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_is_in_activity_act::revision::29b7ce4a-50ed-5375-85c2-03583ad1c0c1",
+     "source": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1",
+     "target": "act::revision::29b7ce4a-50ed-5375-85c2-03583ad1c0c1"
+    },
+    {
+     "edge_type": "has_author",
+     "id": "act::revision::29b7ce4a-50ed-5375-85c2-03583ad1c0c1_has_author_author::nicola_esposito",
+     "source": "act::revision::29b7ce4a-50ed-5375-85c2-03583ad1c0c1",
+     "target": "author::nicola_esposito"
+    },
+    {
+     "edge_type": "sampled_from",
+     "id": "sample::scavo_archeologico::cs_001_sampled_from_29b7ce4a-50ed-5375-85c2-03583ad1c0c1",
+     "source": "sample::scavo_archeologico::cs_001",
+     "target": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1"
+    },
+    {
+     "edge_type": "is_in_activity",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_is_in_activity_group::attivita::scavo_archeologico::Attività 1",
+     "source": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1",
+     "target": "group::attivita::scavo_archeologico::Attività 1"
+    },
+    {
+     "edge_type": "is_in_functional_unit",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_is_in_functional_unit_group::struttura::scavo_archeologico::ED-2",
+     "source": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1",
+     "target": "group::struttura::scavo_archeologico::ED-2"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_has_property_806bd348-215b-5340-bd81-63578cebfce7_definition",
+     "source": "806bd348-215b-5340-bd81-63578cebfce7",
+     "target": "806bd348-215b-5340-bd81-63578cebfce7_definition"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_has_property_806bd348-215b-5340-bd81-63578cebfce7_Interpretation",
+     "source": "806bd348-215b-5340-bd81-63578cebfce7",
+     "target": "806bd348-215b-5340-bd81-63578cebfce7_Interpretation"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_has_property_806bd348-215b-5340-bd81-63578cebfce7_Length",
+     "source": "806bd348-215b-5340-bd81-63578cebfce7",
+     "target": "806bd348-215b-5340-bd81-63578cebfce7_Length"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_has_property_806bd348-215b-5340-bd81-63578cebfce7_Width",
+     "source": "806bd348-215b-5340-bd81-63578cebfce7",
+     "target": "806bd348-215b-5340-bd81-63578cebfce7_Width"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_has_property_806bd348-215b-5340-bd81-63578cebfce7_Height",
+     "source": "806bd348-215b-5340-bd81-63578cebfce7",
+     "target": "806bd348-215b-5340-bd81-63578cebfce7_Height"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_has_property_806bd348-215b-5340-bd81-63578cebfce7_Depth",
+     "source": "806bd348-215b-5340-bd81-63578cebfce7",
+     "target": "806bd348-215b-5340-bd81-63578cebfce7_Depth"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_has_property_806bd348-215b-5340-bd81-63578cebfce7_Color",
+     "source": "806bd348-215b-5340-bd81-63578cebfce7",
+     "target": "806bd348-215b-5340-bd81-63578cebfce7_Color"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_has_property_806bd348-215b-5340-bd81-63578cebfce7_texture",
+     "source": "806bd348-215b-5340-bd81-63578cebfce7",
+     "target": "806bd348-215b-5340-bd81-63578cebfce7_texture"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_has_property_806bd348-215b-5340-bd81-63578cebfce7_inclusions_calce",
+     "source": "806bd348-215b-5340-bd81-63578cebfce7",
+     "target": "806bd348-215b-5340-bd81-63578cebfce7_inclusions_calce"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_has_property_806bd348-215b-5340-bd81-63578cebfce7_inclusions_laterizio",
+     "source": "806bd348-215b-5340-bd81-63578cebfce7",
+     "target": "806bd348-215b-5340-bd81-63578cebfce7_inclusions_laterizio"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_has_property_806bd348-215b-5340-bd81-63578cebfce7_inclusions_malta",
+     "source": "806bd348-215b-5340-bd81-63578cebfce7",
+     "target": "806bd348-215b-5340-bd81-63578cebfce7_inclusions_malta"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_has_property_806bd348-215b-5340-bd81-63578cebfce7_organic_components_carboni_radici_frammenti_ossei_animali",
+     "source": "806bd348-215b-5340-bd81-63578cebfce7",
+     "target": "806bd348-215b-5340-bd81-63578cebfce7_organic_components_carboni_radici_frammenti_ossei_animali"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_has_property_806bd348-215b-5340-bd81-63578cebfce7_inorganic_components_ghiaia_frammenti_di_laterizio_malta_di_calce",
+     "source": "806bd348-215b-5340-bd81-63578cebfce7",
+     "target": "806bd348-215b-5340-bd81-63578cebfce7_inorganic_components_ghiaia_frammenti_di_laterizio_malta_di_calce"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_has_property_806bd348-215b-5340-bd81-63578cebfce7_Conservation State",
+     "source": "806bd348-215b-5340-bd81-63578cebfce7",
+     "target": "806bd348-215b-5340-bd81-63578cebfce7_Conservation State"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_has_property_806bd348-215b-5340-bd81-63578cebfce7_certainty_level",
+     "source": "806bd348-215b-5340-bd81-63578cebfce7",
+     "target": "806bd348-215b-5340-bd81-63578cebfce7_certainty_level"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_has_property_806bd348-215b-5340-bd81-63578cebfce7_observations",
+     "source": "806bd348-215b-5340-bd81-63578cebfce7",
+     "target": "806bd348-215b-5340-bd81-63578cebfce7_observations"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_has_property_806bd348-215b-5340-bd81-63578cebfce7_origin_type",
+     "source": "806bd348-215b-5340-bd81-63578cebfce7",
+     "target": "806bd348-215b-5340-bd81-63578cebfce7_origin_type"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_has_property_806bd348-215b-5340-bd81-63578cebfce7_formation_mode",
+     "source": "806bd348-215b-5340-bd81-63578cebfce7",
+     "target": "806bd348-215b-5340-bd81-63578cebfce7_formation_mode"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_has_property_806bd348-215b-5340-bd81-63578cebfce7_criteria_of_distinction",
+     "source": "806bd348-215b-5340-bd81-63578cebfce7",
+     "target": "806bd348-215b-5340-bd81-63578cebfce7_criteria_of_distinction"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_has_property_806bd348-215b-5340-bd81-63578cebfce7_elevation",
+     "source": "806bd348-215b-5340-bd81-63578cebfce7",
+     "target": "806bd348-215b-5340-bd81-63578cebfce7_elevation"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_has_property_806bd348-215b-5340-bd81-63578cebfce7_elevation_relative",
+     "source": "806bd348-215b-5340-bd81-63578cebfce7",
+     "target": "806bd348-215b-5340-bd81-63578cebfce7_elevation_relative"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_has_property_806bd348-215b-5340-bd81-63578cebfce7_elevation_min_absolute",
+     "source": "806bd348-215b-5340-bd81-63578cebfce7",
+     "target": "806bd348-215b-5340-bd81-63578cebfce7_elevation_min_absolute"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_has_property_806bd348-215b-5340-bd81-63578cebfce7_elevation_max_absolute",
+     "source": "806bd348-215b-5340-bd81-63578cebfce7",
+     "target": "806bd348-215b-5340-bd81-63578cebfce7_elevation_max_absolute"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_has_property_806bd348-215b-5340-bd81-63578cebfce7_elevation_min_relative",
+     "source": "806bd348-215b-5340-bd81-63578cebfce7",
+     "target": "806bd348-215b-5340-bd81-63578cebfce7_elevation_min_relative"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_has_property_806bd348-215b-5340-bd81-63578cebfce7_elevation_max_relative",
+     "source": "806bd348-215b-5340-bd81-63578cebfce7",
+     "target": "806bd348-215b-5340-bd81-63578cebfce7_elevation_max_relative"
+    },
+    {
+     "edge_type": "is_in_location",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_is_in_location_loc::area::study::1",
+     "source": "806bd348-215b-5340-bd81-63578cebfce7",
+     "target": "loc::area::study::1"
+    },
+    {
+     "edge_type": "is_in_location",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_is_in_location_loc::saggio::study::II",
+     "source": "806bd348-215b-5340-bd81-63578cebfce7",
+     "target": "loc::saggio::study::II"
+    },
+    {
+     "edge_type": "is_in_location",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_is_in_location_loc::quad_par::study::Q2",
+     "source": "806bd348-215b-5340-bd81-63578cebfce7",
+     "target": "loc::quad_par::study::Q2"
+    },
+    {
+     "edge_type": "is_in_location",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_is_in_location_loc::ambient::functional::Ambiente 2",
+     "source": "806bd348-215b-5340-bd81-63578cebfce7",
+     "target": "loc::ambient::functional::Ambiente 2"
+    },
+    {
+     "edge_type": "has_first_epoch",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_has_first_epoch_epoch::Scavo archeologico::1::2",
+     "source": "806bd348-215b-5340-bd81-63578cebfce7",
+     "target": "epoch::Scavo archeologico::1::2"
+    },
+    {
+     "edge_type": "survive_in_epoch",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_survive_in_epoch_epoch::Scavo archeologico::1::2",
+     "source": "806bd348-215b-5340-bd81-63578cebfce7",
+     "target": "epoch::Scavo archeologico::1::2"
+    },
+    {
+     "edge_type": "has_documentation",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_has_documentation_806bd348-215b-5340-bd81-63578cebfce7_doc_fotografie",
+     "source": "806bd348-215b-5340-bd81-63578cebfce7",
+     "target": "806bd348-215b-5340-bd81-63578cebfce7_doc_fotografie"
+    },
+    {
+     "edge_type": "has_documentation",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_has_documentation_806bd348-215b-5340-bd81-63578cebfce7_doc_planimetrie",
+     "source": "806bd348-215b-5340-bd81-63578cebfce7",
+     "target": "806bd348-215b-5340-bd81-63578cebfce7_doc_planimetrie"
+    },
+    {
+     "edge_type": "has_documentation",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_has_documentation_806bd348-215b-5340-bd81-63578cebfce7_doc_sezioni",
+     "source": "806bd348-215b-5340-bd81-63578cebfce7",
+     "target": "806bd348-215b-5340-bd81-63578cebfce7_doc_sezioni"
+    },
+    {
+     "edge_type": "is_in_activity",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_is_in_activity_act::recording::806bd348-215b-5340-bd81-63578cebfce7",
+     "source": "806bd348-215b-5340-bd81-63578cebfce7",
+     "target": "act::recording::806bd348-215b-5340-bd81-63578cebfce7"
+    },
+    {
+     "edge_type": "has_author",
+     "id": "act::recording::806bd348-215b-5340-bd81-63578cebfce7_has_author_author::luca_mandolesi",
+     "source": "act::recording::806bd348-215b-5340-bd81-63578cebfce7",
+     "target": "author::luca_mandolesi"
+    },
+    {
+     "edge_type": "is_in_activity",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_is_in_activity_act::excavation::scavo_archeologico::2012::enzo_cocca",
+     "source": "806bd348-215b-5340-bd81-63578cebfce7",
+     "target": "act::excavation::scavo_archeologico::2012::enzo_cocca"
+    },
+    {
+     "edge_type": "is_in_activity",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_is_in_activity_act::revision::806bd348-215b-5340-bd81-63578cebfce7",
+     "source": "806bd348-215b-5340-bd81-63578cebfce7",
+     "target": "act::revision::806bd348-215b-5340-bd81-63578cebfce7"
+    },
+    {
+     "edge_type": "has_author",
+     "id": "act::revision::806bd348-215b-5340-bd81-63578cebfce7_has_author_author::nicola_esposito",
+     "source": "act::revision::806bd348-215b-5340-bd81-63578cebfce7",
+     "target": "author::nicola_esposito"
+    },
+    {
+     "edge_type": "sampled_from",
+     "id": "sample::scavo_archeologico::cs_002_sampled_from_806bd348-215b-5340-bd81-63578cebfce7",
+     "source": "sample::scavo_archeologico::cs_002",
+     "target": "806bd348-215b-5340-bd81-63578cebfce7"
+    },
+    {
+     "edge_type": "is_in_activity",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_is_in_activity_group::attivita::scavo_archeologico::Attività 2",
+     "source": "806bd348-215b-5340-bd81-63578cebfce7",
+     "target": "group::attivita::scavo_archeologico::Attività 2"
+    },
+    {
+     "edge_type": "is_in_functional_unit",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_is_in_functional_unit_group::struttura::scavo_archeologico::ED-2",
+     "source": "806bd348-215b-5340-bd81-63578cebfce7",
+     "target": "group::struttura::scavo_archeologico::ED-2"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_has_property_d4c39d08-94a2-5e9a-b62a-ae792ba75325_definition",
+     "source": "d4c39d08-94a2-5e9a-b62a-ae792ba75325",
+     "target": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_definition"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_has_property_d4c39d08-94a2-5e9a-b62a-ae792ba75325_Interpretation",
+     "source": "d4c39d08-94a2-5e9a-b62a-ae792ba75325",
+     "target": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_Interpretation"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_has_property_d4c39d08-94a2-5e9a-b62a-ae792ba75325_Length",
+     "source": "d4c39d08-94a2-5e9a-b62a-ae792ba75325",
+     "target": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_Length"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_has_property_d4c39d08-94a2-5e9a-b62a-ae792ba75325_Width",
+     "source": "d4c39d08-94a2-5e9a-b62a-ae792ba75325",
+     "target": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_Width"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_has_property_d4c39d08-94a2-5e9a-b62a-ae792ba75325_Height",
+     "source": "d4c39d08-94a2-5e9a-b62a-ae792ba75325",
+     "target": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_Height"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_has_property_d4c39d08-94a2-5e9a-b62a-ae792ba75325_Depth",
+     "source": "d4c39d08-94a2-5e9a-b62a-ae792ba75325",
+     "target": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_Depth"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_has_property_d4c39d08-94a2-5e9a-b62a-ae792ba75325_Color",
+     "source": "d4c39d08-94a2-5e9a-b62a-ae792ba75325",
+     "target": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_Color"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_has_property_d4c39d08-94a2-5e9a-b62a-ae792ba75325_texture",
+     "source": "d4c39d08-94a2-5e9a-b62a-ae792ba75325",
+     "target": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_texture"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_has_property_d4c39d08-94a2-5e9a-b62a-ae792ba75325_inclusions_carboni",
+     "source": "d4c39d08-94a2-5e9a-b62a-ae792ba75325",
+     "target": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_inclusions_carboni"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_has_property_d4c39d08-94a2-5e9a-b62a-ae792ba75325_organic_components_carboni_radici_frammenti_ossei_animali",
+     "source": "d4c39d08-94a2-5e9a-b62a-ae792ba75325",
+     "target": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_organic_components_carboni_radici_frammenti_ossei_animali"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_has_property_d4c39d08-94a2-5e9a-b62a-ae792ba75325_inorganic_components_ghiaia_frammenti_di_laterizio_malta_di_calce",
+     "source": "d4c39d08-94a2-5e9a-b62a-ae792ba75325",
+     "target": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_inorganic_components_ghiaia_frammenti_di_laterizio_malta_di_calce"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_has_property_d4c39d08-94a2-5e9a-b62a-ae792ba75325_Conservation State",
+     "source": "d4c39d08-94a2-5e9a-b62a-ae792ba75325",
+     "target": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_Conservation State"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_has_property_d4c39d08-94a2-5e9a-b62a-ae792ba75325_certainty_level",
+     "source": "d4c39d08-94a2-5e9a-b62a-ae792ba75325",
+     "target": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_certainty_level"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_has_property_d4c39d08-94a2-5e9a-b62a-ae792ba75325_observations",
+     "source": "d4c39d08-94a2-5e9a-b62a-ae792ba75325",
+     "target": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_observations"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_has_property_d4c39d08-94a2-5e9a-b62a-ae792ba75325_origin_type",
+     "source": "d4c39d08-94a2-5e9a-b62a-ae792ba75325",
+     "target": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_origin_type"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_has_property_d4c39d08-94a2-5e9a-b62a-ae792ba75325_formation_mode",
+     "source": "d4c39d08-94a2-5e9a-b62a-ae792ba75325",
+     "target": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_formation_mode"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_has_property_d4c39d08-94a2-5e9a-b62a-ae792ba75325_criteria_of_distinction",
+     "source": "d4c39d08-94a2-5e9a-b62a-ae792ba75325",
+     "target": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_criteria_of_distinction"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_has_property_d4c39d08-94a2-5e9a-b62a-ae792ba75325_elevation",
+     "source": "d4c39d08-94a2-5e9a-b62a-ae792ba75325",
+     "target": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_elevation"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_has_property_d4c39d08-94a2-5e9a-b62a-ae792ba75325_elevation_relative",
+     "source": "d4c39d08-94a2-5e9a-b62a-ae792ba75325",
+     "target": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_elevation_relative"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_has_property_d4c39d08-94a2-5e9a-b62a-ae792ba75325_elevation_min_absolute",
+     "source": "d4c39d08-94a2-5e9a-b62a-ae792ba75325",
+     "target": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_elevation_min_absolute"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_has_property_d4c39d08-94a2-5e9a-b62a-ae792ba75325_elevation_max_absolute",
+     "source": "d4c39d08-94a2-5e9a-b62a-ae792ba75325",
+     "target": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_elevation_max_absolute"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_has_property_d4c39d08-94a2-5e9a-b62a-ae792ba75325_elevation_min_relative",
+     "source": "d4c39d08-94a2-5e9a-b62a-ae792ba75325",
+     "target": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_elevation_min_relative"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_has_property_d4c39d08-94a2-5e9a-b62a-ae792ba75325_elevation_max_relative",
+     "source": "d4c39d08-94a2-5e9a-b62a-ae792ba75325",
+     "target": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_elevation_max_relative"
+    },
+    {
+     "edge_type": "is_in_location",
+     "id": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_is_in_location_loc::area::study::1",
+     "source": "d4c39d08-94a2-5e9a-b62a-ae792ba75325",
+     "target": "loc::area::study::1"
+    },
+    {
+     "edge_type": "is_in_location",
+     "id": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_is_in_location_loc::saggio::study::II",
+     "source": "d4c39d08-94a2-5e9a-b62a-ae792ba75325",
+     "target": "loc::saggio::study::II"
+    },
+    {
+     "edge_type": "is_in_location",
+     "id": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_is_in_location_loc::quad_par::study::Q3",
+     "source": "d4c39d08-94a2-5e9a-b62a-ae792ba75325",
+     "target": "loc::quad_par::study::Q3"
+    },
+    {
+     "edge_type": "is_in_location",
+     "id": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_is_in_location_loc::ambient::functional::Ambiente 3",
+     "source": "d4c39d08-94a2-5e9a-b62a-ae792ba75325",
+     "target": "loc::ambient::functional::Ambiente 3"
+    },
+    {
+     "edge_type": "has_first_epoch",
+     "id": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_has_first_epoch_epoch::Scavo archeologico::2::1",
+     "source": "d4c39d08-94a2-5e9a-b62a-ae792ba75325",
+     "target": "epoch::Scavo archeologico::2::1"
+    },
+    {
+     "edge_type": "survive_in_epoch",
+     "id": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_survive_in_epoch_epoch::Scavo archeologico::2::1",
+     "source": "d4c39d08-94a2-5e9a-b62a-ae792ba75325",
+     "target": "epoch::Scavo archeologico::2::1"
+    },
+    {
+     "edge_type": "has_documentation",
+     "id": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_has_documentation_d4c39d08-94a2-5e9a-b62a-ae792ba75325_doc_fotografie",
+     "source": "d4c39d08-94a2-5e9a-b62a-ae792ba75325",
+     "target": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_doc_fotografie"
+    },
+    {
+     "edge_type": "has_documentation",
+     "id": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_has_documentation_d4c39d08-94a2-5e9a-b62a-ae792ba75325_doc_planimetrie",
+     "source": "d4c39d08-94a2-5e9a-b62a-ae792ba75325",
+     "target": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_doc_planimetrie"
+    },
+    {
+     "edge_type": "is_in_activity",
+     "id": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_is_in_activity_act::recording::d4c39d08-94a2-5e9a-b62a-ae792ba75325",
+     "source": "d4c39d08-94a2-5e9a-b62a-ae792ba75325",
+     "target": "act::recording::d4c39d08-94a2-5e9a-b62a-ae792ba75325"
+    },
+    {
+     "edge_type": "has_author",
+     "id": "act::recording::d4c39d08-94a2-5e9a-b62a-ae792ba75325_has_author_author::luca_mandolesi",
+     "source": "act::recording::d4c39d08-94a2-5e9a-b62a-ae792ba75325",
+     "target": "author::luca_mandolesi"
+    },
+    {
+     "edge_type": "is_in_activity",
+     "id": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_is_in_activity_act::excavation::scavo_archeologico::2012::enzo_cocca",
+     "source": "d4c39d08-94a2-5e9a-b62a-ae792ba75325",
+     "target": "act::excavation::scavo_archeologico::2012::enzo_cocca"
+    },
+    {
+     "edge_type": "is_in_activity",
+     "id": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_is_in_activity_act::revision::d4c39d08-94a2-5e9a-b62a-ae792ba75325",
+     "source": "d4c39d08-94a2-5e9a-b62a-ae792ba75325",
+     "target": "act::revision::d4c39d08-94a2-5e9a-b62a-ae792ba75325"
+    },
+    {
+     "edge_type": "has_author",
+     "id": "act::revision::d4c39d08-94a2-5e9a-b62a-ae792ba75325_has_author_author::nicola_esposito",
+     "source": "act::revision::d4c39d08-94a2-5e9a-b62a-ae792ba75325",
+     "target": "author::nicola_esposito"
+    },
+    {
+     "edge_type": "sampled_from",
+     "id": "sample::scavo_archeologico::cs_003_sampled_from_d4c39d08-94a2-5e9a-b62a-ae792ba75325",
+     "source": "sample::scavo_archeologico::cs_003",
+     "target": "d4c39d08-94a2-5e9a-b62a-ae792ba75325"
+    },
+    {
+     "edge_type": "is_in_activity",
+     "id": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_is_in_activity_group::attivita::scavo_archeologico::Attività 3",
+     "source": "d4c39d08-94a2-5e9a-b62a-ae792ba75325",
+     "target": "group::attivita::scavo_archeologico::Attività 3"
+    },
+    {
+     "edge_type": "is_in_functional_unit",
+     "id": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_is_in_functional_unit_group::struttura::scavo_archeologico::ED-2",
+     "source": "d4c39d08-94a2-5e9a-b62a-ae792ba75325",
+     "target": "group::struttura::scavo_archeologico::ED-2"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_has_property_e6360728-87f8-5963-8556-1188919fedc2_definition",
+     "source": "e6360728-87f8-5963-8556-1188919fedc2",
+     "target": "e6360728-87f8-5963-8556-1188919fedc2_definition"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_has_property_e6360728-87f8-5963-8556-1188919fedc2_wall_face",
+     "source": "e6360728-87f8-5963-8556-1188919fedc2",
+     "target": "e6360728-87f8-5963-8556-1188919fedc2_wall_face"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_has_property_e6360728-87f8-5963-8556-1188919fedc2_Interpretation",
+     "source": "e6360728-87f8-5963-8556-1188919fedc2",
+     "target": "e6360728-87f8-5963-8556-1188919fedc2_Interpretation"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_has_property_e6360728-87f8-5963-8556-1188919fedc2_Length",
+     "source": "e6360728-87f8-5963-8556-1188919fedc2",
+     "target": "e6360728-87f8-5963-8556-1188919fedc2_Length"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_has_property_e6360728-87f8-5963-8556-1188919fedc2_Width",
+     "source": "e6360728-87f8-5963-8556-1188919fedc2",
+     "target": "e6360728-87f8-5963-8556-1188919fedc2_Width"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_has_property_e6360728-87f8-5963-8556-1188919fedc2_Height",
+     "source": "e6360728-87f8-5963-8556-1188919fedc2",
+     "target": "e6360728-87f8-5963-8556-1188919fedc2_Height"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_has_property_e6360728-87f8-5963-8556-1188919fedc2_Depth",
+     "source": "e6360728-87f8-5963-8556-1188919fedc2",
+     "target": "e6360728-87f8-5963-8556-1188919fedc2_Depth"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_has_property_e6360728-87f8-5963-8556-1188919fedc2_Thickness",
+     "source": "e6360728-87f8-5963-8556-1188919fedc2",
+     "target": "e6360728-87f8-5963-8556-1188919fedc2_Thickness"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_has_property_e6360728-87f8-5963-8556-1188919fedc2_Color",
+     "source": "e6360728-87f8-5963-8556-1188919fedc2",
+     "target": "e6360728-87f8-5963-8556-1188919fedc2_Color"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_has_property_e6360728-87f8-5963-8556-1188919fedc2_texture",
+     "source": "e6360728-87f8-5963-8556-1188919fedc2",
+     "target": "e6360728-87f8-5963-8556-1188919fedc2_texture"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_has_property_e6360728-87f8-5963-8556-1188919fedc2_inclusions_ghiaia",
+     "source": "e6360728-87f8-5963-8556-1188919fedc2",
+     "target": "e6360728-87f8-5963-8556-1188919fedc2_inclusions_ghiaia"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_has_property_e6360728-87f8-5963-8556-1188919fedc2_inclusions_frammenti_di_laterizio",
+     "source": "e6360728-87f8-5963-8556-1188919fedc2",
+     "target": "e6360728-87f8-5963-8556-1188919fedc2_inclusions_frammenti_di_laterizio"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_has_property_e6360728-87f8-5963-8556-1188919fedc2_organic_components_carboni_radici_frammenti_ossei_animali",
+     "source": "e6360728-87f8-5963-8556-1188919fedc2",
+     "target": "e6360728-87f8-5963-8556-1188919fedc2_organic_components_carboni_radici_frammenti_ossei_animali"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_has_property_e6360728-87f8-5963-8556-1188919fedc2_inorganic_components_ghiaia_frammenti_di_laterizio_malta_di_calce",
+     "source": "e6360728-87f8-5963-8556-1188919fedc2",
+     "target": "e6360728-87f8-5963-8556-1188919fedc2_inorganic_components_ghiaia_frammenti_di_laterizio_malta_di_calce"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_has_property_e6360728-87f8-5963-8556-1188919fedc2_Construction Technique",
+     "source": "e6360728-87f8-5963-8556-1188919fedc2",
+     "target": "e6360728-87f8-5963-8556-1188919fedc2_Construction Technique"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_has_property_e6360728-87f8-5963-8556-1188919fedc2_structural_role",
+     "source": "e6360728-87f8-5963-8556-1188919fedc2",
+     "target": "e6360728-87f8-5963-8556-1188919fedc2_structural_role"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_has_property_e6360728-87f8-5963-8556-1188919fedc2_finish",
+     "source": "e6360728-87f8-5963-8556-1188919fedc2",
+     "target": "e6360728-87f8-5963-8556-1188919fedc2_finish"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_has_property_e6360728-87f8-5963-8556-1188919fedc2_Conservation State",
+     "source": "e6360728-87f8-5963-8556-1188919fedc2",
+     "target": "e6360728-87f8-5963-8556-1188919fedc2_Conservation State"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_has_property_e6360728-87f8-5963-8556-1188919fedc2_certainty_level",
+     "source": "e6360728-87f8-5963-8556-1188919fedc2",
+     "target": "e6360728-87f8-5963-8556-1188919fedc2_certainty_level"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_has_property_e6360728-87f8-5963-8556-1188919fedc2_observations",
+     "source": "e6360728-87f8-5963-8556-1188919fedc2",
+     "target": "e6360728-87f8-5963-8556-1188919fedc2_observations"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_has_property_e6360728-87f8-5963-8556-1188919fedc2_origin_type",
+     "source": "e6360728-87f8-5963-8556-1188919fedc2",
+     "target": "e6360728-87f8-5963-8556-1188919fedc2_origin_type"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_has_property_e6360728-87f8-5963-8556-1188919fedc2_formation_mode",
+     "source": "e6360728-87f8-5963-8556-1188919fedc2",
+     "target": "e6360728-87f8-5963-8556-1188919fedc2_formation_mode"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_has_property_e6360728-87f8-5963-8556-1188919fedc2_criteria_of_distinction",
+     "source": "e6360728-87f8-5963-8556-1188919fedc2",
+     "target": "e6360728-87f8-5963-8556-1188919fedc2_criteria_of_distinction"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_has_property_e6360728-87f8-5963-8556-1188919fedc2_Orientation",
+     "source": "e6360728-87f8-5963-8556-1188919fedc2",
+     "target": "e6360728-87f8-5963-8556-1188919fedc2_Orientation"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_has_property_e6360728-87f8-5963-8556-1188919fedc2_elevation",
+     "source": "e6360728-87f8-5963-8556-1188919fedc2",
+     "target": "e6360728-87f8-5963-8556-1188919fedc2_elevation"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_has_property_e6360728-87f8-5963-8556-1188919fedc2_elevation_relative",
+     "source": "e6360728-87f8-5963-8556-1188919fedc2",
+     "target": "e6360728-87f8-5963-8556-1188919fedc2_elevation_relative"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_has_property_e6360728-87f8-5963-8556-1188919fedc2_elevation_min_absolute",
+     "source": "e6360728-87f8-5963-8556-1188919fedc2",
+     "target": "e6360728-87f8-5963-8556-1188919fedc2_elevation_min_absolute"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_has_property_e6360728-87f8-5963-8556-1188919fedc2_elevation_max_absolute",
+     "source": "e6360728-87f8-5963-8556-1188919fedc2",
+     "target": "e6360728-87f8-5963-8556-1188919fedc2_elevation_max_absolute"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_has_property_e6360728-87f8-5963-8556-1188919fedc2_elevation_min_relative",
+     "source": "e6360728-87f8-5963-8556-1188919fedc2",
+     "target": "e6360728-87f8-5963-8556-1188919fedc2_elevation_min_relative"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_has_property_e6360728-87f8-5963-8556-1188919fedc2_elevation_max_relative",
+     "source": "e6360728-87f8-5963-8556-1188919fedc2",
+     "target": "e6360728-87f8-5963-8556-1188919fedc2_elevation_max_relative"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_has_property_e6360728-87f8-5963-8556-1188919fedc2_elevation_min_usm",
+     "source": "e6360728-87f8-5963-8556-1188919fedc2",
+     "target": "e6360728-87f8-5963-8556-1188919fedc2_elevation_min_usm"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_has_property_e6360728-87f8-5963-8556-1188919fedc2_elevation_max_usm",
+     "source": "e6360728-87f8-5963-8556-1188919fedc2",
+     "target": "e6360728-87f8-5963-8556-1188919fedc2_elevation_max_usm"
+    },
+    {
+     "edge_type": "is_in_location",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_is_in_location_loc::area::study::1",
+     "source": "e6360728-87f8-5963-8556-1188919fedc2",
+     "target": "loc::area::study::1"
+    },
+    {
+     "edge_type": "is_in_location",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_is_in_location_loc::saggio::study::I",
+     "source": "e6360728-87f8-5963-8556-1188919fedc2",
+     "target": "loc::saggio::study::I"
+    },
+    {
+     "edge_type": "is_in_location",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_is_in_location_loc::ambient::functional::Ambiente 3",
+     "source": "e6360728-87f8-5963-8556-1188919fedc2",
+     "target": "loc::ambient::functional::Ambiente 3"
+    },
+    {
+     "edge_type": "has_first_epoch",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_has_first_epoch_epoch::Scavo archeologico::2::3",
+     "source": "e6360728-87f8-5963-8556-1188919fedc2",
+     "target": "epoch::Scavo archeologico::2::3"
+    },
+    {
+     "edge_type": "survive_in_epoch",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_survive_in_epoch_epoch::Scavo archeologico::2::3",
+     "source": "e6360728-87f8-5963-8556-1188919fedc2",
+     "target": "epoch::Scavo archeologico::2::3"
+    },
+    {
+     "edge_type": "has_documentation",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_has_documentation_e6360728-87f8-5963-8556-1188919fedc2_doc_fotografie",
+     "source": "e6360728-87f8-5963-8556-1188919fedc2",
+     "target": "e6360728-87f8-5963-8556-1188919fedc2_doc_fotografie"
+    },
+    {
+     "edge_type": "has_documentation",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_has_documentation_e6360728-87f8-5963-8556-1188919fedc2_doc_planimetrie",
+     "source": "e6360728-87f8-5963-8556-1188919fedc2",
+     "target": "e6360728-87f8-5963-8556-1188919fedc2_doc_planimetrie"
+    },
+    {
+     "edge_type": "is_in_activity",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_is_in_activity_act::recording::e6360728-87f8-5963-8556-1188919fedc2",
+     "source": "e6360728-87f8-5963-8556-1188919fedc2",
+     "target": "act::recording::e6360728-87f8-5963-8556-1188919fedc2"
+    },
+    {
+     "edge_type": "has_author",
+     "id": "act::recording::e6360728-87f8-5963-8556-1188919fedc2_has_author_author::luca_mandolesi",
+     "source": "act::recording::e6360728-87f8-5963-8556-1188919fedc2",
+     "target": "author::luca_mandolesi"
+    },
+    {
+     "edge_type": "is_in_activity",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_is_in_activity_act::excavation::scavo_archeologico::2012::enzo_cocca",
+     "source": "e6360728-87f8-5963-8556-1188919fedc2",
+     "target": "act::excavation::scavo_archeologico::2012::enzo_cocca"
+    },
+    {
+     "edge_type": "is_in_activity",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_is_in_activity_act::revision::e6360728-87f8-5963-8556-1188919fedc2",
+     "source": "e6360728-87f8-5963-8556-1188919fedc2",
+     "target": "act::revision::e6360728-87f8-5963-8556-1188919fedc2"
+    },
+    {
+     "edge_type": "has_author",
+     "id": "act::revision::e6360728-87f8-5963-8556-1188919fedc2_has_author_author::nicola_esposito",
+     "source": "act::revision::e6360728-87f8-5963-8556-1188919fedc2",
+     "target": "author::nicola_esposito"
+    },
+    {
+     "edge_type": "sampled_from",
+     "id": "sample::scavo_archeologico::cs_006_sampled_from_e6360728-87f8-5963-8556-1188919fedc2",
+     "source": "sample::scavo_archeologico::cs_006",
+     "target": "e6360728-87f8-5963-8556-1188919fedc2"
+    },
+    {
+     "edge_type": "is_in_activity",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_is_in_activity_group::attivita::scavo_archeologico::Attività 2",
+     "source": "e6360728-87f8-5963-8556-1188919fedc2",
+     "target": "group::attivita::scavo_archeologico::Attività 2"
+    },
+    {
+     "edge_type": "is_in_functional_unit",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_is_in_functional_unit_group::struttura::scavo_archeologico::ED-1",
+     "source": "e6360728-87f8-5963-8556-1188919fedc2",
+     "target": "group::struttura::scavo_archeologico::ED-1"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_has_property_d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_definition",
+     "source": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1",
+     "target": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_definition"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_has_property_d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_Interpretation",
+     "source": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1",
+     "target": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_Interpretation"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_has_property_d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_Length",
+     "source": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1",
+     "target": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_Length"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_has_property_d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_Width",
+     "source": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1",
+     "target": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_Width"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_has_property_d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_Height",
+     "source": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1",
+     "target": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_Height"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_has_property_d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_Depth",
+     "source": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1",
+     "target": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_Depth"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_has_property_d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_Color",
+     "source": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1",
+     "target": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_Color"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_has_property_d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_texture",
+     "source": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1",
+     "target": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_texture"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_has_property_d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_inclusions_ghiaia",
+     "source": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1",
+     "target": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_inclusions_ghiaia"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_has_property_d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_inclusions_frammenti_di_laterizio",
+     "source": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1",
+     "target": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_inclusions_frammenti_di_laterizio"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_has_property_d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_organic_components_carboni_radici_frammenti_ossei_animali",
+     "source": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1",
+     "target": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_organic_components_carboni_radici_frammenti_ossei_animali"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_has_property_d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_inorganic_components_ghiaia_frammenti_di_laterizio_malta_di_calce",
+     "source": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1",
+     "target": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_inorganic_components_ghiaia_frammenti_di_laterizio_malta_di_calce"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_has_property_d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_Conservation State",
+     "source": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1",
+     "target": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_Conservation State"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_has_property_d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_certainty_level",
+     "source": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1",
+     "target": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_certainty_level"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_has_property_d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_observations",
+     "source": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1",
+     "target": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_observations"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_has_property_d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_origin_type",
+     "source": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1",
+     "target": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_origin_type"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_has_property_d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_formation_mode",
+     "source": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1",
+     "target": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_formation_mode"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_has_property_d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_criteria_of_distinction",
+     "source": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1",
+     "target": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_criteria_of_distinction"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_has_property_d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_elevation",
+     "source": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1",
+     "target": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_elevation"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_has_property_d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_elevation_relative",
+     "source": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1",
+     "target": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_elevation_relative"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_has_property_d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_elevation_min_absolute",
+     "source": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1",
+     "target": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_elevation_min_absolute"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_has_property_d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_elevation_max_absolute",
+     "source": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1",
+     "target": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_elevation_max_absolute"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_has_property_d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_elevation_min_relative",
+     "source": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1",
+     "target": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_elevation_min_relative"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_has_property_d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_elevation_max_relative",
+     "source": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1",
+     "target": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_elevation_max_relative"
+    },
+    {
+     "edge_type": "is_in_location",
+     "id": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_is_in_location_loc::area::study::1",
+     "source": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1",
+     "target": "loc::area::study::1"
+    },
+    {
+     "edge_type": "is_in_location",
+     "id": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_is_in_location_loc::saggio::study::III",
+     "source": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1",
+     "target": "loc::saggio::study::III"
+    },
+    {
+     "edge_type": "is_in_location",
+     "id": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_is_in_location_loc::quad_par::study::Q3",
+     "source": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1",
+     "target": "loc::quad_par::study::Q3"
+    },
+    {
+     "edge_type": "is_in_location",
+     "id": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_is_in_location_loc::ambient::functional::Ambiente 1",
+     "source": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1",
+     "target": "loc::ambient::functional::Ambiente 1"
+    },
+    {
+     "edge_type": "has_first_epoch",
+     "id": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_has_first_epoch_epoch::Scavo archeologico::1::2",
+     "source": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1",
+     "target": "epoch::Scavo archeologico::1::2"
+    },
+    {
+     "edge_type": "survive_in_epoch",
+     "id": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_survive_in_epoch_epoch::Scavo archeologico::1::2",
+     "source": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1",
+     "target": "epoch::Scavo archeologico::1::2"
+    },
+    {
+     "edge_type": "has_documentation",
+     "id": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_has_documentation_d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_doc_fotografie",
+     "source": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1",
+     "target": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_doc_fotografie"
+    },
+    {
+     "edge_type": "is_in_activity",
+     "id": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_is_in_activity_act::recording::d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1",
+     "source": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1",
+     "target": "act::recording::d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1"
+    },
+    {
+     "edge_type": "has_author",
+     "id": "act::recording::d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_has_author_author::luca_mandolesi",
+     "source": "act::recording::d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1",
+     "target": "author::luca_mandolesi"
+    },
+    {
+     "edge_type": "is_in_activity",
+     "id": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_is_in_activity_act::excavation::scavo_archeologico::2012::enzo_cocca",
+     "source": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1",
+     "target": "act::excavation::scavo_archeologico::2012::enzo_cocca"
+    },
+    {
+     "edge_type": "is_in_activity",
+     "id": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_is_in_activity_act::revision::d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1",
+     "source": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1",
+     "target": "act::revision::d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1"
+    },
+    {
+     "edge_type": "has_author",
+     "id": "act::revision::d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_has_author_author::nicola_esposito",
+     "source": "act::revision::d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1",
+     "target": "author::nicola_esposito"
+    },
+    {
+     "edge_type": "sampled_from",
+     "id": "sample::scavo_archeologico::cs_007_sampled_from_d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1",
+     "source": "sample::scavo_archeologico::cs_007",
+     "target": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1"
+    },
+    {
+     "edge_type": "is_in_activity",
+     "id": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_is_in_activity_group::attivita::scavo_archeologico::Attività 3",
+     "source": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1",
+     "target": "group::attivita::scavo_archeologico::Attività 3"
+    },
+    {
+     "edge_type": "is_in_functional_unit",
+     "id": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_is_in_functional_unit_group::struttura::scavo_archeologico::FO-1",
+     "source": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1",
+     "target": "group::struttura::scavo_archeologico::FO-1"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_has_property_6e0306a0-444f-5a6f-942d-af37420f16c4_definition",
+     "source": "6e0306a0-444f-5a6f-942d-af37420f16c4",
+     "target": "6e0306a0-444f-5a6f-942d-af37420f16c4_definition"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_has_property_6e0306a0-444f-5a6f-942d-af37420f16c4_Interpretation",
+     "source": "6e0306a0-444f-5a6f-942d-af37420f16c4",
+     "target": "6e0306a0-444f-5a6f-942d-af37420f16c4_Interpretation"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_has_property_6e0306a0-444f-5a6f-942d-af37420f16c4_Length",
+     "source": "6e0306a0-444f-5a6f-942d-af37420f16c4",
+     "target": "6e0306a0-444f-5a6f-942d-af37420f16c4_Length"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_has_property_6e0306a0-444f-5a6f-942d-af37420f16c4_Width",
+     "source": "6e0306a0-444f-5a6f-942d-af37420f16c4",
+     "target": "6e0306a0-444f-5a6f-942d-af37420f16c4_Width"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_has_property_6e0306a0-444f-5a6f-942d-af37420f16c4_Height",
+     "source": "6e0306a0-444f-5a6f-942d-af37420f16c4",
+     "target": "6e0306a0-444f-5a6f-942d-af37420f16c4_Height"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_has_property_6e0306a0-444f-5a6f-942d-af37420f16c4_Depth",
+     "source": "6e0306a0-444f-5a6f-942d-af37420f16c4",
+     "target": "6e0306a0-444f-5a6f-942d-af37420f16c4_Depth"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_has_property_6e0306a0-444f-5a6f-942d-af37420f16c4_Color",
+     "source": "6e0306a0-444f-5a6f-942d-af37420f16c4",
+     "target": "6e0306a0-444f-5a6f-942d-af37420f16c4_Color"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_has_property_6e0306a0-444f-5a6f-942d-af37420f16c4_texture",
+     "source": "6e0306a0-444f-5a6f-942d-af37420f16c4",
+     "target": "6e0306a0-444f-5a6f-942d-af37420f16c4_texture"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_has_property_6e0306a0-444f-5a6f-942d-af37420f16c4_inclusions_calce",
+     "source": "6e0306a0-444f-5a6f-942d-af37420f16c4",
+     "target": "6e0306a0-444f-5a6f-942d-af37420f16c4_inclusions_calce"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_has_property_6e0306a0-444f-5a6f-942d-af37420f16c4_inclusions_carboni",
+     "source": "6e0306a0-444f-5a6f-942d-af37420f16c4",
+     "target": "6e0306a0-444f-5a6f-942d-af37420f16c4_inclusions_carboni"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_has_property_6e0306a0-444f-5a6f-942d-af37420f16c4_inclusions_ciottoli",
+     "source": "6e0306a0-444f-5a6f-942d-af37420f16c4",
+     "target": "6e0306a0-444f-5a6f-942d-af37420f16c4_inclusions_ciottoli"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_has_property_6e0306a0-444f-5a6f-942d-af37420f16c4_inclusions_laterizio",
+     "source": "6e0306a0-444f-5a6f-942d-af37420f16c4",
+     "target": "6e0306a0-444f-5a6f-942d-af37420f16c4_inclusions_laterizio"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_has_property_6e0306a0-444f-5a6f-942d-af37420f16c4_inclusions_malta",
+     "source": "6e0306a0-444f-5a6f-942d-af37420f16c4",
+     "target": "6e0306a0-444f-5a6f-942d-af37420f16c4_inclusions_malta"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_has_property_6e0306a0-444f-5a6f-942d-af37420f16c4_organic_components_carboni_radici_frammenti_ossei_animali",
+     "source": "6e0306a0-444f-5a6f-942d-af37420f16c4",
+     "target": "6e0306a0-444f-5a6f-942d-af37420f16c4_organic_components_carboni_radici_frammenti_ossei_animali"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_has_property_6e0306a0-444f-5a6f-942d-af37420f16c4_inorganic_components_ghiaia_frammenti_di_laterizio_malta_di_calce",
+     "source": "6e0306a0-444f-5a6f-942d-af37420f16c4",
+     "target": "6e0306a0-444f-5a6f-942d-af37420f16c4_inorganic_components_ghiaia_frammenti_di_laterizio_malta_di_calce"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_has_property_6e0306a0-444f-5a6f-942d-af37420f16c4_Conservation State",
+     "source": "6e0306a0-444f-5a6f-942d-af37420f16c4",
+     "target": "6e0306a0-444f-5a6f-942d-af37420f16c4_Conservation State"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_has_property_6e0306a0-444f-5a6f-942d-af37420f16c4_certainty_level",
+     "source": "6e0306a0-444f-5a6f-942d-af37420f16c4",
+     "target": "6e0306a0-444f-5a6f-942d-af37420f16c4_certainty_level"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_has_property_6e0306a0-444f-5a6f-942d-af37420f16c4_observations",
+     "source": "6e0306a0-444f-5a6f-942d-af37420f16c4",
+     "target": "6e0306a0-444f-5a6f-942d-af37420f16c4_observations"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_has_property_6e0306a0-444f-5a6f-942d-af37420f16c4_origin_type",
+     "source": "6e0306a0-444f-5a6f-942d-af37420f16c4",
+     "target": "6e0306a0-444f-5a6f-942d-af37420f16c4_origin_type"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_has_property_6e0306a0-444f-5a6f-942d-af37420f16c4_formation_mode",
+     "source": "6e0306a0-444f-5a6f-942d-af37420f16c4",
+     "target": "6e0306a0-444f-5a6f-942d-af37420f16c4_formation_mode"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_has_property_6e0306a0-444f-5a6f-942d-af37420f16c4_criteria_of_distinction",
+     "source": "6e0306a0-444f-5a6f-942d-af37420f16c4",
+     "target": "6e0306a0-444f-5a6f-942d-af37420f16c4_criteria_of_distinction"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_has_property_6e0306a0-444f-5a6f-942d-af37420f16c4_elevation",
+     "source": "6e0306a0-444f-5a6f-942d-af37420f16c4",
+     "target": "6e0306a0-444f-5a6f-942d-af37420f16c4_elevation"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_has_property_6e0306a0-444f-5a6f-942d-af37420f16c4_elevation_relative",
+     "source": "6e0306a0-444f-5a6f-942d-af37420f16c4",
+     "target": "6e0306a0-444f-5a6f-942d-af37420f16c4_elevation_relative"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_has_property_6e0306a0-444f-5a6f-942d-af37420f16c4_elevation_min_absolute",
+     "source": "6e0306a0-444f-5a6f-942d-af37420f16c4",
+     "target": "6e0306a0-444f-5a6f-942d-af37420f16c4_elevation_min_absolute"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_has_property_6e0306a0-444f-5a6f-942d-af37420f16c4_elevation_max_absolute",
+     "source": "6e0306a0-444f-5a6f-942d-af37420f16c4",
+     "target": "6e0306a0-444f-5a6f-942d-af37420f16c4_elevation_max_absolute"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_has_property_6e0306a0-444f-5a6f-942d-af37420f16c4_elevation_min_relative",
+     "source": "6e0306a0-444f-5a6f-942d-af37420f16c4",
+     "target": "6e0306a0-444f-5a6f-942d-af37420f16c4_elevation_min_relative"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_has_property_6e0306a0-444f-5a6f-942d-af37420f16c4_elevation_max_relative",
+     "source": "6e0306a0-444f-5a6f-942d-af37420f16c4",
+     "target": "6e0306a0-444f-5a6f-942d-af37420f16c4_elevation_max_relative"
+    },
+    {
+     "edge_type": "is_in_location",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_is_in_location_loc::area::study::1",
+     "source": "6e0306a0-444f-5a6f-942d-af37420f16c4",
+     "target": "loc::area::study::1"
+    },
+    {
+     "edge_type": "is_in_location",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_is_in_location_loc::saggio::study::III",
+     "source": "6e0306a0-444f-5a6f-942d-af37420f16c4",
+     "target": "loc::saggio::study::III"
+    },
+    {
+     "edge_type": "is_in_location",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_is_in_location_loc::quad_par::study::Q4",
+     "source": "6e0306a0-444f-5a6f-942d-af37420f16c4",
+     "target": "loc::quad_par::study::Q4"
+    },
+    {
+     "edge_type": "is_in_location",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_is_in_location_loc::ambient::functional::Ambiente 2",
+     "source": "6e0306a0-444f-5a6f-942d-af37420f16c4",
+     "target": "loc::ambient::functional::Ambiente 2"
+    },
+    {
+     "edge_type": "has_first_epoch",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_has_first_epoch_epoch::Scavo archeologico::1::2",
+     "source": "6e0306a0-444f-5a6f-942d-af37420f16c4",
+     "target": "epoch::Scavo archeologico::1::2"
+    },
+    {
+     "edge_type": "survive_in_epoch",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_survive_in_epoch_epoch::Scavo archeologico::1::2",
+     "source": "6e0306a0-444f-5a6f-942d-af37420f16c4",
+     "target": "epoch::Scavo archeologico::1::2"
+    },
+    {
+     "edge_type": "has_documentation",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_has_documentation_6e0306a0-444f-5a6f-942d-af37420f16c4_doc_fotografie",
+     "source": "6e0306a0-444f-5a6f-942d-af37420f16c4",
+     "target": "6e0306a0-444f-5a6f-942d-af37420f16c4_doc_fotografie"
+    },
+    {
+     "edge_type": "is_in_activity",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_is_in_activity_act::recording::6e0306a0-444f-5a6f-942d-af37420f16c4",
+     "source": "6e0306a0-444f-5a6f-942d-af37420f16c4",
+     "target": "act::recording::6e0306a0-444f-5a6f-942d-af37420f16c4"
+    },
+    {
+     "edge_type": "has_author",
+     "id": "act::recording::6e0306a0-444f-5a6f-942d-af37420f16c4_has_author_author::luca_mandolesi",
+     "source": "act::recording::6e0306a0-444f-5a6f-942d-af37420f16c4",
+     "target": "author::luca_mandolesi"
+    },
+    {
+     "edge_type": "is_in_activity",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_is_in_activity_act::excavation::scavo_archeologico::2012::enzo_cocca",
+     "source": "6e0306a0-444f-5a6f-942d-af37420f16c4",
+     "target": "act::excavation::scavo_archeologico::2012::enzo_cocca"
+    },
+    {
+     "edge_type": "is_in_activity",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_is_in_activity_act::revision::6e0306a0-444f-5a6f-942d-af37420f16c4",
+     "source": "6e0306a0-444f-5a6f-942d-af37420f16c4",
+     "target": "act::revision::6e0306a0-444f-5a6f-942d-af37420f16c4"
+    },
+    {
+     "edge_type": "has_author",
+     "id": "act::revision::6e0306a0-444f-5a6f-942d-af37420f16c4_has_author_author::nicola_esposito",
+     "source": "act::revision::6e0306a0-444f-5a6f-942d-af37420f16c4",
+     "target": "author::nicola_esposito"
+    },
+    {
+     "edge_type": "sampled_from",
+     "id": "sample::scavo_archeologico::cs_008_sampled_from_6e0306a0-444f-5a6f-942d-af37420f16c4",
+     "source": "sample::scavo_archeologico::cs_008",
+     "target": "6e0306a0-444f-5a6f-942d-af37420f16c4"
+    },
+    {
+     "edge_type": "is_in_activity",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_is_in_activity_group::attivita::scavo_archeologico::Attività 4",
+     "source": "6e0306a0-444f-5a6f-942d-af37420f16c4",
+     "target": "group::attivita::scavo_archeologico::Attività 4"
+    },
+    {
+     "edge_type": "is_in_functional_unit",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_is_in_functional_unit_group::struttura::scavo_archeologico::FO-1",
+     "source": "6e0306a0-444f-5a6f-942d-af37420f16c4",
+     "target": "group::struttura::scavo_archeologico::FO-1"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_has_property_863b10a0-03fd-5c60-b9b3-c6a28a87d524_definition",
+     "source": "863b10a0-03fd-5c60-b9b3-c6a28a87d524",
+     "target": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_definition"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_has_property_863b10a0-03fd-5c60-b9b3-c6a28a87d524_wall_face",
+     "source": "863b10a0-03fd-5c60-b9b3-c6a28a87d524",
+     "target": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_wall_face"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_has_property_863b10a0-03fd-5c60-b9b3-c6a28a87d524_Interpretation",
+     "source": "863b10a0-03fd-5c60-b9b3-c6a28a87d524",
+     "target": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_Interpretation"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_has_property_863b10a0-03fd-5c60-b9b3-c6a28a87d524_Length",
+     "source": "863b10a0-03fd-5c60-b9b3-c6a28a87d524",
+     "target": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_Length"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_has_property_863b10a0-03fd-5c60-b9b3-c6a28a87d524_Width",
+     "source": "863b10a0-03fd-5c60-b9b3-c6a28a87d524",
+     "target": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_Width"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_has_property_863b10a0-03fd-5c60-b9b3-c6a28a87d524_Height",
+     "source": "863b10a0-03fd-5c60-b9b3-c6a28a87d524",
+     "target": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_Height"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_has_property_863b10a0-03fd-5c60-b9b3-c6a28a87d524_Depth",
+     "source": "863b10a0-03fd-5c60-b9b3-c6a28a87d524",
+     "target": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_Depth"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_has_property_863b10a0-03fd-5c60-b9b3-c6a28a87d524_Thickness",
+     "source": "863b10a0-03fd-5c60-b9b3-c6a28a87d524",
+     "target": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_Thickness"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_has_property_863b10a0-03fd-5c60-b9b3-c6a28a87d524_Color",
+     "source": "863b10a0-03fd-5c60-b9b3-c6a28a87d524",
+     "target": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_Color"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_has_property_863b10a0-03fd-5c60-b9b3-c6a28a87d524_texture",
+     "source": "863b10a0-03fd-5c60-b9b3-c6a28a87d524",
+     "target": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_texture"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_has_property_863b10a0-03fd-5c60-b9b3-c6a28a87d524_inclusions_ghiaia",
+     "source": "863b10a0-03fd-5c60-b9b3-c6a28a87d524",
+     "target": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_inclusions_ghiaia"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_has_property_863b10a0-03fd-5c60-b9b3-c6a28a87d524_inclusions_frammenti_di_laterizio",
+     "source": "863b10a0-03fd-5c60-b9b3-c6a28a87d524",
+     "target": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_inclusions_frammenti_di_laterizio"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_has_property_863b10a0-03fd-5c60-b9b3-c6a28a87d524_organic_components_carboni_radici_frammenti_ossei_animali",
+     "source": "863b10a0-03fd-5c60-b9b3-c6a28a87d524",
+     "target": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_organic_components_carboni_radici_frammenti_ossei_animali"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_has_property_863b10a0-03fd-5c60-b9b3-c6a28a87d524_inorganic_components_ghiaia_frammenti_di_laterizio_malta_di_calce",
+     "source": "863b10a0-03fd-5c60-b9b3-c6a28a87d524",
+     "target": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_inorganic_components_ghiaia_frammenti_di_laterizio_malta_di_calce"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_has_property_863b10a0-03fd-5c60-b9b3-c6a28a87d524_Construction Technique",
+     "source": "863b10a0-03fd-5c60-b9b3-c6a28a87d524",
+     "target": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_Construction Technique"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_has_property_863b10a0-03fd-5c60-b9b3-c6a28a87d524_structural_role",
+     "source": "863b10a0-03fd-5c60-b9b3-c6a28a87d524",
+     "target": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_structural_role"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_has_property_863b10a0-03fd-5c60-b9b3-c6a28a87d524_finish",
+     "source": "863b10a0-03fd-5c60-b9b3-c6a28a87d524",
+     "target": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_finish"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_has_property_863b10a0-03fd-5c60-b9b3-c6a28a87d524_Conservation State",
+     "source": "863b10a0-03fd-5c60-b9b3-c6a28a87d524",
+     "target": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_Conservation State"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_has_property_863b10a0-03fd-5c60-b9b3-c6a28a87d524_certainty_level",
+     "source": "863b10a0-03fd-5c60-b9b3-c6a28a87d524",
+     "target": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_certainty_level"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_has_property_863b10a0-03fd-5c60-b9b3-c6a28a87d524_observations",
+     "source": "863b10a0-03fd-5c60-b9b3-c6a28a87d524",
+     "target": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_observations"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_has_property_863b10a0-03fd-5c60-b9b3-c6a28a87d524_origin_type",
+     "source": "863b10a0-03fd-5c60-b9b3-c6a28a87d524",
+     "target": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_origin_type"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_has_property_863b10a0-03fd-5c60-b9b3-c6a28a87d524_formation_mode",
+     "source": "863b10a0-03fd-5c60-b9b3-c6a28a87d524",
+     "target": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_formation_mode"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_has_property_863b10a0-03fd-5c60-b9b3-c6a28a87d524_criteria_of_distinction",
+     "source": "863b10a0-03fd-5c60-b9b3-c6a28a87d524",
+     "target": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_criteria_of_distinction"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_has_property_863b10a0-03fd-5c60-b9b3-c6a28a87d524_Orientation",
+     "source": "863b10a0-03fd-5c60-b9b3-c6a28a87d524",
+     "target": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_Orientation"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_has_property_863b10a0-03fd-5c60-b9b3-c6a28a87d524_elevation",
+     "source": "863b10a0-03fd-5c60-b9b3-c6a28a87d524",
+     "target": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_elevation"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_has_property_863b10a0-03fd-5c60-b9b3-c6a28a87d524_elevation_relative",
+     "source": "863b10a0-03fd-5c60-b9b3-c6a28a87d524",
+     "target": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_elevation_relative"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_has_property_863b10a0-03fd-5c60-b9b3-c6a28a87d524_elevation_min_absolute",
+     "source": "863b10a0-03fd-5c60-b9b3-c6a28a87d524",
+     "target": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_elevation_min_absolute"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_has_property_863b10a0-03fd-5c60-b9b3-c6a28a87d524_elevation_max_absolute",
+     "source": "863b10a0-03fd-5c60-b9b3-c6a28a87d524",
+     "target": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_elevation_max_absolute"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_has_property_863b10a0-03fd-5c60-b9b3-c6a28a87d524_elevation_min_relative",
+     "source": "863b10a0-03fd-5c60-b9b3-c6a28a87d524",
+     "target": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_elevation_min_relative"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_has_property_863b10a0-03fd-5c60-b9b3-c6a28a87d524_elevation_max_relative",
+     "source": "863b10a0-03fd-5c60-b9b3-c6a28a87d524",
+     "target": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_elevation_max_relative"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_has_property_863b10a0-03fd-5c60-b9b3-c6a28a87d524_elevation_min_usm",
+     "source": "863b10a0-03fd-5c60-b9b3-c6a28a87d524",
+     "target": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_elevation_min_usm"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_has_property_863b10a0-03fd-5c60-b9b3-c6a28a87d524_elevation_max_usm",
+     "source": "863b10a0-03fd-5c60-b9b3-c6a28a87d524",
+     "target": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_elevation_max_usm"
+    },
+    {
+     "edge_type": "is_in_location",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_is_in_location_loc::area::study::1",
+     "source": "863b10a0-03fd-5c60-b9b3-c6a28a87d524",
+     "target": "loc::area::study::1"
+    },
+    {
+     "edge_type": "is_in_location",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_is_in_location_loc::saggio::study::I",
+     "source": "863b10a0-03fd-5c60-b9b3-c6a28a87d524",
+     "target": "loc::saggio::study::I"
+    },
+    {
+     "edge_type": "is_in_location",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_is_in_location_loc::ambient::functional::Ambiente 3",
+     "source": "863b10a0-03fd-5c60-b9b3-c6a28a87d524",
+     "target": "loc::ambient::functional::Ambiente 3"
+    },
+    {
+     "edge_type": "has_first_epoch",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_has_first_epoch_epoch::Scavo archeologico::2::3",
+     "source": "863b10a0-03fd-5c60-b9b3-c6a28a87d524",
+     "target": "epoch::Scavo archeologico::2::3"
+    },
+    {
+     "edge_type": "survive_in_epoch",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_survive_in_epoch_epoch::Scavo archeologico::2::2",
+     "source": "863b10a0-03fd-5c60-b9b3-c6a28a87d524",
+     "target": "epoch::Scavo archeologico::2::2"
+    },
+    {
+     "edge_type": "has_documentation",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_has_documentation_863b10a0-03fd-5c60-b9b3-c6a28a87d524_doc_fotografie",
+     "source": "863b10a0-03fd-5c60-b9b3-c6a28a87d524",
+     "target": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_doc_fotografie"
+    },
+    {
+     "edge_type": "has_documentation",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_has_documentation_863b10a0-03fd-5c60-b9b3-c6a28a87d524_doc_planimetrie",
+     "source": "863b10a0-03fd-5c60-b9b3-c6a28a87d524",
+     "target": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_doc_planimetrie"
+    },
+    {
+     "edge_type": "is_in_activity",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_is_in_activity_act::recording::863b10a0-03fd-5c60-b9b3-c6a28a87d524",
+     "source": "863b10a0-03fd-5c60-b9b3-c6a28a87d524",
+     "target": "act::recording::863b10a0-03fd-5c60-b9b3-c6a28a87d524"
+    },
+    {
+     "edge_type": "has_author",
+     "id": "act::recording::863b10a0-03fd-5c60-b9b3-c6a28a87d524_has_author_author::luca_mandolesi",
+     "source": "act::recording::863b10a0-03fd-5c60-b9b3-c6a28a87d524",
+     "target": "author::luca_mandolesi"
+    },
+    {
+     "edge_type": "is_in_activity",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_is_in_activity_act::excavation::scavo_archeologico::2012::enzo_cocca",
+     "source": "863b10a0-03fd-5c60-b9b3-c6a28a87d524",
+     "target": "act::excavation::scavo_archeologico::2012::enzo_cocca"
+    },
+    {
+     "edge_type": "is_in_activity",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_is_in_activity_act::revision::863b10a0-03fd-5c60-b9b3-c6a28a87d524",
+     "source": "863b10a0-03fd-5c60-b9b3-c6a28a87d524",
+     "target": "act::revision::863b10a0-03fd-5c60-b9b3-c6a28a87d524"
+    },
+    {
+     "edge_type": "has_author",
+     "id": "act::revision::863b10a0-03fd-5c60-b9b3-c6a28a87d524_has_author_author::nicola_esposito",
+     "source": "act::revision::863b10a0-03fd-5c60-b9b3-c6a28a87d524",
+     "target": "author::nicola_esposito"
+    },
+    {
+     "edge_type": "sampled_from",
+     "id": "sample::scavo_archeologico::cs_012_sampled_from_863b10a0-03fd-5c60-b9b3-c6a28a87d524",
+     "source": "sample::scavo_archeologico::cs_012",
+     "target": "863b10a0-03fd-5c60-b9b3-c6a28a87d524"
+    },
+    {
+     "edge_type": "is_in_activity",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_is_in_activity_group::attivita::scavo_archeologico::Attività 4",
+     "source": "863b10a0-03fd-5c60-b9b3-c6a28a87d524",
+     "target": "group::attivita::scavo_archeologico::Attività 4"
+    },
+    {
+     "edge_type": "is_in_functional_unit",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_is_in_functional_unit_group::struttura::scavo_archeologico::ED-1",
+     "source": "863b10a0-03fd-5c60-b9b3-c6a28a87d524",
+     "target": "group::struttura::scavo_archeologico::ED-1"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_has_property_99c6b3e6-45cf-547d-b1ca-cd485619d836_definition",
+     "source": "99c6b3e6-45cf-547d-b1ca-cd485619d836",
+     "target": "99c6b3e6-45cf-547d-b1ca-cd485619d836_definition"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_has_property_99c6b3e6-45cf-547d-b1ca-cd485619d836_Interpretation",
+     "source": "99c6b3e6-45cf-547d-b1ca-cd485619d836",
+     "target": "99c6b3e6-45cf-547d-b1ca-cd485619d836_Interpretation"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_has_property_99c6b3e6-45cf-547d-b1ca-cd485619d836_Length",
+     "source": "99c6b3e6-45cf-547d-b1ca-cd485619d836",
+     "target": "99c6b3e6-45cf-547d-b1ca-cd485619d836_Length"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_has_property_99c6b3e6-45cf-547d-b1ca-cd485619d836_Width",
+     "source": "99c6b3e6-45cf-547d-b1ca-cd485619d836",
+     "target": "99c6b3e6-45cf-547d-b1ca-cd485619d836_Width"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_has_property_99c6b3e6-45cf-547d-b1ca-cd485619d836_Height",
+     "source": "99c6b3e6-45cf-547d-b1ca-cd485619d836",
+     "target": "99c6b3e6-45cf-547d-b1ca-cd485619d836_Height"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_has_property_99c6b3e6-45cf-547d-b1ca-cd485619d836_Depth",
+     "source": "99c6b3e6-45cf-547d-b1ca-cd485619d836",
+     "target": "99c6b3e6-45cf-547d-b1ca-cd485619d836_Depth"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_has_property_99c6b3e6-45cf-547d-b1ca-cd485619d836_Color",
+     "source": "99c6b3e6-45cf-547d-b1ca-cd485619d836",
+     "target": "99c6b3e6-45cf-547d-b1ca-cd485619d836_Color"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_has_property_99c6b3e6-45cf-547d-b1ca-cd485619d836_texture",
+     "source": "99c6b3e6-45cf-547d-b1ca-cd485619d836",
+     "target": "99c6b3e6-45cf-547d-b1ca-cd485619d836_texture"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_has_property_99c6b3e6-45cf-547d-b1ca-cd485619d836_inclusions_ghiaia",
+     "source": "99c6b3e6-45cf-547d-b1ca-cd485619d836",
+     "target": "99c6b3e6-45cf-547d-b1ca-cd485619d836_inclusions_ghiaia"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_has_property_99c6b3e6-45cf-547d-b1ca-cd485619d836_inclusions_frammenti_di_laterizio",
+     "source": "99c6b3e6-45cf-547d-b1ca-cd485619d836",
+     "target": "99c6b3e6-45cf-547d-b1ca-cd485619d836_inclusions_frammenti_di_laterizio"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_has_property_99c6b3e6-45cf-547d-b1ca-cd485619d836_organic_components_carboni_radici_frammenti_ossei_animali",
+     "source": "99c6b3e6-45cf-547d-b1ca-cd485619d836",
+     "target": "99c6b3e6-45cf-547d-b1ca-cd485619d836_organic_components_carboni_radici_frammenti_ossei_animali"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_has_property_99c6b3e6-45cf-547d-b1ca-cd485619d836_inorganic_components_ghiaia_frammenti_di_laterizio_malta_di_calce",
+     "source": "99c6b3e6-45cf-547d-b1ca-cd485619d836",
+     "target": "99c6b3e6-45cf-547d-b1ca-cd485619d836_inorganic_components_ghiaia_frammenti_di_laterizio_malta_di_calce"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_has_property_99c6b3e6-45cf-547d-b1ca-cd485619d836_Conservation State",
+     "source": "99c6b3e6-45cf-547d-b1ca-cd485619d836",
+     "target": "99c6b3e6-45cf-547d-b1ca-cd485619d836_Conservation State"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_has_property_99c6b3e6-45cf-547d-b1ca-cd485619d836_certainty_level",
+     "source": "99c6b3e6-45cf-547d-b1ca-cd485619d836",
+     "target": "99c6b3e6-45cf-547d-b1ca-cd485619d836_certainty_level"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_has_property_99c6b3e6-45cf-547d-b1ca-cd485619d836_observations",
+     "source": "99c6b3e6-45cf-547d-b1ca-cd485619d836",
+     "target": "99c6b3e6-45cf-547d-b1ca-cd485619d836_observations"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_has_property_99c6b3e6-45cf-547d-b1ca-cd485619d836_origin_type",
+     "source": "99c6b3e6-45cf-547d-b1ca-cd485619d836",
+     "target": "99c6b3e6-45cf-547d-b1ca-cd485619d836_origin_type"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_has_property_99c6b3e6-45cf-547d-b1ca-cd485619d836_formation_mode",
+     "source": "99c6b3e6-45cf-547d-b1ca-cd485619d836",
+     "target": "99c6b3e6-45cf-547d-b1ca-cd485619d836_formation_mode"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_has_property_99c6b3e6-45cf-547d-b1ca-cd485619d836_criteria_of_distinction",
+     "source": "99c6b3e6-45cf-547d-b1ca-cd485619d836",
+     "target": "99c6b3e6-45cf-547d-b1ca-cd485619d836_criteria_of_distinction"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_has_property_99c6b3e6-45cf-547d-b1ca-cd485619d836_elevation",
+     "source": "99c6b3e6-45cf-547d-b1ca-cd485619d836",
+     "target": "99c6b3e6-45cf-547d-b1ca-cd485619d836_elevation"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_has_property_99c6b3e6-45cf-547d-b1ca-cd485619d836_elevation_relative",
+     "source": "99c6b3e6-45cf-547d-b1ca-cd485619d836",
+     "target": "99c6b3e6-45cf-547d-b1ca-cd485619d836_elevation_relative"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_has_property_99c6b3e6-45cf-547d-b1ca-cd485619d836_elevation_min_absolute",
+     "source": "99c6b3e6-45cf-547d-b1ca-cd485619d836",
+     "target": "99c6b3e6-45cf-547d-b1ca-cd485619d836_elevation_min_absolute"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_has_property_99c6b3e6-45cf-547d-b1ca-cd485619d836_elevation_max_absolute",
+     "source": "99c6b3e6-45cf-547d-b1ca-cd485619d836",
+     "target": "99c6b3e6-45cf-547d-b1ca-cd485619d836_elevation_max_absolute"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_has_property_99c6b3e6-45cf-547d-b1ca-cd485619d836_elevation_min_relative",
+     "source": "99c6b3e6-45cf-547d-b1ca-cd485619d836",
+     "target": "99c6b3e6-45cf-547d-b1ca-cd485619d836_elevation_min_relative"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_has_property_99c6b3e6-45cf-547d-b1ca-cd485619d836_elevation_max_relative",
+     "source": "99c6b3e6-45cf-547d-b1ca-cd485619d836",
+     "target": "99c6b3e6-45cf-547d-b1ca-cd485619d836_elevation_max_relative"
+    },
+    {
+     "edge_type": "is_in_location",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_is_in_location_loc::area::study::1",
+     "source": "99c6b3e6-45cf-547d-b1ca-cd485619d836",
+     "target": "loc::area::study::1"
+    },
+    {
+     "edge_type": "is_in_location",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_is_in_location_loc::saggio::study::I",
+     "source": "99c6b3e6-45cf-547d-b1ca-cd485619d836",
+     "target": "loc::saggio::study::I"
+    },
+    {
+     "edge_type": "is_in_location",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_is_in_location_loc::quad_par::study::Q4",
+     "source": "99c6b3e6-45cf-547d-b1ca-cd485619d836",
+     "target": "loc::quad_par::study::Q4"
+    },
+    {
+     "edge_type": "is_in_location",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_is_in_location_loc::ambient::functional::Ambiente 2",
+     "source": "99c6b3e6-45cf-547d-b1ca-cd485619d836",
+     "target": "loc::ambient::functional::Ambiente 2"
+    },
+    {
+     "edge_type": "has_first_epoch",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_has_first_epoch_epoch::Scavo archeologico::2::3",
+     "source": "99c6b3e6-45cf-547d-b1ca-cd485619d836",
+     "target": "epoch::Scavo archeologico::2::3"
+    },
+    {
+     "edge_type": "survive_in_epoch",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_survive_in_epoch_epoch::Scavo archeologico::2::3",
+     "source": "99c6b3e6-45cf-547d-b1ca-cd485619d836",
+     "target": "epoch::Scavo archeologico::2::3"
+    },
+    {
+     "edge_type": "has_documentation",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_has_documentation_99c6b3e6-45cf-547d-b1ca-cd485619d836_doc_diapositive",
+     "source": "99c6b3e6-45cf-547d-b1ca-cd485619d836",
+     "target": "99c6b3e6-45cf-547d-b1ca-cd485619d836_doc_diapositive"
+    },
+    {
+     "edge_type": "has_documentation",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_has_documentation_99c6b3e6-45cf-547d-b1ca-cd485619d836_doc_fotografie",
+     "source": "99c6b3e6-45cf-547d-b1ca-cd485619d836",
+     "target": "99c6b3e6-45cf-547d-b1ca-cd485619d836_doc_fotografie"
+    },
+    {
+     "edge_type": "has_documentation",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_has_documentation_99c6b3e6-45cf-547d-b1ca-cd485619d836_doc_planimetrie",
+     "source": "99c6b3e6-45cf-547d-b1ca-cd485619d836",
+     "target": "99c6b3e6-45cf-547d-b1ca-cd485619d836_doc_planimetrie"
+    },
+    {
+     "edge_type": "has_documentation",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_has_documentation_99c6b3e6-45cf-547d-b1ca-cd485619d836_doc_sezioni",
+     "source": "99c6b3e6-45cf-547d-b1ca-cd485619d836",
+     "target": "99c6b3e6-45cf-547d-b1ca-cd485619d836_doc_sezioni"
+    },
+    {
+     "edge_type": "is_in_activity",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_is_in_activity_act::recording::99c6b3e6-45cf-547d-b1ca-cd485619d836",
+     "source": "99c6b3e6-45cf-547d-b1ca-cd485619d836",
+     "target": "act::recording::99c6b3e6-45cf-547d-b1ca-cd485619d836"
+    },
+    {
+     "edge_type": "has_author",
+     "id": "act::recording::99c6b3e6-45cf-547d-b1ca-cd485619d836_has_author_author::luca_mandolesi",
+     "source": "act::recording::99c6b3e6-45cf-547d-b1ca-cd485619d836",
+     "target": "author::luca_mandolesi"
+    },
+    {
+     "edge_type": "is_in_activity",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_is_in_activity_act::excavation::scavo_archeologico::2012::enzo_cocca",
+     "source": "99c6b3e6-45cf-547d-b1ca-cd485619d836",
+     "target": "act::excavation::scavo_archeologico::2012::enzo_cocca"
+    },
+    {
+     "edge_type": "is_in_activity",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_is_in_activity_act::revision::99c6b3e6-45cf-547d-b1ca-cd485619d836",
+     "source": "99c6b3e6-45cf-547d-b1ca-cd485619d836",
+     "target": "act::revision::99c6b3e6-45cf-547d-b1ca-cd485619d836"
+    },
+    {
+     "edge_type": "has_author",
+     "id": "act::revision::99c6b3e6-45cf-547d-b1ca-cd485619d836_has_author_author::nicola_esposito",
+     "source": "act::revision::99c6b3e6-45cf-547d-b1ca-cd485619d836",
+     "target": "author::nicola_esposito"
+    },
+    {
+     "edge_type": "is_in_activity",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_is_in_activity_group::attivita::scavo_archeologico::Attività 4",
+     "source": "99c6b3e6-45cf-547d-b1ca-cd485619d836",
+     "target": "group::attivita::scavo_archeologico::Attività 4"
+    },
+    {
+     "edge_type": "is_in_functional_unit",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_is_in_functional_unit_group::struttura::scavo_archeologico::ED-1",
+     "source": "99c6b3e6-45cf-547d-b1ca-cd485619d836",
+     "target": "group::struttura::scavo_archeologico::ED-1"
+    },
+    {
+     "edge_type": "has_linked_resource",
+     "id": "f6e8e148-f673-57d4-bbfb-ee7fa867701f__has_linked_resource__7caa9a0d-f4ab-59b7-93f4-513ca563efc6",
+     "source": "f6e8e148-f673-57d4-bbfb-ee7fa867701f",
+     "target": "7caa9a0d-f4ab-59b7-93f4-513ca563efc6"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "70757232c3e7c4d95dbef8e3ef9a606b__has_property__f01a31c3-eaba-5bfa-96d8-72bb3ea35a8c",
+     "source": "70757232c3e7c4d95dbef8e3ef9a606b",
+     "target": "f01a31c3-eaba-5bfa-96d8-72bb3ea35a8c"
+    },
+    {
+     "edge_type": "has_data_provenance",
+     "id": "f01a31c3-eaba-5bfa-96d8-72bb3ea35a8c__has_data_provenance__e8b8a5d1-2c0d-5eea-b0f8-151b6e3b8f10",
+     "source": "f01a31c3-eaba-5bfa-96d8-72bb3ea35a8c",
+     "target": "e8b8a5d1-2c0d-5eea-b0f8-151b6e3b8f10"
+    },
+    {
+     "edge_type": "extracted_from",
+     "id": "e8b8a5d1-2c0d-5eea-b0f8-151b6e3b8f10__extracted_from__f6e8e148-f673-57d4-bbfb-ee7fa867701f",
+     "source": "e8b8a5d1-2c0d-5eea-b0f8-151b6e3b8f10",
+     "target": "f6e8e148-f673-57d4-bbfb-ee7fa867701f"
+    },
+    {
+     "edge_type": "is_in_location",
+     "id": "loc::area::study::1_is_in_location_70757232c3e7c4d95dbef8e3ef9a606b",
+     "source": "loc::area::study::1",
+     "target": "70757232c3e7c4d95dbef8e3ef9a606b"
+    },
+    {
+     "edge_type": "is_in_location",
+     "id": "loc::settore::study::1_is_in_location_70757232c3e7c4d95dbef8e3ef9a606b",
+     "source": "loc::settore::study::1",
+     "target": "70757232c3e7c4d95dbef8e3ef9a606b"
+    },
+    {
+     "edge_type": "is_in_location",
+     "id": "loc::saggio::study::II_is_in_location_70757232c3e7c4d95dbef8e3ef9a606b",
+     "source": "loc::saggio::study::II",
+     "target": "70757232c3e7c4d95dbef8e3ef9a606b"
+    },
+    {
+     "edge_type": "is_in_location",
+     "id": "loc::quad_par::study::Q1_is_in_location_70757232c3e7c4d95dbef8e3ef9a606b",
+     "source": "loc::quad_par::study::Q1",
+     "target": "70757232c3e7c4d95dbef8e3ef9a606b"
+    },
+    {
+     "edge_type": "is_in_location",
+     "id": "loc::quad_par::study::Q2_is_in_location_70757232c3e7c4d95dbef8e3ef9a606b",
+     "source": "loc::quad_par::study::Q2",
+     "target": "70757232c3e7c4d95dbef8e3ef9a606b"
+    },
+    {
+     "edge_type": "is_in_location",
+     "id": "loc::quad_par::study::Q3_is_in_location_70757232c3e7c4d95dbef8e3ef9a606b",
+     "source": "loc::quad_par::study::Q3",
+     "target": "70757232c3e7c4d95dbef8e3ef9a606b"
+    },
+    {
+     "edge_type": "is_in_location",
+     "id": "loc::saggio::study::I_is_in_location_70757232c3e7c4d95dbef8e3ef9a606b",
+     "source": "loc::saggio::study::I",
+     "target": "70757232c3e7c4d95dbef8e3ef9a606b"
+    },
+    {
+     "edge_type": "is_in_location",
+     "id": "loc::saggio::study::III_is_in_location_70757232c3e7c4d95dbef8e3ef9a606b",
+     "source": "loc::saggio::study::III",
+     "target": "70757232c3e7c4d95dbef8e3ef9a606b"
+    },
+    {
+     "edge_type": "is_in_location",
+     "id": "loc::quad_par::study::Q4_is_in_location_70757232c3e7c4d95dbef8e3ef9a606b",
+     "source": "loc::quad_par::study::Q4",
+     "target": "70757232c3e7c4d95dbef8e3ef9a606b"
+    },
+    {
+     "edge_type": "overlies",
+     "id": "rap_29b7ce4a-50ed-5375-85c2-03583ad1c0c1_806bd348-215b-5340-bd81-63578cebfce7_overlies",
+     "source": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1",
+     "target": "806bd348-215b-5340-bd81-63578cebfce7"
+    },
+    {
+     "edge_type": "overlies",
+     "id": "rap_29b7ce4a-50ed-5375-85c2-03583ad1c0c1_6e0306a0-444f-5a6f-942d-af37420f16c4_overlies",
+     "source": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1",
+     "target": "6e0306a0-444f-5a6f-942d-af37420f16c4"
+    },
+    {
+     "edge_type": "overlies",
+     "id": "rap_806bd348-215b-5340-bd81-63578cebfce7_d4c39d08-94a2-5e9a-b62a-ae792ba75325_overlies",
+     "source": "806bd348-215b-5340-bd81-63578cebfce7",
+     "target": "d4c39d08-94a2-5e9a-b62a-ae792ba75325"
+    },
+    {
+     "edge_type": "cuts",
+     "id": "rap_d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_806bd348-215b-5340-bd81-63578cebfce7_cuts",
+     "source": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1",
+     "target": "806bd348-215b-5340-bd81-63578cebfce7"
+    },
+    {
+     "edge_type": "overlies",
+     "id": "rap_d4c39d08-94a2-5e9a-b62a-ae792ba75325_863b10a0-03fd-5c60-b9b3-c6a28a87d524_overlies",
+     "source": "d4c39d08-94a2-5e9a-b62a-ae792ba75325",
+     "target": "863b10a0-03fd-5c60-b9b3-c6a28a87d524"
+    },
+    {
+     "edge_type": "overlies",
+     "id": "rap_d4c39d08-94a2-5e9a-b62a-ae792ba75325_e6360728-87f8-5963-8556-1188919fedc2_overlies",
+     "source": "d4c39d08-94a2-5e9a-b62a-ae792ba75325",
+     "target": "e6360728-87f8-5963-8556-1188919fedc2"
+    },
+    {
+     "edge_type": "abuts",
+     "id": "rap_863b10a0-03fd-5c60-b9b3-c6a28a87d524_e6360728-87f8-5963-8556-1188919fedc2_abuts",
+     "source": "863b10a0-03fd-5c60-b9b3-c6a28a87d524",
+     "target": "e6360728-87f8-5963-8556-1188919fedc2"
+    },
+    {
+     "edge_type": "fills",
+     "id": "rap_6e0306a0-444f-5a6f-942d-af37420f16c4_d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_fills",
+     "source": "6e0306a0-444f-5a6f-942d-af37420f16c4",
+     "target": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_has_property_e6360728-87f8-5963-8556-1188919fedc2_layer_nature",
+     "source": "e6360728-87f8-5963-8556-1188919fedc2",
+     "target": "e6360728-87f8-5963-8556-1188919fedc2_layer_nature"
+    },
+    {
+     "edge_type": "has_data_provenance",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_layer_nature_has_data_provenance_e6360728-87f8-5963-8556-1188919fedc2_layer_nature_proposal",
+     "source": "e6360728-87f8-5963-8556-1188919fedc2_layer_nature",
+     "target": "e6360728-87f8-5963-8556-1188919fedc2_layer_nature_proposal"
+    },
+    {
+     "edge_type": "extracted_from",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_layer_nature_proposal_extracted_from_e6360728-87f8-5963-8556-1188919fedc2",
+     "source": "e6360728-87f8-5963-8556-1188919fedc2_layer_nature_proposal",
+     "target": "e6360728-87f8-5963-8556-1188919fedc2"
+    },
+    {
+     "edge_type": "has_property",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_has_property_863b10a0-03fd-5c60-b9b3-c6a28a87d524_layer_nature",
+     "source": "863b10a0-03fd-5c60-b9b3-c6a28a87d524",
+     "target": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_layer_nature"
+    },
+    {
+     "edge_type": "has_data_provenance",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_layer_nature_has_data_provenance_863b10a0-03fd-5c60-b9b3-c6a28a87d524_layer_nature_proposal",
+     "source": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_layer_nature",
+     "target": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_layer_nature_proposal"
+    },
+    {
+     "edge_type": "extracted_from",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_layer_nature_proposal_extracted_from_863b10a0-03fd-5c60-b9b3-c6a28a87d524",
+     "source": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_layer_nature_proposal",
+     "target": "863b10a0-03fd-5c60-b9b3-c6a28a87d524"
+    }
+   ],
+   "graph_id": "scavo-archeologico",
+   "name": "Scavo archeologico",
+   "nodes": [
+    {
+     "data": {
+      "rotation": 0.0,
+      "rotation_reference": "grid",
+      "shift_x": 0.0,
+      "shift_y": 0.0,
+      "shift_z": 0.0
+     },
+     "id": "geo_scavo-archeologico",
+     "name": "geo_position",
+     "node_type": "geo_position"
+    },
+    {
+     "data": {
+      "label": "US (or SU)"
+     },
+     "description": "Strato di terra bruna, compatta, con inclusi di ghiaia e frammenti di laterizio.",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1",
+     "name": "1.1.US1",
+     "node_type": "US"
+    },
+    {
+     "data": {
+      "property_type": "definition",
+      "value": "Strato di macerie"
+     },
+     "description": "Livellamento del piano di calpestio.",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_definition",
+     "name": "definition",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "interpretation",
+      "value": "Fondazione in muratura"
+     },
+     "description": "Fondazione in muratura",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_Interpretation",
+     "name": "Interpretation",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "length",
+      "value": "2.1"
+     },
+     "description": "2.1",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_Length",
+     "name": "Length",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "width",
+      "value": "1.4"
+     },
+     "description": "1.4",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_Width",
+     "name": "Width",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "height",
+      "range": {
+       "max": 0.42,
+       "min": 0.18
+      }
+     },
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_Height",
+     "name": "Height",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "depth",
+      "range": {
+       "max": 0.36,
+       "min": 0.12
+      }
+     },
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_Depth",
+     "name": "Depth",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "color",
+      "value": "Arancione"
+     },
+     "description": "Arancione",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_Color",
+     "name": "Color",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "texture",
+      "value": "Compatta"
+     },
+     "description": "Compatta",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_texture",
+     "name": "texture",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "inclusions",
+      "value": "Ghiaia"
+     },
+     "description": "Ghiaia",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_inclusions_ghiaia",
+     "name": "inclusions",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "inclusions",
+      "value": "Frammenti di laterizio"
+     },
+     "description": "Frammenti di laterizio",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_inclusions_frammenti_di_laterizio",
+     "name": "inclusions",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "organic_components",
+      "value": "Carboni, radici, frammenti ossei animali."
+     },
+     "description": "Carboni, radici, frammenti ossei animali.",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_organic_components_carboni_radici_frammenti_ossei_animali",
+     "name": "organic_components",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "inorganic_components",
+      "value": "Ghiaia, frammenti di laterizio, malta di calce."
+     },
+     "description": "Ghiaia, frammenti di laterizio, malta di calce.",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_inorganic_components_ghiaia_frammenti_di_laterizio_malta_di_calce",
+     "name": "inorganic_components",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "conservation_state",
+      "value": "Buono"
+     },
+     "description": "Buono",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_Conservation State",
+     "name": "Conservation State",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "certainty_level",
+      "value": "Discreta"
+     },
+     "description": "Discreta",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_certainty_level",
+     "name": "certainty_level",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "observations",
+      "value": "Unità documentata con fotopiano e sezione; campionata nel settore nord."
+     },
+     "description": "Unità documentata con fotopiano e sezione; campionata nel settore nord.",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_observations",
+     "name": "observations",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "origin_type",
+      "value": "Antropica"
+     },
+     "description": "Antropica",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_origin_type",
+     "name": "origin_type",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "formation_mode",
+      "value": "Accumulo"
+     },
+     "description": "Accumulo",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_formation_mode",
+     "name": "formation_mode",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "criteria_of_distinction",
+      "value": "Colore, consistenza e inclusi diversi da quelli dell'unità sottostante."
+     },
+     "description": "Colore, consistenza e inclusi diversi da quelli dell'unità sottostante.",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_criteria_of_distinction",
+     "name": "criteria_of_distinction",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "elevation",
+      "value": "488.87"
+     },
+     "description": "488.87",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_elevation",
+     "name": "elevation",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "elevation_relative",
+      "value": "0.4"
+     },
+     "description": "0.4",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_elevation_relative",
+     "name": "elevation_relative",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "elevation_min_absolute",
+      "value": "488.69"
+     },
+     "description": "488.69",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_elevation_min_absolute",
+     "name": "elevation_min_absolute",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "elevation_max_absolute",
+      "value": "488.87"
+     },
+     "description": "488.87",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_elevation_max_absolute",
+     "name": "elevation_max_absolute",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "elevation_min_relative",
+      "value": "0.22"
+     },
+     "description": "0.22",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_elevation_min_relative",
+     "name": "elevation_min_relative",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "elevation_max_relative",
+      "value": "0.4"
+     },
+     "description": "0.4",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_elevation_max_relative",
+     "name": "elevation_max_relative",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "kind": "study",
+      "level": "area",
+      "propagation": "additive"
+     },
+     "description": "Excavation area",
+     "id": "loc::area::study::1",
+     "name": "1",
+     "node_type": "LocationNodeGroup"
+    },
+    {
+     "data": {
+      "kind": "study",
+      "level": "settore",
+      "propagation": "additive"
+     },
+     "description": "Excavation sector",
+     "id": "loc::settore::study::1",
+     "name": "1",
+     "node_type": "LocationNodeGroup"
+    },
+    {
+     "data": {
+      "kind": "study",
+      "level": "saggio",
+      "propagation": "additive"
+     },
+     "description": "Sondage / trench",
+     "id": "loc::saggio::study::II",
+     "name": "II",
+     "node_type": "LocationNodeGroup"
+    },
+    {
+     "data": {
+      "kind": "study",
+      "level": "quadrato",
+      "propagation": "additive"
+     },
+     "description": "Grid square / quadrant (quadrato)",
+     "id": "loc::quad_par::study::Q1",
+     "name": "Q1",
+     "node_type": "LocationNodeGroup"
+    },
+    {
+     "data": {
+      "kind": "functional",
+      "level": "ambiente",
+      "propagation": "additive"
+     },
+     "description": "Functional space / room",
+     "id": "loc::ambient::functional::Ambiente 1",
+     "name": "Ambiente 1",
+     "node_type": "LocationNodeGroup"
+    },
+    {
+     "data": {
+      "color": "#FFFFFF",
+      "end_time": 2022,
+      "start_time": 1800
+     },
+     "id": "epoch::Scavo archeologico::1::1",
+     "name": "Eta' contemporanea",
+     "node_type": "EpochNode"
+    },
+    {
+     "data": {
+      "content_nature": "2d_object"
+     },
+     "description": "pyArchInit documentation present: Fotografie",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_doc_fotografie",
+     "name": "Fotografie",
+     "node_type": "document"
+    },
+    {
+     "data": {
+      "content_nature": "2d_object"
+     },
+     "description": "pyArchInit documentation present: Planimetrie",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_doc_planimetrie",
+     "name": "Planimetrie",
+     "node_type": "document"
+    },
+    {
+     "data": {
+      "content_nature": "2d_object"
+     },
+     "description": "pyArchInit documentation present: Sezioni",
+     "id": "29b7ce4a-50ed-5375-85c2-03583ad1c0c1_doc_sezioni",
+     "name": "Sezioni",
+     "node_type": "document"
+    },
+    {
+     "data": {
+      "name": "Luca Mandolesi",
+      "orcid": "noorcid",
+      "surname": "nosurname",
+      "verified": false
+     },
+     "description": "pyArchInit: Luca Mandolesi",
+     "id": "author::luca_mandolesi",
+     "name": "Luca Mandolesi",
+     "node_type": "author"
+    },
+    {
+     "data": {
+      "act_kind": "recording",
+      "act_start": "2021-04-05"
+     },
+     "id": "act::recording::29b7ce4a-50ed-5375-85c2-03583ad1c0c1",
+     "name": "recording 1.1.US1",
+     "node_type": "ActivityNodeGroup"
+    },
+    {
+     "data": {
+      "name": "Enzo Cocca",
+      "orcid": "noorcid",
+      "surname": "nosurname",
+      "verified": false
+     },
+     "description": "pyArchInit: Enzo Cocca",
+     "id": "author::enzo_cocca",
+     "name": "Enzo Cocca",
+     "node_type": "author"
+    },
+    {
+     "data": {
+      "act_kind": "excavation",
+      "act_start": 2012
+     },
+     "id": "act::excavation::scavo_archeologico::2012::enzo_cocca",
+     "name": "excavation Scavo archeologico 2012",
+     "node_type": "ActivityNodeGroup"
+    },
+    {
+     "data": {
+      "name": "Nicola Esposito",
+      "orcid": "noorcid",
+      "surname": "nosurname",
+      "verified": false
+     },
+     "description": "pyArchInit: Nicola Esposito",
+     "id": "author::nicola_esposito",
+     "name": "Nicola Esposito",
+     "node_type": "author"
+    },
+    {
+     "data": {
+      "act_kind": "revision",
+      "act_start": "2021-09-06"
+     },
+     "id": "act::revision::29b7ce4a-50ed-5375-85c2-03583ad1c0c1",
+     "name": "revision 1.1.US1",
+     "node_type": "ActivityNodeGroup"
+    },
+    {
+     "id": "sample::scavo_archeologico::cs_001",
+     "name": "CS-001",
+     "node_type": "sample"
+    },
+    {
+     "id": "group::attivita::scavo_archeologico::Attività 1",
+     "name": "Attività 1",
+     "node_type": "ActivityNodeGroup"
+    },
+    {
+     "id": "group::struttura::scavo_archeologico::ED-2",
+     "name": "ED-2",
+     "node_type": "FunctionalUnitNodeGroup"
+    },
+    {
+     "data": {
+      "label": "US (or SU)"
+     },
+     "description": "Strato di terra di colore marrone scuro e di composizione eterogena, con frammenti di laterizio, calce e malta.\nSi presenta di forte spessore senza soluzioni di continuita' al suo interno.\nPianta e quote.",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7",
+     "name": "1.US2",
+     "node_type": "US"
+    },
+    {
+     "data": {
+      "property_type": "definition",
+      "value": "Strato di terra"
+     },
+     "description": "Livellamenti di epoca moderna e contemporanei.",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_definition",
+     "name": "definition",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "interpretation",
+      "value": "Livellamento"
+     },
+     "description": "Livellamento",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_Interpretation",
+     "name": "Interpretation",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "length",
+      "value": "2.17"
+     },
+     "description": "2.17",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_Length",
+     "name": "Length",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "width",
+      "value": "1.45"
+     },
+     "description": "1.45",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_Width",
+     "name": "Width",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "height",
+      "range": {
+       "max": 0.45,
+       "min": 0.2
+      }
+     },
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_Height",
+     "name": "Height",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "depth",
+      "range": {
+       "max": 0.4,
+       "min": 0.15
+      }
+     },
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_Depth",
+     "name": "Depth",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "color",
+      "value": "Marrone scuro"
+     },
+     "description": "Marrone scuro",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_Color",
+     "name": "Color",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "texture",
+      "value": "Compatta"
+     },
+     "description": "Compatta",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_texture",
+     "name": "texture",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "inclusions",
+      "value": "Calce"
+     },
+     "description": "Calce",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_inclusions_calce",
+     "name": "inclusions",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "inclusions",
+      "value": "Laterizio"
+     },
+     "description": "Laterizio",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_inclusions_laterizio",
+     "name": "inclusions",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "inclusions",
+      "value": "Malta"
+     },
+     "description": "Malta",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_inclusions_malta",
+     "name": "inclusions",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "organic_components",
+      "value": "Carboni, radici, frammenti ossei animali."
+     },
+     "description": "Carboni, radici, frammenti ossei animali.",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_organic_components_carboni_radici_frammenti_ossei_animali",
+     "name": "organic_components",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "inorganic_components",
+      "value": "Ghiaia, frammenti di laterizio, malta di calce."
+     },
+     "description": "Ghiaia, frammenti di laterizio, malta di calce.",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_inorganic_components_ghiaia_frammenti_di_laterizio_malta_di_calce",
+     "name": "inorganic_components",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "conservation_state",
+      "value": "Ottimo"
+     },
+     "description": "Ottimo",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_Conservation State",
+     "name": "Conservation State",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "certainty_level",
+      "value": "Buona"
+     },
+     "description": "Buona",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_certainty_level",
+     "name": "certainty_level",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "observations",
+      "value": "Unità documentata con fotopiano e sezione; campionata nel settore nord."
+     },
+     "description": "Unità documentata con fotopiano e sezione; campionata nel settore nord.",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_observations",
+     "name": "observations",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "origin_type",
+      "value": "Antropico"
+     },
+     "description": "Antropico",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_origin_type",
+     "name": "origin_type",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "formation_mode",
+      "value": "Antropico"
+     },
+     "description": "Antropico",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_formation_mode",
+     "name": "formation_mode",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "criteria_of_distinction",
+      "value": "Colore, consistenza e inclusi diversi da quelli dell'unità sottostante."
+     },
+     "description": "Colore, consistenza e inclusi diversi da quelli dell'unità sottostante.",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_criteria_of_distinction",
+     "name": "criteria_of_distinction",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "elevation",
+      "value": "488.86"
+     },
+     "description": "488.86",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_elevation",
+     "name": "elevation",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "elevation_relative",
+      "value": "0.39"
+     },
+     "description": "0.39",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_elevation_relative",
+     "name": "elevation_relative",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "elevation_min_absolute",
+      "value": "488.68"
+     },
+     "description": "488.68",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_elevation_min_absolute",
+     "name": "elevation_min_absolute",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "elevation_max_absolute",
+      "value": "488.86"
+     },
+     "description": "488.86",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_elevation_max_absolute",
+     "name": "elevation_max_absolute",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "elevation_min_relative",
+      "value": "0.21"
+     },
+     "description": "0.21",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_elevation_min_relative",
+     "name": "elevation_min_relative",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "elevation_max_relative",
+      "value": "0.39"
+     },
+     "description": "0.39",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_elevation_max_relative",
+     "name": "elevation_max_relative",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "kind": "study",
+      "level": "quadrato",
+      "propagation": "additive"
+     },
+     "description": "Grid square / quadrant (quadrato)",
+     "id": "loc::quad_par::study::Q2",
+     "name": "Q2",
+     "node_type": "LocationNodeGroup"
+    },
+    {
+     "data": {
+      "kind": "functional",
+      "level": "ambiente",
+      "propagation": "additive"
+     },
+     "description": "Functional space / room",
+     "id": "loc::ambient::functional::Ambiente 2",
+     "name": "Ambiente 2",
+     "node_type": "LocationNodeGroup"
+    },
+    {
+     "data": {
+      "color": "#FFFFFF",
+      "end_time": 1799,
+      "start_time": 1600
+     },
+     "id": "epoch::Scavo archeologico::1::2",
+     "name": "Età moderna",
+     "node_type": "EpochNode"
+    },
+    {
+     "data": {
+      "content_nature": "2d_object"
+     },
+     "description": "pyArchInit documentation present: Fotografie",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_doc_fotografie",
+     "name": "Fotografie",
+     "node_type": "document"
+    },
+    {
+     "data": {
+      "content_nature": "2d_object"
+     },
+     "description": "pyArchInit documentation present: Planimetrie",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_doc_planimetrie",
+     "name": "Planimetrie",
+     "node_type": "document"
+    },
+    {
+     "data": {
+      "content_nature": "2d_object"
+     },
+     "description": "pyArchInit documentation present: Sezioni",
+     "id": "806bd348-215b-5340-bd81-63578cebfce7_doc_sezioni",
+     "name": "Sezioni",
+     "node_type": "document"
+    },
+    {
+     "data": {
+      "act_kind": "recording",
+      "act_start": "2021-04-06"
+     },
+     "id": "act::recording::806bd348-215b-5340-bd81-63578cebfce7",
+     "name": "recording 1.US2",
+     "node_type": "ActivityNodeGroup"
+    },
+    {
+     "data": {
+      "act_kind": "revision",
+      "act_start": "2021-09-07"
+     },
+     "id": "act::revision::806bd348-215b-5340-bd81-63578cebfce7",
+     "name": "revision 1.US2",
+     "node_type": "ActivityNodeGroup"
+    },
+    {
+     "id": "sample::scavo_archeologico::cs_002",
+     "name": "CS-002",
+     "node_type": "sample"
+    },
+    {
+     "id": "group::attivita::scavo_archeologico::Attività 2",
+     "name": "Attività 2",
+     "node_type": "ActivityNodeGroup"
+    },
+    {
+     "data": {
+      "label": "US (or SU)"
+     },
+     "description": "Strato di terra che ricopre gli edifici bassomedievali sottostanti.",
+     "id": "d4c39d08-94a2-5e9a-b62a-ae792ba75325",
+     "name": "1.US3",
+     "node_type": "US"
+    },
+    {
+     "data": {
+      "property_type": "definition",
+      "value": "Strato di terra"
+     },
+     "description": "Interfaccia di ripulitura dell'abbandono degli edifici.",
+     "id": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_definition",
+     "name": "definition",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "interpretation",
+      "value": "Abbandono"
+     },
+     "description": "Abbandono",
+     "id": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_Interpretation",
+     "name": "Interpretation",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "length",
+      "value": "2.24"
+     },
+     "description": "2.24",
+     "id": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_Length",
+     "name": "Length",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "width",
+      "value": "1.5"
+     },
+     "description": "1.5",
+     "id": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_Width",
+     "name": "Width",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "height",
+      "range": {
+       "max": 0.48,
+       "min": 0.22
+      }
+     },
+     "id": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_Height",
+     "name": "Height",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "depth",
+      "range": {
+       "max": 0.44,
+       "min": 0.18
+      }
+     },
+     "id": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_Depth",
+     "name": "Depth",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "color",
+      "value": "Marrone chiaro"
+     },
+     "description": "Marrone chiaro",
+     "id": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_Color",
+     "name": "Color",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "texture",
+      "value": "Friabile"
+     },
+     "description": "Friabile",
+     "id": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_texture",
+     "name": "texture",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "inclusions",
+      "value": "Carboni"
+     },
+     "description": "Carboni",
+     "id": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_inclusions_carboni",
+     "name": "inclusions",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "organic_components",
+      "value": "Carboni, radici, frammenti ossei animali."
+     },
+     "description": "Carboni, radici, frammenti ossei animali.",
+     "id": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_organic_components_carboni_radici_frammenti_ossei_animali",
+     "name": "organic_components",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "inorganic_components",
+      "value": "Ghiaia, frammenti di laterizio, malta di calce."
+     },
+     "description": "Ghiaia, frammenti di laterizio, malta di calce.",
+     "id": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_inorganic_components_ghiaia_frammenti_di_laterizio_malta_di_calce",
+     "name": "inorganic_components",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "conservation_state",
+      "value": "Ottimo"
+     },
+     "description": "Ottimo",
+     "id": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_Conservation State",
+     "name": "Conservation State",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "certainty_level",
+      "value": "Buona"
+     },
+     "description": "Buona",
+     "id": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_certainty_level",
+     "name": "certainty_level",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "observations",
+      "value": "Unità documentata con fotopiano e sezione; campionata nel settore nord."
+     },
+     "description": "Unità documentata con fotopiano e sezione; campionata nel settore nord.",
+     "id": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_observations",
+     "name": "observations",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "origin_type",
+      "value": "Antropico"
+     },
+     "description": "Antropico",
+     "id": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_origin_type",
+     "name": "origin_type",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "formation_mode",
+      "value": "Antropico"
+     },
+     "description": "Antropico",
+     "id": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_formation_mode",
+     "name": "formation_mode",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "criteria_of_distinction",
+      "value": "Colore, consistenza e inclusi diversi da quelli dell'unità sottostante."
+     },
+     "description": "Colore, consistenza e inclusi diversi da quelli dell'unità sottostante.",
+     "id": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_criteria_of_distinction",
+     "name": "criteria_of_distinction",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "elevation",
+      "value": "488.85"
+     },
+     "description": "488.85",
+     "id": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_elevation",
+     "name": "elevation",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "elevation_relative",
+      "value": "0.38"
+     },
+     "description": "0.38",
+     "id": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_elevation_relative",
+     "name": "elevation_relative",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "elevation_min_absolute",
+      "value": "488.67"
+     },
+     "description": "488.67",
+     "id": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_elevation_min_absolute",
+     "name": "elevation_min_absolute",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "elevation_max_absolute",
+      "value": "488.85"
+     },
+     "description": "488.85",
+     "id": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_elevation_max_absolute",
+     "name": "elevation_max_absolute",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "elevation_min_relative",
+      "value": "0.2"
+     },
+     "description": "0.2",
+     "id": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_elevation_min_relative",
+     "name": "elevation_min_relative",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "elevation_max_relative",
+      "value": "0.38"
+     },
+     "description": "0.38",
+     "id": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_elevation_max_relative",
+     "name": "elevation_max_relative",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "kind": "study",
+      "level": "quadrato",
+      "propagation": "additive"
+     },
+     "description": "Grid square / quadrant (quadrato)",
+     "id": "loc::quad_par::study::Q3",
+     "name": "Q3",
+     "node_type": "LocationNodeGroup"
+    },
+    {
+     "data": {
+      "kind": "functional",
+      "level": "ambiente",
+      "propagation": "additive"
+     },
+     "description": "Functional space / room",
+     "id": "loc::ambient::functional::Ambiente 3",
+     "name": "Ambiente 3",
+     "node_type": "LocationNodeGroup"
+    },
+    {
+     "data": {
+      "color": "#FFFFFF",
+      "end_time": 1599,
+      "start_time": 1550
+     },
+     "id": "epoch::Scavo archeologico::2::1",
+     "name": "Fine XVI secolo - Inizi XVII secolo",
+     "node_type": "EpochNode"
+    },
+    {
+     "data": {
+      "content_nature": "2d_object"
+     },
+     "description": "pyArchInit documentation present: Fotografie",
+     "id": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_doc_fotografie",
+     "name": "Fotografie",
+     "node_type": "document"
+    },
+    {
+     "data": {
+      "content_nature": "2d_object"
+     },
+     "description": "pyArchInit documentation present: Planimetrie",
+     "id": "d4c39d08-94a2-5e9a-b62a-ae792ba75325_doc_planimetrie",
+     "name": "Planimetrie",
+     "node_type": "document"
+    },
+    {
+     "data": {
+      "act_kind": "recording",
+      "act_start": "2021-04-07"
+     },
+     "id": "act::recording::d4c39d08-94a2-5e9a-b62a-ae792ba75325",
+     "name": "recording 1.US3",
+     "node_type": "ActivityNodeGroup"
+    },
+    {
+     "data": {
+      "act_kind": "revision",
+      "act_start": "2021-09-08"
+     },
+     "id": "act::revision::d4c39d08-94a2-5e9a-b62a-ae792ba75325",
+     "name": "revision 1.US3",
+     "node_type": "ActivityNodeGroup"
+    },
+    {
+     "id": "sample::scavo_archeologico::cs_003",
+     "name": "CS-003",
+     "node_type": "sample"
+    },
+    {
+     "id": "group::attivita::scavo_archeologico::Attività 3",
+     "name": "Attività 3",
+     "node_type": "ActivityNodeGroup"
+    },
+    {
+     "data": {
+      "label": "US (or SU)",
+      "stratigraphic_kind": "masonry"
+     },
+     "description": "Struttura in muratura composta da laterizi di reimpiego legati da malta non troppo tenace a base soprattutto sabbiosa. Si sviluppa in senso est ovest sul limite sud dello scavo. Gli si appoggia il focolare US5 e il battuto US18. Gli si appoggia anche una muratura US12, ed e' possibile che si legasse all'US19.\n\nPianta e quote.",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2",
+     "name": "1.USM6",
+     "node_type": "US"
+    },
+    {
+     "data": {
+      "property_type": "definition",
+      "value": "Struttura in muratura"
+     },
+     "description": "Perimetrale sud del possibile edificio ED01",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_definition",
+     "name": "definition",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "wall_face",
+      "value": "Q2"
+     },
+     "description": "Q2",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_wall_face",
+     "name": "wall_face",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "interpretation",
+      "value": "Muro"
+     },
+     "description": "Muro",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_Interpretation",
+     "name": "Interpretation",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "length",
+      "value": "2.45"
+     },
+     "description": "2.45",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_Length",
+     "name": "Length",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "width",
+      "value": "1.65"
+     },
+     "description": "1.65",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_Width",
+     "name": "Width",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "height",
+      "range": {
+       "max": 0.42,
+       "min": 0.18
+      }
+     },
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_Height",
+     "name": "Height",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "depth",
+      "range": {
+       "max": 0.4,
+       "min": 0.15
+      }
+     },
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_Depth",
+     "name": "Depth",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "thickness",
+      "value": "0.6"
+     },
+     "description": "0.6",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_Thickness",
+     "name": "Thickness",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "color",
+      "value": "Bruno scuro"
+     },
+     "description": "Bruno scuro",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_Color",
+     "name": "Color",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "texture",
+      "value": "Compatta"
+     },
+     "description": "Compatta",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_texture",
+     "name": "texture",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "inclusions",
+      "value": "Ghiaia"
+     },
+     "description": "Ghiaia",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_inclusions_ghiaia",
+     "name": "inclusions",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "inclusions",
+      "value": "Frammenti di laterizio"
+     },
+     "description": "Frammenti di laterizio",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_inclusions_frammenti_di_laterizio",
+     "name": "inclusions",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "organic_components",
+      "value": "Carboni, radici, frammenti ossei animali."
+     },
+     "description": "Carboni, radici, frammenti ossei animali.",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_organic_components_carboni_radici_frammenti_ossei_animali",
+     "name": "organic_components",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "inorganic_components",
+      "value": "Ghiaia, frammenti di laterizio, malta di calce."
+     },
+     "description": "Ghiaia, frammenti di laterizio, malta di calce.",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_inorganic_components_ghiaia_frammenti_di_laterizio_malta_di_calce",
+     "name": "inorganic_components",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "construction_technique",
+      "value": "Opera incerta di laterizi di reimpiego e ciottoli"
+     },
+     "description": "Opera incerta di laterizi di reimpiego e ciottoli",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_Construction Technique",
+     "name": "Construction Technique",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "structural_role",
+      "value": "Portante"
+     },
+     "description": "Portante",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_structural_role",
+     "name": "structural_role",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "finish",
+      "value": "Stilatura dei giunti"
+     },
+     "description": "Stilatura dei giunti",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_finish",
+     "name": "finish",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "conservation_state",
+      "value": "Buono"
+     },
+     "description": "Buono",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_Conservation State",
+     "name": "Conservation State",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "certainty_level",
+      "value": "Buona"
+     },
+     "description": "Buona",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_certainty_level",
+     "name": "certainty_level",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "observations",
+      "value": "Unità documentata con fotopiano e sezione; campionata nel settore nord."
+     },
+     "description": "Unità documentata con fotopiano e sezione; campionata nel settore nord.",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_observations",
+     "name": "observations",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "origin_type",
+      "value": "Antropico"
+     },
+     "description": "Antropico",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_origin_type",
+     "name": "origin_type",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "formation_mode",
+      "value": "Antropico"
+     },
+     "description": "Antropico",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_formation_mode",
+     "name": "formation_mode",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "criteria_of_distinction",
+      "value": "Colore, consistenza e inclusi diversi da quelli dell'unità sottostante."
+     },
+     "description": "Colore, consistenza e inclusi diversi da quelli dell'unità sottostante.",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_criteria_of_distinction",
+     "name": "criteria_of_distinction",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "orientation",
+      "value": "Nord-ovest/Sud-est"
+     },
+     "description": "Nord-ovest/Sud-est",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_Orientation",
+     "name": "Orientation",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "elevation",
+      "value": "488.81"
+     },
+     "description": "488.81",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_elevation",
+     "name": "elevation",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "elevation_relative",
+      "value": "0.34"
+     },
+     "description": "0.34",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_elevation_relative",
+     "name": "elevation_relative",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "elevation_min_absolute",
+      "value": "488.63"
+     },
+     "description": "488.63",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_elevation_min_absolute",
+     "name": "elevation_min_absolute",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "elevation_max_absolute",
+      "value": "488.81"
+     },
+     "description": "488.81",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_elevation_max_absolute",
+     "name": "elevation_max_absolute",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "elevation_min_relative",
+      "value": "0.16"
+     },
+     "description": "0.16",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_elevation_min_relative",
+     "name": "elevation_min_relative",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "elevation_max_relative",
+      "value": "0.34"
+     },
+     "description": "0.34",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_elevation_max_relative",
+     "name": "elevation_max_relative",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "elevation_min_usm",
+      "value": "487.66"
+     },
+     "description": "487.66",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_elevation_min_usm",
+     "name": "elevation_min_usm",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "elevation_max_usm",
+      "value": "488.81"
+     },
+     "description": "488.81",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_elevation_max_usm",
+     "name": "elevation_max_usm",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "kind": "study",
+      "level": "saggio",
+      "propagation": "additive"
+     },
+     "description": "Sondage / trench",
+     "id": "loc::saggio::study::I",
+     "name": "I",
+     "node_type": "LocationNodeGroup"
+    },
+    {
+     "data": {
+      "color": "#FFFFFF",
+      "end_time": 1499,
+      "start_time": 1451
+     },
+     "id": "epoch::Scavo archeologico::2::3",
+     "name": "XV secolo",
+     "node_type": "EpochNode"
+    },
+    {
+     "data": {
+      "content_nature": "2d_object"
+     },
+     "description": "pyArchInit documentation present: Fotografie",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_doc_fotografie",
+     "name": "Fotografie",
+     "node_type": "document"
+    },
+    {
+     "data": {
+      "content_nature": "2d_object"
+     },
+     "description": "pyArchInit documentation present: Planimetrie",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_doc_planimetrie",
+     "name": "Planimetrie",
+     "node_type": "document"
+    },
+    {
+     "data": {
+      "act_kind": "recording",
+      "act_start": "2021-04-10"
+     },
+     "id": "act::recording::e6360728-87f8-5963-8556-1188919fedc2",
+     "name": "recording 1.USM6",
+     "node_type": "ActivityNodeGroup"
+    },
+    {
+     "data": {
+      "act_kind": "revision",
+      "act_start": "2021-09-11"
+     },
+     "id": "act::revision::e6360728-87f8-5963-8556-1188919fedc2",
+     "name": "revision 1.USM6",
+     "node_type": "ActivityNodeGroup"
+    },
+    {
+     "id": "sample::scavo_archeologico::cs_006",
+     "name": "CS-006",
+     "node_type": "sample"
+    },
+    {
+     "id": "group::struttura::scavo_archeologico::ED-1",
+     "name": "ED-1",
+     "node_type": "FunctionalUnitNodeGroup"
+    },
+    {
+     "data": {
+      "label": "US (or SU)"
+     },
+     "description": "Taglio di una buca visibile solo nella sezione sud. Non documentato in pianta perche' non visibile in fase di scavo ma solo dopo che il terreno si e' asciugato. Taglia US2. E' segnalata per la presenza di alcuni reperti moderni.\n\nNon documentato graficamente, solo immagini.",
+     "id": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1",
+     "name": "1.US7",
+     "node_type": "US"
+    },
+    {
+     "data": {
+      "property_type": "definition",
+      "value": "Taglio"
+     },
+     "description": "Buca di epoca moderna dentro US2.",
+     "id": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_definition",
+     "name": "definition",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "interpretation",
+      "value": "Buca"
+     },
+     "description": "Buca",
+     "id": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_Interpretation",
+     "name": "Interpretation",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "length",
+      "value": "2.52"
+     },
+     "description": "2.52",
+     "id": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_Length",
+     "name": "Length",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "width",
+      "value": "1.7"
+     },
+     "description": "1.7",
+     "id": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_Width",
+     "name": "Width",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "height",
+      "range": {
+       "max": 0.45,
+       "min": 0.2
+      }
+     },
+     "id": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_Height",
+     "name": "Height",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "depth",
+      "range": {
+       "max": 0.44,
+       "min": 0.18
+      }
+     },
+     "id": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_Depth",
+     "name": "Depth",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "color",
+      "value": "Bruno scuro"
+     },
+     "description": "Bruno scuro",
+     "id": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_Color",
+     "name": "Color",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "texture",
+      "value": "Compatta"
+     },
+     "description": "Compatta",
+     "id": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_texture",
+     "name": "texture",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "inclusions",
+      "value": "Ghiaia"
+     },
+     "description": "Ghiaia",
+     "id": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_inclusions_ghiaia",
+     "name": "inclusions",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "inclusions",
+      "value": "Frammenti di laterizio"
+     },
+     "description": "Frammenti di laterizio",
+     "id": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_inclusions_frammenti_di_laterizio",
+     "name": "inclusions",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "organic_components",
+      "value": "Carboni, radici, frammenti ossei animali."
+     },
+     "description": "Carboni, radici, frammenti ossei animali.",
+     "id": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_organic_components_carboni_radici_frammenti_ossei_animali",
+     "name": "organic_components",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "inorganic_components",
+      "value": "Ghiaia, frammenti di laterizio, malta di calce."
+     },
+     "description": "Ghiaia, frammenti di laterizio, malta di calce.",
+     "id": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_inorganic_components_ghiaia_frammenti_di_laterizio_malta_di_calce",
+     "name": "inorganic_components",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "conservation_state",
+      "value": "Scarso"
+     },
+     "description": "Scarso",
+     "id": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_Conservation State",
+     "name": "Conservation State",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "certainty_level",
+      "value": "Discreta"
+     },
+     "description": "Discreta",
+     "id": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_certainty_level",
+     "name": "certainty_level",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "observations",
+      "value": "Unità documentata con fotopiano e sezione; campionata nel settore nord."
+     },
+     "description": "Unità documentata con fotopiano e sezione; campionata nel settore nord.",
+     "id": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_observations",
+     "name": "observations",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "origin_type",
+      "value": "Antropico"
+     },
+     "description": "Antropico",
+     "id": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_origin_type",
+     "name": "origin_type",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "formation_mode",
+      "value": "Naturale"
+     },
+     "description": "Naturale",
+     "id": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_formation_mode",
+     "name": "formation_mode",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "criteria_of_distinction",
+      "value": "Colore, consistenza e inclusi diversi da quelli dell'unità sottostante."
+     },
+     "description": "Colore, consistenza e inclusi diversi da quelli dell'unità sottostante.",
+     "id": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_criteria_of_distinction",
+     "name": "criteria_of_distinction",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "elevation",
+      "value": "488.8"
+     },
+     "description": "488.8",
+     "id": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_elevation",
+     "name": "elevation",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "elevation_relative",
+      "value": "0.33"
+     },
+     "description": "0.33",
+     "id": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_elevation_relative",
+     "name": "elevation_relative",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "elevation_min_absolute",
+      "value": "488.62"
+     },
+     "description": "488.62",
+     "id": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_elevation_min_absolute",
+     "name": "elevation_min_absolute",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "elevation_max_absolute",
+      "value": "488.8"
+     },
+     "description": "488.8",
+     "id": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_elevation_max_absolute",
+     "name": "elevation_max_absolute",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "elevation_min_relative",
+      "value": "0.15"
+     },
+     "description": "0.15",
+     "id": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_elevation_min_relative",
+     "name": "elevation_min_relative",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "elevation_max_relative",
+      "value": "0.33"
+     },
+     "description": "0.33",
+     "id": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_elevation_max_relative",
+     "name": "elevation_max_relative",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "kind": "study",
+      "level": "saggio",
+      "propagation": "additive"
+     },
+     "description": "Sondage / trench",
+     "id": "loc::saggio::study::III",
+     "name": "III",
+     "node_type": "LocationNodeGroup"
+    },
+    {
+     "data": {
+      "content_nature": "2d_object"
+     },
+     "description": "pyArchInit documentation present: Fotografie",
+     "id": "d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1_doc_fotografie",
+     "name": "Fotografie",
+     "node_type": "document"
+    },
+    {
+     "data": {
+      "act_kind": "recording",
+      "act_start": "2021-04-11"
+     },
+     "id": "act::recording::d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1",
+     "name": "recording 1.US7",
+     "node_type": "ActivityNodeGroup"
+    },
+    {
+     "data": {
+      "act_kind": "revision",
+      "act_start": "2021-09-12"
+     },
+     "id": "act::revision::d211d8a3-a6dc-58c9-9ab7-a1a3f273abc1",
+     "name": "revision 1.US7",
+     "node_type": "ActivityNodeGroup"
+    },
+    {
+     "id": "sample::scavo_archeologico::cs_007",
+     "name": "CS-007",
+     "node_type": "sample"
+    },
+    {
+     "id": "group::struttura::scavo_archeologico::FO-1",
+     "name": "FO-1",
+     "node_type": "FunctionalUnitNodeGroup"
+    },
+    {
+     "data": {
+      "label": "US (or SU)"
+     },
+     "description": "Riempiemnto del taglio di una buca visibile solo nella sezione sud. Composto da macerie.\n\nNon documentato in pianta perche' non visibile in fase di scavo ma solo dopo che il terreno si e' asciugato. E' segnalata per la presenza di alcuni reperti moderni.\n\nNon documentato graficamente, solo immagini.",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4",
+     "name": "1.US8",
+     "node_type": "US"
+    },
+    {
+     "data": {
+      "property_type": "definition",
+      "value": "Riempimento"
+     },
+     "description": "Riempimento della buca US7.",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_definition",
+     "name": "definition",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "interpretation",
+      "value": "Buca"
+     },
+     "description": "Buca",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_Interpretation",
+     "name": "Interpretation",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "length",
+      "value": "2.59"
+     },
+     "description": "2.59",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_Length",
+     "name": "Length",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "width",
+      "value": "1.75"
+     },
+     "description": "1.75",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_Width",
+     "name": "Width",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "height",
+      "range": {
+       "max": 0.48,
+       "min": 0.22
+      }
+     },
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_Height",
+     "name": "Height",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "depth",
+      "range": {
+       "max": 0.48,
+       "min": 0.21
+      }
+     },
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_Depth",
+     "name": "Depth",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "color",
+      "value": "Marrone"
+     },
+     "description": "Marrone",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_Color",
+     "name": "Color",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "texture",
+      "value": "Compatta"
+     },
+     "description": "Compatta",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_texture",
+     "name": "texture",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "inclusions",
+      "value": "Calce"
+     },
+     "description": "Calce",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_inclusions_calce",
+     "name": "inclusions",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "inclusions",
+      "value": "Carboni"
+     },
+     "description": "Carboni",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_inclusions_carboni",
+     "name": "inclusions",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "inclusions",
+      "value": "Ciottoli"
+     },
+     "description": "Ciottoli",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_inclusions_ciottoli",
+     "name": "inclusions",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "inclusions",
+      "value": "Laterizio"
+     },
+     "description": "Laterizio",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_inclusions_laterizio",
+     "name": "inclusions",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "inclusions",
+      "value": "Malta"
+     },
+     "description": "Malta",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_inclusions_malta",
+     "name": "inclusions",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "organic_components",
+      "value": "Carboni, radici, frammenti ossei animali."
+     },
+     "description": "Carboni, radici, frammenti ossei animali.",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_organic_components_carboni_radici_frammenti_ossei_animali",
+     "name": "organic_components",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "inorganic_components",
+      "value": "Ghiaia, frammenti di laterizio, malta di calce."
+     },
+     "description": "Ghiaia, frammenti di laterizio, malta di calce.",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_inorganic_components_ghiaia_frammenti_di_laterizio_malta_di_calce",
+     "name": "inorganic_components",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "conservation_state",
+      "value": "Buono"
+     },
+     "description": "Buono",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_Conservation State",
+     "name": "Conservation State",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "certainty_level",
+      "value": "Buona"
+     },
+     "description": "Buona",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_certainty_level",
+     "name": "certainty_level",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "observations",
+      "value": "Unità documentata con fotopiano e sezione; campionata nel settore nord."
+     },
+     "description": "Unità documentata con fotopiano e sezione; campionata nel settore nord.",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_observations",
+     "name": "observations",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "origin_type",
+      "value": "Antropico"
+     },
+     "description": "Antropico",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_origin_type",
+     "name": "origin_type",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "formation_mode",
+      "value": "Antropico"
+     },
+     "description": "Antropico",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_formation_mode",
+     "name": "formation_mode",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "criteria_of_distinction",
+      "value": "Colore, consistenza e inclusi diversi da quelli dell'unità sottostante."
+     },
+     "description": "Colore, consistenza e inclusi diversi da quelli dell'unità sottostante.",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_criteria_of_distinction",
+     "name": "criteria_of_distinction",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "elevation",
+      "value": "488.79"
+     },
+     "description": "488.79",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_elevation",
+     "name": "elevation",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "elevation_relative",
+      "value": "0.32"
+     },
+     "description": "0.32",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_elevation_relative",
+     "name": "elevation_relative",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "elevation_min_absolute",
+      "value": "488.61"
+     },
+     "description": "488.61",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_elevation_min_absolute",
+     "name": "elevation_min_absolute",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "elevation_max_absolute",
+      "value": "488.79"
+     },
+     "description": "488.79",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_elevation_max_absolute",
+     "name": "elevation_max_absolute",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "elevation_min_relative",
+      "value": "0.14"
+     },
+     "description": "0.14",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_elevation_min_relative",
+     "name": "elevation_min_relative",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "elevation_max_relative",
+      "value": "0.32"
+     },
+     "description": "0.32",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_elevation_max_relative",
+     "name": "elevation_max_relative",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "kind": "study",
+      "level": "quadrato",
+      "propagation": "additive"
+     },
+     "description": "Grid square / quadrant (quadrato)",
+     "id": "loc::quad_par::study::Q4",
+     "name": "Q4",
+     "node_type": "LocationNodeGroup"
+    },
+    {
+     "data": {
+      "content_nature": "2d_object"
+     },
+     "description": "pyArchInit documentation present: Fotografie",
+     "id": "6e0306a0-444f-5a6f-942d-af37420f16c4_doc_fotografie",
+     "name": "Fotografie",
+     "node_type": "document"
+    },
+    {
+     "data": {
+      "act_kind": "recording",
+      "act_start": "2021-04-12"
+     },
+     "id": "act::recording::6e0306a0-444f-5a6f-942d-af37420f16c4",
+     "name": "recording 1.US8",
+     "node_type": "ActivityNodeGroup"
+    },
+    {
+     "data": {
+      "act_kind": "revision",
+      "act_start": "2021-09-13"
+     },
+     "id": "act::revision::6e0306a0-444f-5a6f-942d-af37420f16c4",
+     "name": "revision 1.US8",
+     "node_type": "ActivityNodeGroup"
+    },
+    {
+     "id": "sample::scavo_archeologico::cs_008",
+     "name": "CS-008",
+     "node_type": "sample"
+    },
+    {
+     "id": "group::attivita::scavo_archeologico::Attività 4",
+     "name": "Attività 4",
+     "node_type": "ActivityNodeGroup"
+    },
+    {
+     "data": {
+      "label": "US (or SU)",
+      "stratigraphic_kind": "masonry"
+     },
+     "description": "Struttura in muratura composta da laterizi legati da malta non molto tenace che si sviluppa in senso est-ovest accanto al muro US6.\nPianta e quote.",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524",
+     "name": "1.USM12",
+     "node_type": "US"
+    },
+    {
+     "data": {
+      "property_type": "definition",
+      "value": "Struttura in muratura"
+     },
+     "description": "Muro riferibile ad una struttura che si trovava a sud dell'ED01.",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_definition",
+     "name": "definition",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "wall_face",
+      "value": "Q4"
+     },
+     "description": "Q4",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_wall_face",
+     "name": "wall_face",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "interpretation",
+      "value": "Muro"
+     },
+     "description": "Muro",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_Interpretation",
+     "name": "Interpretation",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "length",
+      "value": "2.87"
+     },
+     "description": "2.87",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_Length",
+     "name": "Length",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "width",
+      "value": "1.95"
+     },
+     "description": "1.95",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_Width",
+     "name": "Width",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "height",
+      "range": {
+       "max": 0.45,
+       "min": 0.2
+      }
+     },
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_Height",
+     "name": "Height",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "depth",
+      "range": {
+       "max": 0.48,
+       "min": 0.21
+      }
+     },
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_Depth",
+     "name": "Depth",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "thickness",
+      "value": "0.6"
+     },
+     "description": "0.6",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_Thickness",
+     "name": "Thickness",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "color",
+      "value": "Bruno scuro"
+     },
+     "description": "Bruno scuro",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_Color",
+     "name": "Color",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "texture",
+      "value": "Compatta"
+     },
+     "description": "Compatta",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_texture",
+     "name": "texture",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "inclusions",
+      "value": "Ghiaia"
+     },
+     "description": "Ghiaia",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_inclusions_ghiaia",
+     "name": "inclusions",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "inclusions",
+      "value": "Frammenti di laterizio"
+     },
+     "description": "Frammenti di laterizio",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_inclusions_frammenti_di_laterizio",
+     "name": "inclusions",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "organic_components",
+      "value": "Carboni, radici, frammenti ossei animali."
+     },
+     "description": "Carboni, radici, frammenti ossei animali.",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_organic_components_carboni_radici_frammenti_ossei_animali",
+     "name": "organic_components",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "inorganic_components",
+      "value": "Ghiaia, frammenti di laterizio, malta di calce."
+     },
+     "description": "Ghiaia, frammenti di laterizio, malta di calce.",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_inorganic_components_ghiaia_frammenti_di_laterizio_malta_di_calce",
+     "name": "inorganic_components",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "construction_technique",
+      "value": "Opera incerta di laterizi di reimpiego e ciottoli"
+     },
+     "description": "Opera incerta di laterizi di reimpiego e ciottoli",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_Construction Technique",
+     "name": "Construction Technique",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "structural_role",
+      "value": "Portante"
+     },
+     "description": "Portante",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_structural_role",
+     "name": "structural_role",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "finish",
+      "value": "Stilatura dei giunti"
+     },
+     "description": "Stilatura dei giunti",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_finish",
+     "name": "finish",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "conservation_state",
+      "value": "Scarso"
+     },
+     "description": "Scarso",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_Conservation State",
+     "name": "Conservation State",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "certainty_level",
+      "value": "Buona"
+     },
+     "description": "Buona",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_certainty_level",
+     "name": "certainty_level",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "observations",
+      "value": "Unità documentata con fotopiano e sezione; campionata nel settore nord."
+     },
+     "description": "Unità documentata con fotopiano e sezione; campionata nel settore nord.",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_observations",
+     "name": "observations",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "origin_type",
+      "value": "Antropico"
+     },
+     "description": "Antropico",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_origin_type",
+     "name": "origin_type",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "formation_mode",
+      "value": "Antropico"
+     },
+     "description": "Antropico",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_formation_mode",
+     "name": "formation_mode",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "criteria_of_distinction",
+      "value": "Colore, consistenza e inclusi diversi da quelli dell'unità sottostante."
+     },
+     "description": "Colore, consistenza e inclusi diversi da quelli dell'unità sottostante.",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_criteria_of_distinction",
+     "name": "criteria_of_distinction",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "orientation",
+      "value": "Nord-ovest/Sud-est"
+     },
+     "description": "Nord-ovest/Sud-est",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_Orientation",
+     "name": "Orientation",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "elevation",
+      "value": "488.74"
+     },
+     "description": "488.74",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_elevation",
+     "name": "elevation",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "elevation_relative",
+      "value": "0.27"
+     },
+     "description": "0.27",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_elevation_relative",
+     "name": "elevation_relative",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "elevation_min_absolute",
+      "value": "488.56"
+     },
+     "description": "488.56",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_elevation_min_absolute",
+     "name": "elevation_min_absolute",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "elevation_max_absolute",
+      "value": "488.74"
+     },
+     "description": "488.74",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_elevation_max_absolute",
+     "name": "elevation_max_absolute",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "elevation_min_relative",
+      "value": "0.09"
+     },
+     "description": "0.09",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_elevation_min_relative",
+     "name": "elevation_min_relative",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "elevation_max_relative",
+      "value": "0.27"
+     },
+     "description": "0.27",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_elevation_max_relative",
+     "name": "elevation_max_relative",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "elevation_min_usm",
+      "value": "487.59"
+     },
+     "description": "487.59",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_elevation_min_usm",
+     "name": "elevation_min_usm",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "elevation_max_usm",
+      "value": "488.74"
+     },
+     "description": "488.74",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_elevation_max_usm",
+     "name": "elevation_max_usm",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "color": "#FFFFFF",
+      "end_time": 1549,
+      "start_time": 1500
+     },
+     "id": "epoch::Scavo archeologico::2::2",
+     "name": "Prima metà del XVI secolo",
+     "node_type": "EpochNode"
+    },
+    {
+     "data": {
+      "content_nature": "2d_object"
+     },
+     "description": "pyArchInit documentation present: Fotografie",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_doc_fotografie",
+     "name": "Fotografie",
+     "node_type": "document"
+    },
+    {
+     "data": {
+      "content_nature": "2d_object"
+     },
+     "description": "pyArchInit documentation present: Planimetrie",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_doc_planimetrie",
+     "name": "Planimetrie",
+     "node_type": "document"
+    },
+    {
+     "data": {
+      "act_kind": "recording",
+      "act_start": "2021-04-16"
+     },
+     "id": "act::recording::863b10a0-03fd-5c60-b9b3-c6a28a87d524",
+     "name": "recording 1.USM12",
+     "node_type": "ActivityNodeGroup"
+    },
+    {
+     "data": {
+      "act_kind": "revision",
+      "act_start": "2021-09-17"
+     },
+     "id": "act::revision::863b10a0-03fd-5c60-b9b3-c6a28a87d524",
+     "name": "revision 1.USM12",
+     "node_type": "ActivityNodeGroup"
+    },
+    {
+     "id": "sample::scavo_archeologico::cs_012",
+     "name": "CS-012",
+     "node_type": "sample"
+    },
+    {
+     "data": {
+      "label": "US (or SU)"
+     },
+     "description": "Strato di cenere e carboni di colore nero scuro con numerosi inclusi carboniosi individuato nella parte nord est dell'area di scavo in appoggio al muro US19. E' coperto da US4.\nPiante e quote.",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836",
+     "name": "1.US20",
+     "node_type": "US"
+    },
+    {
+     "data": {
+      "property_type": "definition",
+      "value": "Strato di carbone e cenere"
+     },
+     "description": "Livello di difficile interpetazione per la poca superficie visibile. Puo' trattarsi di un punto di fuoco legato o disfacimenti incendi dell'edificio ripristinati con la stesura di US4, un focolare oppure attivita' di cantiere.",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_definition",
+     "name": "definition",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "interpretation",
+      "value": "Punto di fuoco"
+     },
+     "description": "Punto di fuoco",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_Interpretation",
+     "name": "Interpretation",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "length",
+      "value": "3.43"
+     },
+     "description": "3.43",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_Length",
+     "name": "Length",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "width",
+      "value": "2.35"
+     },
+     "description": "2.35",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_Width",
+     "name": "Width",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "height",
+      "range": {
+       "max": 0.54,
+       "min": 0.26
+      }
+     },
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_Height",
+     "name": "Height",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "depth",
+      "range": {
+       "max": 0.48,
+       "min": 0.21
+      }
+     },
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_Depth",
+     "name": "Depth",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "color",
+      "value": "Nerastro"
+     },
+     "description": "Nerastro",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_Color",
+     "name": "Color",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "texture",
+      "value": "Friabile"
+     },
+     "description": "Friabile",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_texture",
+     "name": "texture",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "inclusions",
+      "value": "Ghiaia"
+     },
+     "description": "Ghiaia",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_inclusions_ghiaia",
+     "name": "inclusions",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "inclusions",
+      "value": "Frammenti di laterizio"
+     },
+     "description": "Frammenti di laterizio",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_inclusions_frammenti_di_laterizio",
+     "name": "inclusions",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "organic_components",
+      "value": "Carboni, radici, frammenti ossei animali."
+     },
+     "description": "Carboni, radici, frammenti ossei animali.",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_organic_components_carboni_radici_frammenti_ossei_animali",
+     "name": "organic_components",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "inorganic_components",
+      "value": "Ghiaia, frammenti di laterizio, malta di calce."
+     },
+     "description": "Ghiaia, frammenti di laterizio, malta di calce.",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_inorganic_components_ghiaia_frammenti_di_laterizio_malta_di_calce",
+     "name": "inorganic_components",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "conservation_state",
+      "value": "Buono"
+     },
+     "description": "Buono",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_Conservation State",
+     "name": "Conservation State",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "certainty_level",
+      "value": "Buona"
+     },
+     "description": "Buona",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_certainty_level",
+     "name": "certainty_level",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "observations",
+      "value": "Unità documentata con fotopiano e sezione; campionata nel settore nord."
+     },
+     "description": "Unità documentata con fotopiano e sezione; campionata nel settore nord.",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_observations",
+     "name": "observations",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "origin_type",
+      "value": "Antropico"
+     },
+     "description": "Antropico",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_origin_type",
+     "name": "origin_type",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "formation_mode",
+      "value": "Antropico"
+     },
+     "description": "Antropico",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_formation_mode",
+     "name": "formation_mode",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "criteria_of_distinction",
+      "value": "Colore, consistenza e inclusi diversi da quelli dell'unità sottostante."
+     },
+     "description": "Colore, consistenza e inclusi diversi da quelli dell'unità sottostante.",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_criteria_of_distinction",
+     "name": "criteria_of_distinction",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "elevation",
+      "value": "488.64"
+     },
+     "description": "488.64",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_elevation",
+     "name": "elevation",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "elevation_relative",
+      "value": "0.17"
+     },
+     "description": "0.17",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_elevation_relative",
+     "name": "elevation_relative",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "elevation_min_absolute",
+      "value": "488.46"
+     },
+     "description": "488.46",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_elevation_min_absolute",
+     "name": "elevation_min_absolute",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "elevation_max_absolute",
+      "value": "488.64"
+     },
+     "description": "488.64",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_elevation_max_absolute",
+     "name": "elevation_max_absolute",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "elevation_min_relative",
+      "value": "-0.01"
+     },
+     "description": "-0.01",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_elevation_min_relative",
+     "name": "elevation_min_relative",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "property_type": "elevation_max_relative",
+      "value": "0.17"
+     },
+     "description": "0.17",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_elevation_max_relative",
+     "name": "elevation_max_relative",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "content_nature": "2d_object"
+     },
+     "description": "pyArchInit documentation present: Diapositive",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_doc_diapositive",
+     "name": "Diapositive",
+     "node_type": "document"
+    },
+    {
+     "data": {
+      "content_nature": "2d_object"
+     },
+     "description": "pyArchInit documentation present: Fotografie",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_doc_fotografie",
+     "name": "Fotografie",
+     "node_type": "document"
+    },
+    {
+     "data": {
+      "content_nature": "2d_object"
+     },
+     "description": "pyArchInit documentation present: Planimetrie",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_doc_planimetrie",
+     "name": "Planimetrie",
+     "node_type": "document"
+    },
+    {
+     "data": {
+      "content_nature": "2d_object"
+     },
+     "description": "pyArchInit documentation present: Sezioni",
+     "id": "99c6b3e6-45cf-547d-b1ca-cd485619d836_doc_sezioni",
+     "name": "Sezioni",
+     "node_type": "document"
+    },
+    {
+     "data": {
+      "act_kind": "recording",
+      "act_start": "2021-04-24"
+     },
+     "id": "act::recording::99c6b3e6-45cf-547d-b1ca-cd485619d836",
+     "name": "recording 1.US20",
+     "node_type": "ActivityNodeGroup"
+    },
+    {
+     "data": {
+      "act_kind": "revision",
+      "act_start": "2021-09-25"
+     },
+     "id": "act::revision::99c6b3e6-45cf-547d-b1ca-cd485619d836",
+     "name": "revision 1.US20",
+     "node_type": "ActivityNodeGroup"
+    },
+    {
+     "data": {
+      "group_kind": "toponym",
+      "group_uuid": "70757232c3e7c4d95dbef8e3ef9a606b",
+      "kind": "toponym",
+      "level": "sito",
+      "name": "Scavo archeologico",
+      "propagation": "additive"
+     },
+     "description": "Site",
+     "id": "70757232c3e7c4d95dbef8e3ef9a606b",
+     "name": "Scavo archeologico",
+     "node_type": "LocationNodeGroup"
+    },
+    {
+     "data": {
+      "bbox": [
+       2324916.5,
+       4881951.2,
+       2324930.9,
+       4881965.6
+      ],
+      "checksum": "sha256:73f3b7919e8c6970f0634971d7640599e38c78b5802d93a6678ca36a2b3c5c69",
+      "crs": "EPSG:3004",
+      "description": "pyArchInit layer pyarchinit_siti_polygonal",
+      "feature_count": 1,
+      "feature_key": "sito_id",
+      "geometry_type": "Polygon",
+      "gis_format": "spatialite",
+      "layer": "pyarchinit_siti_polygonal",
+      "media_type": "application/vnd.sqlite3",
+      "packaging": "file",
+      "size_bytes": 13476864,
+      "source": "pyarchinit",
+      "url": "/tmp/pya1_ex_83981/scavo.sqlite",
+      "url_type": "gis_layer"
+     },
+     "id": "7caa9a0d-f4ab-59b7-93f4-513ca563efc6",
+     "name": "pyArchInit · pyarchinit_siti_polygonal",
+     "node_type": "resource"
+    },
+    {
+     "description": "The plan drawn in pyArchInit's layer pyarchinit_siti_polygonal",
+     "id": "f6e8e148-f673-57d4-bbfb-ee7fa867701f",
+     "name": "pyArchInit plan · pyarchinit_siti_polygonal",
+     "node_type": "document"
+    },
+    {
+     "data": {
+      "property_type": "footprint",
+      "value": "<http://www.opengis.net/def/crs/EPSG/0/3004> POLYGON ((2324916.5 4881951.2, 2324930.9 4881951.2, 2324930.9 4881965.6, 2324916.5 4881965.6, 2324916.5 4881951.2))"
+     },
+     "description": "<http://www.opengis.net/def/crs/EPSG/0/3004> POLYGON ((2324916.5 4881951.2, 2324930.9 4881951.2, 2324930.9 4881965.6, 2324916.5 4881965.6, 2324916.5 4881951.2))",
+     "id": "f01a31c3-eaba-5bfa-96d8-72bb3ea35a8c",
+     "name": "footprint",
+     "node_type": "property"
+    },
+    {
+     "data": {
+      "extractor_type": "gis_analysis",
+      "feature": "Scavo archeologico",
+      "feature_key": "sito_id",
+      "layer": "pyarchinit_siti_polygonal"
+     },
+     "description": "Read from pyArchInit's layer pyarchinit_siti_polygonal",
+     "id": "e8b8a5d1-2c0d-5eea-b0f8-151b6e3b8f10",
+     "name": "D.footprint.pyarchinit_siti_polygonal",
+     "node_type": "extractor"
+    },
+    {
+     "data": {
+      "concept": {
+       "concept": "https://w3id.org/extendedmatrix/vocab/layer-nature/construction",
+       "label": "Construction",
+       "lang": "en",
+       "version": "0.1.0",
+       "vocabulary": "em-layer-nature"
+      },
+      "property_type": "layer_nature",
+      "value": "construction"
+     },
+     "description": "construction",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_layer_nature",
+     "name": "layer_nature",
+     "node_type": "property"
+    },
+    {
+     "description": "Proposed from the genre of the sheet (masonry): the nature of the layer construction. A proposal: nobody has chosen it yet.",
+     "id": "e6360728-87f8-5963-8556-1188919fedc2_layer_nature_proposal",
+     "name": "1.USM6.1",
+     "node_type": "extractor"
+    },
+    {
+     "data": {
+      "concept": {
+       "concept": "https://w3id.org/extendedmatrix/vocab/layer-nature/construction",
+       "label": "Construction",
+       "lang": "en",
+       "version": "0.1.0",
+       "vocabulary": "em-layer-nature"
+      },
+      "property_type": "layer_nature",
+      "value": "construction"
+     },
+     "description": "construction",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_layer_nature",
+     "name": "layer_nature",
+     "node_type": "property"
+    },
+    {
+     "description": "Proposed from the genre of the sheet (masonry): the nature of the layer construction. A proposal: nobody has chosen it yet.",
+     "id": "863b10a0-03fd-5c60-b9b3-c6a28a87d524_layer_nature_proposal",
+     "name": "1.USM12.1",
+     "node_type": "extractor"
+    }
+   ]
+  }
+ },
+ "header": {
+  "datamodel_versions": {
+   "connections": "1.6.94",
+   "nodes": "1.6.107",
+   "qualia": "1.6.40"
+  },
+  "format": "em.json",
+  "generator": {
+   "tool": "s3dgraphy",
+   "version": "1.6.0.dev251"
+  },
+  "ontology_versions": {
+   "CIDOC-CRM": "7.1.3",
+   "CRMarchaeo": "2.1.1",
+   "CRMdig": "5.0",
+   "CRMem": "1.6.62",
+   "CRMgeo": "2.0.1",
+   "CRMinf": "1.2.1",
+   "CRMsci": "3.2",
+   "DLN": "2.0",
+   "HDT-O": "1.1",
+   "PROV-O": "W3C Recommendation 2013-04-30"
+  },
+  "schema_version": 3,
+  "version": "1.1",
+  "profiles": [
+   {
+    "iri": "https://w3id.org/extendedmatrix/profile/pyarchinit",
+    "name": "pyarchinit",
+    "version": "0.1.0",
+    "prefix": "pyarchinit"
+   }
+  ]
+ },
+ "version": {
+  "id": "sha256:753d2880a137",
+  "modified_at": "2026-12-29T09:09:07Z",
+  "number": 1
+ },
+ "vocabularies": {
+  "used": {
+   "em-layer-nature": {
+    "concepts_used": 1,
+    "versions_used": [
+     "0.1.0"
+    ]
+   }
+  }
+ }
+}

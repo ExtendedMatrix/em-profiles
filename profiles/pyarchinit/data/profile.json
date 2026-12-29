@@ -1,0 +1,46 @@
+{
+  "$schema": "https://w3id.org/extendedmatrix/schemas/profile.v0.2.schema.json",
+  "profile_format": "0.2",
+  "iri": "https://w3id.org/extendedmatrix/profile/pyarchinit",
+  "name": "pyarchinit",
+  "prefix": "pyarchinit",
+  "version": "0.1.0",
+  "lifecycle": "proposed",
+  "scope": "project",
+  "title": {
+    "it": "pyArchInit: le schede US in Extended Matrix",
+    "en": "pyArchInit: the SU sheets into Extended Matrix"
+  },
+  "description": {
+    "en": "The table of the stratigraphic units of pyArchInit (us_table) read into an Extended Matrix graph, and written back from it. The package carries the MAPPING: for every column of the table, where it goes in the graph or why it stays in the database, with the description of the field by Enzo Cocca, the thesaurus list it is chosen from and the state of each decision (certain, uncertain, to validate, missing). The way back is not a second list: s3Dgraphy derives the columns it may rewrite from this file. The thesaurus lists are the SKOS modules pyarchinit-* of the EM vocabularies: the package points to them and does not carry them.",
+    "it": "La tabella delle unità stratigrafiche di pyArchInit (us_table) letta in un grafo di Extended Matrix, e riscritta a partire da esso. Il pacchetto porta la MAPPATURA: per ogni colonna della tabella, dove va nel grafo o perché resta nel database, con la descrizione del campo di Enzo Cocca, la lista del thesaurus da cui si sceglie e lo stato di ogni decisione (certa, incerta, da validare, mancante). Il ritorno non è una seconda lista: s3Dgraphy ricava da questo file le colonne che può riscrivere. Le liste del thesaurus sono i moduli SKOS pyarchinit-* dei vocabolari EM: il pacchetto li indica e non li contiene."
+  },
+  "languages": ["en", "it"],
+  "curators": [
+    "Enzo Cocca (pyArchInit) — declared on 29 December 2026, to be confirmed",
+    "Emanuel Demetrescu (CNR-ISPC) — ORCID 0000-0002-5065-7970, GitHub @zalmoxes-laran"
+  ],
+  "license": "CC-BY-4.0",
+  "is_profile_of": [
+    { "iri": "https://w3id.org/extendedmatrix/spec/em-json/", "version": "1.1" },
+    { "iri": "https://w3id.org/extendedmatrix/core/", "version": "1.6" }
+  ],
+  "datamodel_checked": { "nodes": "1.6.107", "connections": "1.6.94", "qualia": "1.6.40" },
+  "requires": { "core": { "em": ">=1.6,<1.7" } },
+  "mappings": [
+    {
+      "id": "pyarchinit:pyarchinit_us_mapping",
+      "path": "mappings/pyarchinit_us_mapping.json",
+      "kind": "pyarchinit",
+      "format": "sqlite",
+      "label": {
+        "en": "pyArchInit · stratigraphic units (us_table)",
+        "it": "pyArchInit · unità stratigrafiche (us_table)"
+      }
+    }
+  ],
+  "visual_rules": {},
+  "i18n": { "it": "i18n/it.json", "en": "i18n/en.json" },
+  "help": { "it": "help/it/", "en": "help/en/" },
+  "examples": ["examples/scavo-archeologico.em.json"]
+}

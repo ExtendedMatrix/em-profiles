@@ -8,16 +8,20 @@ and [SPEC.md](../SPEC.md).
   (GPR, ERT, magnetometry) as documents, and the anomalies read on them as
   USD units with their extractor. A mixed package (data + code), 0.1.1,
   `proposed`, `scope: community`; built row by row (the geophysics plan, 19 November 2026).
+- [`pyarchinit/`](pyarchinit/) — the SU sheets of pyArchInit (`us_table`) into
+  EM and back: the import mapping, with the description of every field by
+  Enzo Cocca. A data-only package, 0.1.0, `proposed`, `scope: project`
+  (MICRO-PYA1, 29 December 2026).
 - [`quote/`](quote/) — spot heights from cores, historical maps and
   testimonies: the vocabulary of the categories of the Metro C coring tables,
   the colours of the PQ codes and of the categories, two example import
   mappings (`mappings/`, read by s3Dgraphy's generic spot-height import). A
-  community package, 0.1.1, `proposed`, `scope: community` (MICRO-PT16,
+  community package, 0.1.2, `proposed`, `scope: community` (MICRO-PT16,
   8 December 2026); its plugin (tension spline, DEM, contours, carta degli
   interri) came with MICRO-PT17.
 - [`starc/`](starc/) — the XML records of The Cyprus Institute (STARC CS03
   and the Derynia use case) into EM, mapped on CIDOC: the package of a
-  project and its partners, 0.4.5, `scope: project` (MICRO-PT89). Tools list
+  project and its partners, 0.4.6, `scope: project` (MICRO-PT89). Tools list
   it apart from «Other communities».
 
 Every `profile.json` says its `scope` (MICRO-PT89, E.D. 20 December 2026):

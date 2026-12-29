@@ -1,0 +1,13 @@
+pyarchinit — a community package of Extended Matrix (pyArchInit)
+
+Copyright 2026 Enzo Cocca (pyArchInit) and Consiglio Nazionale delle Ricerche —
+Istituto di Scienze del Patrimonio Culturale (CNR-ISPC).
+
+data/ (the profile, the import mapping with the descriptions of the fields, the
+strings, the help and the example) — Creative Commons Attribution 4.0
+International (CC-BY-4.0), https://creativecommons.org/licenses/by/4.0/
+
+The example is made from eight rows of the sample database that pyArchInit
+distributes (resources/dbfiles/pyarchinit_db.sqlite). The lists of pyArchInit's
+thesaurus are not in this package: it cites the SKOS modules pyarchinit-* of
+ExtendedMatrix/vocabularies, which are GPL-2.0-or-later as pyArchInit.
