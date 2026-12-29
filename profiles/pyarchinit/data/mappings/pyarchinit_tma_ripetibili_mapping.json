@@ -1,0 +1,338 @@
+{
+  "name": "pyArchInit counts of the bags (TMA)",
+  "description": "tma_materiali_ripetibili → a count of the bag it belongs to: PropertyNode finds_count, with the class and the part (MICRO-PYA2, E.D. 29 Dec 2026). To be read after tma_materiali_archeologici, in the same graph.",
+  "version": "1.6.13",
+  "table_settings": {
+    "format_type": "sqlite",
+    "table_name": "tma_materiali_ripetibili",
+    "reader": "records",
+    "record_id": "bag_count::{id_tma}::{id}"
+  },
+  "column_mappings": {
+    "id": {
+      "node_type": "PropertyNode",
+      "property_name": "finds_count",
+      "is_id": true,
+      "unit": "n",
+      "notes": [
+        {
+          "text": "«Identificativo interno della riga di materiale, assegnato automaticamente dal database.» Uso: Non si compila; il plugin lo usa per aggiornare o cancellare la riga giusta quando si salva la cassetta. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): one count for each row.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "entity_uuid": {
+      "node_type": "PropertyNode",
+      "is_passthrough": true,
+      "notes": [
+        {
+          "text": "«Identificativo universale (UUID) del record, stabile fra database diversi.» Uso: Compilato dal plugin; serve alla sincronizzazione e allo scambio con StratiGraph/s3dgraphy. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the identity of the count.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "id_tma": {
+      "row_link": {
+        "table": "tma_materiali_archeologici",
+        "mapping": "pyarchinit_tma_mapping",
+        "target_column": "id",
+        "edge_type": "has_property",
+        "reverse": true,
+        "required": true
+      },
+      "notes": [
+        {
+          "text": "«Numero (id) della scheda TMA, cioè della cassetta, a cui appartiene la riga.» Uso: Compilato dal plugin al salvataggio della scheda TMA: collega ogni riga di materiale alla sua cassetta. Le righe di una cassetta si vedono nella linguetta «TMA materiali». (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the bag; without it there is no count.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "macq": {
+      "property_part": "value",
+      "required": true,
+      "notes": [
+        {
+          "text": "«Numero di pezzi o frammenti della riga (MACQ ICCD).» Uso: Sesta colonna della tabellina; si scrive un numero. È salvato come testo; nella lista casse le quantità vengono sommate per categoria. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the number of pieces.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "macc": {
+      "property_element": "find_class",
+      "source_list": {
+        "code": "10.10",
+        "name": "Categoria",
+        "open": true
+      },
+      "notes": [
+        {
+          "text": "«Categoria del materiale (MACC ICCD): ceramica, vetro, metallo…» Uso: Prima colonna della tabellina dei materiali; tendina dal thesaurus, modificabile. È obbligatoria: una riga senza Categoria non viene salvata. Le categorie della cassetta, unite, compilano il campo «Materiale» della scheda; nella lista casse si sommano le quantità per categoria. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the class of the finds, with the word of the source; the library's keys are those of em-find-class: is a correspondence of the nine words wanted?",
+          "status": "to_validate",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "macd": {
+      "property_element": "find_part",
+      "source_list": {
+        "code": "10.13",
+        "name": "Definizione",
+        "open": true
+      },
+      "notes": [
+        {
+          "text": "«Definizione del pezzo o dei frammenti (MACD ICCD): parte conservata o oggetto.» Uso: Quarta colonna della tabellina; tendina dal thesaurus, modificabile. Compare nella scheda PDF. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the part, with the word of the source (em-find-part).",
+          "status": "to_validate",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    }
+  },
+  "_validated_against": {
+    "s3dgraphy": "1.6.0.dev251",
+    "schema_version": "1.10",
+    "node_datamodel": "1.6.107",
+    "connections_datamodel": "1.6.94",
+    "on": "2026-12-29"
+  },
+  "excluded_columns": {
+    "madi": {
+      "notes": [
+        {
+          "text": "«Copia della Categoria della riga (nel modello ICCD è la definizione/inventario del materiale).» Uso: Compilato dal plugin al salvataggio, uguale alla Categoria. Nella scheda PDF raggruppa i materiali: ogni gruppo ha l'intestazione «Definizione: <valore>». (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a copy of the category the plugin makes.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "macl": {
+      "source_list": {
+        "code": "10.11",
+        "name": "Classe",
+        "open": true
+      },
+      "notes": [
+        {
+          "text": "«Classe del materiale (MACL ICCD), all'interno della categoria.» Uso: Seconda colonna della tabellina; tendina dal thesaurus, modificabile. Compare nella scheda PDF e, raggruppata, nella lista casse. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a class inside the category: finds_count has one class.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "macp": {
+      "source_list": {
+        "code": "10.12",
+        "name": "Precisazione tipologica",
+        "open": true
+      },
+      "notes": [
+        {
+          "text": "«Precisazione tipologica (MACP ICCD): la forma o il tipo.» Uso: Terza colonna della tabellina; tendina dal thesaurus, modificabile. Compare nella scheda PDF. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the typological term: finds_count has none.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "cronologia_mac": {
+      "source_list": {
+        "code": "10.4",
+        "name": "Fascia Cronologica"
+      },
+      "notes": [
+        {
+          "text": "«Cronologia della singola riga di materiale.» Uso: Quinta colonna della tabellina; tendina con le stesse fasce cronologiche della scheda (il thesaurus della scheda TMA viene usato quando i materiali non hanno voci proprie). Nella lista casse si raccolgono le cronologie presenti. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the chronology of a count: a property has no property of its own.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "peso": {
+      "notes": [
+        {
+          "text": "«Peso complessivo dei pezzi della riga, in grammi.» Uso: Settima colonna della tabellina; se vuota o non numerica viene salvata come 0. Compare nella scheda PDF. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the weight of the counted pieces, in grams: finds_count has no weight. Proposed as an element of the count.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "created_at": {
+      "notes": [
+        {
+          "text": "«Data e ora di creazione della riga.» Uso: Conservato nel database; la scheda attuale lo salva vuoto. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): Campo di sistema: resta nel database.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "updated_at": {
+      "notes": [
+        {
+          "text": "«Data e ora dell'ultima modifica della riga.» Uso: Conservato nel database; la scheda attuale lo salva vuoto. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): Campo di sistema: resta nel database.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "created_by": {
+      "notes": [
+        {
+          "text": "«Utente che ha creato la riga.» Uso: Conservato nel database; la scheda attuale lo salva vuoto. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): Campo di sistema: resta nel database.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "updated_by": {
+      "notes": [
+        {
+          "text": "«Utente che ha modificato la riga per ultimo.» Uso: Conservato nel database; la scheda attuale lo salva vuoto. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): Campo di sistema: resta nel database.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    }
+  }
+}

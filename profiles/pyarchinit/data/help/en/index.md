@@ -1,10 +1,10 @@
 # pyArchInit
 
-*Version 0.1.0, 29 December 2026 · US mapping 1.6.12.*
+*Version 0.2.0, 29 December 2026 · US mapping 1.6.12, other tables 1.6.13.*
 
 The package says how the SU sheet of pyArchInit (the table `us_table`) becomes an
-Extended Matrix graph, and how the graph goes back into the sheet. It has one
-working file, `mappings/pyarchinit_us_mapping.json`.
+Extended Matrix graph, and how the graph goes back into the sheet. Since version
+0.2.0 it does the same for thirteen more tables, with one mapping file each.
 
 ## What the file holds
 
@@ -15,6 +15,38 @@ working file, `mappings/pyarchinit_us_mapping.json`.
   of the decision (certain, uncertain, to validate, missing).
 - `source_list`: the thesaurus list the entry is chosen from. The lists are the SKOS
   modules `pyarchinit-us` of the EM vocabularies; here there is only the pointer.
+
+## The other tables
+
+| Table | What it holds | Mapping |
+|---|---|---|
+| `site_table` | sites | `pyarchinit_site_mapping` |
+| `periodizzazione_table` | periods and phases | `pyarchinit_periodizzazione_mapping` |
+| `struttura_table` | structures | `pyarchinit_struttura_mapping` |
+| `inventario_materiali_table` | finds | `pyarchinit_inventario_materiali_mapping` |
+| `campioni_table` | samples | `pyarchinit_campioni_mapping` |
+| `tma_materiali_archeologici` | bags (TMA) | `pyarchinit_tma_mapping` |
+| `tma_materiali_ripetibili` | counts of the bags (TMA) | `pyarchinit_tma_ripetibili_mapping` |
+| `documentazione_table` | documents | `pyarchinit_documentazione_mapping` |
+| `ut_table` | topographic units | `pyarchinit_ut_mapping` |
+| `personale_table` | staff | `pyarchinit_personale_mapping` |
+| `presenze_table` | attendance | `pyarchinit_presenze_mapping` |
+| `attrezzature_table` | equipment | `pyarchinit_attrezzature_mapping` |
+| `budget_table` | expenses | `pyarchinit_budget_mapping` |
+
+Here a row is not a stratigraphic unit: it is a find, a sample, a document, a
+person. Import `us_table` first, then the others **into the same graph**, so that a
+find meets its unit. The order of the table above is a good one. A unit that is not
+there is counted and said, never invented.
+
+It needs a version of s3Dgraphy later than 1.6.0.dev251: an older one does not know
+these mappings and would read every row as a stratigraphic unit.
+
+Of the staff only the name enters the graph. Tax code, bank details, addresses, date
+of birth, pay, leave and sickness stay in the database.
+
+The folder `drafts/` holds five **drafts**, not decided and not offered for import:
+pottery, stone elements, fauna, burials, individuals.
 
 ## There and back
 

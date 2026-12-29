@@ -1,0 +1,624 @@
+{
+  "name": "pyArchInit individuals (draft)",
+  "description": "DRAFT, not decided (MICRO-PYA2). individui_table → crm:E20_Biological_Object, the skeleton of an individual; no EM type.",
+  "version": "1.6.13",
+  "table_settings": {
+    "format_type": "sqlite",
+    "table_name": "individui_table",
+    "reader": "records",
+    "record_id": "individual::{sito:slug}::{nr_individuo}",
+    "name_compose": {
+      "parts": [
+        {
+          "text": "Individuo"
+        },
+        {
+          "column": "nr_individuo"
+        }
+      ],
+      "separator": " "
+    }
+  },
+  "column_mappings": {
+    "sito": {
+      "is_filter": true,
+      "filter_required": true,
+      "display_name": "Site",
+      "notes": [
+        {
+          "text": "«Sito a cui appartiene l'individuo.» Uso: Obbligatorio. Si sceglie dalla tendina dei siti (già compilato se è impostato un sito di lavoro). Con il numero dell'individuo forma la chiave univoca. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "nr_individuo": {
+      "cidoc_direct": true,
+      "cidoc": "crm:E20_Biological_Object",
+      "is_id": true,
+      "notes": [
+        {
+          "text": "«Numero progressivo dell'individuo nel sito.» Uso: Obbligatorio e numerico. Con il sito identifica l'individuo; è richiamato dalla scheda Tomba (Nr individuo), dal corredo e dalle schede di stima del sesso e dell'età. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the REMAINS (E20) or the PERSON (E21)? Sex and age are of the person, position and completeness of the remains.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "area": {
+      "is_filter": true,
+      "display_name": "Area",
+      "source_list": {
+        "code": "8.6",
+        "name": "Area",
+        "open": true
+      },
+      "notes": [
+        {
+          "text": "«Area di scavo in cui è stato rinvenuto l'individuo.» Uso: Si sceglie dalla tendina del thesaurus delle aree o si scrive. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): read to find the unit (sito, area, us): the place is said by the unit.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "us": {
+      "row_link": {
+        "table": "us_table",
+        "mapping": "pyarchinit_us_mapping",
+        "target_column": "us",
+        "match": {
+          "sito": "sito",
+          "area": "area"
+        },
+        "cidoc": "crm:P46i_forms_part_of"
+      },
+      "notes": [
+        {
+          "text": "«Unità stratigrafica in cui giace l'individuo.» Uso: Si scrive il numero dell'US (la tendina è libera). Collega l'individuo alla scheda US. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): part of its unit.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "sigla_struttura": {
+      "is_filter": true,
+      "notes": [
+        {
+          "text": "«Sigla della struttura (tomba) in cui è deposto l'individuo.» Uso: Si sceglie dalla tendina delle sigle di struttura usate nelle schede Tomba del sito. Collega l'individuo alla tomba e alla struttura. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): read to find the work.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "nr_struttura": {
+      "row_link": {
+        "table": "struttura_table",
+        "mapping": "pyarchinit_struttura_mapping",
+        "target_column": "numero_struttura",
+        "match": {
+          "sito": "sito",
+          "sigla_struttura": "sigla_struttura"
+        },
+        "cidoc": "crm:P46i_forms_part_of"
+      },
+      "notes": [
+        {
+          "text": "«Numero della struttura (tomba) in cui è deposto l'individuo.» Uso: Si sceglie dalla tendina dei numeri di struttura delle schede Tomba del sito. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the grave: the work of that number, or the burial of tomba_table?",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "osservazioni": {
+      "node_type": "PropertyNode",
+      "property_name": "observations",
+      "notes": [
+        {
+          "text": "«Osservazioni antropologiche e di scavo sull'individuo.» Uso: Testo libero. Entra nel PDF della scheda. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the observations.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "completo_si_no": {
+      "node_type": "PropertyNode",
+      "property_name": "integrity",
+      "source_list": {
+        "code": "801.801",
+        "name": "Valori sì/no"
+      },
+      "notes": [
+        {
+          "text": "«Indica se lo scheletro è completo.» Uso: Si sceglie dalla tendina Sì/No. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): yes or no: integrity wants a term.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "lunghezza_scheletro": {
+      "node_type": "PropertyNode",
+      "property_name": "length",
+      "unit": "cm",
+      "notes": [
+        {
+          "text": "«Lunghezza dello scheletro misurata in posto.» Uso: Si scrive il numero in centimetri (separatore decimale: punto). (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): centimetres, by the values; the table does not say it.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "orientamento_asse": {
+      "node_type": "PropertyNode",
+      "property_name": "orientation",
+      "source_list": {
+        "code": "8.3",
+        "name": "Orientamento dell'asse"
+      },
+      "notes": [
+        {
+          "text": "«Orientamento dell'asse del corpo, dalla testa ai piedi.» Uso: Si sceglie dalla tendina del thesaurus. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the axis of the body, in words.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    }
+  },
+  "_validated_against": {
+    "s3dgraphy": "1.6.0.dev251",
+    "schema_version": "1.10",
+    "node_datamodel": "1.6.107",
+    "connections_datamodel": "1.6.94",
+    "on": "2026-12-29"
+  },
+  "excluded_columns": {
+    "id_scheda_ind": {
+      "notes": [
+        {
+          "text": "«Identificativo interno del record, assegnato automaticamente dal database.» Uso: Non si compila; serve ai collegamenti interni. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): Campo di sistema: resta nel database.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "data_schedatura": {
+      "notes": [
+        {
+          "text": "«Data di compilazione della scheda antropologica.» Uso: Si scrive la data (testo libero; consigliato il formato gg-mm-aaaa). (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): see schedatore.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "schedatore": {
+      "notes": [
+        {
+          "text": "«Nome di chi ha compilato la scheda.» Uso: Testo libero. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the author of the sheet: a CIDOC entity is in no EM activity.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "sesso": {
+      "notes": [
+        {
+          "text": "«Sesso stimato dell'individuo.» Uso: Si sceglie dalla tendina (modificabile). Entra nel PDF della scheda e nelle statistiche antropologiche. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a characteristic of the skeleton with no quale.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "eta_min": {
+      "notes": [
+        {
+          "text": "«Età minima stimata alla morte, in anni.» Uso: Si sceglie dalla tendina o si scrive; deve essere un numero. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a characteristic of the skeleton with no quale.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "eta_max": {
+      "notes": [
+        {
+          "text": "«Età massima stimata alla morte, in anni.» Uso: Si sceglie dalla tendina o si scrive; deve essere un numero. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a characteristic of the skeleton with no quale.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "classi_eta": {
+      "notes": [
+        {
+          "text": "«Classe di età dell'individuo.» Uso: Si sceglie dalla tendina o si scrive (es. Bambino, Giovane adulto). (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a characteristic of the skeleton with no quale.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "disturbato_si_no": {
+      "source_list": {
+        "code": "801.801",
+        "name": "Valori sì/no"
+      },
+      "notes": [
+        {
+          "text": "«Indica se la deposizione è stata disturbata.» Uso: Si sceglie dalla tendina Sì/No. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a characteristic of the skeleton with no quale.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "in_connessione_si_no": {
+      "source_list": {
+        "code": "801.801",
+        "name": "Valori sì/no"
+      },
+      "notes": [
+        {
+          "text": "«Indica se le ossa sono in connessione anatomica.» Uso: Si sceglie dalla tendina Sì/No. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a characteristic of the skeleton with no quale.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "posizione_scheletro": {
+      "source_list": {
+        "code": "8.2",
+        "name": "Posizione dello scheletro"
+      },
+      "notes": [
+        {
+          "text": "«Posizione del corpo (supino, prono, sul fianco…).» Uso: Si sceglie dalla tendina del thesaurus. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a characteristic of the skeleton with no quale.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "posizione_cranio": {
+      "source_list": {
+        "code": "8.1",
+        "name": "Posizione del cranio"
+      },
+      "notes": [
+        {
+          "text": "«Posizione del cranio rispetto all'asse del corpo.» Uso: Si sceglie dalla tendina del thesaurus. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a characteristic of the skeleton with no quale.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "posizione_arti_superiori": {
+      "source_list": {
+        "code": "8.4",
+        "name": "Posizione degli arti superiori"
+      },
+      "notes": [
+        {
+          "text": "«Posizione delle braccia.» Uso: Si sceglie dalla tendina del thesaurus. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a characteristic of the skeleton with no quale.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "posizione_arti_inferiori": {
+      "source_list": {
+        "code": "8.5",
+        "name": "Posizione degli arti inferiori"
+      },
+      "notes": [
+        {
+          "text": "«Posizione delle gambe.» Uso: Si sceglie dalla tendina del thesaurus. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a characteristic of the skeleton with no quale.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "orientamento_azimut": {
+      "notes": [
+        {
+          "text": "«Azimut dell'asse del corpo, in gradi.» Uso: Si scrive il valore in gradi (0–360). (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the same orientation, in degrees: one quale, two columns.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "version_number": {
+      "notes": [
+        {
+          "text": "«Numero di versione del record.» Uso: Aumenta a ogni salvataggio; serve a riconoscere le modifiche concorrenti (avviso di conflitto di versione). (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): Campo di sistema: resta nel database.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "editing_by": {
+      "notes": [
+        {
+          "text": "«Chi sta modificando il record.» Uso: Blocco del record durante la modifica in lavoro multiutente; vuoto quando nessuno lo sta modificando. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): Campo di sistema: resta nel database.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "editing_since": {
+      "notes": [
+        {
+          "text": "«Da quando il record è in modifica.» Uso: Blocco del record durante la modifica in lavoro multiutente; vuoto quando nessuno lo sta modificando. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): Campo di sistema: resta nel database.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "audit_trail": {
+      "notes": [
+        {
+          "text": "«Registro delle modifiche del record.» Uso: Compilato dal plugin; storico delle variazioni. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): Campo di sistema: resta nel database.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "entity_uuid": {
+      "notes": [
+        {
+          "text": "«Identificativo universale (UUID) del record, stabile fra database diversi.» Uso: Compilato dal plugin; serve alla sincronizzazione e allo scambio con StratiGraph/s3dgraphy. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): Campo di sistema: resta nel database.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    }
+  }
+}

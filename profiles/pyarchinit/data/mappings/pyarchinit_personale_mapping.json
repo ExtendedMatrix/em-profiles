@@ -1,0 +1,424 @@
+{
+  "name": "pyArchInit staff",
+  "description": "personale_table → crm:E21_Person, who carried out the study (P14); the AuthorNode of the graph when that person is already an author. Only the name travels (MICRO-PYA2, E.D. 29 Dec 2026).",
+  "version": "1.6.13",
+  "table_settings": {
+    "format_type": "sqlite",
+    "table_name": "personale_table",
+    "reader": "records",
+    "record_id": "person::{sito:slug}::{id_personale}",
+    "same_as": "author::{@name:key}",
+    "name_compose": {
+      "parts": [
+        {
+          "column": "nome"
+        },
+        {
+          "column": "cognome"
+        }
+      ],
+      "separator": " "
+    }
+  },
+  "column_mappings": {
+    "sito": {
+      "is_filter": true,
+      "filter_required": true,
+      "display_name": "Site",
+      "notes": [
+        {
+          "text": "«Sito archeologico (cantiere) a cui appartiene il record.» Uso: Obbligatorio. Si sceglie dalla tendina dei siti registrati nella scheda Sito; se nella configurazione è impostato un sito di lavoro la scheda si apre già filtrata su quello. Filtra i dati della Dashboard Cantiere e dei suoi export PDF/CSV. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "cognome": {
+      "cidoc_direct": true,
+      "cidoc": "crm:E21_Person",
+      "is_id": true,
+      "notes": [
+        {
+          "text": "«Cognome della persona.» Uso: Obbligatorio. Usato con il nome per riconoscere la persona nelle Presenze e negli export della Dashboard. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): E21 Person; an author already in the graph with that name is the person, not a second node.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "nome": {
+      "is_filter": true,
+      "notes": [
+        {
+          "text": "«Nome di battesimo della persona.» Uso: Obbligatorio. Compare nella tendina «Personale» della scheda Presenze («id - Nome Cognome») e nell'elenco personale del PDF/CSV della Dashboard Cantiere. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): part of the name.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "entity_uuid": {
+      "cidoc_direct": true,
+      "is_passthrough": true,
+      "notes": [
+        {
+          "text": "«Identificativo universale (UUID) del record, stabile fra database diversi.» Uso: Compilato dal plugin; serve alla sincronizzazione e allo scambio con StratiGraph/s3dgraphy. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the identity: two people may have one name.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    }
+  },
+  "study_link": {
+    "cidoc": "crm:P14_carried_out_by"
+  },
+  "_validated_against": {
+    "s3dgraphy": "1.6.0.dev251",
+    "schema_version": "1.10",
+    "node_datamodel": "1.6.107",
+    "connections_datamodel": "1.6.94",
+    "on": "2026-12-29"
+  },
+  "excluded_columns": {
+    "id_personale": {
+      "notes": [
+        {
+          "text": "«Identificativo interno del record, assegnato automaticamente dal database.» Uso: Non si compila; serve ai collegamenti interni. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): Campo di sistema: resta nel database.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "ruolo": {
+      "source_list": {
+        "code": "14.1",
+        "name": "Ruolo",
+        "open": true
+      },
+      "notes": [
+        {
+          "text": "«Funzione svolta nel cantiere (direzione, responsabile d'area, scavo, documentazione…).» Uso: Si sceglie dalla tendina del thesaurus o si scrive a mano (la tendina è modificabile). Compare nell'elenco personale del PDF/CSV della Dashboard Cantiere. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the role in the study: CIDOC says it on P14 (P14.1 in the role of); the relation from the study has no role in the datamodel.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "qualifica": {
+      "notes": [
+        {
+          "text": "«Qualifica professionale o titolo della persona, indipendente dal ruolo nel cantiere.» Uso: Testo libero, solo descrittivo. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a professional title: no quale of a person.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "codice_fiscale": {
+      "notes": [
+        {
+          "text": "«Codice fiscale (o identificativo fiscale) della persona.» Uso: Insieme al sito forma la chiave univoca della scheda: non possono esistere due persone con lo stesso codice fiscale nello stesso sito. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): personal or financial data of a person: it stays in the database, on purpose.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "email": {
+      "notes": [
+        {
+          "text": "«Indirizzo di posta elettronica.» Uso: Testo libero; compare nell'elenco personale del PDF/CSV della Dashboard Cantiere. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): personal or financial data of a person: it stays in the database, on purpose.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "telefono": {
+      "notes": [
+        {
+          "text": "«Numero di telefono.» Uso: Testo libero; esportato nel CSV della Dashboard Cantiere. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): personal or financial data of a person: it stays in the database, on purpose.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "data_nascita": {
+      "notes": [
+        {
+          "text": "«Data di nascita della persona.» Uso: Dato anagrafico. Si sceglie dal calendario; se non si imposta resta la data predefinita 01/01/2000, che viene salvata così. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): personal or financial data of a person: it stays in the database, on purpose.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "indirizzo": {
+      "notes": [
+        {
+          "text": "«Indirizzo di residenza o domicilio.» Uso: Testo libero, solo descrittivo. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): personal or financial data of a person: it stays in the database, on purpose.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "tipo_contratto": {
+      "source_list": {
+        "code": "14.2",
+        "name": "Tipo Contratto",
+        "open": true
+      },
+      "notes": [
+        {
+          "text": "«Forma contrattuale con cui la persona lavora nel cantiere.» Uso: Si sceglie dalla tendina del thesaurus o si scrive a mano. Compare nell'elenco personale del PDF/CSV della Dashboard Cantiere. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): personal or financial data of a person: it stays in the database, on purpose.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "data_inizio_contratto": {
+      "notes": [
+        {
+          "text": "«Data di inizio del contratto o dell'attività nel cantiere.» Uso: Riferimento amministrativo. Si sceglie dal calendario; se non si imposta resta la data predefinita 01/01/2000, che viene salvata così. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): personal or financial data of a person: it stays in the database, on purpose.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "data_fine_contratto": {
+      "notes": [
+        {
+          "text": "«Data di fine del contratto o dell'attività nel cantiere.» Uso: Riferimento amministrativo. Si sceglie dal calendario; se non si imposta resta la data predefinita 01/01/2000, che viene salvata così. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): personal or financial data of a person: it stays in the database, on purpose.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "tariffa_oraria": {
+      "notes": [
+        {
+          "text": "«Compenso orario lordo della persona.» Uso: Si scrive il numero col punto decimale (un valore non numerico viene scartato). È la tariffa che serve a valutare il costo delle giornate registrate nelle Presenze. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): personal or financial data of a person: it stays in the database, on purpose.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "tariffa_giornaliera": {
+      "notes": [
+        {
+          "text": "«Compenso giornaliero lordo della persona.» Uso: Si scrive il numero col punto decimale. Compare, in euro, nell'elenco personale del PDF/CSV della Dashboard Cantiere. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): personal or financial data of a person: it stays in the database, on purpose.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "iban": {
+      "notes": [
+        {
+          "text": "«Coordinate bancarie per i pagamenti.» Uso: Testo libero, dato amministrativo riservato. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): personal or financial data of a person: it stays in the database, on purpose.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "note": {
+      "notes": [
+        {
+          "text": "«Annotazioni libere sul record.» Uso: Testo libero; ricercabile con la funzione Cerca. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): free notes on a person: personal or financial data of a person: it stays in the database, on purpose.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "attivo": {
+      "notes": [
+        {
+          "text": "«Indica se la persona è attualmente in servizio nel cantiere.» Uso: Casella di spunta: spuntata = 1, non spuntata = 0. Serve a distinguere il personale in servizio da quello cessato; il plugin non lo usa per filtrare altre schede. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a state of the management, not of the study.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    }
+  }
+}

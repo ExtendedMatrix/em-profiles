@@ -1,0 +1,379 @@
+{
+  "name": "pyArchInit equipment",
+  "description": "attrezzature_table → crm:E22_Human-Made_Object, used by the study (P16) and kept by a person (P49) (MICRO-PYA2, E.D. 29 Dec 2026).",
+  "version": "1.6.13",
+  "table_settings": {
+    "format_type": "sqlite",
+    "table_name": "attrezzature_table",
+    "reader": "records",
+    "record_id": "equipment::{sito:slug}::{id_attrezzatura}"
+  },
+  "column_mappings": {
+    "sito": {
+      "is_filter": true,
+      "filter_required": true,
+      "display_name": "Site",
+      "notes": [
+        {
+          "text": "«Sito archeologico (cantiere) a cui appartiene il record.» Uso: Obbligatorio. Si sceglie dalla tendina dei siti registrati nella scheda Sito; se nella configurazione è impostato un sito di lavoro la scheda si apre già filtrata su quello. Filtra i dati della Dashboard Cantiere e dei suoi export PDF/CSV. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "nome": {
+      "cidoc_direct": true,
+      "cidoc": "crm:E22_Human-Made_Object",
+      "is_id": true,
+      "notes": [
+        {
+          "text": "«Denominazione dell'attrezzatura.» Uso: Obbligatorio. Tendina modificabile senza elenco: si scrive a mano. Usato nell'avviso di manutenzione scaduta e negli export della Dashboard. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): an instrument of the study.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "entity_uuid": {
+      "cidoc_direct": true,
+      "is_passthrough": true,
+      "notes": [
+        {
+          "text": "«Identificativo universale (UUID) del record, stabile fra database diversi.» Uso: Compilato dal plugin; serve alla sincronizzazione e allo scambio con StratiGraph/s3dgraphy. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the identity.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "codice_inventario": {
+      "node_type": "PropertyNode",
+      "property_name": "inventory_number",
+      "notes": [
+        {
+          "text": "«Codice d'inventario assegnato all'attrezzatura.» Uso: Insieme al sito forma la chiave univoca della scheda. Compare negli elenchi PDF/CSV della Dashboard Cantiere. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): its inventory number.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "categoria": {
+      "node_type": "PropertyNode",
+      "property_name": "type",
+      "source_list": {
+        "code": "14.4",
+        "name": "Categoria",
+        "open": true
+      },
+      "notes": [
+        {
+          "text": "«Classe di appartenenza dell'attrezzatura.» Uso: Si sceglie dalla tendina del thesaurus o si scrive a mano. Compare negli elenchi PDF/CSV della Dashboard Cantiere. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): its kind.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "proprieta": {
+      "node_type": "PropertyNode",
+      "property_name": "legal_status",
+      "source_list": {
+        "code": "14.6",
+        "name": "Proprietà",
+        "open": true
+      },
+      "notes": [
+        {
+          "text": "«Titolo con cui l'attrezzatura è disponibile (di proprietà, a noleggio, in comodato, in prestito).» Uso: Si sceglie dalla tendina del thesaurus o si scrive a mano. Esportato nel CSV della Dashboard Cantiere. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): owned, hired, on loan.",
+          "status": "to_validate",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "assegnato_a": {
+      "row_link": {
+        "table": "personale_table",
+        "mapping": "pyarchinit_personale_mapping",
+        "target_column": "id_personale",
+        "match": {
+          "sito": "sito"
+        },
+        "cidoc": "crm:P49_has_former_or_current_keeper"
+      },
+      "notes": [
+        {
+          "text": "«Persona del cantiere a cui l'attrezzatura è affidata.» Uso: Si scrive il numero identificativo della persona (id della scheda Personale): la tendina non ha elenco e accetta solo numeri. Vuoto se non assegnata. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the keeper.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "note": {
+      "node_type": "PropertyNode",
+      "property_name": "observations",
+      "notes": [
+        {
+          "text": "«Annotazioni libere sul record.» Uso: Testo libero; ricercabile con la funzione Cerca. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    }
+  },
+  "study_link": {
+    "cidoc": "crm:P16_used_specific_object"
+  },
+  "_validated_against": {
+    "s3dgraphy": "1.6.0.dev251",
+    "schema_version": "1.10",
+    "node_datamodel": "1.6.107",
+    "connections_datamodel": "1.6.94",
+    "on": "2026-12-29"
+  },
+  "excluded_columns": {
+    "id_attrezzatura": {
+      "notes": [
+        {
+          "text": "«Identificativo interno del record, assegnato automaticamente dal database.» Uso: Non si compila; serve ai collegamenti interni. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): Campo di sistema: resta nel database.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "marca": {
+      "notes": [
+        {
+          "text": "«Casa produttrice.» Uso: Testo libero; compare negli elenchi della Dashboard. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the maker: a production (E12) by an actor (E39); not decided.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "modello": {
+      "notes": [
+        {
+          "text": "«Modello dell'attrezzatura.» Uso: Testo libero; compare negli elenchi della Dashboard. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the model: no quale.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "numero_serie": {
+      "notes": [
+        {
+          "text": "«Numero di serie del produttore.» Uso: Testo libero, per l'identificazione univoca dello strumento. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a second identifier: no quale beside inventory_number.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "data_acquisto": {
+      "notes": [
+        {
+          "text": "«Data di acquisto dell'attrezzatura.» Uso: Riferimento amministrativo. Si sceglie dal calendario; se non si imposta resta la data predefinita 01/01/2000, che viene salvata così. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the purchase or the hire: an E96 Purchase of its own, as the expenses of budget_table?",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "costo_acquisto": {
+      "notes": [
+        {
+          "text": "«Prezzo di acquisto.» Uso: Si scrive il numero col punto decimale (un valore non numerico viene scartato). (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the purchase or the hire: an E96 Purchase of its own, as the expenses of budget_table?",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "costo_noleggio_giorno": {
+      "notes": [
+        {
+          "text": "«Costo giornaliero di noleggio (o costo d'uso giornaliero).» Uso: Si scrive il numero col punto decimale. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the purchase or the hire: an E96 Purchase of its own, as the expenses of budget_table?",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "stato": {
+      "source_list": {
+        "code": "14.5",
+        "name": "Stato"
+      },
+      "notes": [
+        {
+          "text": "«Condizione operativa attuale dell'attrezzatura.» Uso: Si sceglie dalla tendina del thesaurus. La Dashboard Cantiere conta le attrezzature «In uso» e «In manutenzione» e, nel PDF, colora lo stato; quelle dismesse non generano l'avviso di manutenzione scaduta. Anche «Fuori servizio» conta come dismessa (fino alla 5.27.5 dava l'avviso). (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the management of the equipment: it stays in the database.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "data_ultima_manutenzione": {
+      "notes": [
+        {
+          "text": "«Data dell'ultima manutenzione o verifica eseguita.» Uso: Da aggiornare dopo ogni intervento. Si sceglie dal calendario; se non si imposta resta la data predefinita 01/01/2000, che viene salvata così. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the management of the equipment: it stays in the database.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "data_prossima_manutenzione": {
+      "notes": [
+        {
+          "text": "«Data prevista per la prossima manutenzione.» Uso: Se la data è oggi o passata, aprendo il record la scheda mostra un avviso; la Dashboard Cantiere segnala in rosso il numero di manutenzioni scadute (escluse le attrezzature dismesse). Si sceglie dal calendario; se non si imposta resta la data predefinita 01/01/2000, che viene salvata così. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the management of the equipment: it stays in the database.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    }
+  }
+}

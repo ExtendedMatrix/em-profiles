@@ -1,0 +1,815 @@
+{
+  "name": "pyArchInit faunal remains (draft)",
+  "description": "DRAFT, not decided (MICRO-PYA2). fauna_table → crm:E20_Biological_Object, the faunal remains of a unit; no EM type.",
+  "version": "1.6.13",
+  "table_settings": {
+    "format_type": "sqlite",
+    "table_name": "fauna_table",
+    "reader": "records",
+    "record_id": "fauna::{sito:slug}::{id_fauna}",
+    "name_compose": {
+      "parts": [
+        {
+          "text": "Fauna"
+        },
+        {
+          "column": "us"
+        }
+      ],
+      "separator": " "
+    }
+  },
+  "column_mappings": {
+    "sito": {
+      "is_filter": true,
+      "filter_required": true,
+      "display_name": "Site",
+      "notes": [
+        {
+          "text": "«Sito archeologico di provenienza dei resti.» Uso: Campo obbligatorio. Si sceglie dalla tendina dei siti oppure si compila da solo scegliendo una US in «Seleziona US»; cambiando sito si aggiornano le tendine di area e US. Usato nella ricerca, nel filtro «Visualizza tutti» (sito su cui è impostato il plugin), nelle statistiche e nella scheda PDF. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "id_fauna": {
+      "cidoc_direct": true,
+      "cidoc": "crm:E20_Biological_Object",
+      "is_id": true,
+      "notes": [
+        {
+          "text": "«Identificativo interno del record, assegnato automaticamente dal database.» Uso: Non si compila (casella in sola lettura); serve ai collegamenti interni. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the remains of one unit are many bones: E20 says one object, E78 Curated Holding a collection. Which?",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "entity_uuid": {
+      "cidoc_direct": true,
+      "is_passthrough": true,
+      "notes": [
+        {
+          "text": "«Identificativo universale (UUID) del record, stabile fra database diversi.» Uso: Compilato dal plugin; serve alla sincronizzazione e allo scambio con StratiGraph/s3dgraphy. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the identity.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "area": {
+      "is_filter": true,
+      "display_name": "Area",
+      "notes": [
+        {
+          "text": "«Area di scavo di provenienza.» Uso: Tendina con le aree del sito; si compila da sola scegliendo una US. Usata nella ricerca, nelle statistiche per area e nella scheda PDF. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): read to find the unit (sito, area, us): the place is said by the unit.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "us": {
+      "row_link": {
+        "table": "us_table",
+        "mapping": "pyarchinit_us_mapping",
+        "target_column": "us",
+        "match": {
+          "sito": "sito",
+          "area": "area"
+        },
+        "cidoc": "crm:P46i_forms_part_of"
+      },
+      "notes": [
+        {
+          "text": "«Unità stratigrafica da cui provengono i resti faunistici.» Uso: Si compila da sola scegliendo la US in «Seleziona US» (elenco «sito - area - US» dalle schede US) o si scrive a mano. Usata nella ricerca, nelle statistiche per US e nella scheda PDF. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): part of its unit.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "contesto": {
+      "node_type": "PropertyNode",
+      "property_name": "type",
+      "source_list": {
+        "code": "13.1",
+        "name": "Contesto",
+        "open": true
+      },
+      "notes": [
+        {
+          "text": "«Tipo di contesto da cui provengono i resti.» Uso: Tendina modificabile: si sceglie una voce del thesaurus o si scrive un valore nuovo. Usato nella ricerca e nell'ordinamento; nelle statistiche i record sono contati per contesto. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the kind of context.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "stato_conservazione": {
+      "node_type": "PropertyNode",
+      "property_name": "conservation_state",
+      "source_list": {
+        "code": "13.6",
+        "name": "Stato Conservazione",
+        "open": true
+      },
+      "notes": [
+        {
+          "text": "«Condizioni generali di conservazione dei resti.» Uso: Tendina modificabile: si sceglie una voce del thesaurus o si scrive un valore nuovo. Usato nella ricerca; contato nelle statistiche. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the state of conservation.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "interpretazione": {
+      "node_type": "PropertyNode",
+      "property_name": "definition",
+      "notes": [
+        {
+          "text": "«Interpretazione dell'insieme faunistico (scarto di macellazione, pasto, deposizione rituale…).» Uso: Testo libero; compare nella scheda PDF. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the interpretation of the whole.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "osservazioni": {
+      "node_type": "PropertyNode",
+      "property_name": "observations",
+      "notes": [
+        {
+          "text": "«Note libere dell'archeozoologo.» Uso: Testo libero; compare nella scheda PDF. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): free notes.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "metodologia_recupero": {
+      "node_type": "PropertyNode",
+      "property_name": "methodology_used",
+      "source_list": {
+        "code": "13.2",
+        "name": "Metodologia Recupero",
+        "open": true
+      },
+      "notes": [
+        {
+          "text": "«Modalità con cui i resti sono stati recuperati sullo scavo.» Uso: Tendina modificabile: si sceglie una voce del thesaurus o si scrive un valore nuovo. Usata nella ricerca. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): how the remains were recovered.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    }
+  },
+  "_validated_against": {
+    "s3dgraphy": "1.6.0.dev251",
+    "schema_version": "1.10",
+    "node_datamodel": "1.6.107",
+    "connections_datamodel": "1.6.94",
+    "on": "2026-12-29"
+  },
+  "excluded_columns": {
+    "id_us": {
+      "notes": [
+        {
+          "text": "«Identificativo interno (id_us) della US a cui appartiene la scheda.» Uso: Compilato dal plugin quando si sceglie la US con «Seleziona US» (dalla 5.28.0; prima restava vuoto). Per i record vecchi lo ricostruisce l'aggiornamento del database dove sito + area + US indicano una sola US. È valido solo dentro questo database: fra database diversi vale us_uuid. Se il database ha una chiave esterna id_us con ON DELETE CASCADE non si compila, per non cancellare le schede fauna insieme alla US. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): Campo di sistema: resta nel database.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "saggio": {
+      "notes": [
+        {
+          "text": "«Saggio o trincea di provenienza.» Uso: Si compila da solo scegliendo la US (copiato dalla scheda US) o si scrive a mano. Usato nella ricerca e nelle statistiche. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a place the unit already says.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "datazione_us": {
+      "notes": [
+        {
+          "text": "«Inquadramento cronologico della US.» Uso: Copiato dal campo datazione della scheda US quando si sceglie la US; modificabile a mano. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the unit says it.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "responsabile_scheda": {
+      "notes": [
+        {
+          "text": "«Nome di chi ha compilato la scheda (archeozoologo).» Uso: Testo libero; compare nella scheda PDF. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the author of the sheet: a CIDOC entity is in no EM activity.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "data_compilazione": {
+      "notes": [
+        {
+          "text": "«Data di compilazione della scheda.» Uso: Si sceglie dal calendario; per una scheda nuova propone la data di oggi. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): see responsabile_scheda.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "documentazione_fotografica": {
+      "notes": [
+        {
+          "text": "«Riferimenti alle foto dei resti (nomi dei file o numeri di negativo/scatto).» Uso: Testo libero; più riferimenti separati da punto e virgola. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): documents: P70i from the CIDOC entity.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "descrizione_contesto": {
+      "notes": [
+        {
+          "text": "«Descrizione del deposito in cui giacevano i resti (matrice, inclusi, rapporti).» Uso: Testo libero. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a characteristic of the faunal remains with no quale.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "resti_connessione_anatomica": {
+      "source_list": {
+        "code": "13.10",
+        "name": "Connessione Anatomica",
+        "open": true
+      },
+      "notes": [
+        {
+          "text": "«Indica se i resti sono stati trovati in connessione anatomica (articolati) o sparsi.» Uso: Tendina modificabile: si sceglie una voce del thesaurus o si scrive un valore nuovo. Usato nella ricerca; contato nelle statistiche. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a characteristic of the faunal remains with no quale.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "tipologia_accumulo": {
+      "source_list": {
+        "code": "13.3",
+        "name": "Tipologia Accumulo",
+        "open": true
+      },
+      "notes": [
+        {
+          "text": "«Origine dell'accumulo dei resti: dovuto all'uomo, a cause naturali o misto.» Uso: Tendina modificabile: si sceglie una voce del thesaurus o si scrive un valore nuovo. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a characteristic of the faunal remains with no quale.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "deposizione": {
+      "source_list": {
+        "code": "13.4",
+        "name": "Deposizione",
+        "open": true
+      },
+      "notes": [
+        {
+          "text": "«Modalità di deposizione: primaria (in posto), secondaria o rimaneggiata.» Uso: Tendina modificabile: si sceglie una voce del thesaurus o si scrive un valore nuovo. Usata nella ricerca. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a characteristic of the faunal remains with no quale.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "numero_stimato_resti": {
+      "source_list": {
+        "code": "13.16",
+        "name": "Numero Stimato Resti",
+        "open": true
+      },
+      "notes": [
+        {
+          "text": "«Stima del numero di resti (frammenti) presenti nell'insieme, anche per classi.» Uso: Tendina modificabile: si sceglie una voce del thesaurus o si scrive un valore nuovo. Salvato come testo, quindi ammette sia un numero sia una classe. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a characteristic of the faunal remains with no quale.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "numero_minimo_individui": {
+      "notes": [
+        {
+          "text": "«Numero minimo di individui (NMI) rappresentati dai resti.» Uso: Si imposta con le frecce o scrivendo il numero (0–9999). Usato nell'ordinamento e nelle statistiche (NMI totale e medio per sito, area, saggio, US). (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a characteristic of the faunal remains with no quale.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "specie": {
+      "notes": [
+        {
+          "text": "«Specie identificata: campo della versione precedente della scheda, sostituito dalla tabellina «Specie e Parti Scheletriche (PSI)».» Uso: Non più compilato (la scheda lo salva vuoto); le statistiche lo leggono solo per i record vecchi in cui la tabellina è vuota. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a characteristic of the faunal remains with no quale.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "parti_scheletriche": {
+      "notes": [
+        {
+          "text": "«Parti scheletriche presenti: campo della versione precedente della scheda, sostituito dalla tabellina «Specie e Parti Scheletriche (PSI)».» Uso: Non più compilato (la scheda lo salva vuoto); le statistiche lo leggono solo per i record vecchi in cui la tabellina è vuota. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a characteristic of the faunal remains with no quale.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "specie_psi": {
+      "source_list": {
+        "code": "13.11",
+        "name": "Specie",
+        "open": true
+      },
+      "notes": [
+        {
+          "text": "«Tabellina con una riga per ogni combinazione di specie e parte scheletrica identificata (PSI = parti scheletriche identificate). Colonne: Specie; PSI (Parti Scheletriche).» Uso: Si aggiungono e tolgono righe con «+ Aggiungi Riga» / «- Rimuovi Riga»; in ogni cella una tendina dal thesaurus (anche modificabile). Le statistiche ne ricavano l'elenco delle specie e delle parti scheletriche; compare nella scheda PDF. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a characteristic of the faunal remains with no quale.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "misure_ossa": {
+      "source_list": {
+        "code": "13.13",
+        "name": "Elemento Anatomico"
+      },
+      "notes": [
+        {
+          "text": "«Tabellina delle misure osteometriche (in mm, secondo von den Driesch). Colonne: Elemento Anatomico; Specie; GL (lunghezza massima); GB (larghezza massima); Bp (larghezza prossimale); Bd (larghezza distale).» Uso: Si aggiungono e tolgono righe con i pulsanti; elemento e specie da tendina del thesaurus, misure scritte a mano. Le statistiche calcolano dalle misure valori riassuntivi; compare nella scheda PDF. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a characteristic of the faunal remains with no quale.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "stato_frammentazione": {
+      "source_list": {
+        "code": "13.5",
+        "name": "Stato Frammentazione",
+        "open": true
+      },
+      "notes": [
+        {
+          "text": "«Grado di frammentazione dei resti.» Uso: Tendina modificabile: si sceglie una voce del thesaurus o si scrive un valore nuovo. Usato nella ricerca; contato nelle statistiche. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a characteristic of the faunal remains with no quale.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "tracce_combustione": {
+      "source_list": {
+        "code": "13.8",
+        "name": "Tracce Combustione",
+        "open": true
+      },
+      "notes": [
+        {
+          "text": "«Presenza e diffusione di tracce di fuoco sui resti.» Uso: Tendina modificabile: si sceglie una voce del thesaurus o si scrive un valore nuovo. Contato nelle statistiche. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a characteristic of the faunal remains with no quale.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "combustione_altri_materiali_us": {
+      "notes": [
+        {
+          "text": "«Indica se nella stessa US anche altri materiali (ceramica, carboni, pietre) mostrano tracce di combustione.» Uso: Casella da spuntare; aiuta a distinguere un incendio del deposito dalla cottura o dallo smaltimento dei resti nel fuoco. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a characteristic of the faunal remains with no quale.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "tipo_combustione": {
+      "source_list": {
+        "code": "13.9",
+        "name": "Tipo Combustione",
+        "open": true
+      },
+      "notes": [
+        {
+          "text": "«Tipo di alterazione da fuoco: carbonizzazione (resti neri), calcinazione (resti bianchi), parziale.» Uso: Tendina modificabile: si sceglie una voce del thesaurus o si scrive un valore nuovo. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a characteristic of the faunal remains with no quale.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "segni_tafonomici_evidenti": {
+      "source_list": {
+        "code": "13.14",
+        "name": "Segni Tafonomici",
+        "open": true
+      },
+      "notes": [
+        {
+          "text": "«Presenza di segni tafonomici visibili sulle superfici (macellazione, rosicchiature, radici, calpestio, agenti atmosferici).» Uso: Tendina modificabile: si sceglie una voce del thesaurus o si scrive un valore nuovo. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a characteristic of the faunal remains with no quale.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "caratterizzazione_segni_tafonomici": {
+      "source_list": {
+        "code": "13.15",
+        "name": "Caratterizzazione Tafonomica",
+        "open": true
+      },
+      "notes": [
+        {
+          "text": "«Descrizione dei segni tafonomici osservati e del loro agente.» Uso: Tendina modificabile: si sceglie una voce del thesaurus o si scrive un valore nuovo. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a characteristic of the faunal remains with no quale.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "alterazioni_morfologiche": {
+      "notes": [
+        {
+          "text": "«Alterazioni della forma dell'osso (patologie, deformazioni, erosioni, concrezioni).» Uso: Testo libero. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a characteristic of the faunal remains with no quale.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "note_terreno_giacitura": {
+      "notes": [
+        {
+          "text": "«Osservazioni sul terreno e sulla giacitura dei resti al momento del rinvenimento.» Uso: Testo libero. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a characteristic of the faunal remains with no quale.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "campionature_effettuate": {
+      "notes": [
+        {
+          "text": "«Campioni prelevati dai resti (per datazione, isotopi, DNA antico…).» Uso: Testo libero; utile per collegarsi a mano alla scheda campioni. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): samples, in words: campioni_table has them by number.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "affidabilita_stratigrafica": {
+      "source_list": {
+        "code": "13.7",
+        "name": "Affidabilità Stratigrafica",
+        "open": true
+      },
+      "notes": [
+        {
+          "text": "«Grado di affidabilità dell'associazione fra resti e US (rischio di intrusioni o residualità).» Uso: Tendina modificabile: si sceglie una voce del thesaurus o si scrive un valore nuovo. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a characteristic of the faunal remains with no quale.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "classi_reperti_associazione": {
+      "notes": [
+        {
+          "text": "«Altre classi di reperti trovate insieme ai resti faunistici nella stessa US.» Uso: Testo libero. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a characteristic of the faunal remains with no quale.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "us_uuid": {
+      "notes": [
+        {
+          "text": "«Identificativo universale (entity_uuid) della US a cui appartiene la scheda, stabile fra database diversi e nella stanza StratiGraph.» Uso: Compilato dal plugin con «Seleziona US» insieme a id_us (dalla 5.28.0). Per i record vecchi lo ricostruisce l'aggiornamento del database, dalla US indicata da id_us se ha ancora gli stessi sito/area/US, altrimenti dall'unica US che corrisponde. È il collegamento da preferire: poi id_us, poi sito/area/US. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): another way to find the unit.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    }
+  }
+}

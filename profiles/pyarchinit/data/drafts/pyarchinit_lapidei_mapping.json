@@ -1,0 +1,448 @@
+{
+  "name": "pyArchInit stone elements (draft)",
+  "description": "DRAFT, not decided (MICRO-PYA2). inventario_lapidei_table → SpecialFindUnit.",
+  "version": "1.6.13",
+  "table_settings": {
+    "format_type": "sqlite",
+    "table_name": "inventario_lapidei_table",
+    "reader": "records",
+    "record_id": "stone::{sito:slug}::{@name}"
+  },
+  "column_mappings": {
+    "sito": {
+      "is_filter": true,
+      "filter_required": true,
+      "display_name": "Site",
+      "notes": [
+        {
+          "text": "«Sito archeologico di provenienza dell'elemento lapideo.» Uso: Si sceglie dall'elenco dei siti; con il numero di scheda forma la chiave univoca. Filtra «Visualizza tutti» sul sito attivo e compare nella scheda PDF. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "scheda_numero": {
+      "node_type": "SpecialFindUnit",
+      "is_id": true,
+      "notes": [
+        {
+          "text": "«Numero progressivo della scheda del lapideo. Obbligatorio.» Uso: Si scrive a mano; deve essere univoco nel sito. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a find. A block still in its place would be part of a masonry unit: the table does not say it.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "oggetto": {
+      "node_type": "PropertyNode",
+      "property_name": "definition",
+      "source_list": {
+        "code": "5.3",
+        "name": "Oggetto",
+        "open": true
+      },
+      "notes": [
+        {
+          "text": "«Che cosa è l'elemento lapideo (base, capitello, soglia…).» Uso: Si sceglie dalla tendina o si scrive; usato nelle ricerche e nella scheda PDF. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): what the element is.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "tipologia": {
+      "node_type": "PropertyNode",
+      "property_name": "type",
+      "source_list": {
+        "code": "5.1",
+        "name": "Tipologia",
+        "open": true
+      },
+      "notes": [
+        {
+          "text": "«Categoria funzionale dell'elemento (architettonico, epigrafico, scultoreo…).» Uso: Si sceglie dalla tendina o si scrive; usata nelle ricerche e nella scheda PDF. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): architectural, epigraphic, sculptural.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "materiale": {
+      "node_type": "PropertyNode",
+      "property_name": "material_type",
+      "source_list": {
+        "code": "5.2",
+        "name": "Materiale",
+        "open": true
+      },
+      "notes": [
+        {
+          "text": "«Litotipo dell'elemento.» Uso: Si sceglie dalla tendina o si scrive; usato nelle ricerche e nella scheda PDF. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the stone.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "spessore": {
+      "node_type": "PropertyNode",
+      "property_name": "thickness",
+      "unit": "m",
+      "notes": [
+        {
+          "text": "«Spessore dell'elemento.» Uso: Si scrive a mano in metri (la scheda indica «m»); compare nella scheda PDF del lapideo. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the values of the dictionary read as metres; the table does not say the unit.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "larghezza": {
+      "node_type": "PropertyNode",
+      "property_name": "width",
+      "unit": "m",
+      "notes": [
+        {
+          "text": "«Larghezza dell'elemento.» Uso: Si scrive a mano in metri (la scheda indica «m»); compare nella scheda PDF del lapideo. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the values of the dictionary read as metres; the table does not say the unit.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "lunghezza": {
+      "node_type": "PropertyNode",
+      "property_name": "length",
+      "unit": "m",
+      "notes": [
+        {
+          "text": "«Lunghezza dell'elemento.» Uso: Si scrive a mano in metri (la scheda indica «m»); compare nella scheda PDF del lapideo. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the values of the dictionary read as metres; the table does not say the unit.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "h": {
+      "node_type": "PropertyNode",
+      "property_name": "height",
+      "unit": "m",
+      "notes": [
+        {
+          "text": "«Altezza dell'elemento.» Uso: Si scrive a mano in metri (la scheda indica «m»); compare nella scheda PDF del lapideo. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the values of the dictionary read as metres; the table does not say the unit.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "descrizione": {
+      "node_type": "SpecialFindUnit",
+      "is_description": true,
+      "notes": [
+        {
+          "text": "«Descrizione dell'elemento lapideo: forma, parti conservate, modanature, iscrizioni.» Uso: Si scrive a mano; compare nella scheda PDF. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the description.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "lavorazione_e_stato_di_conservazione": {
+      "node_type": "PropertyNode",
+      "property_name": "tool_marks",
+      "notes": [
+        {
+          "text": "«Tecniche di lavorazione (strumenti, tracce) e stato di conservazione dell'elemento.» Uso: Si scrive a mano; compare nella scheda PDF. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): traces of working AND state of conservation in one text: two qualia, one cell.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "cronologia": {
+      "node_type": "PropertyNode",
+      "property_name": "period_attribution",
+      "notes": [
+        {
+          "text": "«Datazione proposta per l'elemento.» Uso: Si scrive a mano; compare nella scheda PDF. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a proposed date, in words.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "compilatore": {
+      "node_type": "AuthorNode",
+      "act_kind": "recording",
+      "notes": [
+        {
+          "text": "«Nome di chi ha compilato la scheda.» Uso: Si scrive a mano; compare nella scheda PDF. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the author of the recording act.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    }
+  },
+  "_validated_against": {
+    "s3dgraphy": "1.6.0.dev251",
+    "schema_version": "1.10",
+    "node_datamodel": "1.6.107",
+    "connections_datamodel": "1.6.94",
+    "on": "2026-12-29"
+  },
+  "excluded_columns": {
+    "id_invlap": {
+      "notes": [
+        {
+          "text": "«Identificativo interno del record, assegnato automaticamente dal database.» Uso: Non si compila; serve ai collegamenti interni. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): Campo di sistema: resta nel database.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "collocazione": {
+      "notes": [
+        {
+          "text": "«Luogo in cui l'elemento è attualmente collocato o conservato.» Uso: Si scrive a mano; compare nella scheda PDF. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): where the thing is kept today (a box, a store) is not where it was found: no quale and no edge says it in EM. Proposed: a place of deposit (CIDOC P55 has current location). It stays in the database.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "d_letto_posa": {
+      "notes": [
+        {
+          "text": "«Diametro del letto di posa (faccia inferiore) di un elemento circolare, es. base o rocchio di colonna.» Uso: Si scrive a mano in metri (la scheda indica «m»); compare nella scheda PDF del lapideo. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the diameter of the lower bed: no quale says of which face.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "d_letto_attesa": {
+      "notes": [
+        {
+          "text": "«Diametro del letto di attesa (faccia superiore) di un elemento circolare.» Uso: Si scrive a mano in metri (la scheda indica «m»); compare nella scheda PDF del lapideo. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the diameter of the upper bed: no quale says of which face.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "toro": {
+      "notes": [
+        {
+          "text": "«Altezza/spessore del toro (modanatura convessa) della base.» Uso: Si scrive a mano in metri (la scheda indica «m»); compare nella scheda PDF del lapideo. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a moulding of the base: no quale.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "confronti": {
+      "notes": [
+        {
+          "text": "«Confronti con elementi simili editi o conservati altrove.» Uso: Si scrive a mano; compare nella scheda PDF. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): comparisons: no quale.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "bibliografia": {
+      "notes": [
+        {
+          "text": "«Tabellina dei riferimenti bibliografici: autore, anno, titolo, pagina, figura.» Uso: Si aggiungono righe con i pulsanti +/−; compare nella scheda PDF. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): as rif_biblio of the finds.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "entity_uuid": {
+      "notes": [
+        {
+          "text": "«Identificativo universale (UUID) del record, stabile fra database diversi.» Uso: Compilato dal plugin; serve alla sincronizzazione e allo scambio con StratiGraph/s3dgraphy. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): Campo di sistema: resta nel database.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    }
+  },
+  "notes": [
+    {
+      "text": "The table names no unit: an element has no edge to the stratigraphy.",
+      "status": "missing",
+      "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+      "date": "2026-12-29",
+      "transient": false
+    }
+  ]
+}

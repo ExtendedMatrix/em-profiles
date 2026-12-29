@@ -1,4 +1,17 @@
 {
   "pyarchinit.package": "pyArchInit",
-  "pyarchinit.us_mapping": "Stratigraphic units (us_table)"
+  "pyarchinit.us_mapping": "Stratigraphic units (us_table)",
+  "pyarchinit.site_mapping": "Sites (site_table)",
+  "pyarchinit.periodizzazione_mapping": "Periods and phases (periodizzazione_table)",
+  "pyarchinit.struttura_mapping": "Structures (struttura_table)",
+  "pyarchinit.inventario_materiali_mapping": "Finds (inventario_materiali_table)",
+  "pyarchinit.campioni_mapping": "Samples (campioni_table)",
+  "pyarchinit.tma_mapping": "Bags (TMA) (tma_materiali_archeologici)",
+  "pyarchinit.tma_ripetibili_mapping": "Counts of the bags (TMA) (tma_materiali_ripetibili)",
+  "pyarchinit.documentazione_mapping": "Documents (documentazione_table)",
+  "pyarchinit.ut_mapping": "Topographic units (ut_table)",
+  "pyarchinit.personale_mapping": "Staff (personale_table)",
+  "pyarchinit.presenze_mapping": "Attendance (presenze_table)",
+  "pyarchinit.attrezzature_mapping": "Equipment (attrezzature_table)",
+  "pyarchinit.budget_mapping": "Expenses (budget_table)"
 }

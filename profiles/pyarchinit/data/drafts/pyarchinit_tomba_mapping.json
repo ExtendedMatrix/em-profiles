@@ -1,0 +1,687 @@
+{
+  "name": "pyArchInit burials (draft)",
+  "description": "DRAFT, not decided (MICRO-PYA2). tomba_table → crm:E25_Human-Made_Feature, part of the work of the same number; no EM type.",
+  "version": "1.6.13",
+  "table_settings": {
+    "format_type": "sqlite",
+    "table_name": "tomba_table",
+    "reader": "records",
+    "record_id": "burial::{sito:slug}::{nr_scheda_taf}",
+    "name_compose": {
+      "parts": [
+        {
+          "text": "Tomba"
+        },
+        {
+          "column": "nr_scheda_taf"
+        }
+      ],
+      "separator": " "
+    }
+  },
+  "column_mappings": {
+    "sito": {
+      "is_filter": true,
+      "filter_required": true,
+      "display_name": "Site",
+      "notes": [
+        {
+          "text": "«Sito a cui appartiene la sepoltura.» Uso: Obbligatorio. Si sceglie dalla tendina dei siti (già compilato se è impostato un sito di lavoro). Con il numero di scheda forma la chiave univoca. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "nr_scheda_taf": {
+      "cidoc_direct": true,
+      "cidoc": "crm:E25_Human-Made_Feature",
+      "is_id": true,
+      "notes": [
+        {
+          "text": "«Numero della scheda tomba all'interno del sito.» Uso: Obbligatorio e numerico; con un nuovo record la scheda propone il numero successivo all'ultimo. Con il sito identifica in modo univoco la tomba e compare nel PDF e nel layer GIS delle tombe. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the grave as a feature. The burial is also an EVENT (the rite, the deposition): is the sheet the thing, the event or both?",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "sigla_struttura": {
+      "is_filter": true,
+      "notes": [
+        {
+          "text": "«Sigla della struttura tombale a cui la sepoltura corrisponde.» Uso: Si sceglie dalla tendina delle sigle già usate nel sito. Con il numero di struttura collega la tomba alla scheda Struttura, agli individui e ai reperti del corredo. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): read to find the work.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "nr_struttura": {
+      "row_link": {
+        "table": "struttura_table",
+        "mapping": "pyarchinit_struttura_mapping",
+        "target_column": "numero_struttura",
+        "match": {
+          "sito": "sito",
+          "sigla_struttura": "sigla_struttura"
+        },
+        "cidoc": "crm:P46i_forms_part_of"
+      },
+      "notes": [
+        {
+          "text": "«Numero della struttura tombale collegata.» Uso: Si sceglie dalla tendina dei numeri delle strutture del sito con la sigla scelta (scheda Struttura). (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the work the grave is. Is it a part of it, or the work itself (one node)?",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "descrizione_taf": {
+      "cidoc_direct": true,
+      "is_description": true,
+      "notes": [
+        {
+          "text": "«Descrizione della sepoltura: fossa, copertura, posizione del defunto, rapporti con le US.» Uso: Testo libero. Entra nel PDF della scheda tomba. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the description.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "interpretazione_taf": {
+      "node_type": "PropertyNode",
+      "property_name": "definition",
+      "notes": [
+        {
+          "text": "«Interpretazione della sepoltura.» Uso: Testo libero. Entra nel PDF della scheda tomba. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the interpretation.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "stato_di_conservazione": {
+      "node_type": "PropertyNode",
+      "property_name": "conservation_state",
+      "source_list": {
+        "code": "7.2",
+        "name": "Stato di conservazione"
+      },
+      "notes": [
+        {
+          "text": "«Stato di conservazione della sepoltura.» Uso: Si sceglie dalla tendina del thesaurus. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the state of conservation.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "tipo_contenitore_resti": {
+      "node_type": "PropertyNode",
+      "property_name": "type",
+      "source_list": {
+        "code": "7.4",
+        "name": "Tipo tomba"
+      },
+      "notes": [
+        {
+          "text": "«Tipologia della tomba o del contenitore dei resti.» Uso: Si sceglie dalla tendina del thesaurus. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the type of grave.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    }
+  },
+  "_validated_against": {
+    "s3dgraphy": "1.6.0.dev251",
+    "schema_version": "1.10",
+    "node_datamodel": "1.6.107",
+    "connections_datamodel": "1.6.94",
+    "on": "2026-12-29"
+  },
+  "excluded_columns": {
+    "id_tomba": {
+      "notes": [
+        {
+          "text": "«Identificativo interno del record, assegnato automaticamente dal database.» Uso: Non si compila; serve ai collegamenti interni. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): Campo di sistema: resta nel database.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "area": {
+      "source_list": {
+        "code": "7.8",
+        "name": "Area",
+        "open": true
+      },
+      "notes": [
+        {
+          "text": "«Area di scavo in cui si trova la tomba.» Uso: Si sceglie dalla tendina del thesaurus delle aree o si scrive. Serve alla ricerca e ai collegamenti con le US. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a CIDOC entity has no edge to the place of an area; the work has it.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "nr_individuo": {
+      "notes": [
+        {
+          "text": "«Numero dell'individuo (o degli individui) deposto nella tomba.» Uso: Si sceglie dalla tendina degli individui registrati per quella struttura nella scheda Individui. Collega la tomba alla scheda antropologica. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the individuals: said from their own sheet.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "rito": {
+      "source_list": {
+        "code": "7.1",
+        "name": "Tipo rituale"
+      },
+      "notes": [
+        {
+          "text": "«Rito funerario (inumazione, cremazione…).» Uso: Si sceglie dalla tendina del thesaurus. Serve alla ricerca e al PDF della scheda. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a characteristic of the burial with no quale.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "segnacoli": {
+      "source_list": {
+        "code": "701.701",
+        "name": "Segnacoli / Canale libatorio"
+      },
+      "notes": [
+        {
+          "text": "«Presenza di segnacoli che indicavano la tomba in superficie.» Uso: Si sceglie dalla tendina (Sì/No) del thesaurus. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a characteristic of the burial with no quale.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "canale_libatorio_si_no": {
+      "source_list": {
+        "code": "701.701",
+        "name": "Segnacoli / Canale libatorio"
+      },
+      "notes": [
+        {
+          "text": "«Presenza di un canale libatorio per le offerte rituali.» Uso: Si sceglie dalla tendina (Sì/No) del thesaurus. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a characteristic of the burial with no quale.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "oggetti_rinvenuti_esterno": {
+      "notes": [
+        {
+          "text": "«Oggetti rinvenuti all'esterno della fossa, con il riferimento al numero di reperto (RA).» Uso: Si sceglie dalla tendina dei numeri di reperto della struttura (scheda Inventario materiali) o si scrive una descrizione. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): finds, with their inventory number in a text.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "copertura_tipo": {
+      "source_list": {
+        "code": "7.3",
+        "name": "Tipo copertura"
+      },
+      "notes": [
+        {
+          "text": "«Tipo di copertura della tomba.» Uso: Si sceglie dalla tendina del thesaurus. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a characteristic of the burial with no quale.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "tipo_deposizione": {
+      "source_list": {
+        "code": "7.6",
+        "name": "Tipo deposizione"
+      },
+      "notes": [
+        {
+          "text": "«Deposizione primaria o secondaria.» Uso: Si sceglie dalla tendina del thesaurus. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a characteristic of the burial with no quale.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "tipo_sepoltura": {
+      "source_list": {
+        "code": "7.7",
+        "name": "Tipo sepoltura",
+        "open": true
+      },
+      "notes": [
+        {
+          "text": "«Numero di individui deposti (singola, bisoma…).» Uso: Si sceglie dalla tendina del thesaurus o si scrive. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a characteristic of the burial with no quale.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "corredo_presenza": {
+      "source_list": {
+        "code": "702.702",
+        "name": "Presenza Corredo"
+      },
+      "notes": [
+        {
+          "text": "«Indica se la tomba ha un corredo.» Uso: Si sceglie dalla tendina (Sì/No) del thesaurus. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a characteristic of the burial with no quale.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "corredo_tipo": {
+      "notes": [
+        {
+          "text": "«Elenco degli oggetti del corredo.» Uso: Tabellina a cinque colonne: «ID Reperto» e «Materiale» (tendine dei reperti della struttura nella scheda Inventario materiali), «ID Indv.» (tendina degli individui della struttura), «Posizione del corredo», «Posizione nel corredo». Righe con «+» e «−». (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the grave goods: rows with the inventory number of each find; the edge from the find to the grave is to be decided.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "corredo_descrizione": {
+      "notes": [
+        {
+          "text": "«Descrizione del corredo e della sua disposizione.» Uso: Testo libero. Entra nel PDF della scheda tomba. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a characteristic of the burial with no quale.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "periodo_iniziale": {
+      "notes": [
+        {
+          "text": "«Periodo iniziale della sepoltura.» Uso: Si sceglie dalla tendina dei periodi del sito (scheda Periodizzazione). (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): an epoch: a CIDOC entity has no has_first_epoch. The work has its own.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "fase_iniziale": {
+      "notes": [
+        {
+          "text": "«Fase iniziale della sepoltura.» Uso: Si sceglie dalla tendina delle fasi del periodo iniziale (scheda Periodizzazione). (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): an epoch: a CIDOC entity has no has_first_epoch. The work has its own.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "periodo_finale": {
+      "notes": [
+        {
+          "text": "«Periodo finale della sepoltura.» Uso: Si sceglie dalla tendina dei periodi del sito (scheda Periodizzazione). (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): an epoch: a CIDOC entity has no has_first_epoch. The work has its own.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "fase_finale": {
+      "notes": [
+        {
+          "text": "«Fase finale della sepoltura.» Uso: Si sceglie dalla tendina delle fasi del periodo finale (scheda Periodizzazione). (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): an epoch: a CIDOC entity has no has_first_epoch. The work has its own.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "datazione_estesa": {
+      "notes": [
+        {
+          "text": "«Datazione in parole della sepoltura.» Uso: Compilata dal plugin con la datazione estesa del periodo/fase iniziale e, se c'è, di quello finale (forma «iniziale / finale»), presa dalla scheda Periodizzazione. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): an epoch: a CIDOC entity has no has_first_epoch. The work has its own.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "version_number": {
+      "notes": [
+        {
+          "text": "«Numero di versione del record.» Uso: Aumenta a ogni salvataggio; serve a riconoscere le modifiche concorrenti (avviso di conflitto di versione). (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): Campo di sistema: resta nel database.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "editing_by": {
+      "notes": [
+        {
+          "text": "«Chi sta modificando il record.» Uso: Blocco del record durante la modifica in lavoro multiutente; vuoto quando nessuno lo sta modificando. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): Campo di sistema: resta nel database.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "editing_since": {
+      "notes": [
+        {
+          "text": "«Da quando il record è in modifica.» Uso: Blocco del record durante la modifica in lavoro multiutente; vuoto quando nessuno lo sta modificando. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): Campo di sistema: resta nel database.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "last_modified_by": {
+      "notes": [
+        {
+          "text": "«Ultimo utente che ha modificato il record.» Uso: Compilati dal plugin al salvataggio. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): Campo di sistema: resta nel database.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "last_modified_timestamp": {
+      "notes": [
+        {
+          "text": "«Data e ora dell'ultima modifica.» Uso: Compilati dal plugin al salvataggio. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): Campo di sistema: resta nel database.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "audit_trail": {
+      "notes": [
+        {
+          "text": "«Registro delle modifiche del record.» Uso: Compilato dal plugin; storico delle variazioni. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): Campo di sistema: resta nel database.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "entity_uuid": {
+      "notes": [
+        {
+          "text": "«Identificativo universale (UUID) del record, stabile fra database diversi.» Uso: Compilato dal plugin; serve alla sincronizzazione e allo scambio con StratiGraph/s3dgraphy. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): Campo di sistema: resta nel database.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    }
+  }
+}

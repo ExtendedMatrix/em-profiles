@@ -15,8 +15,9 @@ def _json(path):
 def test_the_package_declares_the_mapping_as_a_database_one():
     prof = _json(PKG / "data" / "profile.json")
     assert prof["name"] == "pyarchinit" and prof["scope"] == "project"
-    (row,) = prof["mappings"]
-    assert row["kind"] == "pyarchinit" and (PKG / "data" / row["path"]).is_file()
+    declared = {row["path"] for row in prof["mappings"]}
+    assert all(row["kind"] == "pyarchinit" for row in prof["mappings"])
+    assert declared == {f"mappings/{p.name}" for p in MAPPING.parent.glob("*.json")}
     assert "Enzo Cocca" in prof["curators"][0]
 
 
@@ -41,7 +42,7 @@ def test_the_lists_are_cited_and_not_carried():
         import tomli as tomllib
     env = tomllib.loads((PKG / "em-extension.toml").read_text(encoding="utf-8"))
     cited = [v["scheme"] for v in env["requires"]["vocabularies"]]
-    assert cited and all(s.startswith("https://w3id.org/extendedmatrix/vocab/pyarchinit/us/")
+    assert cited and all(s.startswith("https://w3id.org/extendedmatrix/vocab/pyarchinit/")
                          for s in cited)
     assert not list(PKG.rglob("*.ttl"))
 
@@ -61,3 +62,59 @@ def test_installed_it_is_the_mapping_the_registry_opens(tmp_path, monkeypatch):
     install(str(PKG))
     found = mapping_registry.find_mapping_file("pyarchinit_us_mapping", "pyarchinit")
     assert str(tmp_path) in found and _json(found) == _json(MAPPING)
+
+
+# ── MICRO-PYA2 (E.D., 29 Dec 2026): the other tables ─────────────────────────
+
+OTHERS = sorted(p for p in MAPPING.parent.glob("*.json") if p != MAPPING)
+DRAFTS = sorted((PKG / "data" / "drafts").glob("*.json"))
+
+
+def test_the_other_tables_keep_the_contract():
+    from s3dgraphy.mappings import annotations, contract
+    from s3dgraphy.mappings.authoring import validate_mapping
+    assert len(OTHERS) == 13 and len(DRAFTS) == 5
+    for path in OTHERS + DRAFTS:
+        m = _json(path)
+        assert contract.validate_file(str(path))["ok"], path.name
+        assert validate_mapping(m)["ok"] and annotations.check_notes(m) == [], path.name
+        assert m["version"].startswith("1.6."), path.name
+        assert m["table_settings"]["reader"] == "records", path.name
+
+
+def test_every_column_has_the_note_of_enzo_and_a_state():
+    for path in OTHERS + DRAFTS:
+        m = _json(path)
+        assert not set(m["column_mappings"]) & set(m["excluded_columns"]), path.name
+        for name, col in {**m["column_mappings"], **m["excluded_columns"]}.items():
+            said = any("E. Cocca, 2026" in n["text"] for n in col["notes"])
+            assert said or name == "valuta", (path.name, name)      # a stated constant
+
+
+def test_a_draft_is_open_and_is_not_offered():
+    declared = json.dumps(_json(PKG / "data" / "profile.json")["mappings"])
+    for path in DRAFTS:
+        m = _json(path)
+        assert "DRAFT" in m["description"] and path.name not in declared
+        for name, col in m["column_mappings"].items():
+            assert name in ("sito", "area") or any(
+                n["status"] == "uncertain" for n in col["notes"]), (path.name, name)
+
+
+def test_no_personal_data_leaves_the_database():
+    m = _json(MAPPING.parent / "pyarchinit_personale_mapping.json")
+    assert set(m["column_mappings"]) == {"sito", "nome", "cognome", "entity_uuid"}
+    m = _json(MAPPING.parent / "pyarchinit_presenze_mapping.json")
+    assert "Malattia" in m["column_mappings"]["tipo_giornata"]["required"]["except"]
+    assert "costo_giornata" in m["excluded_columns"]
+
+
+def test_a_link_names_a_mapping_of_this_package():
+    names = {p.stem for p in MAPPING.parent.glob("*.json")}
+    for path in OTHERS + DRAFTS:
+        for name, col in _json(path)["column_mappings"].items():
+            link = col.get("row_link")
+            if link:
+                target = _json(MAPPING.parent / f"{link['mapping']}.json")
+                assert link["mapping"] in names, (path.name, name)
+                assert target["table_settings"]["table_name"] == link["table"], (path.name, name)

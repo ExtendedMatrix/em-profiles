@@ -4,29 +4,46 @@
   "iri": "https://w3id.org/extendedmatrix/profile/pyarchinit",
   "name": "pyarchinit",
   "prefix": "pyarchinit",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "lifecycle": "proposed",
   "scope": "project",
   "title": {
-    "it": "pyArchInit: le schede US in Extended Matrix",
-    "en": "pyArchInit: the SU sheets into Extended Matrix"
+    "it": "pyArchInit: le schede in Extended Matrix",
+    "en": "pyArchInit: the sheets into Extended Matrix"
   },
   "description": {
-    "en": "The table of the stratigraphic units of pyArchInit (us_table) read into an Extended Matrix graph, and written back from it. The package carries the MAPPING: for every column of the table, where it goes in the graph or why it stays in the database, with the description of the field by Enzo Cocca, the thesaurus list it is chosen from and the state of each decision (certain, uncertain, to validate, missing). The way back is not a second list: s3Dgraphy derives the columns it may rewrite from this file. The thesaurus lists are the SKOS modules pyarchinit-* of the EM vocabularies: the package points to them and does not carry them.",
-    "it": "La tabella delle unità stratigrafiche di pyArchInit (us_table) letta in un grafo di Extended Matrix, e riscritta a partire da esso. Il pacchetto porta la MAPPATURA: per ogni colonna della tabella, dove va nel grafo o perché resta nel database, con la descrizione del campo di Enzo Cocca, la lista del thesaurus da cui si sceglie e lo stato di ogni decisione (certa, incerta, da validare, mancante). Il ritorno non è una seconda lista: s3Dgraphy ricava da questo file le colonne che può riscrivere. Le liste del thesaurus sono i moduli SKOS pyarchinit-* dei vocabolari EM: il pacchetto li indica e non li contiene."
+    "en": "The tables of pyArchInit read into an Extended Matrix graph, and written back from it: the stratigraphic units (us_table) and, since 0.2.0, sites, periods, structures, finds, samples, bags, documents, topographic units and the management of the site. The package carries the MAPPINGS: for every column of each table, where it goes in the graph or why it stays in the database, with the description of the field by Enzo Cocca, the thesaurus list it is chosen from and the state of each decision (certain, uncertain, to validate, missing). The way back is not a second list: s3Dgraphy derives the columns it may rewrite from these files. The thesaurus lists are the SKOS modules pyarchinit-* of the EM vocabularies: the package points to them and does not carry them.",
+    "it": "Le tabelle di pyArchInit lette in un grafo di Extended Matrix, e riscritte a partire da esso: le unità stratigrafiche (us_table) e, dalla 0.2.0, siti, periodi, strutture, reperti, campioni, cassette, documenti, unità topografiche e gestione del cantiere. Il pacchetto porta le MAPPATURE: per ogni colonna di ogni tabella, dove va nel grafo o perché resta nel database, con la descrizione del campo di Enzo Cocca, la lista del thesaurus da cui si sceglie e lo stato di ogni decisione (certa, incerta, da validare, mancante). Il ritorno non è una seconda lista: s3Dgraphy ricava da questi file le colonne che può riscrivere. Le liste del thesaurus sono i moduli SKOS pyarchinit-* dei vocabolari EM: il pacchetto li indica e non li contiene."
   },
-  "languages": ["en", "it"],
+  "languages": [
+    "en",
+    "it"
+  ],
   "curators": [
     "Enzo Cocca (pyArchInit) — declared on 29 December 2026, to be confirmed",
     "Emanuel Demetrescu (CNR-ISPC) — ORCID 0000-0002-5065-7970, GitHub @zalmoxes-laran"
   ],
   "license": "CC-BY-4.0",
   "is_profile_of": [
-    { "iri": "https://w3id.org/extendedmatrix/spec/em-json/", "version": "1.1" },
-    { "iri": "https://w3id.org/extendedmatrix/core/", "version": "1.6" }
+    {
+      "iri": "https://w3id.org/extendedmatrix/spec/em-json/",
+      "version": "1.1"
+    },
+    {
+      "iri": "https://w3id.org/extendedmatrix/core/",
+      "version": "1.6"
+    }
   ],
-  "datamodel_checked": { "nodes": "1.6.107", "connections": "1.6.94", "qualia": "1.6.40" },
-  "requires": { "core": { "em": ">=1.6,<1.7" } },
+  "datamodel_checked": {
+    "nodes": "1.6.107",
+    "connections": "1.6.94",
+    "qualia": "1.6.40"
+  },
+  "requires": {
+    "core": {
+      "em": ">=1.6,<1.7"
+    }
+  },
   "mappings": [
     {
       "id": "pyarchinit:pyarchinit_us_mapping",
@@ -37,10 +54,148 @@
         "en": "pyArchInit · stratigraphic units (us_table)",
         "it": "pyArchInit · unità stratigrafiche (us_table)"
       }
+    },
+    {
+      "id": "pyarchinit:pyarchinit_site_mapping",
+      "path": "mappings/pyarchinit_site_mapping.json",
+      "kind": "pyarchinit",
+      "format": "sqlite",
+      "label": {
+        "en": "pyArchInit · sites (site_table)",
+        "it": "pyArchInit · siti (site_table)"
+      }
+    },
+    {
+      "id": "pyarchinit:pyarchinit_periodizzazione_mapping",
+      "path": "mappings/pyarchinit_periodizzazione_mapping.json",
+      "kind": "pyarchinit",
+      "format": "sqlite",
+      "label": {
+        "en": "pyArchInit · periods and phases (periodizzazione_table)",
+        "it": "pyArchInit · periodi e fasi (periodizzazione_table)"
+      }
+    },
+    {
+      "id": "pyarchinit:pyarchinit_struttura_mapping",
+      "path": "mappings/pyarchinit_struttura_mapping.json",
+      "kind": "pyarchinit",
+      "format": "sqlite",
+      "label": {
+        "en": "pyArchInit · structures (struttura_table)",
+        "it": "pyArchInit · strutture (struttura_table)"
+      }
+    },
+    {
+      "id": "pyarchinit:pyarchinit_inventario_materiali_mapping",
+      "path": "mappings/pyarchinit_inventario_materiali_mapping.json",
+      "kind": "pyarchinit",
+      "format": "sqlite",
+      "label": {
+        "en": "pyArchInit · finds (inventario_materiali_table)",
+        "it": "pyArchInit · reperti (inventario_materiali_table)"
+      }
+    },
+    {
+      "id": "pyarchinit:pyarchinit_campioni_mapping",
+      "path": "mappings/pyarchinit_campioni_mapping.json",
+      "kind": "pyarchinit",
+      "format": "sqlite",
+      "label": {
+        "en": "pyArchInit · samples (campioni_table)",
+        "it": "pyArchInit · campioni (campioni_table)"
+      }
+    },
+    {
+      "id": "pyarchinit:pyarchinit_tma_mapping",
+      "path": "mappings/pyarchinit_tma_mapping.json",
+      "kind": "pyarchinit",
+      "format": "sqlite",
+      "label": {
+        "en": "pyArchInit · bags (TMA) (tma_materiali_archeologici)",
+        "it": "pyArchInit · cassette (TMA) (tma_materiali_archeologici)"
+      }
+    },
+    {
+      "id": "pyarchinit:pyarchinit_tma_ripetibili_mapping",
+      "path": "mappings/pyarchinit_tma_ripetibili_mapping.json",
+      "kind": "pyarchinit",
+      "format": "sqlite",
+      "label": {
+        "en": "pyArchInit · counts of the bags (TMA) (tma_materiali_ripetibili)",
+        "it": "pyArchInit · conteggi delle cassette (TMA) (tma_materiali_ripetibili)"
+      }
+    },
+    {
+      "id": "pyarchinit:pyarchinit_documentazione_mapping",
+      "path": "mappings/pyarchinit_documentazione_mapping.json",
+      "kind": "pyarchinit",
+      "format": "sqlite",
+      "label": {
+        "en": "pyArchInit · documents (documentazione_table)",
+        "it": "pyArchInit · documenti (documentazione_table)"
+      }
+    },
+    {
+      "id": "pyarchinit:pyarchinit_ut_mapping",
+      "path": "mappings/pyarchinit_ut_mapping.json",
+      "kind": "pyarchinit",
+      "format": "sqlite",
+      "label": {
+        "en": "pyArchInit · topographic units (ut_table)",
+        "it": "pyArchInit · unità topografiche (ut_table)"
+      }
+    },
+    {
+      "id": "pyarchinit:pyarchinit_personale_mapping",
+      "path": "mappings/pyarchinit_personale_mapping.json",
+      "kind": "pyarchinit",
+      "format": "sqlite",
+      "label": {
+        "en": "pyArchInit · staff (personale_table)",
+        "it": "pyArchInit · personale (personale_table)"
+      }
+    },
+    {
+      "id": "pyarchinit:pyarchinit_presenze_mapping",
+      "path": "mappings/pyarchinit_presenze_mapping.json",
+      "kind": "pyarchinit",
+      "format": "sqlite",
+      "label": {
+        "en": "pyArchInit · attendance (presenze_table)",
+        "it": "pyArchInit · presenze (presenze_table)"
+      }
+    },
+    {
+      "id": "pyarchinit:pyarchinit_attrezzature_mapping",
+      "path": "mappings/pyarchinit_attrezzature_mapping.json",
+      "kind": "pyarchinit",
+      "format": "sqlite",
+      "label": {
+        "en": "pyArchInit · equipment (attrezzature_table)",
+        "it": "pyArchInit · attrezzature (attrezzature_table)"
+      }
+    },
+    {
+      "id": "pyarchinit:pyarchinit_budget_mapping",
+      "path": "mappings/pyarchinit_budget_mapping.json",
+      "kind": "pyarchinit",
+      "format": "sqlite",
+      "label": {
+        "en": "pyArchInit · expenses (budget_table)",
+        "it": "pyArchInit · spese (budget_table)"
+      }
     }
   ],
   "visual_rules": {},
-  "i18n": { "it": "i18n/it.json", "en": "i18n/en.json" },
-  "help": { "it": "help/it/", "en": "help/en/" },
-  "examples": ["examples/scavo-archeologico.em.json"]
+  "i18n": {
+    "it": "i18n/it.json",
+    "en": "i18n/en.json"
+  },
+  "help": {
+    "it": "help/it/",
+    "en": "help/en/"
+  },
+  "examples": [
+    "examples/scavo-archeologico.em.json"
+  ]
 }

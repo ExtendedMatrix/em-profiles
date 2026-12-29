@@ -1,0 +1,512 @@
+{
+  "name": "pyArchInit sites",
+  "description": "site_table → the place of the site (LocationNodeGroup, level sito) in its administrative places, where the study took place: the nodes the sync makes (MICRO-PYA2, E.D. 29 Dec 2026).",
+  "version": "1.6.13",
+  "table_settings": {
+    "format_type": "sqlite",
+    "table_name": "site_table",
+    "reader": "records",
+    "record_id": "{sito:site}"
+  },
+  "column_mappings": {
+    "sito": {
+      "node_type": "LocationNodeGroup",
+      "location_kind": "toponym",
+      "place_level": "sito",
+      "is_id": true,
+      "notes": [
+        {
+          "text": "«Nome del sito o dell'intervento archeologico. È la chiave che lega tutte le altre schede (US, materiali, periodizzazione, strutture, tombe…).» Uso: Si scrive una volta alla creazione del sito e poi non si cambia (in modifica la tendina è bloccata). Deve essere unico nel database. Compare nella tendina «Sito» di tutte le altre schede, nei filtri, nei report PDF e nei layer GIS. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the place of the site, the node of the sync.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "entity_uuid": {
+      "node_type": "LocationNodeGroup",
+      "is_passthrough": true,
+      "notes": [
+        {
+          "text": "«Identificativo universale (UUID) del record, stabile fra database diversi.» Uso: Compilato dal plugin; serve alla sincronizzazione e allo scambio con StratiGraph/s3dgraphy. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the identity of the place (hdto.site_place_id).",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "descrizione": {
+      "node_type": "LocationNodeGroup",
+      "is_description": true,
+      "notes": [
+        {
+          "text": "«Descrizione generale del sito o dell'intervento: tipo di indagine, date, profondità raggiunta, esito, principali fasi riconosciute.» Uso: Testo libero. Entra nella scheda PDF del sito e nella relazione di scavo esportata dalla scheda. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the description of the site.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "nazione": {
+      "node_type": "LocationNodeGroup",
+      "location_kind": "toponym",
+      "place_level": "nazione",
+      "source_list": {
+        "code": "1.2",
+        "name": "Nazione",
+        "open": true
+      },
+      "notes": [
+        {
+          "text": "«Stato in cui si trova il sito.» Uso: Si sceglie dalla tendina (o si scrive). Dato anagrafico del sito, usato nelle intestazioni dei report e nello scambio dati. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): an administrative place, in the one above it (place_chain): the node of the sync.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "regione": {
+      "node_type": "LocationNodeGroup",
+      "location_kind": "toponym",
+      "place_level": "regione",
+      "source_list": {
+        "code": "1.3",
+        "name": "Regione"
+      },
+      "notes": [
+        {
+          "text": "«Regione amministrativa del sito.» Uso: Si sceglie dalla tendina; se il thesaurus è vuoto e la lingua è l'italiano la tendina propone le regioni italiane. Dato anagrafico del sito. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): an administrative place, in the one above it (place_chain): the node of the sync.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "provincia": {
+      "node_type": "LocationNodeGroup",
+      "location_kind": "toponym",
+      "place_level": "provincia",
+      "source_list": {
+        "code": "1.4",
+        "name": "Provincia"
+      },
+      "notes": [
+        {
+          "text": "«Provincia (o città metropolitana) del sito.» Uso: Si sceglie dalla tendina; se il thesaurus è vuoto e la lingua è l'italiano la tendina propone le province italiane. Dato anagrafico del sito. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): an administrative place, in the one above it (place_chain): the node of the sync.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "comune": {
+      "node_type": "LocationNodeGroup",
+      "location_kind": "toponym",
+      "place_level": "comune",
+      "source_list": {
+        "code": "1.5",
+        "name": "Comune",
+        "open": true
+      },
+      "notes": [
+        {
+          "text": "«Comune in cui ricade il sito.» Uso: Si sceglie dalla tendina o si scrive. Dato anagrafico del sito. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): an administrative place, in the one above it (place_chain): the node of the sync.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    }
+  },
+  "place_chain": [
+    "nazione",
+    "regione",
+    "provincia",
+    "comune"
+  ],
+  "study_link": {
+    "edge_type": "study_took_place_at"
+  },
+  "_validated_against": {
+    "s3dgraphy": "1.6.0.dev251",
+    "schema_version": "1.10",
+    "node_datamodel": "1.6.107",
+    "connections_datamodel": "1.6.94",
+    "on": "2026-12-29"
+  },
+  "excluded_columns": {
+    "id_sito": {
+      "notes": [
+        {
+          "text": "«Identificativo interno del record, assegnato automaticamente dal database.» Uso: Non si compila; serve ai collegamenti interni. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): Campo di sistema: resta nel database.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "definizione_sito": {
+      "source_list": {
+        "code": "1.1",
+        "name": "Definizione sito"
+      },
+      "notes": [
+        {
+          "text": "«Tipo di intervento o di sito (scavo stratigrafico, sondaggi, assistenza in corso d'opera…).» Uso: Si sceglie dalla tendina del thesaurus. Serve a classificare gli interventi e compare nella scheda PDF del sito. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the kind of intervention: the study says it (study_kind), with its own terms.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "find_check": {
+      "notes": [
+        {
+          "text": "«Indicatore interno di selezione del record (0 = non selezionato).» Uso: Il plugin lo mette a 0 alla creazione del sito; la scheda attuale non lo usa. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): Campo di sistema: resta nel database.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "sito_path": {
+      "notes": [
+        {
+          "text": "«Cartella del computer o della rete in cui si conserva la documentazione del sito (foto, rilievi, relazioni).» Uso: Si sceglie con il pulsante «…» (sfoglia) e si apre con il pulsante accanto, che mostra la cartella nel sistema operativo. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a folder of a computer.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "toponimo": {
+      "notes": [
+        {
+          "text": "«Toponimo o località del sito.» Uso: Colonna aggiunta dall'aggiornamento del database; conservata nel database, la scheda attuale non la usa. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a place below the comune, or another name of the site?",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "latitudine": {
+      "notes": [
+        {
+          "text": "«Latitudine del sito in gradi decimali.» Uso: Colonna aggiunta dall'aggiornamento del database; conservata nel database, la scheda attuale non la usa (la posizione del sito si disegna nei layer GIS del sito). (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the position of the site: absolute_position with its CRS (EPSG:4326), one value from two columns; the rule is missing.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "longitudine": {
+      "notes": [
+        {
+          "text": "«Longitudine del sito in gradi decimali.» Uso: Colonna aggiunta dall'aggiornamento del database; conservata nel database, la scheda attuale non la usa (la posizione del sito si disegna nei layer GIS del sito). (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): see latitudine.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "geom": {
+      "notes": [
+        {
+          "text": "«Geometria del sito in forma testuale.» Uso: Colonna aggiunta dall'aggiornamento del database; conservata nel database, la scheda attuale non la usa (le geometrie del sito stanno nei layer pyarchinit_siti e pyarchinit_siti_polygonal). (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the geometry as text: the footprint of the site comes from its GIS layer (us mapping, footprint_layers).",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "version_number": {
+      "notes": [
+        {
+          "text": "«Numero di versione del record.» Uso: Aumenta a ogni salvataggio; serve a riconoscere le modifiche concorrenti (avviso di conflitto di versione). (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): Campo di sistema: resta nel database.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "editing_by": {
+      "notes": [
+        {
+          "text": "«Chi sta modificando il record.» Uso: Blocco del record durante la modifica in lavoro multiutente; vuoto quando nessuno lo sta modificando. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): Campo di sistema: resta nel database.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "editing_since": {
+      "notes": [
+        {
+          "text": "«Da quando il record è in modifica.» Uso: Blocco del record durante la modifica in lavoro multiutente; vuoto quando nessuno lo sta modificando. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): Campo di sistema: resta nel database.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "last_modified_by": {
+      "notes": [
+        {
+          "text": "«Ultimo utente che ha modificato il record.» Uso: Compilati dal plugin al salvataggio. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): Campo di sistema: resta nel database.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "last_modified_timestamp": {
+      "notes": [
+        {
+          "text": "«Data e ora dell'ultima modifica.» Uso: Compilati dal plugin al salvataggio. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): Campo di sistema: resta nel database.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "audit_trail": {
+      "notes": [
+        {
+          "text": "«Registro delle modifiche del record.» Uso: Compilato dal plugin; storico delle variazioni. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): Campo di sistema: resta nel database.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "fotografo": {
+      "notes": [
+        {
+          "text": "«Autore predefinito delle foto e dei file multimediali del sito.» Uso: Si compila dalla finestra «Provenienza dei media…» della scheda Sito. Al primo invio a una stanza StratiGraph viene copiato come autore nei media del sito che non ne hanno uno. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the default author of the photographs: a fact of the media, not of the site.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "fotografo_orcid": {
+      "notes": [
+        {
+          "text": "«Codice ORCID del fotografo predefinito.» Uso: Facoltativo; si compila nella stessa finestra. Viene copiato nei media del sito insieme al fotografo, per il deposito StratiGraph. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): see fotografo.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "licenza": {
+      "notes": [
+        {
+          "text": "«Licenza d'uso predefinita per foto e file del sito.» Uso: Si sceglie nella finestra «Provenienza dei media…». I media senza licenza propria prendono questa; i media senza alcuna licenza non vengono depositati su StratiGraph. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the default licence of the photographs: a LicenseNode of each, when media_table is read.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    }
+  }
+}

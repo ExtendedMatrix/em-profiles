@@ -1,0 +1,1093 @@
+{
+  "name": "pyArchInit finds",
+  "description": "inventario_materiali_table → SpecialFindUnit with the light field sheet (the minimum fields of the ICCD RA sheet), part of its unit (MICRO-PYA2, E.D. 29 Dec 2026).",
+  "version": "1.6.13",
+  "table_settings": {
+    "format_type": "sqlite",
+    "table_name": "inventario_materiali_table",
+    "reader": "records",
+    "record_id": "find::{sito:slug}::{@name}",
+    "name_compose": {
+      "parts": [
+        {
+          "column": "numero_inventario"
+        },
+        {
+          "column": "sub_inv"
+        }
+      ],
+      "separator": ""
+    }
+  },
+  "column_mappings": {
+    "sito": {
+      "is_filter": true,
+      "filter_required": true,
+      "display_name": "Site",
+      "notes": [
+        {
+          "text": "«Nome del sito archeologico a cui appartiene il reperto.» Uso: Si sceglie dall'elenco dei siti; insieme a numero d'inventario e suffisso forma la chiave univoca del reperto. Filtra «Visualizza tutti» sul sito attivo e compare in tutte le stampe PDF. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "numero_inventario": {
+      "node_type": "SpecialFindUnit",
+      "is_id": true,
+      "notes": [
+        {
+          "text": "«Numero d'inventario (locale o provvisorio) del reperto. Campo obbligatorio.» Uso: Si digita a mano; deve essere univoco nel sito (con il suffisso). Collega il reperto ai media (foto e disegni), al layer GIS dei reperti e alle stampe (scheda reperto, elenco, etichette A5). (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the name of the find is its bare number, with the suffix when there is one.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "sub_inv": {
+      "is_filter": true,
+      "notes": [
+        {
+          "text": "«Suffisso facoltativo del numero d'inventario (es. a, b1, bis) per distinguere varianti con lo stesso numero.» Uso: Si scrive nella casellina a destra del numero d'inventario; fa parte della chiave univoca sito + numero inventario + suffisso. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the suffix is part of the name.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "node_uuid": {
+      "node_type": "SpecialFindUnit",
+      "is_passthrough": true,
+      "notes": [
+        {
+          "text": "«Identificativo (UUID v7) del nodo nel grafo stratigrafico.» Uso: Compilato dal plugin (migrazione o creazione); collega il record al grafo s3dgraphy/Extended Matrix. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the stable identity, as for the units.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "tipo_reperto": {
+      "node_type": "PropertyNode",
+      "property_name": "material_type",
+      "source_list": {
+        "code": "3.1",
+        "name": "Tipo reperto"
+      },
+      "notes": [
+        {
+          "text": "«Macro-categoria del reperto (ceramico, metallico, vitreo, lapideo…).» Uso: Si sceglie dalla tendina; usato nei filtri, nelle ricerche e nei grafici delle quantificazioni. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the material of the find.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "criterio_schedatura": {
+      "node_type": "PropertyNode",
+      "property_name": "type",
+      "source_list": {
+        "code": "3.2",
+        "name": "Classe materiale"
+      },
+      "notes": [
+        {
+          "text": "«Classe di materiale o di produzione del reperto (es. classe ceramica).» Uso: Si sceglie dalla tendina; è uno dei criteri principali delle quantificazioni (forme minime/massime, frammenti, peso) e compare nella scheda PDF. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the class of production is the type of the find. In the example database the column holds «Per classe» and «Per reperto singolo», which are not terms of list 3.2.",
+          "status": "to_validate",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "definizione": {
+      "node_type": "PropertyNode",
+      "property_name": "definition",
+      "source_list": {
+        "code": "3.3",
+        "name": "Definizione reperto",
+        "open": true
+      },
+      "notes": [
+        {
+          "text": "«Definizione dell'oggetto o della forma (es. olla, coppa, anfora).» Uso: Si sceglie dalla tendina o si scrive; usata nelle quantificazioni, nelle stampe (scheda, elenco, foto) e nelle ricerche. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the object, as in the field sheet.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "descrizione": {
+      "node_type": "SpecialFindUnit",
+      "is_description": true,
+      "notes": [
+        {
+          "text": "«Descrizione libera del reperto: forma, caratteristiche, decorazione, confronti.» Uso: Si scrive a mano; compare nella scheda PDF del reperto. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "area": {
+      "node_type": "LocationNodeGroup",
+      "location_kind": "study",
+      "place_level": "area",
+      "is_filter": true,
+      "source_list": {
+        "code": "3.11",
+        "name": "Area"
+      },
+      "notes": [
+        {
+          "text": "«Area di scavo in cui è stato rinvenuto il reperto.» Uso: Si sceglie dalla tendina; con sito e US collega il reperto alla scheda US e permette di proporre le strutture di quella US. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the same place as the units of that area.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "us": {
+      "row_link": {
+        "table": "us_table",
+        "mapping": "pyarchinit_us_mapping",
+        "target_column": "us",
+        "match": {
+          "sito": "sito",
+          "area": "area"
+        },
+        "edge_type": "is_part_of"
+      },
+      "notes": [
+        {
+          "text": "«Unità stratigrafica di provenienza del reperto.» Uso: Si scrive a mano; con sito e area collega il reperto alla scheda US (strutture proposte, quantificazioni per US, stampe). (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the find is part of its unit.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "stato_conservazione": {
+      "node_type": "PropertyNode",
+      "property_name": "conservation_state",
+      "notes": [
+        {
+          "text": "«Stato di conservazione del reperto.» Uso: Si sceglie dalla tendina; compare nelle stampe (scheda, elenco foto). (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the state of conservation of the field sheet.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "datazione_reperto": {
+      "node_type": "PropertyNode",
+      "property_name": "period_attribution",
+      "source_list": {
+        "code": "10.4",
+        "name": "Fascia cronologica",
+        "open": true
+      },
+      "notes": [
+        {
+          "text": "«Datazione o fascia cronologica attribuita al reperto.» Uso: Si sceglie dalla tendina delle fasce cronologiche o si scrive; compare nelle stampe ed è usata nelle ricerche. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a chronological band is an attribution to a period, not a date.",
+          "status": "to_validate",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "misurazioni": {
+      "node_type": "PropertyNode",
+      "cell_format": "measures",
+      "measures": {
+        "name": 0,
+        "unit": 1,
+        "value": 2,
+        "qualia": {
+          "Altezza": "height",
+          "Larghezza": "width",
+          "Lunghezza": "length",
+          "Spessore": "thickness",
+          "Profondità": "depth",
+          "Height": "height",
+          "Width": "width",
+          "Length": "length",
+          "Thickness": "thickness",
+          "Depth": "depth"
+        }
+      },
+      "source_list": {
+        "code": "3.5",
+        "name": "Tipo di misura"
+      },
+      "notes": [
+        {
+          "text": "«Tabellina delle misure del reperto: tipo di misura, unità di misura, valore.» Uso: Si aggiungono righe con i pulsanti +/−; le misure compaiono nella scheda PDF. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): each row of the table is a measure with its unit. A name with no quale here is counted and stays in the database; the diameter is the one of diametro_orlo.",
+          "status": "to_validate",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "rivestimento": {
+      "node_type": "PropertyNode",
+      "property_name": "surface_treatment",
+      "notes": [
+        {
+          "text": "«Tipo di rivestimento della superficie (vernice, ingobbio, vetrina…).» Uso: Si scrive a mano; compare nella scheda PDF. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the coating of the surface as its treatment.",
+          "status": "to_validate",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "diametro_orlo": {
+      "node_type": "PropertyNode",
+      "property_name": "diameter",
+      "unit": "cm",
+      "notes": [
+        {
+          "text": "«Diametro dell'orlo in centimetri.» Uso: Si scrive a mano; utile per lo studio delle forme e compare nella scheda PDF. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the diameter of the rim is written as the diameter of the find: no quale says of which part.",
+          "status": "to_validate",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "peso": {
+      "node_type": "PropertyNode",
+      "property_name": "weight",
+      "unit": "g",
+      "notes": [
+        {
+          "text": "«Peso del reperto (o del gruppo di frammenti) in grammi.» Uso: Si scrive a mano; usato nelle quantificazioni e nei grafici per peso. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the weight, in grams.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "n_reperto": {
+      "node_type": "PropertyNode",
+      "property_name": "alternative_label",
+      "notes": [
+        {
+          "text": "«Numero del reperto archeologico (RA).» Uso: Si scrive a mano; compare nelle stampe (elenco foto, etichette) e nelle ricerche. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the RA number is another name of the same find.",
+          "status": "to_validate",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "struttura": {
+      "node_type": "FunctionalUnitNodeGroup",
+      "separator": "/",
+      "notes": [
+        {
+          "text": "«Struttura a cui è riferibile il reperto.» Uso: La tendina propone le strutture registrate nella scheda US di sito/area/US indicati; si può anche scrivere. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the work, the same node the units name (SIGLA-NUMERO).",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "schedatore": {
+      "node_type": "AuthorNode",
+      "act_kind": "recording",
+      "act_date_column": "date_scheda",
+      "source_list": {
+        "code": "3.14",
+        "name": "Compilatore"
+      },
+      "notes": [
+        {
+          "text": "«Nome di chi ha compilato la scheda.» Uso: Si sceglie dalla tendina. Si salva alla creazione e a ogni modifica (fino alla 5.27.5 solo alla creazione). (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the author of the recording act, as for the units; date_scheda is the date of the act.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "date_scheda: «Data di compilazione della scheda.» Uso: Si sceglie dal calendario. Si salva alla creazione e a ogni modifica (fino alla 5.27.5 solo alla creazione). Una data vuota o scritta in un altro formato resta com'è finché non la si cambia; una data cambiata si salva come aaaa-mm-gg. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "quota_usm": {
+      "node_type": "PropertyNode",
+      "property_name": "elevation",
+      "notes": [
+        {
+          "text": "«Quota assoluta del punto di rinvenimento.» Uso: Conservato nel database; la scheda attuale non ha una casella per compilarlo (resta vuoto dai nuovi record). (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the elevation of the point of discovery.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "photo_id": {
+      "node_type": "DocumentNode",
+      "is_linked_entity": true,
+      "link_edge_type": "has_documentation",
+      "separator": ",",
+      "notes": [
+        {
+          "text": "«Nomi delle foto collegate al reperto (immagini il cui nome non inizia con «D_»).» Uso: Previsto come campo automatico (non si scrive): la casella è in sola lettura. Compare nelle stampe PDF (scheda, elenco foto). Nella versione attuale la scheda non lo ricarica né lo aggiorna: i valori presenti vengono da importazioni o script. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): each file name is a document of the find. The bytes go to the bucket; a photograph of media_table with the same name must become this same node (PYA3).",
+          "status": "to_validate",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "drawing_id": {
+      "node_type": "DocumentNode",
+      "is_linked_entity": true,
+      "link_edge_type": "has_documentation",
+      "separator": ",",
+      "notes": [
+        {
+          "text": "«Nomi dei disegni collegati al reperto (immagini il cui nome inizia con «D_»).» Uso: Previsto come campo automatico (non si scrive). Compare nelle stampe PDF. Nella versione attuale la scheda non lo ricarica né lo aggiorna: i valori presenti vengono da importazioni o script. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): as photo_id.",
+          "status": "to_validate",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    }
+  },
+  "_validated_against": {
+    "s3dgraphy": "1.6.0.dev251",
+    "schema_version": "1.10",
+    "node_datamodel": "1.6.107",
+    "connections_datamodel": "1.6.94",
+    "on": "2026-12-29"
+  },
+  "excluded_columns": {
+    "id_invmat": {
+      "notes": [
+        {
+          "text": "«Identificativo interno del record, assegnato automaticamente dal database.» Uso: Non si compila; serve ai collegamenti interni. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): Campo di sistema: resta nel database.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "lavato": {
+      "source_list": {
+        "code": "301.301",
+        "name": "Valori sì/no"
+      },
+      "notes": [
+        {
+          "text": "«Indica se il reperto è stato lavato.» Uso: Si sceglie Sì/No; serve alla gestione del lavoro in laboratorio e nei filtri. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): whether the find was washed: a treatment with no quale.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "nr_cassa": {
+      "notes": [
+        {
+          "text": "«Numero o sigla della cassa in cui è conservato il reperto.» Uso: Si scrive a mano; usato per l'elenco delle casse e per le stampe dei reperti. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): where the thing is kept today (a box, a store) is not where it was found: no quale and no edge says it in EM. Proposed: a place of deposit (CIDOC P55 has current location). It stays in the database.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "luogo_conservazione": {
+      "notes": [
+        {
+          "text": "«Luogo in cui il reperto è conservato (magazzino, museo, laboratorio).» Uso: Si scrive nella tendina modificabile; compare nelle stampe e nell'elenco casse. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): where the thing is kept today (a box, a store) is not where it was found: no quale and no edge says it in EM. Proposed: a place of deposit (CIDOC P55 has current location). It stays in the database.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "elementi_reperto": {
+      "source_list": {
+        "code": "3.4",
+        "name": "Elemento rinvenuto"
+      },
+      "notes": [
+        {
+          "text": "«Tabellina delle parti del reperto rinvenute: elemento, tipo di quantità, quantità.» Uso: Si aggiungono righe con i pulsanti +/−. Le righe con «frammento/frammenti» servono al calcolo automatico del totale frammenti (pulsante dedicato); i dati entrano nelle quantificazioni. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the parts found and how many of each: a count of the find itself: finds_count is of a bag. It stays in the database until a quale says it.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "rif_biblio": {
+      "notes": [
+        {
+          "text": "«Riferimenti bibliografici del reperto: autore, anno, titolo, pagina, figura.» Uso: Si aggiungono righe con i pulsanti +/−; compaiono nella scheda PDF. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): bibliography: DocumentNode with has_documentation; the cell is a table (author, year, title, page, figure), to be decided how to read.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "tecnologie": {
+      "source_list": {
+        "code": "3.7",
+        "name": "Tipo tecnologia"
+      },
+      "notes": [
+        {
+          "text": "«Tabellina delle tecniche di produzione e decorazione: tipo tecnologia, posizione, tipo di quantità, unità di misura, quantità.» Uso: Si aggiungono righe con i pulsanti +/−; compare nella scheda PDF. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): techniques of production and decoration, each with position and quantity: construction_technique or surface_treatment, by the term.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "forme_minime": {
+      "notes": [
+        {
+          "text": "«Numero minimo di individui (NMI) rappresentati dai frammenti.» Uso: Si scrive a mano; base delle quantificazioni e dei grafici per forme minime. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a count of the find itself: finds_count is of a bag. It stays in the database until a quale says it.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "forme_massime": {
+      "notes": [
+        {
+          "text": "«Numero massimo di individui rappresentati dai frammenti.» Uso: Si scrive a mano; usato nelle quantificazioni per forme massime. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a count of the find itself: finds_count is of a bag. It stays in the database until a quale says it.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "totale_frammenti": {
+      "notes": [
+        {
+          "text": "«Numero totale dei frammenti del reperto.» Uso: Si scrive a mano oppure si calcola dal pulsante che somma le quantità «frammento/frammenti» della tabellina Elementi reperto (per il record corrente o per tutti); usato nelle quantificazioni. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a count of the find itself: finds_count is of a bag. It stays in the database until a quale says it.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "corpo_ceramico": {
+      "notes": [
+        {
+          "text": "«Descrizione dell'impasto (corpo ceramico): depurazione, colore, inclusi.» Uso: Si scrive a mano; compare nella scheda PDF. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the fabric, in words: no quale; texture, color and inclusions would each take a part.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "tipo": {
+      "source_list": {
+        "code": "10.12",
+        "name": "Precisazione tipologica",
+        "open": true
+      },
+      "notes": [
+        {
+          "text": "«Precisazione tipologica del reperto (tipo, forma di riferimento).» Uso: Si sceglie dalla tendina o si scrive; usata nelle ricerche e nelle stampe. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the typological term (10.12); type already takes the class of production. Which of the two is the type of the find?",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "eve_orlo": {
+      "notes": [
+        {
+          "text": "«Estimated Vessel Equivalent dell'orlo: percentuale di circonferenza dell'orlo conservata.» Uso: Si scrive a mano (in %); usato nelle quantificazioni e nei grafici per EVE. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the estimated vessel equivalent: no quale.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "repertato": {
+      "source_list": {
+        "code": "301.301",
+        "name": "Valori sì/no"
+      },
+      "notes": [
+        {
+          "text": "«Indica se il reperto è stato repertato (isolato e numerato come reperto).» Uso: Si sceglie Sì/No; utile nei filtri. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): whether the find was singled out: no quale.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "diagnostico": {
+      "source_list": {
+        "code": "301.301",
+        "name": "Valori sì/no"
+      },
+      "notes": [
+        {
+          "text": "«Indica se il reperto è diagnostico (utile per datare o classificare).» Uso: Si sceglie Sì/No; utile nei filtri e nella selezione dei pezzi da studiare. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): whether the find is diagnostic: no quale.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "tipo_contenitore": {
+      "notes": [
+        {
+          "text": "«Tipo di contenitore in cui è conservato il reperto (cassa, busta, scatola…).» Uso: Si scrive nella tendina modificabile; compare nelle stampe e nell'elenco casse. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): where the thing is kept today (a box, a store) is not where it was found: no quale and no edge says it in EM. Proposed: a place of deposit (CIDOC P55 has current location). It stays in the database.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "years": {
+      "source_list": {
+        "code": "3.13",
+        "name": "Anno"
+      },
+      "notes": [
+        {
+          "text": "«Anno di scavo o di rinvenimento.» Uso: Si sceglie dalla tendina; usato nei filtri e nelle ricerche. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the year of the campaign: an excavation act of the find, as for the units, needs its director, whom the sheet does not name.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "punto_rinv": {
+      "notes": [
+        {
+          "text": "«Punto di rinvenimento del reperto (settore, quadrato, posizione nella US).» Uso: Si scrive a mano; viene mostrato nella scheda. Si salva alla creazione e a ogni modifica (fino alla 5.27.5 solo alla creazione). (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the position in words: the templates of the field sheets write a PropertyNode «position», which em_qualia_types.json does not declare. Proposed as a quale.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "negativo_photo": {
+      "notes": [
+        {
+          "text": "«Tabellina dei negativi fotografici: codice del rullino e numero del fotogramma.» Uso: Si aggiungono righe con i pulsanti +/−. Si salva alla creazione e a ogni modifica (fino alla 5.27.5 solo alla creazione). (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): roll and frame: a DocumentNode for each, to be decided.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "diapositiva": {
+      "notes": [
+        {
+          "text": "«Tabellina delle diapositive: codice e numero.» Uso: Si aggiungono righe con i pulsanti +/−. Si salva alla creazione e a ogni modifica (fino alla 5.27.5 solo alla creazione). (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): code and number: a DocumentNode for each, to be decided.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "weight": {
+      "notes": [
+        {
+          "text": "«Peso (campo aggiunto dall'aggiornamento del database, doppione di «peso»).» Uso: Conservato nel database; la scheda attuale non lo usa (il peso si registra in «peso»). (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a duplicate of peso (E. Cocca): peso travels.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "unita_misura_quota": {
+      "notes": [
+        {
+          "text": "«Unità di misura della quota (es. m s.l.m.).» Uso: Conservato nel database; la scheda attuale non ha una casella per compilarlo. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the unit of quota_usm: the elevation is in metres above sea level.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "version_number": {
+      "notes": [
+        {
+          "text": "«Numero di versione del record.» Uso: Aumenta a ogni salvataggio; serve a riconoscere le modifiche concorrenti (avviso di conflitto di versione). (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): Campo di sistema: resta nel database.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "editing_by": {
+      "notes": [
+        {
+          "text": "«Chi sta modificando il record.» Uso: Blocco del record durante la modifica in lavoro multiutente; vuoto quando nessuno lo sta modificando. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): Campo di sistema: resta nel database.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "editing_since": {
+      "notes": [
+        {
+          "text": "«Da quando il record è in modifica.» Uso: Blocco del record durante la modifica in lavoro multiutente; vuoto quando nessuno lo sta modificando. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): Campo di sistema: resta nel database.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "last_modified_by": {
+      "notes": [
+        {
+          "text": "«Ultimo utente che ha modificato il record.» Uso: Compilati dal plugin al salvataggio. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): Campo di sistema: resta nel database.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "last_modified_timestamp": {
+      "notes": [
+        {
+          "text": "«Data e ora dell'ultima modifica.» Uso: Compilati dal plugin al salvataggio. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): Campo di sistema: resta nel database.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "audit_trail": {
+      "notes": [
+        {
+          "text": "«Registro delle modifiche del record.» Uso: Compilato dal plugin; storico delle variazioni. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): Campo di sistema: resta nel database.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "entity_uuid": {
+      "notes": [
+        {
+          "text": "«Identificativo universale (UUID) del record, stabile fra database diversi.» Uso: Compilato dal plugin; serve alla sincronizzazione e allo scambio con StratiGraph/s3dgraphy. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): Campo di sistema: resta nel database.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    }
+  }
+}

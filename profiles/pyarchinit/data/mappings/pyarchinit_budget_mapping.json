@@ -1,0 +1,314 @@
+{
+  "name": "pyArchInit expenses",
+  "description": "budget_table → crm:E96_Purchase, an expense that was made, part of the study (P9), with its amount (P179, E97) and its currency (P180, E98). What was only planned has no class in CIDOC and stays in the database (MICRO-PYA2, E.D. 29 Dec 2026).",
+  "version": "1.6.13",
+  "table_settings": {
+    "format_type": "sqlite",
+    "table_name": "budget_table",
+    "reader": "records",
+    "record_id": "purchase::{sito:slug}::{id_budget}",
+    "name_compose": {
+      "parts": [
+        {
+          "first_of": [
+            "descrizione",
+            "categoria"
+          ]
+        }
+      ],
+      "separator": ""
+    }
+  },
+  "column_mappings": {
+    "sito": {
+      "is_filter": true,
+      "filter_required": true,
+      "display_name": "Site",
+      "notes": [
+        {
+          "text": "«Sito archeologico (cantiere) a cui appartiene il record.» Uso: Obbligatorio. Si sceglie dalla tendina dei siti registrati nella scheda Sito; se nella configurazione è impostato un sito di lavoro la scheda si apre già filtrata su quello. Filtra i dati della Dashboard Cantiere e dei suoi export PDF/CSV. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "id_budget": {
+      "cidoc_direct": true,
+      "cidoc": "crm:E96_Purchase",
+      "is_id": true,
+      "notes": [
+        {
+          "text": "«Identificativo interno del record, assegnato automaticamente dal database.» Uso: Non si compila; serve ai collegamenti interni. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): one purchase for each expense made.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "entity_uuid": {
+      "cidoc_direct": true,
+      "is_passthrough": true,
+      "notes": [
+        {
+          "text": "«Identificativo universale (UUID) del record, stabile fra database diversi.» Uso: Compilato dal plugin; serve alla sincronizzazione e allo scambio con StratiGraph/s3dgraphy. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the identity.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "descrizione": {
+      "is_attribute": true,
+      "property_name": "name",
+      "notes": [
+        {
+          "text": "«Descrizione della singola voce di spesa.» Uso: Testo libero; compare negli export della Dashboard Cantiere. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the name of the purchase.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "categoria": {
+      "node_type": "PropertyNode",
+      "property_name": "type",
+      "source_list": {
+        "code": "14.7",
+        "name": "Categoria",
+        "open": true
+      },
+      "notes": [
+        {
+          "text": "«Macro-categoria della spesa.» Uso: Si sceglie dalla tendina del thesaurus o si scrive a mano. I totali, i grafici a torta e lo scostamento per categoria (Analytics e Dashboard) raggruppano per questo valore: conviene usare sempre gli stessi termini. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the category of the expense.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "importo_effettivo": {
+      "is_linked_entity": true,
+      "is_own": true,
+      "required": true,
+      "cidoc": "crm:E97_Monetary_Amount",
+      "link_cidoc": "crm:P179_had_sales_price",
+      "notes": [
+        {
+          "text": "«Importo realmente speso per la voce.» Uso: Si aggiorna man mano che le spese vengono sostenute. Sommato nel totale effettivo; la Dashboard ne calcola la percentuale sul previsto (barra verde/gialla/rossa) e il grafico per categoria. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the amount spent, of this purchase only. A row with no amount spent makes no purchase.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "valuta": {
+      "is_linked_entity": true,
+      "constant": "EUR",
+      "cidoc": "crm:E98_Currency",
+      "link_from": "importo_effettivo",
+      "link_cidoc": "crm:P180_has_currency",
+      "notes": [
+        {
+          "text": "1.6.13 (MICRO-PYA2): the table has no currency: euro is the one the reports of the plugin print. A study in another currency changes this line.",
+          "status": "to_validate",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "data_spesa": {
+      "is_linked_entity": true,
+      "cidoc": "crm:E52_Time-Span",
+      "link_cidoc": "crm:P4_has_time-span",
+      "notes": [
+        {
+          "text": "«Data in cui la spesa è stata sostenuta.» Uso: Il grafico mensile della linguetta Analytics raggruppa gli importi per mese di questa data; esportata nel CSV della Dashboard. Si sceglie dal calendario; se non si imposta resta la data predefinita 01/01/2000, che viene salvata così. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the day of the expense.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "fornitore": {
+      "is_linked_entity": true,
+      "cidoc": "crm:E39_Actor",
+      "link_cidoc": "crm:P23_transferred_title_from",
+      "notes": [
+        {
+          "text": "«Ditta o persona che ha fornito il bene o il servizio.» Uso: Testo libero; esportato nel CSV della Dashboard Cantiere. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): who sold.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "numero_fattura": {
+      "is_linked_entity": true,
+      "is_own": true,
+      "node_type": "DocumentNode",
+      "link_cidoc": "crm:P70i_is_documented_in",
+      "notes": [
+        {
+          "text": "«Numero del documento di spesa (fattura, ricevuta).» Uso: Testo libero; esportato nel CSV della Dashboard Cantiere. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the invoice, a document of this purchase.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "note": {
+      "node_type": "PropertyNode",
+      "property_name": "observations",
+      "notes": [
+        {
+          "text": "«Annotazioni libere sul record.» Uso: Testo libero; ricercabile con la funzione Cerca. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    }
+  },
+  "study_link": {
+    "cidoc": "crm:P9_consists_of"
+  },
+  "_validated_against": {
+    "s3dgraphy": "1.6.0.dev251",
+    "schema_version": "1.10",
+    "node_datamodel": "1.6.107",
+    "connections_datamodel": "1.6.94",
+    "on": "2026-12-29"
+  },
+  "excluded_columns": {
+    "anno": {
+      "notes": [
+        {
+          "text": "«Anno (campagna) a cui si riferisce la voce di spesa.» Uso: Obbligatorio e numerico: si scrive nella tendina modificabile. La Dashboard Cantiere e il filtro della linguetta Analytics selezionano le voci per anno. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the year of the campaign: the day of the expense says when.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "importo_previsto": {
+      "notes": [
+        {
+          "text": "«Importo preventivato per la voce.» Uso: Si scrive il numero col punto decimale (un valore non numerico viene scartato). Sommato nel totale previsto di Analytics e Dashboard. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the amount PLANNED: CIDOC has no class for a planned expense. Candidate for a class of CRMarchaeo (not of EM): a planned activity with its estimated cost. Until then it stays in the database.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "data_registrazione": {
+      "notes": [
+        {
+          "text": "«Data in cui la voce è stata inserita o registrata.» Uso: Riferimento amministrativo. Si sceglie dal calendario; se non si imposta resta la data predefinita 01/01/2000, che viene salvata così. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): when the row was written: the management of the table.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    }
+  }
+}

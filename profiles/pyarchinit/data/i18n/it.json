@@ -1,4 +1,17 @@
 {
   "pyarchinit.package": "pyArchInit",
-  "pyarchinit.us_mapping": "Unità stratigrafiche (us_table)"
+  "pyarchinit.us_mapping": "Unità stratigrafiche (us_table)",
+  "pyarchinit.site_mapping": "Siti (site_table)",
+  "pyarchinit.periodizzazione_mapping": "Periodi e fasi (periodizzazione_table)",
+  "pyarchinit.struttura_mapping": "Strutture (struttura_table)",
+  "pyarchinit.inventario_materiali_mapping": "Reperti (inventario_materiali_table)",
+  "pyarchinit.campioni_mapping": "Campioni (campioni_table)",
+  "pyarchinit.tma_mapping": "Cassette (TMA) (tma_materiali_archeologici)",
+  "pyarchinit.tma_ripetibili_mapping": "Conteggi delle cassette (TMA) (tma_materiali_ripetibili)",
+  "pyarchinit.documentazione_mapping": "Documenti (documentazione_table)",
+  "pyarchinit.ut_mapping": "Unità topografiche (ut_table)",
+  "pyarchinit.personale_mapping": "Personale (personale_table)",
+  "pyarchinit.presenze_mapping": "Presenze (presenze_table)",
+  "pyarchinit.attrezzature_mapping": "Attrezzature (attrezzature_table)",
+  "pyarchinit.budget_mapping": "Spese (budget_table)"
 }

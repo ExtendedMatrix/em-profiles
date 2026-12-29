@@ -1,0 +1,852 @@
+{
+  "name": "pyArchInit structures",
+  "description": "struttura_table → FunctionalUnitNodeGroup, the work: the same node the units and the finds name with SIGLA-NUMERO (MICRO-PYA2, E.D. 29 Dec 2026).",
+  "version": "1.6.13",
+  "table_settings": {
+    "format_type": "sqlite",
+    "table_name": "struttura_table",
+    "reader": "records",
+    "record_id": "group::struttura::{sito:slug}::{@name}",
+    "name_compose": {
+      "parts": [
+        {
+          "column": "sigla_struttura"
+        },
+        {
+          "column": "numero_struttura"
+        }
+      ],
+      "separator": "-"
+    }
+  },
+  "column_mappings": {
+    "sito": {
+      "is_filter": true,
+      "filter_required": true,
+      "display_name": "Site",
+      "notes": [
+        {
+          "text": "«Sito a cui appartiene la struttura.» Uso: Obbligatorio. Si sceglie dalla tendina dei siti (già compilato se è impostato un sito di lavoro). Con sigla e numero forma la chiave univoca. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "sigla_struttura": {
+      "is_filter": true,
+      "source_list": {
+        "code": "6.1",
+        "name": "Sigla struttura",
+        "open": true
+      },
+      "notes": [
+        {
+          "text": "«Sigla del tipo di struttura (muro, pavimento, edificio…).» Uso: Si sceglie dalla tendina (voci del thesaurus) o si scrive una sigla breve. Con sito e numero identifica la struttura; con il numero forma il nome con cui la struttura è richiamata nella scheda US, nella scheda Tomba, nei rapporti fra strutture e nel layer GIS delle strutture. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the first part of the name.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "numero_struttura": {
+      "node_type": "FunctionalUnitNodeGroup",
+      "is_id": true,
+      "notes": [
+        {
+          "text": "«Numero progressivo della struttura all'interno della sigla.» Uso: Obbligatorio e numerico. Con sito e sigla identifica in modo univoco la struttura (es. MR 1, MR 2). (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the name is SIGLA-NUMERO, as us_table writes it: one work, one node.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "tipologia_struttura": {
+      "node_type": "PropertyNode",
+      "property_name": "type",
+      "source_list": {
+        "code": "6.3",
+        "name": "Tipologia",
+        "open": true
+      },
+      "notes": [
+        {
+          "text": "«Tipologia della struttura (edificio, cisterna, canale, cinta muraria…).» Uso: Si sceglie dalla tendina del thesaurus o si scrive. Serve alla ricerca e al PDF della scheda. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the type of the work.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "definizione_struttura": {
+      "node_type": "PropertyNode",
+      "property_name": "definition",
+      "source_list": {
+        "code": "6.4",
+        "name": "Definizione",
+        "open": true
+      },
+      "notes": [
+        {
+          "text": "«Definizione puntuale della struttura (muro, pavimentazione, vasca…).» Uso: Si sceglie dalla tendina del thesaurus o si scrive. Serve alla ricerca e al PDF della scheda. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the definition of the work.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "descrizione": {
+      "node_type": "FunctionalUnitNodeGroup",
+      "is_description": true,
+      "notes": [
+        {
+          "text": "«Descrizione della struttura: forma, tecnica costruttiva, materiali, stato in cui è conservata.» Uso: Testo libero. Entra nel PDF della scheda struttura. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "interpretazione": {
+      "node_type": "PropertyNode",
+      "property_name": "definition",
+      "property_part": "description",
+      "notes": [
+        {
+          "text": "«Interpretazione funzionale e storica della struttura.» Uso: Testo libero. Entra nel PDF della scheda struttura. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the description of the definition, as for the units.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "materiali_impiegati": {
+      "node_type": "PropertyNode",
+      "property_name": "material_type",
+      "cell_format": "list",
+      "source_list": {
+        "code": "6.5",
+        "name": "Materiali impiegati"
+      },
+      "notes": [
+        {
+          "text": "«Elenco dei materiali usati nella costruzione.» Uso: Tabellina a una colonna («Materiali»): si aggiunge una riga con «+» e si sceglie il materiale dalla tendina del thesaurus. Entra nel PDF della scheda. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): one material for each row.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "quota": {
+      "node_type": "PropertyNode",
+      "property_name": "elevation",
+      "notes": [
+        {
+          "text": "«Quota della struttura.» Uso: Si scrive il numero (separatore decimale: punto). Dato descrittivo per l'architettura della struttura. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the elevation of the work.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "sviluppo_planimetrico": {
+      "node_type": "PropertyNode",
+      "property_name": "feature_shape",
+      "source_list": {
+        "code": "6.15",
+        "name": "Sviluppo planimetrico"
+      },
+      "notes": [
+        {
+          "text": "«Forma della pianta della struttura.» Uso: Si sceglie dalla tendina del thesaurus. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the shape of the plan.",
+          "status": "to_validate",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    }
+  },
+  "epoch_mappings": [
+    {
+      "edge_type": "has_first_epoch",
+      "period_column": "periodo_iniziale",
+      "phase_column": "fase_iniziale",
+      "site_column": "sito",
+      "join": {
+        "table": "periodizzazione_table",
+        "site_column": "sito",
+        "period_column": "periodo",
+        "phase_column": "fase",
+        "start_column": "cron_iniziale",
+        "end_column": "cron_finale",
+        "name_column": "descrizione"
+      },
+      "notes": [
+        {
+          "text": "periodo_iniziale: «Periodo in cui la struttura è costruita o entra in uso.» Uso: Si sceglie dalla tendina dei periodi già definiti per il sito nella scheda Periodizzazione. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "fase_iniziale: «Fase iniziale, all'interno del periodo iniziale.» Uso: Si sceglie dalla tendina delle fasi del periodo scelto (scheda Periodizzazione). (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    {
+      "edge_type": "survive_in_epoch",
+      "period_column": "periodo_finale",
+      "phase_column": "fase_finale",
+      "site_column": "sito",
+      "join": {
+        "table": "periodizzazione_table",
+        "site_column": "sito",
+        "period_column": "periodo",
+        "phase_column": "fase",
+        "start_column": "cron_iniziale",
+        "end_column": "cron_finale",
+        "name_column": "descrizione"
+      },
+      "notes": [
+        {
+          "text": "periodo_finale: «Periodo in cui la struttura cessa di essere in uso.» Uso: Si sceglie dalla tendina dei periodi del sito (scheda Periodizzazione). (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "fase_finale: «Fase finale, all'interno del periodo finale.» Uso: Si sceglie dalla tendina delle fasi del periodo finale (scheda Periodizzazione). (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    }
+  ],
+  "_validated_against": {
+    "s3dgraphy": "1.6.0.dev251",
+    "schema_version": "1.10",
+    "node_datamodel": "1.6.107",
+    "connections_datamodel": "1.6.94",
+    "on": "2026-12-29"
+  },
+  "excluded_columns": {
+    "id_struttura": {
+      "notes": [
+        {
+          "text": "«Identificativo interno del record, assegnato automaticamente dal database.» Uso: Non si compila; serve ai collegamenti interni. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): Campo di sistema: resta nel database.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "categoria_struttura": {
+      "source_list": {
+        "code": "6.2",
+        "name": "Categoria",
+        "open": true
+      },
+      "notes": [
+        {
+          "text": "«Categoria funzionale della struttura (pubblica, privata, ecclesiastica…).» Uso: Si sceglie dalla tendina del thesaurus o si scrive. Serve alla ricerca e al PDF della scheda. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): public, private, ecclesiastic: primary_function says what a thing is for, not whose it is.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "datazione_estesa": {
+      "notes": [
+        {
+          "text": "«Datazione in parole della struttura.» Uso: Proposta in automatico dalla datazione estesa del periodo/fase iniziale scelto nella scheda Periodizzazione; si può modificare. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the date is said with the epochs, as for the units.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "elementi_strutturali": {
+      "source_list": {
+        "code": "6.6",
+        "name": "Tipologia elemento strutturale"
+      },
+      "notes": [
+        {
+          "text": "«Elementi strutturali che compongono la struttura, con la loro quantità.» Uso: Tabellina a due colonne: «Tipologia elemento» (tendina del thesaurus) e «Quantità». Entra nel PDF della scheda. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): elements and how many of each: a characteristic of the work with no quale. It stays in the database.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "rapporti_struttura": {
+      "notes": [
+        {
+          "text": "«Rapporti della struttura con altre strutture dello stesso sito o di altri siti.» Uso: Tabellina a quattro colonne: «Tipo di rapporto» (lista fissa), «Sito» (tendina dei siti), «Sigla» (tendina del thesaurus delle sigle) e «Numero» della struttura collegata. Entra nel PDF della scheda. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): «si appoggia a», «connesso con»… between two works: the datamodel has no such edge between FunctionalUnitNodeGroup; is_in_functional_unit says a part of a work.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "misure_struttura": {
+      "source_list": {
+        "code": "6.9",
+        "name": "Elementi architettonici AR"
+      },
+      "notes": [
+        {
+          "text": "«Misure della struttura o dei suoi elementi architettonici.» Uso: Tabellina a cinque colonne: «Ubicazione» (Esterno/Interno), «Elementi architettonici» (thesaurus 6.9), «Tipo misura» (thesaurus 6.7), «Unità di misura» (thesaurus 6.8) e «Valore». Entra nel PDF della scheda. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): each row measures an ELEMENT (a wall, an arch), not the work: written on the work it would be false.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "version_number": {
+      "notes": [
+        {
+          "text": "«Numero di versione del record.» Uso: Aumenta a ogni salvataggio; serve a riconoscere le modifiche concorrenti (avviso di conflitto di versione). (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): Campo di sistema: resta nel database.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "editing_by": {
+      "notes": [
+        {
+          "text": "«Chi sta modificando il record.» Uso: Blocco del record durante la modifica in lavoro multiutente; vuoto quando nessuno lo sta modificando. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): Campo di sistema: resta nel database.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "editing_since": {
+      "notes": [
+        {
+          "text": "«Da quando il record è in modifica.» Uso: Blocco del record durante la modifica in lavoro multiutente; vuoto quando nessuno lo sta modificando. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): Campo di sistema: resta nel database.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "last_modified_by": {
+      "notes": [
+        {
+          "text": "«Ultimo utente che ha modificato il record.» Uso: Compilati dal plugin al salvataggio. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): Campo di sistema: resta nel database.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "last_modified_timestamp": {
+      "notes": [
+        {
+          "text": "«Data e ora dell'ultima modifica.» Uso: Compilati dal plugin al salvataggio. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): Campo di sistema: resta nel database.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "audit_trail": {
+      "notes": [
+        {
+          "text": "«Registro delle modifiche del record.» Uso: Compilato dal plugin; storico delle variazioni. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): Campo di sistema: resta nel database.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "entity_uuid": {
+      "notes": [
+        {
+          "text": "«Identificativo universale (UUID) del record, stabile fra database diversi.» Uso: Compilato dal plugin; serve alla sincronizzazione e allo scambio con StratiGraph/s3dgraphy. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): Campo di sistema: resta nel database.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "data_compilazione": {
+      "notes": [
+        {
+          "text": "«Data in cui è stata compilata la scheda.» Uso: Si sceglie dal calendario; la scheda la salva nel formato gg/mm/aaaa (nei dati importati può trovarsi anche aaaa-mm-gg). (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the date of the recording act: see nome_compilatore.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "nome_compilatore": {
+      "notes": [
+        {
+          "text": "«Nome di chi ha compilato la scheda.» Uso: Testo libero. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the author of the sheet: a FunctionalUnitNodeGroup is in no activity (is_in_activity), and has_author would say the author of the work.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "stato_conservazione": {
+      "source_list": {
+        "code": "6.10",
+        "name": "Fattori agenti"
+      },
+      "notes": [
+        {
+          "text": "«Stato di conservazione, visibilità e accessibilità della struttura, con grado e fattori di degrado.» Uso: Tabellina a tre colonne: «Stato» (Conservazione, Visibilità, Accessibilità), «Grado» (da Ottimo a Pessimo) e «Fattori agenti» (thesaurus 6.10). (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): rows of state, degree and agent (conservation, visibility, accessibility): only the first is conservation_state.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "relazione_topografica": {
+      "notes": [
+        {
+          "text": "«Posizione della struttura rispetto allo scavo o ad altri elementi del territorio.» Uso: Testo libero. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the position in words: the templates of the field sheets write a PropertyNode «position», which em_qualia_types.json does not declare. Proposed as a quale.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "prospetto_ingresso": {
+      "source_list": {
+        "code": "6.11",
+        "name": "Prospetto ingresso"
+      },
+      "notes": [
+        {
+          "text": "«Lato o lati su cui si apre l'ingresso della struttura.» Uso: Tabellina a una colonna («Prospetto»): si aggiunge una riga e si sceglie il valore dalla tendina del thesaurus. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a characteristic of the work with no quale. It stays in the database.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "orientamento_ingresso": {
+      "notes": [
+        {
+          "text": "«Punto cardinale verso cui è orientato l'ingresso.» Uso: Si sceglie dalla tendina. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a characteristic of the work with no quale. It stays in the database.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "articolazione": {
+      "notes": [
+        {
+          "text": "«Articolazione interna della struttura (un solo ambiente o più ambienti).» Uso: Si sceglie dalla tendina. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a characteristic of the work with no quale. It stays in the database.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "n_ambienti": {
+      "notes": [
+        {
+          "text": "«Numero di ambienti della struttura.» Uso: Si imposta con il selettore numerico; 0 equivale a non compilato. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a characteristic of the work with no quale. It stays in the database.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "orientamento_ambienti": {
+      "notes": [
+        {
+          "text": "«Orientamento degli ambienti della struttura.» Uso: Tabellina a una colonna («Orientamento»): una riga per ambiente, valore dalla tendina dei punti cardinali. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a characteristic of the work with no quale. It stays in the database.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "elementi_costitutivi": {
+      "source_list": {
+        "code": "6.12",
+        "name": "Elementi costitutivi"
+      },
+      "notes": [
+        {
+          "text": "«Materiali ed elementi che costituiscono la struttura (malte, laterizi, intonaci…).» Uso: Tabellina a una colonna («Elemento»): si aggiunge una riga e si sceglie dal thesaurus. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): materials and elements together (6.12): material_type already takes materiali_impiegati.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "motivo_decorativo": {
+      "notes": [
+        {
+          "text": "«Eventuali motivi decorativi della struttura.» Uso: Testo libero. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a characteristic of the work with no quale. It stays in the database.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "potenzialita_archeologica": {
+      "notes": [
+        {
+          "text": "«Valutazione della potenzialità archeologica della struttura.» Uso: Si sceglie dalla tendina. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a characteristic of the work with no quale. It stays in the database.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "manufatti": {
+      "source_list": {
+        "code": "6.13",
+        "name": "Manufatti"
+      },
+      "notes": [
+        {
+          "text": "«Manufatti o installazioni presenti nella struttura (focolari, pozzi, macine…).» Uso: Tabellina a una colonna («Manufatto»): si aggiunge una riga e si sceglie dal thesaurus. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a characteristic of the work with no quale. It stays in the database.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "elementi_datanti": {
+      "notes": [
+        {
+          "text": "«Elementi che permettono di datare la struttura (materiali, monete, tecniche).» Uso: Testo libero. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): what dates the work: the edge towards the finds is not in the cell, only their names.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "fasi_funzionali": {
+      "source_list": {
+        "code": "6.14",
+        "name": "Definizione fasi funzionali"
+      },
+      "notes": [
+        {
+          "text": "«Fasi d'uso e trasformazioni dei singoli ambienti della struttura.» Uso: Tabellina a tre colonne: «Ambiente», «Periodizzazione» (periodo/fase, es. 2/1) e «Definizione e fasi funzionali» (thesaurus 6.14). (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the phases of each room: a work inside the work, with its epochs.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,322 @@
+{
+  "name": "pyArchInit attendance",
+  "description": "presenze_table → crm:E7_Activity, a day of work: carried out by the person (P14), on its day (P4), part of the study (P9). Leave, sickness and rest make no activity (MICRO-PYA2, E.D. 29 Dec 2026).",
+  "version": "1.6.13",
+  "table_settings": {
+    "format_type": "sqlite",
+    "table_name": "presenze_table",
+    "reader": "records",
+    "record_id": "attendance::{sito:slug}::{id_presenza}",
+    "name_compose": {
+      "parts": [
+        {
+          "column": "tipo_giornata"
+        },
+        {
+          "column": "data"
+        }
+      ],
+      "separator": " "
+    }
+  },
+  "column_mappings": {
+    "sito": {
+      "is_filter": true,
+      "filter_required": true,
+      "display_name": "Site",
+      "notes": [
+        {
+          "text": "«Sito archeologico (cantiere) a cui appartiene il record.» Uso: Obbligatorio. Si sceglie dalla tendina dei siti registrati nella scheda Sito; se nella configurazione è impostato un sito di lavoro la scheda si apre già filtrata su quello. Filtra i dati della Dashboard Cantiere e dei suoi export PDF/CSV. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "id_presenza": {
+      "cidoc_direct": true,
+      "cidoc": "crm:E7_Activity",
+      "is_id": true,
+      "notes": [
+        {
+          "text": "«Identificativo interno del record, assegnato automaticamente dal database.» Uso: Non si compila; serve ai collegamenti interni. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): one activity for each day of a person.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "entity_uuid": {
+      "cidoc_direct": true,
+      "is_passthrough": true,
+      "notes": [
+        {
+          "text": "«Identificativo universale (UUID) del record, stabile fra database diversi.» Uso: Compilato dal plugin; serve alla sincronizzazione e allo scambio con StratiGraph/s3dgraphy. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the identity.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "id_personale": {
+      "row_link": {
+        "table": "personale_table",
+        "mapping": "pyarchinit_personale_mapping",
+        "target_column": "id_personale",
+        "match": {
+          "sito": "sito"
+        },
+        "cidoc": "crm:P14_carried_out_by"
+      },
+      "notes": [
+        {
+          "text": "«Persona a cui si riferisce la presenza.» Uso: Si sceglie dalla tendina «Personale», che elenca le persone del sito nella forma «id - Nome Cognome»; nel database si salva solo il numero identificativo. Nel PDF la scheda lo riconverte in nome e cognome; nell'export Excel/CSV esce il numero. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): who worked.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "data": {
+      "is_linked_entity": true,
+      "cidoc": "crm:E52_Time-Span",
+      "link_cidoc": "crm:P4_has_time-span",
+      "notes": [
+        {
+          "text": "«Giorno a cui si riferisce la registrazione.» Uso: Obbligatorio: la data predefinita 01/01/2000 è considerata vuota e blocca il salvataggio. Il pulsante «Registra Oggi» (e Ferie/Malattia/Permesso) la imposta alla data odierna. La Dashboard conta i presenti del giorno e somma ore e costi del mese in base a questa data. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the day; two people on one day share it.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "tipo_giornata": {
+      "node_type": "PropertyNode",
+      "property_name": "type",
+      "required": {
+        "except": [
+          "Ferie",
+          "Malattia",
+          "Permesso",
+          "Riposo"
+        ]
+      },
+      "source_list": {
+        "code": "14.3",
+        "name": "Tipo Giornata"
+      },
+      "notes": [
+        {
+          "text": "«Natura della giornata: lavorativa, ferie, malattia, permesso, riposo, trasferta.» Uso: Si sceglie dalla tendina del thesaurus o con i pulsanti rapidi «Registra Oggi», «Ferie», «Malattia», «Permesso». La Dashboard Cantiere conta presenti, ferie e malattie confrontando questo testo con un elenco di termini noti. «Registra Oggi» scrive il valore «Lavorativa» del thesaurus nella lingua in uso (fino alla 5.27.5 scriveva «Ordinaria», fuori dal thesaurus, e la Dashboard non contava «Lavorativa»). (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the kind of day. Leave, sickness, permits and rest are not activities of the study, and sickness is personal data: they stay in the database.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    }
+  },
+  "study_link": {
+    "cidoc": "crm:P9_consists_of"
+  },
+  "_validated_against": {
+    "s3dgraphy": "1.6.0.dev251",
+    "schema_version": "1.10",
+    "node_datamodel": "1.6.107",
+    "connections_datamodel": "1.6.94",
+    "on": "2026-12-29"
+  },
+  "excluded_columns": {
+    "ora_ingresso": {
+      "notes": [
+        {
+          "text": "«Ora di inizio del lavoro.» Uso: Si scrive nel formato hh:mm. «Registra Oggi» la imposta all'ora corrente; Ferie/Malattia/Permesso la svuotano. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the hours of the day: no quale of an activity takes them (duration is in years, days or hours: to be decided).",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "ora_uscita": {
+      "notes": [
+        {
+          "text": "«Ora di fine del lavoro.» Uso: Si scrive nel formato hh:mm. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the hours of the day: no quale of an activity takes them (duration is in years, days or hours: to be decided).",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "ore_ordinarie": {
+      "notes": [
+        {
+          "text": "«Ore di lavoro ordinario della giornata.» Uso: Si scrivono a mano (col punto decimale); «Registra Oggi» propone 8, Ferie/Malattia/Permesso 0. La Dashboard le somma nelle ore totali del mese. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the hours of the day: no quale of an activity takes them (duration is in years, days or hours: to be decided).",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "ore_straordinario": {
+      "notes": [
+        {
+          "text": "«Ore di lavoro straordinario della giornata.» Uso: Si scrivono a mano; «Registra Oggi» propone 0. Sommate alle ordinarie nelle ore totali del mese della Dashboard. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the hours of the day: no quale of an activity takes them (duration is in years, days or hours: to be decided).",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "turno": {
+      "notes": [
+        {
+          "text": "«Turno o fascia della giornata lavorata.» Uso: Tendina modificabile senza elenco: si scrive a mano. Fa parte della chiave univoca (sito, persona, data, turno): due turni diversi nello stesso giorno sono ammessi. «Registra Oggi» scrive «Mattina» nella lingua in uso. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the hours of the day: no quale of an activity takes them (duration is in years, days or hours: to be decided).",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "area_lavoro": {
+      "notes": [
+        {
+          "text": "«Area, settore o ambiente in cui la persona ha lavorato quel giorno.» Uso: Testo libero; compare nel PDF e nell'export Excel/CSV delle presenze. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the place of the work (P7 took place at), written in words: which place of the graph is it?",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "note": {
+      "notes": [
+        {
+          "text": "«Annotazioni libere sul record.» Uso: Testo libero; ricercabile con la funzione Cerca. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): free notes on a person: personal or financial data of a person: it stays in the database, on purpose.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "costo_giornata": {
+      "notes": [
+        {
+          "text": "«Costo della giornata di lavoro della persona.» Uso: Si scrive a mano (Ferie/Malattia/Permesso lo mettono a 0). La Dashboard Cantiere lo somma nel costo totale del mese; compare negli export della scheda. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): personal or financial data of a person: it stays in the database, on purpose.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    }
+  }
+}

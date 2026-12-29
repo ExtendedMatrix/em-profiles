@@ -1,10 +1,10 @@
 # pyArchInit
 
-*Versione 0.1.0, 29 dicembre 2026 · mappatura US 1.6.12.*
+*Versione 0.2.0, 29 dicembre 2026 · mappatura US 1.6.12, altre tabelle 1.6.13.*
 
 Il pacchetto dice come la scheda US di pyArchInit (la tabella `us_table`) diventa
-un grafo di Extended Matrix, e come il grafo torna nella scheda. Contiene un solo
-file di lavoro, `mappings/pyarchinit_us_mapping.json`.
+un grafo di Extended Matrix, e come il grafo torna nella scheda. Dalla versione
+0.2.0 fa lo stesso per altre tredici tabelle: un file di mappatura per ciascuna.
 
 ## Che cosa c'è nel file
 
@@ -15,6 +15,38 @@ file di lavoro, `mappings/pyarchinit_us_mapping.json`.
   decisione (certa, incerta, da validare, mancante).
 - `source_list`: la lista del thesaurus da cui si sceglie la voce. Le liste sono i
   moduli SKOS `pyarchinit-us` dei vocabolari EM; qui c'è solo il puntatore.
+
+## Le altre tabelle
+
+| Tabella | Che cosa contiene | Mappatura |
+|---|---|---|
+| `site_table` | siti | `pyarchinit_site_mapping` |
+| `periodizzazione_table` | periodi e fasi | `pyarchinit_periodizzazione_mapping` |
+| `struttura_table` | strutture | `pyarchinit_struttura_mapping` |
+| `inventario_materiali_table` | reperti | `pyarchinit_inventario_materiali_mapping` |
+| `campioni_table` | campioni | `pyarchinit_campioni_mapping` |
+| `tma_materiali_archeologici` | cassette (TMA) | `pyarchinit_tma_mapping` |
+| `tma_materiali_ripetibili` | conteggi delle cassette (TMA) | `pyarchinit_tma_ripetibili_mapping` |
+| `documentazione_table` | documenti | `pyarchinit_documentazione_mapping` |
+| `ut_table` | unità topografiche | `pyarchinit_ut_mapping` |
+| `personale_table` | personale | `pyarchinit_personale_mapping` |
+| `presenze_table` | presenze | `pyarchinit_presenze_mapping` |
+| `attrezzature_table` | attrezzature | `pyarchinit_attrezzature_mapping` |
+| `budget_table` | spese | `pyarchinit_budget_mapping` |
+
+Qui una riga non è un'unità stratigrafica: è un reperto, un campione, un documento,
+una persona. Si importa prima `us_table`, poi le altre **nello stesso grafo**: un
+reperto trova così la sua US. L'ordine della tabella qui sopra va bene. Una US che
+non c'è viene contata e detta, mai inventata.
+
+Serve una versione di s3Dgraphy successiva alla 1.6.0.dev251: una più vecchia non
+conosce queste mappature e leggerebbe ogni riga come un'unità stratigrafica.
+
+Del personale entra nel grafo solo il nome. Codice fiscale, IBAN, recapiti, data di
+nascita, compensi, ferie e malattie restano nel database.
+
+La cartella `drafts/` contiene cinque **bozze**, non decise e non offerte
+all'importazione: ceramica, lapidei, fauna, tombe, individui.
 
 ## Andata e ritorno
 

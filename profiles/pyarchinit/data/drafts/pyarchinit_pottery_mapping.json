@@ -1,0 +1,900 @@
+{
+  "name": "pyArchInit pottery (draft)",
+  "description": "DRAFT, not decided (MICRO-PYA2). pottery_table → SpecialFindUnit with the qualia of pottery.",
+  "version": "1.6.13",
+  "table_settings": {
+    "format_type": "sqlite",
+    "table_name": "pottery_table",
+    "reader": "records",
+    "record_id": "pottery::{sito:slug}::{@name}"
+  },
+  "column_mappings": {
+    "sito": {
+      "is_filter": true,
+      "filter_required": true,
+      "display_name": "Site",
+      "notes": [
+        {
+          "text": "«Sito archeologico di provenienza della ceramica.» Uso: Si sceglie dall'elenco dei siti; con ID Number forma la chiave univoca. Decide anche l'elenco delle datazioni proposte. Filtra «Visualizza tutti» sul sito attivo. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "id_number": {
+      "node_type": "SpecialFindUnit",
+      "is_id": true,
+      "notes": [
+        {
+          "text": "«Numero identificativo del frammento o del gruppo ceramico. Obbligatorio.» Uso: Si scrive a mano; con il sito forma la chiave univoca. Collega la scheda ai media (foto e disegni, tipo «CERAMICA»), al filtro per ID Number e alla ricerca per somiglianza delle immagini. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a find. Is a row one sherd or a GROUP of sherds (qty)? A group is not a special find.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "area": {
+      "is_filter": true,
+      "display_name": "Area",
+      "source_list": {
+        "code": "11.13",
+        "name": "Area",
+        "open": true
+      },
+      "notes": [
+        {
+          "text": "«Area di scavo di provenienza.» Uso: Si sceglie dalla tendina o si scrive; usata nelle statistiche per area e nella scheda PDF. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): read to find the unit (sito, area, us): the place is said by the unit.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "us": {
+      "row_link": {
+        "table": "us_table",
+        "mapping": "pyarchinit_us_mapping",
+        "target_column": "us",
+        "match": {
+          "sito": "sito",
+          "area": "area"
+        },
+        "edge_type": "is_part_of"
+      },
+      "notes": [
+        {
+          "text": "«Unità stratigrafica di provenienza.» Uso: Si scrive a mano; con sito e area collega la ceramica alla US (statistiche per US, anteprima della pianta della US, scheda PDF). (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): part of its unit.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "fabric": {
+      "node_type": "PropertyNode",
+      "property_name": "texture",
+      "source_list": {
+        "code": "11.1",
+        "name": "Impasto"
+      },
+      "notes": [
+        {
+          "text": "«Classe d'impasto della ceramica (da fine a grossolano).» Uso: Si sceglie dalla tendina (voci del thesaurus della ceramica, nome tabella «Pottery»); compare nella scheda PDF e nelle statistiche. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the grade of the fabric as its texture.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "material": {
+      "node_type": "PropertyNode",
+      "property_name": "material_type",
+      "source_list": {
+        "code": "11.3",
+        "name": "Materiale"
+      },
+      "notes": [
+        {
+          "text": "«Materiale del pezzo.» Uso: Si sceglie dalla tendina (voci del thesaurus della ceramica, nome tabella «Pottery»); compare nella scheda PDF e nelle statistiche. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the material.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "ware": {
+      "node_type": "PropertyNode",
+      "property_name": "type",
+      "source_list": {
+        "code": "11.6",
+        "name": "Tipo ceramica"
+      },
+      "notes": [
+        {
+          "text": "«Classe/tipo di ceramica per grado di finezza.» Uso: Si sceglie dalla tendina (voci del thesaurus della ceramica, nome tabella «Pottery»); compare nella scheda PDF e nelle statistiche. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the ware as the type.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "specific_shape": {
+      "node_type": "PropertyNode",
+      "property_name": "definition",
+      "source_list": {
+        "code": "11.12",
+        "name": "Forma specifica"
+      },
+      "notes": [
+        {
+          "text": "«Forma specifica del vaso (ciotola, giara, brocca, anfora…).» Uso: Si sceglie dalla tendina (voci del thesaurus della ceramica, nome tabella «Pottery»); compare nella scheda PDF e nelle statistiche. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the shape of the vessel as the definition of the object.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "munsell": {
+      "node_type": "PropertyNode",
+      "property_name": "color",
+      "source_list": {
+        "code": "11.7",
+        "name": "Colore Munsell"
+      },
+      "notes": [
+        {
+          "text": "«Colore dell'impasto secondo le tavole Munsell.» Uso: Si sceglie dalla tendina (voci del thesaurus della ceramica, nome tabella «Pottery»); compare nella scheda PDF e nelle statistiche. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the colour of the fabric.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "surf_trat": {
+      "node_type": "PropertyNode",
+      "property_name": "surface_treatment",
+      "source_list": {
+        "code": "11.8",
+        "name": "Trattamento superficie"
+      },
+      "notes": [
+        {
+          "text": "«Trattamento della superficie (ingobbio, brunitura, lisciatura, invetriatura…).» Uso: Si sceglie dalla tendina (voci del thesaurus della ceramica, nome tabella «Pottery»); compare nella scheda PDF e nelle statistiche. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the treatment of the surface.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "note": {
+      "node_type": "SpecialFindUnit",
+      "is_description": true,
+      "notes": [
+        {
+          "text": "«Osservazioni libere sul pezzo.» Uso: Si scrive a mano; compare nella scheda PDF. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the notes as the description.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "diametro_max": {
+      "node_type": "PropertyNode",
+      "property_name": "diameter",
+      "notes": [
+        {
+          "text": "«Diametro massimo del vaso.» Uso: Si scrive a mano in centimetri; compare nella scheda PDF ceramica. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the maximum diameter; the table does not say the unit of measure.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "diametro_height": {
+      "node_type": "PropertyNode",
+      "property_name": "height",
+      "notes": [
+        {
+          "text": "«Altezza totale del vaso, se ricostruibile (nonostante il nome della colonna non è un diametro).» Uso: Si scrive a mano in centimetri; compare nella scheda PDF ceramica. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the total height (E. Cocca: not a diameter); no unit of measure in the table.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "datazione": {
+      "node_type": "PropertyNode",
+      "property_name": "period_attribution",
+      "notes": [
+        {
+          "text": "«Datazione attribuita al pezzo.» Uso: La tendina propone le datazioni estese della periodizzazione del sito; si può anche scrivere. Compare nella scheda PDF. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): as datazione_reperto of the finds.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "photo": {
+      "node_type": "DocumentNode",
+      "is_linked_entity": true,
+      "link_edge_type": "has_documentation",
+      "separator": ";",
+      "notes": [
+        {
+          "text": "«Nomi dei file delle foto del pezzo.» Uso: Si scrive a mano oppure si compila in automatico con il pulsante che legge i media collegati alla scheda (immagini il cui nome non inizia con «D_», separate da «; »). (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): as photo_id of the finds.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "drawing": {
+      "node_type": "DocumentNode",
+      "is_linked_entity": true,
+      "link_edge_type": "has_documentation",
+      "separator": ";",
+      "notes": [
+        {
+          "text": "«Nomi dei file dei disegni del pezzo.» Uso: Si scrive a mano oppure si compila in automatico con lo stesso pulsante (immagini il cui nome inizia con «D_»). (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): as drawing_id of the finds.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    }
+  },
+  "_validated_against": {
+    "s3dgraphy": "1.6.0.dev251",
+    "schema_version": "1.10",
+    "node_datamodel": "1.6.107",
+    "connections_datamodel": "1.6.94",
+    "on": "2026-12-29"
+  },
+  "excluded_columns": {
+    "id_rep": {
+      "notes": [
+        {
+          "text": "«Identificativo interno del record, assegnato automaticamente dal database.» Uso: Non si compila; serve ai collegamenti interni. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): Campo di sistema: resta nel database.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "box": {
+      "notes": [
+        {
+          "text": "«Numero della cassa in cui è conservato il materiale.» Uso: Si scrive a mano; compare nella scheda PDF. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): where the thing is kept today (a box, a store) is not where it was found: no quale and no edge says it in EM. Proposed: a place of deposit (CIDOC P55 has current location). It stays in the database.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "anno": {
+      "notes": [
+        {
+          "text": "«Anno di scavo o di rinvenimento.» Uso: Si scrive a mano; utile nelle ricerche. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the year of the campaign.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "percent": {
+      "source_list": {
+        "code": "11.2",
+        "name": "Percentuale"
+      },
+      "notes": [
+        {
+          "text": "«Percentuale di inclusi nell'impasto (nella scheda PDF: «Percentuale inclusi»).» Uso: Si sceglie dalla tendina (si salva la sigla della classe); compare nella scheda PDF e nelle statistiche. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): no quale of pottery says it.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "form": {
+      "source_list": {
+        "code": "11.4",
+        "name": "Forma"
+      },
+      "notes": [
+        {
+          "text": "«Forma generale del vaso: aperta, chiusa o indeterminabile.» Uso: Si sceglie dalla tendina (voci del thesaurus della ceramica, nome tabella «Pottery»); compare nella scheda PDF e nelle statistiche. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): no quale of pottery says it.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "specific_form": {
+      "source_list": {
+        "code": "11.5",
+        "name": "Forma specifica"
+      },
+      "notes": [
+        {
+          "text": "«Parte del vaso rappresentata dal frammento (orlo, ansa, fondo…).» Uso: Si sceglie dalla tendina (voci del thesaurus della ceramica, nome tabella «Pottery»); compare nella scheda PDF e nelle statistiche. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): no quale of pottery says it.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "exdeco": {
+      "source_list": {
+        "code": "11.9",
+        "name": "Decorazione esterna"
+      },
+      "notes": [
+        {
+          "text": "«Indica se il pezzo ha decorazione sulla superficie esterna.» Uso: Si sceglie Sì/No; serve anche a filtrare la ricerca per somiglianza sui pezzi decorati; compare nella scheda PDF e nelle statistiche. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): no quale of pottery says it.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "intdeco": {
+      "source_list": {
+        "code": "11.10",
+        "name": "Decorazione interna"
+      },
+      "notes": [
+        {
+          "text": "«Indica se il pezzo ha decorazione sulla superficie interna.» Uso: Si sceglie Sì/No; compare nella scheda PDF e nelle statistiche. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): no quale of pottery says it.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "wheel_made": {
+      "source_list": {
+        "code": "11.11",
+        "name": "Tornio"
+      },
+      "notes": [
+        {
+          "text": "«Indica se il vaso è fatto al tornio.» Uso: Si sceglie Sì/No; compare nella scheda PDF e nelle statistiche. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): no quale of pottery says it.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "descrip_ex_deco": {
+      "notes": [
+        {
+          "text": "«Descrizione della decorazione esterna: tecnica, motivi, colori, posizione.» Uso: Si scrive a mano; compare nella scheda PDF. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): no quale of pottery says it.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "descrip_in_deco": {
+      "notes": [
+        {
+          "text": "«Descrizione della decorazione interna.» Uso: Si scrive a mano; compare nella scheda PDF. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): no quale of pottery says it.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "qty": {
+      "notes": [
+        {
+          "text": "«Numero di frammenti/pezzi registrati nella scheda.» Uso: Si scrive a mano; usato nei conteggi e nelle statistiche. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): no quale of pottery says it.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "diametro_rim": {
+      "notes": [
+        {
+          "text": "«Diametro dell'orlo.» Uso: Si scrive a mano in centimetri; compare nella scheda PDF ceramica. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): no quale of pottery says it.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "diametro_bottom": {
+      "notes": [
+        {
+          "text": "«Diametro del fondo.» Uso: Si scrive a mano in centimetri; compare nella scheda PDF ceramica. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): no quale of pottery says it.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "diametro_preserved": {
+      "notes": [
+        {
+          "text": "«Altezza conservata del frammento (nonostante il nome della colonna non è un diametro).» Uso: Si scrive a mano in centimetri; compare nella scheda PDF ceramica. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): no quale of pottery says it.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "bag": {
+      "notes": [
+        {
+          "text": "«Numero del sacchetto in cui è conservato il materiale.» Uso: Si scrive a mano; compare nella scheda PDF. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): where the thing is kept today (a box, a store) is not where it was found: no quale and no edge says it in EM. Proposed: a place of deposit (CIDOC P55 has current location). It stays in the database.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "sector": {
+      "notes": [
+        {
+          "text": "«Settore di scavo di provenienza.» Uso: Si sceglie dalla tendina o si scrive; compare nella scheda PDF. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a place the unit already says.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "version_number": {
+      "notes": [
+        {
+          "text": "«Numero di versione del record.» Uso: Aumenta a ogni salvataggio; serve a riconoscere le modifiche concorrenti (avviso di conflitto di versione). (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): Campo di sistema: resta nel database.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "editing_by": {
+      "notes": [
+        {
+          "text": "«Chi sta modificando il record.» Uso: Blocco del record durante la modifica in lavoro multiutente; vuoto quando nessuno lo sta modificando. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): Campo di sistema: resta nel database.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "editing_since": {
+      "notes": [
+        {
+          "text": "«Da quando il record è in modifica.» Uso: Blocco del record durante la modifica in lavoro multiutente; vuoto quando nessuno lo sta modificando. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): Campo di sistema: resta nel database.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "last_modified_by": {
+      "notes": [
+        {
+          "text": "«Ultimo utente che ha modificato il record.» Uso: Compilati dal plugin al salvataggio. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): Campo di sistema: resta nel database.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "last_modified_timestamp": {
+      "notes": [
+        {
+          "text": "«Data e ora dell'ultima modifica.» Uso: Compilati dal plugin al salvataggio. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): Campo di sistema: resta nel database.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "audit_trail": {
+      "notes": [
+        {
+          "text": "«Registro delle modifiche del record.» Uso: Compilato dal plugin; storico delle variazioni. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): Campo di sistema: resta nel database.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "entity_uuid": {
+      "notes": [
+        {
+          "text": "«Identificativo universale (UUID) del record, stabile fra database diversi.» Uso: Compilato dal plugin; serve alla sincronizzazione e allo scambio con StratiGraph/s3dgraphy. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): Campo di sistema: resta nel database.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "decoration_type": {
+      "source_list": {
+        "code": "11.14",
+        "name": "Tipo decorazione"
+      },
+      "notes": [
+        {
+          "text": "«Tecnica della decorazione (dipinta, incisa, impressa…).» Uso: Si sceglie dalla tendina (voci del thesaurus della ceramica, nome tabella «Pottery»); compare nella scheda PDF e nelle statistiche. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): no quale of pottery says it.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "decoration_motif": {
+      "source_list": {
+        "code": "11.15",
+        "name": "Motivo decorazione"
+      },
+      "notes": [
+        {
+          "text": "«Motivo della decorazione (bande, linee, geometrico, floreale…).» Uso: Si sceglie dalla tendina (voci del thesaurus della ceramica, nome tabella «Pottery»); compare nella scheda PDF e nelle statistiche. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): no quale of pottery says it.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "decoration_position": {
+      "source_list": {
+        "code": "11.16",
+        "name": "Posizione decorazione"
+      },
+      "notes": [
+        {
+          "text": "«Parte del vaso in cui si trova la decorazione.» Uso: Si sceglie dalla tendina (voci del thesaurus della ceramica, nome tabella «Pottery»); compare nella scheda PDF e nelle statistiche. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): no quale of pottery says it.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    }
+  }
+}

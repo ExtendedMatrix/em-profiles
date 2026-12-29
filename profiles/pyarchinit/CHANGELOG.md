@@ -1,5 +1,25 @@
 # pyarchinit — changes
 
+## 0.2.0 — 29 December 2026 · the other tables, 1.6.13
+
+Thirteen mappings beside the one of the units (MICRO-PYA2, decisions of E.D., 29
+December 2026). Every column has Enzo Cocca's description, the thesaurus list it is
+chosen from, and the state of the decision.
+
+- `campioni_table` → SampleNode; `inventario_materiali_table` → SpecialFindUnit;
+  `tma_materiali_archeologici` → FindsBagNode, with its counts from
+  `tma_materiali_ripetibili`; `documentazione_table` → DocumentNode;
+  `struttura_table` → FunctionalUnitNodeGroup; `ut_table` → TopographicUnitNode;
+  `site_table` → the place of the site; `periodizzazione_table` → EpochNode.
+- The management of the site hangs off the study, with CIDOC classes:
+  `personale_table` E21, `presenze_table` E7, `attrezzature_table` E22,
+  `budget_table` E96. Personal and financial data of the people stay in the
+  database; so does the planned amount, which has no class in CIDOC.
+- `drafts/`: pottery, stone elements, fauna, burials, individuals. Not decided, not
+  declared in `profile.json`, not offered for import.
+- **Needs** a version of s3Dgraphy with `table_settings.reader` (after
+  1.6.0.dev251). An older one would read the rows of these tables as units.
+
 ## 0.1.0 — 29 December 2026 · US mapping 1.6.12
 
 First version of the package (MICRO-PYA1). The mapping of `us_table` moves here

@@ -1,0 +1,1090 @@
+{
+  "name": "pyArchInit topographic units",
+  "description": "ut_table → TopographicUnitNode, the unit of a surface survey (MICRO-PYA2, E.D. 29 Dec 2026).",
+  "version": "1.6.13",
+  "table_settings": {
+    "format_type": "sqlite",
+    "table_name": "ut_table",
+    "reader": "records",
+    "site_column": "progetto",
+    "record_id": "ut::{progetto:slug}::{nr_ut}::{ut_letterale:slug}",
+    "name_compose": {
+      "parts": [
+        {
+          "first_of": [
+            "ut_letterale",
+            "nr_ut"
+          ]
+        }
+      ],
+      "separator": ""
+    }
+  },
+  "column_mappings": {
+    "progetto": {
+      "is_filter": true,
+      "filter_required": true,
+      "display_name": "Site",
+      "notes": [
+        {
+          "text": "«Progetto di ricognizione (o sito) a cui appartiene l'Unità Topografica.» Uso: Tendina con i siti della scheda Sito. Con Nr. UT e UT letterale forma la chiave univoca della scheda; collega l'UT alle geometrie GIS (pyarchinit_ut_point/line/polygon, campo sito). Filtra «Vedi tutti», stampe ed esportazione GNA. Compare nella scheda PDF UT. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "nr_ut": {
+      "node_type": "TopographicUnitNode",
+      "is_id": true,
+      "notes": [
+        {
+          "text": "«Numero progressivo dell'Unità Topografica nel progetto.» Uso: Si scrive un numero intero (obbligatorio). Con Progetto e UT letterale forma la chiave univoca; è il campo che lega la scheda alle geometrie UT sulla mappa. Usato in stampe, analisi del potenziale ed esportazione GNA. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the identity is project, number and letter; the name is the letter code («12a», «UT01»), else the number.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "ut_letterale": {
+      "is_filter": true,
+      "notes": [
+        {
+          "text": "«Sigla o suffisso letterale dell'UT, per distinguere sotto-unità con lo stesso numero.» Uso: Testo libero; fa parte della chiave univoca (Progetto + Nr. UT + UT letterale). Compare nella scheda PDF UT. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the name, when there is one.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "def_ut": {
+      "node_type": "PropertyNode",
+      "property_name": "definition",
+      "source_list": {
+        "code": "12.7",
+        "name": "Definizione UT",
+        "open": true
+      },
+      "notes": [
+        {
+          "text": "«Definizione sintetica dell'evidenza individuata (dispersione, sito, anomalia…).» Uso: Tendina dal thesaurus, modificabile. Va anche nelle geometrie UT, nella scheda PDF e nell'esportazione GNA. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the definition of the unit.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "descrizione_ut": {
+      "node_type": "TopographicUnitNode",
+      "is_description": true,
+      "notes": [
+        {
+          "text": "«Descrizione dell'UT: estensione, materiali visibili, caratteri dell'affioramento.» Uso: Testo libero su più righe. Va nella scheda PDF e nell'esportazione GNA. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "interpretazione_ut": {
+      "node_type": "PropertyNode",
+      "property_name": "definition",
+      "property_part": "description",
+      "notes": [
+        {
+          "text": "«Interpretazione archeologica dell'UT.» Uso: Testo libero (breve: al massimo 100 caratteri). Va nella scheda PDF e nell'esportazione GNA. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the description of the definition, as for the stratigraphic units.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "nazione": {
+      "node_type": "LocationNodeGroup",
+      "location_kind": "toponym",
+      "place_level": "nazione",
+      "notes": [
+        {
+          "text": "«Stato in cui si trova l'UT.» Uso: Testo libero nella casella a tendina. Compare nella scheda PDF UT. Usato nell'esportazione GNA. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): an administrative place, in the one above it (place_chain): the node of the sync.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "regione": {
+      "node_type": "LocationNodeGroup",
+      "location_kind": "toponym",
+      "place_level": "regione",
+      "notes": [
+        {
+          "text": "«Regione amministrativa.» Uso: Tendina con le regioni italiane, modificabile. Compare nella scheda PDF UT. Usata nell'esportazione GNA. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): an administrative place, in the one above it (place_chain): the node of the sync.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "provincia": {
+      "node_type": "LocationNodeGroup",
+      "location_kind": "toponym",
+      "place_level": "provincia",
+      "notes": [
+        {
+          "text": "«Provincia.» Uso: Tendina con le province italiane, modificabile. Compare nella scheda PDF UT. Usata nell'esportazione GNA. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): an administrative place, in the one above it (place_chain): the node of the sync.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "comune": {
+      "node_type": "LocationNodeGroup",
+      "location_kind": "toponym",
+      "place_level": "comune",
+      "notes": [
+        {
+          "text": "«Comune.» Uso: Testo libero nella casella a tendina. Compare nella scheda PDF UT. Usato nell'esportazione GNA. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): an administrative place, in the one above it (place_chain): the node of the sync.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "frazione": {
+      "node_type": "LocationNodeGroup",
+      "location_kind": "toponym",
+      "place_level": "frazione",
+      "notes": [
+        {
+          "text": "«Frazione del comune.» Uso: Testo libero nella casella a tendina. Compare nella scheda PDF UT. Usata nell'esportazione GNA. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): an administrative place, in the one above it (place_chain): the node of the sync.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "localita": {
+      "node_type": "LocationNodeGroup",
+      "location_kind": "toponym",
+      "place_level": "localita",
+      "notes": [
+        {
+          "text": "«Località o toponimo.» Uso: Testo libero nella casella a tendina. Compare nella scheda PDF UT. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): an administrative place, in the one above it (place_chain): the node of the sync.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "quota": {
+      "node_type": "PropertyNode",
+      "property_name": "elevation",
+      "notes": [
+        {
+          "text": "«Quota del punto, in metri sul livello del mare.» Uso: Si scrive un numero (punto o virgola decimale secondo il sistema); vuoto = nessuna quota. Compare nella scheda PDF UT. Usata nell'esportazione GNA. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): metres above sea level.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "metodo_rilievo_e_ricognizione": {
+      "node_type": "PropertyNode",
+      "property_name": "methodology_used",
+      "notes": [
+        {
+          "text": "«Metodo di ricognizione e di rilievo adottato.» Uso: Testo libero. Compare nella scheda PDF UT. Usato nell'esportazione GNA. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the method of the survey.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "data": {
+      "node_type": "PropertyNode",
+      "property_name": "absolute_time_start",
+      "notes": [
+        {
+          "text": "«Data della ricognizione.» Uso: Testo libero, senza controllo del formato. Compare nella scheda PDF UT. Usato nell'esportazione GNA. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the day of the survey: is it a fact of the unit, or of an act of survey?",
+          "status": "to_validate",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "periodo_I": {
+      "node_type": "PropertyNode",
+      "property_name": "period_attribution",
+      "notes": [
+        {
+          "text": "«Primo periodo di frequentazione riconosciuto.» Uso: Testo libero. Compare nella scheda PDF UT. Usato nell'esportazione GNA. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the first period recognised; the second stays in the database.",
+          "status": "to_validate",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "enti_tutela_vincoli": {
+      "node_type": "PropertyNode",
+      "property_name": "legal_status",
+      "notes": [
+        {
+          "text": "«Enti competenti e vincoli che gravano sull'area.» Uso: Testo libero. Compare nella scheda PDF UT. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the constraints on the area.",
+          "status": "to_validate",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "accessibility": {
+      "node_type": "PropertyNode",
+      "property_name": "access_conditions",
+      "source_list": {
+        "code": "12.5",
+        "name": "Accessibilità",
+        "open": true
+      },
+      "notes": [
+        {
+          "text": "«Facilità di accesso all'area.» Uso: Tendina dal thesaurus, modificabile. Compare nella scheda PDF UT. Usato nell'esportazione GNA. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): how easily the area is reached.",
+          "status": "to_validate",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    }
+  },
+  "place_chain": [
+    "nazione",
+    "regione",
+    "provincia",
+    "comune",
+    "frazione",
+    "localita"
+  ],
+  "_validated_against": {
+    "s3dgraphy": "1.6.0.dev251",
+    "schema_version": "1.10",
+    "node_datamodel": "1.6.107",
+    "connections_datamodel": "1.6.94",
+    "on": "2026-12-29"
+  },
+  "excluded_columns": {
+    "id_ut": {
+      "notes": [
+        {
+          "text": "«Identificativo interno del record, assegnato automaticamente dal database.» Uso: Non si compila; serve ai collegamenti interni (media associati, viste GIS). (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): Campo di sistema: resta nel database.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "indirizzo": {
+      "notes": [
+        {
+          "text": "«Via o strada di riferimento.» Uso: Testo libero. Compare nella scheda PDF UT. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): an address: a place below the locality?",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "nr_civico": {
+      "notes": [
+        {
+          "text": "«Numero civico, se esiste.» Uso: Testo libero. Compare nella scheda PDF UT. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): see indirizzo.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "carta_topo_igm": {
+      "notes": [
+        {
+          "text": "«Foglio/tavoletta della carta topografica IGM.» Uso: Testo libero. Compare nella scheda PDF UT. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the sheet of a map: no quale.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "carta_ctr": {
+      "notes": [
+        {
+          "text": "«Elemento della Carta Tecnica Regionale.» Uso: Testo libero. Compare nella scheda PDF UT. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the sheet of a map: no quale.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "coord_geografiche": {
+      "notes": [
+        {
+          "text": "«Coordinate geografiche (latitudine, longitudine) dell'UT.» Uso: Testo libero nella forma «lat, lon». Se mancano le coordinate piane è letto dalla mappa di calore dell'analisi; compare nella scheda PDF UT. Usato nell'esportazione GNA. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a point as text (43.4010 N, 10.8620 E): absolute_position wants [E, N] with its CRS; the rule that reads the text is missing.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "coord_piane": {
+      "notes": [
+        {
+          "text": "«Coordinate piane (est, nord) nel sistema di riferimento del progetto.» Uso: Testo libero nella forma «x, y» (solo numeri separati da virgola): è il dato preferito dalla mappa di calore dell'analisi. Compare nella scheda PDF UT. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a point as text in the CRS of the project, which the row does not name.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "andamento_terreno_pendenza": {
+      "notes": [
+        {
+          "text": "«Morfologia del terreno e pendenza.» Uso: Testo libero. Entra nel calcolo del potenziale archeologico (fattori ambientali). Compare nella scheda PDF UT. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the slope: no quale.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "utilizzo_suolo_vegetazione": {
+      "notes": [
+        {
+          "text": "«Uso del suolo e vegetazione al momento della ricognizione.» Uso: Testo libero. Entra nel calcolo del potenziale archeologico (fattori ambientali). Compare nella scheda PDF UT. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a condition of the survey, not of the unit: no quale.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "descrizione_empirica_suolo": {
+      "notes": [
+        {
+          "text": "«Descrizione a vista del suolo: colore, tessitura, scheletro, umidità.» Uso: Testo libero su più righe. Compare nella scheda PDF UT. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): colour, texture, skeleton in one text: color and texture would take a part.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "descrizione_luogo": {
+      "notes": [
+        {
+          "text": "«Descrizione del luogo e dei suoi limiti fisici.» Uso: Testo libero su più righe. Compare nella scheda PDF UT. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the position in words: the templates of the field sheets write a PropertyNode «position», which em_qualia_types.json does not declare. Proposed as a quale.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "geometria": {
+      "notes": [
+        {
+          "text": "«Tipo di geometria con cui l'UT è rappresentata (punto, linea, poligono).» Uso: Testo libero, descrittivo: il disegno vero sta nei layer UT del GIS. Compare nella scheda PDF UT. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the kind of geometry of the GIS layer, not a fact of the unit.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "bibliografia": {
+      "notes": [
+        {
+          "text": "«Riferimenti bibliografici sull'UT.» Uso: Tabellina a una colonna, una riga per riferimento (pulsanti + e −); salvata come lista di righe. Compare nella scheda PDF UT. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): DocumentNode: a TopographicUnitNode has no edge to a document.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "ora_meteo": {
+      "notes": [
+        {
+          "text": "«Ora della ricognizione e condizioni meteo in breve.» Uso: Testo libero. Compare nella scheda PDF UT. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a condition of the survey, not of the unit: no quale.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "responsabile": {
+      "notes": [
+        {
+          "text": "«Responsabile della ricognizione o della schedatura.» Uso: Testo libero. Compare nella scheda PDF UT. Usato nell'esportazione GNA. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the person responsible: a TopographicUnitNode has no has_author and is in no activity.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "dimensioni_ut": {
+      "notes": [
+        {
+          "text": "«Estensione dell'UT.» Uso: Testo libero (indicare l'unità di misura). Compare nella scheda PDF UT. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a text with its unit («120 m²»): the quale area wants a number.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "rep_per_mq": {
+      "notes": [
+        {
+          "text": "«Densità dei reperti: numero di reperti per metro quadrato.» Uso: Si scrive un numero (es. 0.4). È il dato principale del fattore «densità dei reperti» nel calcolo del potenziale archeologico. Compare nella scheda PDF UT. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the density of finds: no quale.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "rep_datanti": {
+      "notes": [
+        {
+          "text": "«Reperti utili alla datazione raccolti nell'UT.» Uso: Testo libero. Compare nella scheda PDF UT. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the finds that date the unit, in words.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "datazione_I": {
+      "notes": [
+        {
+          "text": "«Datazione del primo periodo.» Uso: Testo libero. Compare nella scheda PDF UT. Usato nell'esportazione GNA. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a date in words, of the first period.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "interpretazione_I": {
+      "notes": [
+        {
+          "text": "«Interpretazione dell'UT nel primo periodo.» Uso: Testo libero. Compare nella scheda PDF UT. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the interpretation in the first period.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "periodo_II": {
+      "notes": [
+        {
+          "text": "«Secondo periodo di frequentazione riconosciuto.» Uso: Testo libero. Compare nella scheda PDF UT. Usato nell'esportazione GNA. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a second period: one cell, one property.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "datazione_II": {
+      "notes": [
+        {
+          "text": "«Datazione del secondo periodo.» Uso: Testo libero. Compare nella scheda PDF UT. Usato nell'esportazione GNA. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): see periodo_II.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "interpretazione_II": {
+      "notes": [
+        {
+          "text": "«Interpretazione dell'UT nel secondo periodo.» Uso: Testo libero. Compare nella scheda PDF UT. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): see periodo_II.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "documentazione": {
+      "notes": [
+        {
+          "text": "«Documentazione prodotta per l'UT (foto, schizzi, rilievi).» Uso: Tabellina a due colonne (Tipo documentazione, Riferimenti), una riga per documento; salvata come lista di righe. Compare nella scheda PDF UT. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a TopographicUnitNode has no edge to a document (has_documentation).",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "indagini_preliminari": {
+      "notes": [
+        {
+          "text": "«Indagini già svolte sull'area prima della ricognizione.» Uso: Testo libero. Compare nella scheda PDF UT. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a condition of the survey, not of the unit: no quale.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "visibility_percent": {
+      "notes": [
+        {
+          "text": "«Percentuale di visibilità del suolo durante la ricognizione.» Uso: Si imposta con le frecce da 0 a 100. Pesa nel calcolo del potenziale archeologico (corregge la densità dei reperti). Compare nella scheda PDF UT. Usato nell'esportazione GNA. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a condition of the survey, not of the unit: no quale.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "vegetation_coverage": {
+      "source_list": {
+        "code": "12.2",
+        "name": "Copertura vegetazione",
+        "open": true
+      },
+      "notes": [
+        {
+          "text": "«Grado di copertura della vegetazione.» Uso: Tendina dal thesaurus, modificabile. Compare nella scheda PDF UT. Usato nell'esportazione GNA. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a condition of the survey, not of the unit: no quale.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "gps_method": {
+      "source_list": {
+        "code": "12.3",
+        "name": "Metodo GPS",
+        "open": true
+      },
+      "notes": [
+        {
+          "text": "«Strumento o metodo usato per posizionare l'UT.» Uso: Tendina dal thesaurus, modificabile. Compare nella scheda PDF UT. Usato nell'esportazione GNA. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a condition of the survey, not of the unit: no quale.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "coordinate_precision": {
+      "notes": [
+        {
+          "text": "«Precisione stimata del posizionamento, in metri.» Uso: Si imposta con le frecce (decimali). Compare nella scheda PDF UT. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the precision of the position: goes with it, when it is read.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "survey_type": {
+      "source_list": {
+        "code": "12.1",
+        "name": "Tipo ricognizione",
+        "open": true
+      },
+      "notes": [
+        {
+          "text": "«Tipo di ricognizione svolta.» Uso: Tendina dal thesaurus, modificabile. Compare nella scheda PDF UT. Usato nell'esportazione GNA. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a condition of the survey, not of the unit: no quale.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "surface_condition": {
+      "source_list": {
+        "code": "12.4",
+        "name": "Condizione superficie",
+        "open": true
+      },
+      "notes": [
+        {
+          "text": "«Stato della superficie del terreno al momento della ricognizione.» Uso: Tendina dal thesaurus, modificabile. Compare nella scheda PDF UT. Usato nell'esportazione GNA. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a condition of the survey, not of the unit: no quale.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "photo_documentation": {
+      "notes": [
+        {
+          "text": "«Indica se per l'UT esiste documentazione fotografica.» Uso: Casella di spunta «Presente». Compare nella scheda PDF UT. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): 1 or 0: a presence, not a document.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "weather_conditions": {
+      "source_list": {
+        "code": "12.6",
+        "name": "Condizioni meteo",
+        "open": true
+      },
+      "notes": [
+        {
+          "text": "«Condizioni meteorologiche durante la ricognizione.» Uso: Tendina dal thesaurus, modificabile. Compare nella scheda PDF UT. Usato nell'esportazione GNA. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): a condition of the survey, not of the unit: no quale.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "team_members": {
+      "notes": [
+        {
+          "text": "«Componenti della squadra di ricognizione.» Uso: Testo libero (nomi separati da virgola). Compare nella scheda PDF UT. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the people of the survey: see responsabile.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "foglio_catastale": {
+      "notes": [
+        {
+          "text": "«Riferimento catastale (foglio e particella).» Uso: Testo libero. Compare nella scheda PDF UT. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the cadastral reference: no quale.",
+          "status": "missing",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "entity_uuid": {
+      "notes": [
+        {
+          "text": "«Identificativo universale (UUID) del record, stabile fra database diversi.» Uso: Compilato dal plugin; serve alla sincronizzazione e allo scambio con StratiGraph/s3dgraphy. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): Campo di sistema: resta nel database.",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    }
+  }
+}
