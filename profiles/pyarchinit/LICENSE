@@ -8,6 +8,11 @@ strings, the help and the example) — Creative Commons Attribution 4.0
 International (CC-BY-4.0), https://creativecommons.org/licenses/by/4.0/
 
 The example is made from eight rows of the sample database that pyArchInit
-distributes (resources/dbfiles/pyarchinit_db.sqlite). The lists of pyArchInit's
-thesaurus are not in this package: it cites the SKOS modules pyarchinit-* of
-ExtendedMatrix/vocabularies, which are GPL-2.0-or-later as pyArchInit.
+distributes (resources/dbfiles/pyarchinit_db.sqlite).
+
+data/vocab/pyarchinit-*.ttl — the thesaurus of pyArchInit in SKOS, by Enzo Cocca
+and the pyArchInit contributors — GNU General Public License, version 2 or later
+(GPL-2.0-or-later), as pyArchInit; the text is in data/vocab/GPL-2.0.txt. They are
+the modules skos/pyarchinit-*.ttl of ExtendedMatrix/vocabularies at the tag
+pyarchinit-5.33.5, unmodified, each a separate file: their licence does not
+extend to the rest of the package.

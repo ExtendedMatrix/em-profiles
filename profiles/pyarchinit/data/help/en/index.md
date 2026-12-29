@@ -1,6 +1,6 @@
 # pyArchInit
 
-*Version 0.4.0, 29 December 2026 · all the mappings 1.6.15.*
+*Version 0.5.0, 29 December 2026 · all the mappings 1.6.15.*
 
 The package says how the SU sheet of pyArchInit (the table `us_table`) becomes an
 Extended Matrix graph, and how the graph goes back into the sheet. Since version
@@ -14,7 +14,7 @@ Extended Matrix graph, and how the graph goes back into the sheet. Since version
 - `notes`: on every column the description of the field by Enzo Cocca and the state
   of the decision (certain, uncertain, to validate, missing).
 - `source_list`: the thesaurus list the entry is chosen from. The lists are the SKOS
-  modules `pyarchinit-*` of the EM vocabularies; here there is only the pointer.
+  modules `pyarchinit-*` of the EM vocabularies, and they are inside the package.
 
 ## Three rules to know
 
@@ -30,15 +30,16 @@ Extended Matrix graph, and how the graph goes back into the sheet. Since version
 
 ## The entries of the lists
 
-With the vocabulary installed, an entry of the list becomes a concept, with its address
+An entry of the list becomes a concept, with its address
 and its translations. An entry outside the list stays text, as it is written:
 «Antropico» does not become «Antropica». A withdrawn concept leads to the one that
 replaces it.
 
-The vocabularies are under the GPL and the package does not contain them: it carries
-their address and digest. They are downloaded to your computer when you install the
-package with online access, or later, one by one. Without them the import works all the
-same, and the entries stay text.
+The eight vocabularies are installed with the package, and nothing is downloaded. They
+are the thesaurus of pyArchInit, by Enzo Cocca and the contributors, under the
+GPL-2.0-or-later: you may pass them on with the same licence and the same attribution
+(`vocab/GPL-2.0.txt`). If you remove them the import works all the same, and the entries
+stay text.
 
 On the way back you can state the language of the destination database: if the concept
 has a label in that language, it is the one written; otherwise the original entry stays.

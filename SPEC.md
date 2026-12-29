@@ -596,13 +596,17 @@ matches.
 | tier | licences | how it travels |
 |---|---|---|
 | **A** | CC0, CC BY, ODC-By, PDDL — PeriodO, Getty, ChronOntology, the EM modules | distributed with the attribution; the terms a file uses may be copied into it |
-| **B** | share-alike and other conditional licences — CC BY-SA (ICCD, the EM datamodel), BY-NC, BY-ND, ODbL | distributed **only as a separate, unmodified file**, its licence beside it |
+| **B** | share-alike and other conditional licences — CC BY-SA (ICCD, the EM datamodel), BY-NC, BY-ND, ODbL — and the free licences: the GPL (pyArchInit's thesaurus) and those compatible with it (LGPL, AGPL, EUPL-1.2, MPL-2.0, Apache-2.0, MIT, BSD) | distributed **only as a separate, unmodified file**, its licence beside it |
 | **C** | not redistributable, or terms unknown — `LicenseRef-*`, proprietary | **never distributed**: the archive carries a pointer, the person fetches a local copy |
 
 The curator **declares** the tier and the validator **checks** it against the
 SPDX licence: a tier **more prudent** than the licence allows is accepted (a
 CC BY put in B by choice), a **less prudent** one is refused — the omission
-must make noise. A tier-C entry has no file, only a pointer:
+must make noise. Under a free licence the entry must say its `attribution`,
+and the text of the licence travels beside the file (E.D., 29 December 2026).
+A file that holds several lists may be carried once, under the IRI of the
+MODULE they are all part of (`…/pyarchinit/us/` for `…/us/2.3/`, `…/us/2.4/`),
+when they have one version. A tier-C entry has no file, only a pointer:
 
 ```toml
   [[data.vocabularies]]

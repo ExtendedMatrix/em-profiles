@@ -1,0 +1,375 @@
+# pyArchInit — Scheda Campioni: le liste di base del thesaurus in SKOS.
+# GENERATO da tools/pyarchinit_thesaurus_to_skos.py (pyArchInit 5.33.5-alpha); non modificare a mano:
+# si rigenera dal database di pyArchInit.
+# Termini: pyArchInit, di Enzo Cocca e dei contributori, licenza GPL-2.0-or-later (vedi LICENSING.md).
+# Origin: external. I termini sono come pyArchInit li scrive; nessuna traduzione aggiunta.
+
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix p4_1: <https://w3id.org/extendedmatrix/vocab/pyarchinit/campioni/4.1/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+p4_1:oss-osso-animale a skos:Concept ;
+    dct:isReplacedBy p4_1:oss ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), campioni_table 4.1 «Tipo campione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:definition "Tipo di campione — Osso animale"@it ;
+    skos:inScheme p4_1: ;
+    skos:notation "OSS" ;
+    skos:prefLabel "Osso animale"@it .
+
+p4_1:oss-osso-umano a skos:Concept ;
+    dct:isReplacedBy p4_1:osu ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), campioni_table 4.1 «Tipo campione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:definition "Tipo di campione — Osso umano"@it ;
+    skos:inScheme p4_1: ;
+    skos:notation "OSS" ;
+    skos:prefLabel "Osso umano"@it .
+
+p4_1:car a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), campioni_table 4.1 «Tipo campione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "نوع العينة — فحم"@ar,
+        "Tipus de mostra — Carbó"@ca,
+        "Probentyp — Holzkohle"@de,
+        "Τύπος δείγματος — Κάρβουνο"@el,
+        "Sample type — Charcoal"@en,
+        "Tipo de muestra — Carbón"@es,
+        "Type d'échantillon — Charbon de bois"@fr,
+        "Tipo di campione — Carbone"@it,
+        "Typ próbki — Węgiel drzewny"@pl,
+        "Tipo de amostra — Carvão"@pt,
+        "Tip de probă — Cărbune"@ro ;
+    skos:inScheme p4_1: ;
+    skos:notation "CAR" ;
+    skos:prefLabel "فحم"@ar,
+        "Carbó"@ca,
+        "Holzkohle"@de,
+        "Κάρβουνο"@el,
+        "Charcoal"@en,
+        "Carbón"@es,
+        "Charbon de bois"@fr,
+        "Carbone"@it,
+        "Węgiel drzewny"@pl,
+        "Carvão"@pt,
+        "Cărbune"@ro ;
+    skos:topConceptOf p4_1: .
+
+p4_1:cer a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), campioni_table 4.1 «Tipo campione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "نوع العينة — فخار"@ar,
+        "Tipus de mostra — Ceràmica"@ca,
+        "Probentyp — Keramik"@de,
+        "Τύπος δείγματος — Κεραμική"@el,
+        "Sample type — Pottery"@en,
+        "Tipo de muestra — Cerámica"@es,
+        "Type d'échantillon — Céramique"@fr,
+        "Tipo di campione — Ceramica"@it,
+        "Typ próbki — Ceramika"@pl,
+        "Tipo de amostra — Cerâmica"@pt,
+        "Tip de probă — Ceramică"@ro ;
+    skos:inScheme p4_1: ;
+    skos:notation "CER" ;
+    skos:prefLabel "فخار"@ar,
+        "Ceràmica"@ca,
+        "Keramik"@de,
+        "Κεραμική"@el,
+        "Pottery"@en,
+        "Cerámica"@es,
+        "Céramique"@fr,
+        "Ceramica"@it,
+        "Ceramika"@pl,
+        "Cerâmica"@pt,
+        "Ceramică"@ro ;
+    skos:topConceptOf p4_1: .
+
+p4_1:int a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), campioni_table 4.1 «Tipo campione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "نوع العينة — لياسة"@ar,
+        "Tipus de mostra — Arrebossat"@ca,
+        "Probentyp — Putz"@de,
+        "Τύπος δείγματος — Επίχρισμα τοίχου"@el,
+        "Sample type — Plaster"@en,
+        "Tipo de muestra — Enlucido"@es,
+        "Type d'échantillon — Enduit"@fr,
+        "Tipo di campione — Intonaco"@it,
+        "Typ próbki — Tynk"@pl,
+        "Tipo de amostra — Reboco"@pt,
+        "Tip de probă — Tencuială"@ro ;
+    skos:inScheme p4_1: ;
+    skos:notation "INT" ;
+    skos:prefLabel "لياسة"@ar,
+        "Arrebossat"@ca,
+        "Putz"@de,
+        "Επίχρισμα τοίχου"@el,
+        "Plaster"@en,
+        "Enlucido"@es,
+        "Enduit"@fr,
+        "Intonaco"@it,
+        "Tynk"@pl,
+        "Reboco"@pt,
+        "Tencuială"@ro ;
+    skos:topConceptOf p4_1: .
+
+p4_1:leg a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), campioni_table 4.1 «Tipo campione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "نوع العينة — خشب"@ar,
+        "Tipus de mostra — Fusta"@ca,
+        "Probentyp — Holz"@de,
+        "Τύπος δείγματος — Ξύλο"@el,
+        "Sample type — Wood"@en,
+        "Tipo de muestra — Madera"@es,
+        "Type d'échantillon — Bois"@fr,
+        "Tipo di campione — Legno"@it,
+        "Typ próbki — Drewno"@pl,
+        "Tipo de amostra — Madeira"@pt,
+        "Tip de probă — Lemn"@ro ;
+    skos:inScheme p4_1: ;
+    skos:notation "LEG" ;
+    skos:prefLabel "خشب"@ar,
+        "Fusta"@ca,
+        "Holz"@de,
+        "Ξύλο"@el,
+        "Wood"@en,
+        "Madera"@es,
+        "Bois"@fr,
+        "Legno"@it,
+        "Drewno"@pl,
+        "Madeira"@pt,
+        "Lemn"@ro ;
+    skos:topConceptOf p4_1: .
+
+p4_1:mal a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), campioni_table 4.1 «Tipo campione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "نوع العينة — ملاط"@ar,
+        "Tipus de mostra — Morter"@ca,
+        "Probentyp — Mörtel"@de,
+        "Τύπος δείγματος — Κονίαμα"@el,
+        "Sample type — Mortar"@en,
+        "Tipo de muestra — Mortero"@es,
+        "Type d'échantillon — Mortier"@fr,
+        "Tipo di campione — Malta"@it,
+        "Typ próbki — Zaprawa"@pl,
+        "Tipo de amostra — Argamassa"@pt,
+        "Tip de probă — Mortar"@ro ;
+    skos:inScheme p4_1: ;
+    skos:notation "MAL" ;
+    skos:prefLabel "ملاط"@ar,
+        "Morter"@ca,
+        "Mörtel"@de,
+        "Κονίαμα"@el,
+        "Mortar"@en,
+        "Mortero"@es,
+        "Mortier"@fr,
+        "Malta"@it,
+        "Zaprawa"@pl,
+        "Argamassa"@pt,
+        "Mortar"@ro ;
+    skos:topConceptOf p4_1: .
+
+p4_1:met a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), campioni_table 4.1 «Tipo campione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "نوع العينة — معدن"@ar,
+        "Tipus de mostra — Metall"@ca,
+        "Probentyp — Metall"@de,
+        "Τύπος δείγματος — Μέταλλο"@el,
+        "Sample type — Metal"@en,
+        "Tipo de muestra — Metal"@es,
+        "Type d'échantillon — Métal"@fr,
+        "Tipo di campione — Metallo"@it,
+        "Typ próbki — Metal"@pl,
+        "Tipo de amostra — Metal"@pt,
+        "Tip de probă — Metal"@ro ;
+    skos:inScheme p4_1: ;
+    skos:notation "MET" ;
+    skos:prefLabel "معدن"@ar,
+        "Metall"@ca,
+        "Metall"@de,
+        "Μέταλλο"@el,
+        "Metal"@en,
+        "Metal"@es,
+        "Métal"@fr,
+        "Metallo"@it,
+        "Metal"@pl,
+        "Metal"@pt,
+        "Metal"@ro ;
+    skos:topConceptOf p4_1: .
+
+p4_1:pol a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), campioni_table 4.1 «Tipo campione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "نوع العينة — حبوب اللقاح"@ar,
+        "Tipus de mostra — Pòl·lens"@ca,
+        "Probentyp — Pollen"@de,
+        "Τύπος δείγματος — Γύρη"@el,
+        "Sample type — Pollen"@en,
+        "Tipo de muestra — Polen"@es,
+        "Type d'échantillon — Pollens"@fr,
+        "Tipo di campione — Pollini"@it,
+        "Typ próbki — Pyłki"@pl,
+        "Tipo de amostra — Pólenes"@pt,
+        "Tip de probă — Polen"@ro ;
+    skos:inScheme p4_1: ;
+    skos:notation "POL" ;
+    skos:prefLabel "حبوب اللقاح"@ar,
+        "Pòl·lens"@ca,
+        "Pollen"@de,
+        "Γύρη"@el,
+        "Pollen"@en,
+        "Polen"@es,
+        "Pollens"@fr,
+        "Pollini"@it,
+        "Pyłki"@pl,
+        "Pólenes"@pt,
+        "Polen"@ro ;
+    skos:topConceptOf p4_1: .
+
+p4_1:sed a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), campioni_table 4.1 «Tipo campione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "نوع العينة — رسوبيات"@ar,
+        "Tipus de mostra — Sediment"@ca,
+        "Probentyp — Sediment"@de,
+        "Τύπος δείγματος — Ίζημα"@el,
+        "Sample type — Sediment"@en,
+        "Tipo de muestra — Sedimento"@es,
+        "Type d'échantillon — Sédiment"@fr,
+        "Tipo di campione — Sedimento"@it,
+        "Typ próbki — Osad"@pl,
+        "Tipo de amostra — Sedimento"@pt,
+        "Tip de probă — Sediment"@ro ;
+    skos:inScheme p4_1: ;
+    skos:notation "SED" ;
+    skos:prefLabel "رسوبيات"@ar,
+        "Sediment"@ca,
+        "Sediment"@de,
+        "Ίζημα"@el,
+        "Sediment"@en,
+        "Sedimento"@es,
+        "Sédiment"@fr,
+        "Sedimento"@it,
+        "Osad"@pl,
+        "Sedimento"@pt,
+        "Sediment"@ro ;
+    skos:topConceptOf p4_1: .
+
+p4_1:sem a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), campioni_table 4.1 «Tipo campione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "نوع العينة — بذور متفحمة"@ar,
+        "Tipus de mostra — Llavors carbonitzades"@ca,
+        "Probentyp — Verkohlte Samen"@de,
+        "Τύπος δείγματος — Απανθρακωμένοι σπόροι"@el,
+        "Sample type — Charred seeds"@en,
+        "Tipo de muestra — Semillas carbonizadas"@es,
+        "Type d'échantillon — Graines carbonisées"@fr,
+        "Tipo di campione — Semi carbonizzati"@it,
+        "Typ próbki — Zwęglone nasiona"@pl,
+        "Tipo de amostra — Sementes carbonizadas"@pt,
+        "Tip de probă — Semințe carbonizate"@ro ;
+    skos:inScheme p4_1: ;
+    skos:notation "SEM" ;
+    skos:prefLabel "بذور متفحمة"@ar,
+        "Llavors carbonitzades"@ca,
+        "Verkohlte Samen"@de,
+        "Απανθρακωμένοι σπόροι"@el,
+        "Charred seeds"@en,
+        "Semillas carbonizadas"@es,
+        "Graines carbonisées"@fr,
+        "Semi carbonizzati"@it,
+        "Zwęglone nasiona"@pl,
+        "Sementes carbonizadas"@pt,
+        "Semințe carbonizate"@ro ;
+    skos:topConceptOf p4_1: .
+
+p4_1:ter a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), campioni_table 4.1 «Tipo campione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "نوع العينة — تربة"@ar,
+        "Tipus de mostra — Terra"@ca,
+        "Probentyp — Erde"@de,
+        "Τύπος δείγματος — Χώμα"@el,
+        "Sample type — Soil"@en,
+        "Tipo de muestra — Tierra"@es,
+        "Type d'échantillon — Terre"@fr,
+        "Tipo di campione — Terreno"@it,
+        "Typ próbki — Gleba"@pl,
+        "Tipo de amostra — Solo"@pt,
+        "Tip de probă — Sol"@ro ;
+    skos:inScheme p4_1: ;
+    skos:notation "TER" ;
+    skos:prefLabel "تربة"@ar,
+        "Terra"@ca,
+        "Erde"@de,
+        "Χώμα"@el,
+        "Soil"@en,
+        "Tierra"@es,
+        "Terre"@fr,
+        "Terreno"@it,
+        "Gleba"@pl,
+        "Solo"@pt,
+        "Sol"@ro ;
+    skos:topConceptOf p4_1: .
+
+p4_1:oss a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), campioni_table 4.1 «Tipo campione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "نوع العينة — عظم حيواني"@ar,
+        "Tipus de mostra — Os animal"@ca,
+        "Probentyp — Tierknochen"@de,
+        "Τύπος δείγματος — Ζωικό οστό"@el,
+        "Sample type — Animal bone"@en,
+        "Tipo de muestra — Hueso animal"@es,
+        "Type d'échantillon — Os animal"@fr,
+        "Tipo di campione — Osso animale"@it,
+        "Typ próbki — Kość zwierzęca"@pl,
+        "Tipo de amostra — Osso animal"@pt,
+        "Tip de probă — Os de animal"@ro ;
+    skos:inScheme p4_1: ;
+    skos:notation "OSS" ;
+    skos:prefLabel "عظم حيواني"@ar,
+        "Os animal"@ca,
+        "Tierknochen"@de,
+        "Ζωικό οστό"@el,
+        "Animal bone"@en,
+        "Hueso animal"@es,
+        "Os animal"@fr,
+        "Osso animale"@it,
+        "Kość zwierzęca"@pl,
+        "Osso animal"@pt,
+        "Os de animal"@ro ;
+    skos:topConceptOf p4_1: .
+
+p4_1:osu a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), campioni_table 4.1 «Tipo campione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Tipo di campione — Osso umano"@it ;
+    skos:inScheme p4_1: ;
+    skos:notation "OSU" ;
+    skos:prefLabel "عظم بشري"@ar,
+        "Os humà"@ca,
+        "Menschenknochen"@de,
+        "Ανθρώπινο οστό"@el,
+        "Human bone"@en,
+        "Hueso humano"@es,
+        "Os humain"@fr,
+        "Osso umano"@it,
+        "Kość ludzka"@pl,
+        "Osso humano"@pt,
+        "Os uman"@ro ;
+    skos:topConceptOf p4_1: .
+
+p4_1: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), campioni_table 4.1 «Tipo campione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.33.5-alpha" ;
+    skos:hasTopConcept p4_1:car,
+        p4_1:cer,
+        p4_1:int,
+        p4_1:leg,
+        p4_1:mal,
+        p4_1:met,
+        p4_1:oss,
+        p4_1:osu,
+        p4_1:pol,
+        p4_1:sed,
+        p4_1:sem,
+        p4_1:ter ;
+    skos:prefLabel "pyArchInit — Scheda Campioni, 4.1 Tipo campione"@it .
+

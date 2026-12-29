@@ -4,7 +4,7 @@
   "iri": "https://w3id.org/extendedmatrix/profile/pyarchinit",
   "name": "pyarchinit",
   "prefix": "pyarchinit",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "lifecycle": "proposed",
   "scope": "project",
   "title": {
@@ -35,8 +35,8 @@
     }
   ],
   "datamodel_checked": {
-    "nodes": "1.6.108",
-    "connections": "1.6.94",
+    "nodes": "1.6.109",
+    "connections": "1.6.95",
     "qualia": "1.6.41"
   },
   "requires": {

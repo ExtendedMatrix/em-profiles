@@ -5160,7 +5160,7 @@
  },
  "header": {
   "datamodel_versions": {
-   "connections": "1.6.94",
+   "connections": "1.6.95",
    "nodes": "1.6.107",
    "qualia": "1.6.40"
   },
@@ -5187,7 +5187,7 @@
    {
     "iri": "https://w3id.org/extendedmatrix/profile/pyarchinit",
     "name": "pyarchinit",
-    "version": "0.4.0",
+    "version": "0.5.0",
     "prefix": "pyarchinit"
    }
   ]

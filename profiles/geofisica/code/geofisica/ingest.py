@@ -367,7 +367,7 @@ def ingest(folder: str, *, kind: Optional[str] = None, method: str = "gpr",
         graph = tx.graph
         acq_data = {
             "em_kind": "geof:pila", "dtc_kind": "local_import",
-            "method": NS + "metodi/" + method,
+            "technique": NS + "metodi/" + method,
             "quantity": (NS + "grandezze/" + quantity) if quantity and ":" not in quantity else quantity,
             "unit": st.get("unit"), "value_scale": st.get("value_scale"), "geo_stack_id": stack,
             "geo_kind": kind, "georef_source": georef_source, "epsg": g.get("epsg"),
@@ -479,7 +479,7 @@ def stacks() -> List[Dict[str, Any]]:
             docs = [s for r in _linked(graph, n.node_id, "dtc_had_output")
                     for s in _incoming(graph, r, "has_linked_resource")]
             out.append({"id": n.node_id, "name": n.name, "stack": d.get("geo_stack_id"),
-                        "method": str(d.get("method") or "").rsplit("/", 1)[-1],
+                        "method": str(d.get("technique") or d.get("method") or "").rsplit("/", 1)[-1],
                         "documents": sorted(set(docs)), "epsg": d.get("epsg")})
     return out
 

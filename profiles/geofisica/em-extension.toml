@@ -1,6 +1,6 @@
 schema_version = "1.0.0"
 id = "geofisica"
-version = "0.1.1"
+version = "0.1.2"
 name = "Geofisica"
 tagline = "Geophysical slices as documents: GPR, ERT and more"
 maintainer = "Emanuel Demetrescu (CNR-ISPC)"
@@ -38,7 +38,7 @@ profile = "profile.json"
   digest = "sha256:52f5c8c6d11f13e24603b0c34ceef81eee89178edbb5fce4da464a37cd0eb8b4"
 
 [code]
-version = "0.1.0"
+version = "0.1.1"
 root = "code/"
 license = "SPDX:GPL-3.0-or-later"
 entry = "geofisica:plugin"

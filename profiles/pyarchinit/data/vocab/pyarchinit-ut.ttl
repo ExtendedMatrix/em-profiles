@@ -1,0 +1,1052 @@
+# pyArchInit — Scheda UT: le liste di base del thesaurus in SKOS.
+# GENERATO da tools/pyarchinit_thesaurus_to_skos.py (pyArchInit 5.33.5-alpha); non modificare a mano:
+# si rigenera dal database di pyArchInit.
+# Termini: pyArchInit, di Enzo Cocca e dei contributori, licenza GPL-2.0-or-later (vedi LICENSING.md).
+# Origin: external. I termini sono come pyArchInit li scrive; nessuna traduzione aggiunta.
+
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix p12_1: <https://w3id.org/extendedmatrix/vocab/pyarchinit/ut/12.1/> .
+@prefix p12_2: <https://w3id.org/extendedmatrix/vocab/pyarchinit/ut/12.2/> .
+@prefix p12_3: <https://w3id.org/extendedmatrix/vocab/pyarchinit/ut/12.3/> .
+@prefix p12_4: <https://w3id.org/extendedmatrix/vocab/pyarchinit/ut/12.4/> .
+@prefix p12_5: <https://w3id.org/extendedmatrix/vocab/pyarchinit/ut/12.5/> .
+@prefix p12_6: <https://w3id.org/extendedmatrix/vocab/pyarchinit/ut/12.6/> .
+@prefix p12_7: <https://w3id.org/extendedmatrix/vocab/pyarchinit/ut/12.7/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+p12_1:extensive a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), ut_table 12.1 «Tipo ricognizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "مسح استطلاعي موسع"@ar,
+        "Prospecció extensiva per mostreig"@ca,
+        "Extensive Erkundungsbegehung"@de,
+        "Εκτατική αναγνωριστική έρευνα"@el,
+        "Extensive reconnaissance survey"@en,
+        "Prospección extensiva por muestreo"@es,
+        "Prospection de reconnaissance extensive"@fr,
+        "Ricognizione estensiva a campionamento"@it,
+        "Ekstensywne rozpoznanie terenu"@pl,
+        "Reconhecimento extensivo do terreno"@pt,
+        "Recunoaștere extensivă a terenului"@ro ;
+    skos:inScheme p12_1: ;
+    skos:notation "extensive" ;
+    skos:prefLabel "مسح موسع"@ar,
+        "Prospecció extensiva"@ca,
+        "Extensive Begehung"@de,
+        "Εκτατική επιφανειακή έρευνα"@el,
+        "Extensive Survey"@en,
+        "Prospección extensiva"@es,
+        "Prospection extensive"@fr,
+        "Ricognizione estensiva"@it,
+        "Prospekcja ekstensywna"@pl,
+        "Prospeção extensiva"@pt,
+        "Prospecțiune extensivă"@ro ;
+    skos:topConceptOf p12_1: .
+
+p12_1:intensive a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), ut_table 12.1 «Tipo ricognizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "مسح ميداني منهجي مكثف"@ar,
+        "Prospecció sistemàtica intensiva del territori"@ca,
+        "Intensive systematische Feldbegehung"@de,
+        "Εντατική συστηματική επιφανειακή έρευνα πεδίου"@el,
+        "Intensive systematic field walking survey"@en,
+        "Prospección sistemática intensiva del territorio"@es,
+        "Prospection pédestre systématique intensive"@fr,
+        "Ricognizione sistematica intensiva del territorio"@it,
+        "Intensywna systematyczna prospekcja powierzchniowa"@pl,
+        "Prospeção sistemática intensiva de superfície"@pt,
+        "Prospecțiune sistematică intensivă de suprafață"@ro ;
+    skos:inScheme p12_1: ;
+    skos:notation "intensive" ;
+    skos:prefLabel "مسح مكثف"@ar,
+        "Prospecció intensiva"@ca,
+        "Intensive Begehung"@de,
+        "Εντατική επιφανειακή έρευνα"@el,
+        "Intensive Survey"@en,
+        "Prospección intensiva"@es,
+        "Prospection intensive"@fr,
+        "Ricognizione intensiva"@it,
+        "Prospekcja intensywna"@pl,
+        "Prospeção intensiva"@pt,
+        "Prospecțiune intensivă"@ro ;
+    skos:topConceptOf p12_1: .
+
+p12_1:random a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), ut_table 12.1 «Tipo ricognizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "منهجية أخذ العينات العشوائية"@ar,
+        "Metodologia de mostreig aleatori"@ca,
+        "Zufällige Stichprobenmethodik"@de,
+        "Μεθοδολογία τυχαίας δειγματοληψίας"@el,
+        "Random sampling methodology"@en,
+        "Metodología de muestreo aleatorio"@es,
+        "Méthodologie d'échantillonnage aléatoire"@fr,
+        "Metodologia a campionamento casuale"@it,
+        "Metoda losowego doboru próby"@pl,
+        "Metodologia de amostragem aleatória"@pt,
+        "Metodologie de eșantionare aleatorie"@ro ;
+    skos:inScheme p12_1: ;
+    skos:notation "random" ;
+    skos:prefLabel "عينة عشوائية"@ar,
+        "Mostreig aleatori"@ca,
+        "Zufallsstichprobe"@de,
+        "Τυχαία δειγματοληψία"@el,
+        "Random Sampling"@en,
+        "Muestreo aleatorio"@es,
+        "Échantillonnage aléatoire"@fr,
+        "Campionamento casuale"@it,
+        "Próbkowanie losowe"@pl,
+        "Amostragem aleatória"@pt,
+        "Eșantionare aleatorie"@ro ;
+    skos:topConceptOf p12_1: .
+
+p12_1:targeted a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), ut_table 12.1 «Tipo ricognizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "تحقيق موجه لمناطق محددة"@ar,
+        "Investigació dirigida en àrees específiques"@ca,
+        "Gezielte Untersuchung bestimmter Gebiete"@de,
+        "Στοχευμένη διερεύνηση συγκεκριμένων περιοχών"@el,
+        "Targeted investigation of specific areas"@en,
+        "Investigación dirigida en áreas específicas"@es,
+        "Investigation ciblée de zones spécifiques"@fr,
+        "Indagine mirata su aree specifiche"@it,
+        "Celowe badanie wybranych obszarów"@pl,
+        "Investigação dirigida de áreas específicas"@pt,
+        "Investigarea țintită a unor zone specifice"@ro ;
+    skos:inScheme p12_1: ;
+    skos:notation "targeted" ;
+    skos:prefLabel "مسح موجه"@ar,
+        "Prospecció dirigida"@ca,
+        "Gezielte Untersuchung"@de,
+        "Στοχευμένη έρευνα"@el,
+        "Targeted Survey"@en,
+        "Prospección dirigida"@es,
+        "Prospection ciblée"@fr,
+        "Ricognizione mirata"@it,
+        "Prospekcja celowana"@pl,
+        "Prospeção dirigida"@pt,
+        "Prospecțiune țintită"@ro ;
+    skos:topConceptOf p12_1: .
+
+p12_2:dense a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), ut_table 12.2 «Copertura vegetazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "تغطية نباتية بين 50% و75%"@ar,
+        "Cobertura vegetal entre 50% i 75%"@ca,
+        "50-75% Vegetationsbedeckung"@de,
+        "Κάλυψη βλάστησης 50-75%"@el,
+        "50-75% vegetation coverage"@en,
+        "Cobertura vegetal entre 50% y 75%"@es,
+        "Couverture végétale entre 50% et 75%"@fr,
+        "Copertura vegetale tra 50% e 75%"@it,
+        "Pokrycie roślinnością 50-75%"@pl,
+        "Cobertura vegetal de 50-75%"@pt,
+        "Acoperire cu vegetație 50-75%"@ro ;
+    skos:inScheme p12_2: ;
+    skos:notation "dense" ;
+    skos:prefLabel "نباتات كثيفة"@ar,
+        "Densa"@ca,
+        "Dichte Vegetation"@de,
+        "Πυκνή βλάστηση"@el,
+        "Dense vegetation"@en,
+        "Vegetación densa"@es,
+        "Dense"@fr,
+        "Densa"@it,
+        "Gęsta roślinność"@pl,
+        "Vegetação densa"@pt,
+        "Vegetație densă"@ro ;
+    skos:topConceptOf p12_2: .
+
+p12_2:moderate a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), ut_table 12.2 «Copertura vegetazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "تغطية نباتية بين 25% و50%"@ar,
+        "Cobertura vegetal entre 25% i 50%"@ca,
+        "25-50% Vegetationsbedeckung"@de,
+        "Κάλυψη βλάστησης 25-50%"@el,
+        "25-50% vegetation coverage"@en,
+        "Cobertura vegetal entre 25% y 50%"@es,
+        "Couverture végétale entre 25% et 50%"@fr,
+        "Copertura vegetale tra 25% e 50%"@it,
+        "Pokrycie roślinnością 25-50%"@pl,
+        "Cobertura vegetal de 25-50%"@pt,
+        "Acoperire cu vegetație 25-50%"@ro ;
+    skos:inScheme p12_2: ;
+    skos:notation "moderate" ;
+    skos:prefLabel "نباتات معتدلة"@ar,
+        "Moderada"@ca,
+        "Mäßige Vegetation"@de,
+        "Μέτρια βλάστηση"@el,
+        "Moderate vegetation"@en,
+        "Vegetación moderada"@es,
+        "Modérée"@fr,
+        "Moderata"@it,
+        "Umiarkowana roślinność"@pl,
+        "Vegetação moderada"@pt,
+        "Vegetație moderată"@ro ;
+    skos:topConceptOf p12_2: .
+
+p12_2:none a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), ut_table 12.2 «Copertura vegetazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "أرض جرداء بدون نباتات"@ar,
+        "Terreny nu sense vegetació"@ca,
+        "Kahler Boden ohne Vegetation"@de,
+        "Γυμνό έδαφος χωρίς βλάστηση"@el,
+        "Bare ground with no vegetation"@en,
+        "Suelo desnudo sin vegetación"@es,
+        "Sol nu sans végétation"@fr,
+        "Terreno nudo senza vegetazione"@it,
+        "Odsłonięta powierzchnia bez roślinności"@pl,
+        "Terreno descoberto sem vegetação"@pt,
+        "Teren descoperit, fără vegetație"@ro ;
+    skos:inScheme p12_2: ;
+    skos:notation "none" ;
+    skos:prefLabel "لا نباتات"@ar,
+        "Absent"@ca,
+        "Keine Vegetation"@de,
+        "Χωρίς βλάστηση"@el,
+        "No vegetation"@en,
+        "Sin vegetación"@es,
+        "Absente"@fr,
+        "Assente"@it,
+        "Brak roślinności"@pl,
+        "Sem vegetação"@pt,
+        "Fără vegetație"@ro ;
+    skos:topConceptOf p12_2: .
+
+p12_2:sparse a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), ut_table 12.2 «Copertura vegetazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "تغطية نباتية أقل من 25%"@ar,
+        "Cobertura vegetal inferior al 25%"@ca,
+        "Weniger als 25% Vegetationsbedeckung"@de,
+        "Κάλυψη βλάστησης κάτω του 25%"@el,
+        "Less than 25% vegetation coverage"@en,
+        "Cobertura vegetal inferior al 25%"@es,
+        "Couverture végétale inférieure à 25%"@fr,
+        "Copertura vegetale inferiore al 25%"@it,
+        "Pokrycie roślinnością poniżej 25%"@pl,
+        "Cobertura vegetal inferior a 25%"@pt,
+        "Acoperire cu vegetație sub 25%"@ro ;
+    skos:inScheme p12_2: ;
+    skos:notation "sparse" ;
+    skos:prefLabel "نباتات متناثرة"@ar,
+        "Escassa"@ca,
+        "Spärliche Vegetation"@de,
+        "Αραιή βλάστηση"@el,
+        "Sparse vegetation"@en,
+        "Vegetación dispersa"@es,
+        "Clairsemée"@fr,
+        "Rada"@it,
+        "Rzadka roślinność"@pl,
+        "Vegetação escassa"@pt,
+        "Vegetație rară"@ro ;
+    skos:topConceptOf p12_2: .
+
+p12_2:very-dense a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), ut_table 12.2 «Copertura vegetazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "تغطية نباتية أكثر من 75%"@ar,
+        "Cobertura vegetal superior al 75%"@ca,
+        "Über 75% Vegetationsbedeckung"@de,
+        "Κάλυψη βλάστησης άνω του 75%"@el,
+        "Over 75% vegetation coverage"@en,
+        "Cobertura vegetal superior al 75%"@es,
+        "Couverture végétale supérieure à 75%"@fr,
+        "Copertura vegetale superiore al 75%"@it,
+        "Pokrycie roślinnością powyżej 75%"@pl,
+        "Cobertura vegetal superior a 75%"@pt,
+        "Acoperire cu vegetație peste 75%"@ro ;
+    skos:inScheme p12_2: ;
+    skos:notation "very_dense" ;
+    skos:prefLabel "نباتات كثيفة جداً"@ar,
+        "Molt densa"@ca,
+        "Sehr dichte Vegetation"@de,
+        "Πολύ πυκνή βλάστηση"@el,
+        "Very dense vegetation"@en,
+        "Vegetación muy densa"@es,
+        "Très dense"@fr,
+        "Molto densa"@it,
+        "Bardzo gęsta roślinność"@pl,
+        "Vegetação muito densa"@pt,
+        "Vegetație foarte densă"@ro ;
+    skos:topConceptOf p12_2: .
+
+p12_3:dgps a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), ut_table 12.3 «Metodo GPS», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "DGPS مع تصحيح محطة القاعدة"@ar,
+        "DGPS amb correcció d'estació base"@ca,
+        "DGPS mit Basisstationskorrektur"@de,
+        "DGPS με διόρθωση από σταθμό βάσης"@el,
+        "DGPS with base station correction"@en,
+        "DGPS con corrección de estación base"@es,
+        "DGPS avec correction de station de base"@fr,
+        "DGPS con correzione da stazione base"@it,
+        "DGPS z korekcją ze stacji bazowej"@pl,
+        "DGPS com correção por estação base"@pt,
+        "DGPS cu corecție de la stația de bază"@ro ;
+    skos:inScheme p12_3: ;
+    skos:notation "dgps" ;
+    skos:prefLabel "GPS تفاضلي"@ar,
+        "GPS diferencial"@ca,
+        "Differentielles GPS"@de,
+        "Διαφορικό GPS"@el,
+        "Differential GPS"@en,
+        "GPS diferencial"@es,
+        "GPS différentiel"@fr,
+        "GPS differenziale"@it,
+        "GPS różnicowy"@pl,
+        "GPS diferencial"@pt,
+        "GPS diferențial"@ro ;
+    skos:topConceptOf p12_3: .
+
+p12_3:handheld a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), ut_table 12.3 «Metodo GPS», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "جهاز GPS محمول باليد"@ar,
+        "Dispositiu GPS portàtil"@ca,
+        "Tragbares GPS-Gerät"@de,
+        "Φορητή συσκευή GPS"@el,
+        "Handheld GPS device"@en,
+        "Dispositivo GPS portátil"@es,
+        "Appareil GPS portable"@fr,
+        "Dispositivo GPS portatile"@it,
+        "Ręczny odbiornik GPS"@pl,
+        "Dispositivo GPS portátil"@pt,
+        "Dispozitiv GPS portabil"@ro ;
+    skos:inScheme p12_3: ;
+    skos:notation "handheld" ;
+    skos:prefLabel "GPS محمول"@ar,
+        "GPS portàtil"@ca,
+        "Hand-GPS"@de,
+        "Φορητό GPS"@el,
+        "Handheld GPS"@en,
+        "GPS portátil"@es,
+        "GPS portable"@fr,
+        "GPS portatile"@it,
+        "GPS ręczny"@pl,
+        "GPS portátil"@pt,
+        "GPS portabil"@ro ;
+    skos:topConceptOf p12_3: .
+
+p12_3:rtk a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), ut_table 12.3 «Metodo GPS», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "GPS حركي في الوقت الحقيقي"@ar,
+        "GPS cinemàtic en temps real"@ca,
+        "Echtzeit-kinematisches GPS"@de,
+        "Κινηματικό GPS πραγματικού χρόνου"@el,
+        "Real-time kinematic GPS"@en,
+        "GPS cinemático en tiempo real"@es,
+        "GPS cinématique en temps réel"@fr,
+        "GPS cinematico in tempo reale"@it,
+        "GPS kinematyczny w czasie rzeczywistym"@pl,
+        "GPS cinemático em tempo real"@pt,
+        "GPS cinematic în timp real"@ro ;
+    skos:inScheme p12_3: ;
+    skos:notation "rtk" ;
+    skos:prefLabel "GPS RTK"@ar,
+        "GPS RTK"@ca,
+        "RTK-GPS"@de,
+        "GPS RTK"@el,
+        "RTK GPS"@en,
+        "GPS RTK"@es,
+        "GPS RTK"@fr,
+        "GPS RTK"@it,
+        "GPS RTK"@pl,
+        "GPS RTK"@pt,
+        "GPS RTK"@ro ;
+    skos:topConceptOf p12_3: .
+
+p12_3:total-station a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), ut_table 12.3 «Metodo GPS», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "مسح بالمحطة الكاملة"@ar,
+        "Aixecament amb estació total"@ca,
+        "Vermessung mit Totalstation"@de,
+        "Αποτύπωση με γεωδαιτικό σταθμό"@el,
+        "Total station survey"@en,
+        "Levantamiento con estación total"@es,
+        "Levé avec station totale"@fr,
+        "Rilievo con stazione totale"@it,
+        "Pomiar tachimetrem"@pl,
+        "Levantamento com estação total"@pt,
+        "Ridicare cu stația totală"@ro ;
+    skos:inScheme p12_3: ;
+    skos:notation "total_station" ;
+    skos:prefLabel "محطة كاملة"@ar,
+        "Estació total"@ca,
+        "Totalstation"@de,
+        "Γεωδαιτικός σταθμός"@el,
+        "Total Station"@en,
+        "Estación total"@es,
+        "Station totale"@fr,
+        "Stazione totale"@it,
+        "Tachimetr"@pl,
+        "Estação total"@pt,
+        "Stație totală"@ro ;
+    skos:topConceptOf p12_3: .
+
+p12_4:pasture a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), ut_table 12.4 «Condizione superficie», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "أرض عشبية/مرعى"@ar,
+        "Prat/pastura"@ca,
+        "Grünland/Weide"@de,
+        "Λιβάδι/βοσκότοπος"@el,
+        "Grassland/pasture"@en,
+        "Pradera/pastizal"@es,
+        "Prairie/pâturage"@fr,
+        "Terreno a pascolo/prato"@it,
+        "Łąka/pastwisko"@pl,
+        "Prado/pastagem"@pt,
+        "Pajiște/pășune"@ro ;
+    skos:inScheme p12_4: ;
+    skos:notation "pasture" ;
+    skos:prefLabel "مرعى"@ar,
+        "Pastura"@ca,
+        "Weideland"@de,
+        "Βοσκότοπος"@el,
+        "Pasture"@en,
+        "Pasto"@es,
+        "Pâturage"@fr,
+        "Pascolo"@it,
+        "Pastwisko"@pl,
+        "Pastagem"@pt,
+        "Pășune"@ro ;
+    skos:topConceptOf p12_4: .
+
+p12_4:ploughed a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), ut_table 12.4 «Condizione superficie», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "حقل محروث حديثاً"@ar,
+        "Camp llautat recentment"@ca,
+        "Kürzlich gepflügtes Feld"@de,
+        "Πρόσφατα οργωμένο χωράφι"@el,
+        "Recently ploughed field"@en,
+        "Campo arado recientemente"@es,
+        "Champ labouré récemment"@fr,
+        "Campo arato di recente"@it,
+        "Niedawno zaorane pole"@pl,
+        "Campo recentemente lavrado"@pt,
+        "Teren arat recent"@ro ;
+    skos:inScheme p12_4: ;
+    skos:notation "ploughed" ;
+    skos:prefLabel "محروث"@ar,
+        "Llautat"@ca,
+        "Gepflügt"@de,
+        "Οργωμένο"@el,
+        "Ploughed"@en,
+        "Arado"@es,
+        "Labouré"@fr,
+        "Arato"@it,
+        "Zaorane"@pl,
+        "Lavrado"@pt,
+        "Arat"@ro ;
+    skos:topConceptOf p12_4: .
+
+p12_4:stubble a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), ut_table 12.4 «Condizione superficie», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "وجود بقايا المحاصيل"@ar,
+        "Presència de rostoll"@ca,
+        "Stoppeln vorhanden"@de,
+        "Παρουσία καλαμιάς μετά τη συγκομιδή"@el,
+        "Crop stubble present"@en,
+        "Presencia de rastrojo"@es,
+        "Présence de chaume"@fr,
+        "Presenza di stoppie"@it,
+        "Obecne ściernisko po zbiorach"@pl,
+        "Presença de restolho"@pt,
+        "Miriște prezentă"@ro ;
+    skos:inScheme p12_4: ;
+    skos:notation "stubble" ;
+    skos:prefLabel "قش"@ar,
+        "Rostoll"@ca,
+        "Stoppelfeld"@de,
+        "Καλαμιά"@el,
+        "Stubble"@en,
+        "Rastrojo"@es,
+        "Chaume"@fr,
+        "Stoppie"@it,
+        "Ściernisko"@pl,
+        "Restolho"@pt,
+        "Miriște"@ro ;
+    skos:topConceptOf p12_4: .
+
+p12_4:urban a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), ut_table 12.4 «Condizione superficie», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "منطقة حضرية/مبنية"@ar,
+        "Àrea urbana/edificada"@ca,
+        "Städtisches/bebautes Gebiet"@de,
+        "Αστική/δομημένη περιοχή"@el,
+        "Urban/built area"@en,
+        "Zona urbana/edificada"@es,
+        "Zone urbaine/bâtie"@fr,
+        "Area urbana/edificata"@it,
+        "Obszar zurbanizowany/zabudowany"@pl,
+        "Área urbana/edificada"@pt,
+        "Zonă urbană/construită"@ro ;
+    skos:inScheme p12_4: ;
+    skos:notation "urban" ;
+    skos:prefLabel "حضري"@ar,
+        "Urbà"@ca,
+        "Städtisch"@de,
+        "Αστική περιοχή"@el,
+        "Urban"@en,
+        "Urbano"@es,
+        "Urbain"@fr,
+        "Urbano"@it,
+        "Teren miejski"@pl,
+        "Urbano"@pt,
+        "Urban"@ro ;
+    skos:topConceptOf p12_4: .
+
+p12_4:woodland a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), ut_table 12.4 «Condizione superficie», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "منطقة حرجية"@ar,
+        "Àrea boscosa"@ca,
+        "Bewaldetes Gebiet"@de,
+        "Δασωμένη περιοχή"@el,
+        "Wooded area"@en,
+        "Zona boscosa"@es,
+        "Zone boisée"@fr,
+        "Area boscata"@it,
+        "Obszar zalesiony"@pl,
+        "Área arborizada"@pt,
+        "Zonă împădurită"@ro ;
+    skos:inScheme p12_4: ;
+    skos:notation "woodland" ;
+    skos:prefLabel "غابة"@ar,
+        "Bosc"@ca,
+        "Waldgebiet"@de,
+        "Δασική έκταση"@el,
+        "Woodland"@en,
+        "Bosque"@es,
+        "Boisé"@fr,
+        "Bosco"@it,
+        "Las"@pl,
+        "Bosque"@pt,
+        "Pădure"@ro ;
+    skos:topConceptOf p12_4: .
+
+p12_5:difficult a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), ut_table 12.5 «Accessibilità», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "مشاكل وصول كبيرة"@ar,
+        "Problemes significatius d'accés"@ca,
+        "Erhebliche Zugangsprobleme"@de,
+        "Σημαντικά προβλήματα πρόσβασης"@el,
+        "Significant access problems"@en,
+        "Problemas significativos de acceso"@es,
+        "Problèmes d'accès importants"@fr,
+        "Significativi problemi di accesso"@it,
+        "Poważne problemy z dostępem"@pl,
+        "Problemas significativos de acesso"@pt,
+        "Probleme semnificative de acces"@ro ;
+    skos:inScheme p12_5: ;
+    skos:notation "difficult" ;
+    skos:prefLabel "وصول صعب"@ar,
+        "Accés difícil"@ca,
+        "Schwieriger Zugang"@de,
+        "Δύσκολη πρόσβαση"@el,
+        "Difficult access"@en,
+        "Acceso difícil"@es,
+        "Accès difficile"@fr,
+        "Accesso difficile"@it,
+        "Trudny dostęp"@pl,
+        "Acesso difícil"@pt,
+        "Acces dificil"@ro ;
+    skos:topConceptOf p12_5: .
+
+p12_5:easy a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), ut_table 12.5 «Accessibilità», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "لا قيود على الوصول"@ar,
+        "Sense restriccions d'accés"@ca,
+        "Keine Zugangsbeschränkungen"@de,
+        "Χωρίς περιορισμούς πρόσβασης"@el,
+        "No restrictions on access"@en,
+        "Sin restricciones de acceso"@es,
+        "Aucune restriction d'accès"@fr,
+        "Nessuna restrizione di accesso"@it,
+        "Brak ograniczeń dostępu"@pl,
+        "Sem restrições de acesso"@pt,
+        "Fără restricții de acces"@ro ;
+    skos:inScheme p12_5: ;
+    skos:notation "easy" ;
+    skos:prefLabel "وصول سهل"@ar,
+        "Accés fàcil"@ca,
+        "Leichter Zugang"@de,
+        "Εύκολη πρόσβαση"@el,
+        "Easy access"@en,
+        "Acceso fácil"@es,
+        "Accès facile"@fr,
+        "Facile accesso"@it,
+        "Łatwy dostęp"@pl,
+        "Acesso fácil"@pt,
+        "Acces ușor"@ro ;
+    skos:topConceptOf p12_5: .
+
+p12_5:moderate-access a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), ut_table 12.5 «Accessibilità», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "بعض القيود أو الصعوبات"@ar,
+        "Algunes restriccions o dificultats"@ca,
+        "Einige Einschränkungen oder Schwierigkeiten"@de,
+        "Ορισμένοι περιορισμοί ή δυσκολίες"@el,
+        "Some restrictions or difficulties"@en,
+        "Algunas restricciones o dificultades"@es,
+        "Quelques restrictions ou difficultés"@fr,
+        "Alcune restrizioni o difficoltà"@it,
+        "Pewne ograniczenia lub trudności"@pl,
+        "Algumas restrições ou dificuldades"@pt,
+        "Unele restricții sau dificultăți"@ro ;
+    skos:inScheme p12_5: ;
+    skos:notation "moderate_access" ;
+    skos:prefLabel "وصول معتدل"@ar,
+        "Accés moderat"@ca,
+        "Mäßiger Zugang"@de,
+        "Μέτρια πρόσβαση"@el,
+        "Moderate access"@en,
+        "Acceso moderado"@es,
+        "Accès modéré"@fr,
+        "Accesso moderato"@it,
+        "Umiarkowany dostęp"@pl,
+        "Acesso moderado"@pt,
+        "Acces moderat"@ro ;
+    skos:topConceptOf p12_5: .
+
+p12_5:restricted a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), ut_table 12.5 «Accessibilità», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "الوصول بإذن فقط"@ar,
+        "Accés només amb permís"@ca,
+        "Zugang nur mit Genehmigung"@de,
+        "Πρόσβαση μόνο με άδεια"@el,
+        "Access by permission only"@en,
+        "Acceso solo con permiso"@es,
+        "Accès sur autorisation uniquement"@fr,
+        "Accesso solo su autorizzazione"@it,
+        "Dostęp wyłącznie za zezwoleniem"@pl,
+        "Acesso apenas com autorização"@pt,
+        "Acces doar cu permisiune"@ro ;
+    skos:inScheme p12_5: ;
+    skos:notation "restricted" ;
+    skos:prefLabel "وصول مقيد"@ar,
+        "Accés restringit"@ca,
+        "Eingeschränkter Zugang"@de,
+        "Περιορισμένη πρόσβαση"@el,
+        "Restricted access"@en,
+        "Acceso restringido"@es,
+        "Accès restreint"@fr,
+        "Accesso ristretto"@it,
+        "Dostęp ograniczony"@pl,
+        "Acesso restrito"@pt,
+        "Acces restricționat"@ro ;
+    skos:topConceptOf p12_5: .
+
+p12_6:cloudy a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), ut_table 12.6 «Condizioni meteo», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "ظروف غائمة"@ar,
+        "Condicions ennuvolades"@ca,
+        "Bedeckte Verhältnisse"@de,
+        "Συννεφιασμένος ουρανός"@el,
+        "Overcast conditions"@en,
+        "Condiciones nubladas"@es,
+        "Conditions nuageuses"@fr,
+        "Condizioni nuvolose"@it,
+        "Całkowite zachmurzenie"@pl,
+        "Céu encoberto"@pt,
+        "Cer acoperit"@ro ;
+    skos:inScheme p12_6: ;
+    skos:notation "cloudy" ;
+    skos:prefLabel "غائم"@ar,
+        "Ennuvolat"@ca,
+        "Bewölkt"@de,
+        "Συννεφιά"@el,
+        "Cloudy"@en,
+        "Nublado"@es,
+        "Nuageux"@fr,
+        "Nuvoloso"@it,
+        "Pochmurno"@pl,
+        "Nublado"@pt,
+        "Înnorat"@ro ;
+    skos:topConceptOf p12_6: .
+
+p12_6:rainy a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), ut_table 12.6 «Condizioni meteo», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "أمطار أثناء المسح"@ar,
+        "Pluja durant la prospecció"@ca,
+        "Regen während der Begehung"@de,
+        "Βροχή κατά την έρευνα"@el,
+        "Rain during survey"@en,
+        "Lluvia durante la prospección"@es,
+        "Pluie pendant la prospection"@fr,
+        "Pioggia durante la ricognizione"@it,
+        "Deszcz podczas prospekcji"@pl,
+        "Chuva durante a prospeção"@pt,
+        "Ploaie în timpul prospecțiunii"@ro ;
+    skos:inScheme p12_6: ;
+    skos:notation "rainy" ;
+    skos:prefLabel "ممطر"@ar,
+        "Plujós"@ca,
+        "Regnerisch"@de,
+        "Βροχή"@el,
+        "Rainy"@en,
+        "Lluvioso"@es,
+        "Pluvieux"@fr,
+        "Piovoso"@it,
+        "Deszczowo"@pl,
+        "Chuvoso"@pt,
+        "Ploios"@ro ;
+    skos:topConceptOf p12_6: .
+
+p12_6:sunny a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), ut_table 12.6 «Condizioni meteo», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "طقس صافٍ ومشمس"@ar,
+        "Temps clar i assolellat"@ca,
+        "Klares und sonniges Wetter"@de,
+        "Αίθριος και ηλιόλουστος καιρός"@el,
+        "Clear and sunny weather"@en,
+        "Tiempo despejado y soleado"@es,
+        "Temps clair et ensoleillé"@fr,
+        "Tempo sereno e soleggiato"@it,
+        "Pogoda bezchmurna i słoneczna"@pl,
+        "Tempo limpo e ensolarado"@pt,
+        "Vreme senină și însorită"@ro ;
+    skos:inScheme p12_6: ;
+    skos:notation "sunny" ;
+    skos:prefLabel "مشمس"@ar,
+        "Assolellat"@ca,
+        "Sonnig"@de,
+        "Ηλιοφάνεια"@el,
+        "Sunny"@en,
+        "Soleado"@es,
+        "Ensoleillé"@fr,
+        "Soleggiato"@it,
+        "Słonecznie"@pl,
+        "Ensolarado"@pt,
+        "Însorit"@ro ;
+    skos:topConceptOf p12_6: .
+
+p12_6:windy a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), ut_table 12.6 «Condizioni meteo», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "رياح قوية"@ar,
+        "Vents forts"@ca,
+        "Starker Wind"@de,
+        "Ισχυροί άνεμοι"@el,
+        "Strong winds"@en,
+        "Vientos fuertes"@es,
+        "Vents forts"@fr,
+        "Vento forte"@it,
+        "Silny wiatr"@pl,
+        "Ventos fortes"@pt,
+        "Vânt puternic"@ro ;
+    skos:inScheme p12_6: ;
+    skos:notation "windy" ;
+    skos:prefLabel "عاصف"@ar,
+        "Ventós"@ca,
+        "Windig"@de,
+        "Άνεμος"@el,
+        "Windy"@en,
+        "Ventoso"@es,
+        "Venteux"@fr,
+        "Ventoso"@it,
+        "Wietrznie"@pl,
+        "Ventoso"@pt,
+        "Vânt"@ro ;
+    skos:topConceptOf p12_6: .
+
+p12_7:anomaly a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), ut_table 12.7 «Definizione UT», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "شذوذ مورفولوجي محتمل أثرياً"@ar,
+        "Anomalia morfològica potencialment arqueològica"@ca,
+        "Möglicherweise archäologische morphologische Anomalie"@de,
+        "Μορφολογική ανωμαλία πιθανώς αρχαιολογική"@el,
+        "Morphological anomaly potentially archaeological"@en,
+        "Anomalía morfológica potencialmente arqueológica"@es,
+        "Anomalie morphologique potentiellement archéologique"@fr,
+        "Anomalia morfologica potenzialmente archeologica"@it,
+        "Anomalia morfologiczna o możliwym charakterze archeologicznym"@pl,
+        "Anomalia morfológica potencialmente arqueológica"@pt,
+        "Anomalie morfologică potențial arheologică"@ro ;
+    skos:inScheme p12_7: ;
+    skos:notation "anomaly" ;
+    skos:prefLabel "شذوذ أرضي"@ar,
+        "Anomalia del terreny"@ca,
+        "Geländeanomalie"@de,
+        "Ανωμαλία εδάφους"@el,
+        "Terrain anomaly"@en,
+        "Anomalía del terreno"@es,
+        "Anomalie de terrain"@fr,
+        "Anomalia del terreno"@it,
+        "Anomalia terenowa"@pl,
+        "Anomalia do terreno"@pt,
+        "Anomalie de teren"@ro ;
+    skos:topConceptOf p12_7: .
+
+p12_7:concentration a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), ut_table 12.7 «Definizione UT», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "كثافة عالية من المواد في منطقة محددة"@ar,
+        "Alta densitat de materials en àrea definida"@ca,
+        "Hohe Funddichte in begrenztem Bereich"@de,
+        "Υψηλή πυκνότητα υλικού σε καθορισμένη περιοχή"@el,
+        "High density of materials in defined area"@en,
+        "Alta densidad de materiales en área definida"@es,
+        "Haute densité de matériaux dans une zone définie"@fr,
+        "Alta densità di materiali in area circoscritta"@it,
+        "Duża gęstość materiału na określonym obszarze"@pl,
+        "Alta densidade de materiais numa área definida"@pt,
+        "Densitate mare de materiale într-o zonă definită"@ro ;
+    skos:inScheme p12_7: ;
+    skos:notation "concentration" ;
+    skos:prefLabel "تركيز لقى"@ar,
+        "Concentració de troballes"@ca,
+        "Fundkonzentration"@de,
+        "Συγκέντρωση ευρημάτων"@el,
+        "Finds concentration"@en,
+        "Concentración de hallazgos"@es,
+        "Concentration de mobilier"@fr,
+        "Concentrazione reperti"@it,
+        "Skupisko znalezisk"@pl,
+        "Concentração de achados"@pt,
+        "Concentrare de descoperiri"@ro ;
+    skos:topConceptOf p12_7: .
+
+p12_7:findspot a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), ut_table 12.7 «Definizione UT», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "مادة معزولة بدون سياق"@ar,
+        "Material aïllat sense context"@ca,
+        "Isoliertes Material ohne Kontext"@de,
+        "Μεμονωμένο υλικό χωρίς συνάφεια"@el,
+        "Isolated material without context"@en,
+        "Material aislado sin contexto"@es,
+        "Matériel isolé sans contexte"@fr,
+        "Materiale isolato senza contesto"@it,
+        "Pojedynczy materiał bez kontekstu"@pl,
+        "Material isolado sem contexto"@pt,
+        "Material izolat fără context"@ro ;
+    skos:inScheme p12_7: ;
+    skos:notation "findspot" ;
+    skos:prefLabel "اكتشاف متفرق"@ar,
+        "Troballa esporàdica"@ca,
+        "Einzelfund"@de,
+        "Μεμονωμένο εύρημα"@el,
+        "Sporadic find"@en,
+        "Hallazgo esporádico"@es,
+        "Découverte isolée"@fr,
+        "Rinvenimento sporadico"@it,
+        "Znalezisko luźne"@pl,
+        "Achado esporádico"@pt,
+        "Descoperire sporadică"@ro ;
+    skos:topConceptOf p12_7: .
+
+p12_7:negative a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), ut_table 12.7 «Definizione UT», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "منطقة بدون أدلة أثرية"@ar,
+        "Àrea sense evidències arqueològiques"@ca,
+        "Bereich ohne archäologische Nachweise"@de,
+        "Περιοχή χωρίς αρχαιολογικά τεκμήρια"@el,
+        "Area without archaeological evidence"@en,
+        "Área sin evidencias arqueológicas"@es,
+        "Zone sans preuves archéologiques"@fr,
+        "Area priva di evidenze archeologiche"@it,
+        "Obszar bez śladów archeologicznych"@pl,
+        "Área sem evidências arqueológicas"@pt,
+        "Zonă fără dovezi arheologice"@ro ;
+    skos:inScheme p12_7: ;
+    skos:notation "negative" ;
+    skos:prefLabel "نتيجة سلبية"@ar,
+        "Resultat negatiu"@ca,
+        "Negativer Befund"@de,
+        "Αρνητικό αποτέλεσμα"@el,
+        "Negative result"@en,
+        "Resultado negativo"@es,
+        "Résultat négatif"@fr,
+        "Esito negativo"@it,
+        "Wynik negatywny"@pl,
+        "Resultado negativo"@pt,
+        "Rezultat negativ"@ro ;
+    skos:topConceptOf p12_7: .
+
+p12_7:scatter a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), ut_table 12.7 «Definizione UT», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "تركيز متفرق للمواد الأثرية"@ar,
+        "Concentració difusa de materials arqueològics"@ca,
+        "Diffuse Konzentration archäologischer Materialien"@de,
+        "Διάχυτη συγκέντρωση αρχαιολογικού υλικού"@el,
+        "Diffuse concentration of archaeological materials"@en,
+        "Concentración difusa de materiales arqueológicos"@es,
+        "Concentration diffuse de matériaux archéologiques"@fr,
+        "Concentrazione diffusa di materiali archeologici"@it,
+        "Rozproszone skupisko materiału archeologicznego"@pl,
+        "Concentração difusa de materiais arqueológicos"@pt,
+        "Concentrare difuză de materiale arheologice"@ro ;
+    skos:inScheme p12_7: ;
+    skos:notation "scatter" ;
+    skos:prefLabel "انتشار مواد"@ar,
+        "Dispersió de materials"@ca,
+        "Fundstreuung"@de,
+        "Διασπορά υλικού"@el,
+        "Material scatter"@en,
+        "Dispersión de materiales"@es,
+        "Épandage de matériel"@fr,
+        "Area di dispersione materiali"@it,
+        "Rozrzut materiału"@pl,
+        "Dispersão de materiais"@pt,
+        "Împrăștiere de material"@ro ;
+    skos:topConceptOf p12_7: .
+
+p12_7:site a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), ut_table 12.7 «Definizione UT», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "منطقة بها أدلة هيكلية أو تركيز كبير"@ar,
+        "Àrea amb evidències estructurals o concentració significativa"@ca,
+        "Bereich mit Strukturnachweisen oder signifikanter Konzentration"@de,
+        "Περιοχή με κατασκευαστικά κατάλοιπα ή σημαντική συγκέντρωση"@el,
+        "Area with structural evidence or significant concentration"@en,
+        "Área con evidencias estructurales o concentración significativa"@es,
+        "Zone avec preuves structurelles ou concentration significative"@fr,
+        "Area con evidenze strutturali o concentrazione significativa"@it,
+        "Obszar ze śladami konstrukcji lub znacznym skupiskiem"@pl,
+        "Área com evidências estruturais ou concentração significativa"@pt,
+        "Zonă cu dovezi structurale sau concentrare semnificativă"@ro ;
+    skos:inScheme p12_7: ;
+    skos:notation "site" ;
+    skos:prefLabel "موقع أثري"@ar,
+        "Jaciment arqueològic"@ca,
+        "Archäologische Fundstelle"@de,
+        "Αρχαιολογική θέση"@el,
+        "Archaeological site"@en,
+        "Yacimiento arqueológico"@es,
+        "Site archéologique"@fr,
+        "Sito archeologico"@it,
+        "Stanowisko archeologiczne"@pl,
+        "Sítio arqueológico"@pt,
+        "Sit arheologic"@ro ;
+    skos:topConceptOf p12_7: .
+
+p12_7:structure a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), ut_table 12.7 «Definizione UT», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "بقايا هياكل مرئية على السطح"@ar,
+        "Restes d'estructures visibles en superfície"@ca,
+        "Auf der Oberfläche sichtbare Strukturreste"@de,
+        "Ορατά κατασκευαστικά κατάλοιπα στην επιφάνεια"@el,
+        "Visible structural remains on surface"@en,
+        "Restos de estructuras visibles en superficie"@es,
+        "Restes de structures visibles en surface"@fr,
+        "Resti di strutture visibili in superficie"@it,
+        "Widoczne na powierzchni relikty konstrukcji"@pl,
+        "Restos estruturais visíveis à superfície"@pt,
+        "Resturi structurale vizibile la suprafață"@ro ;
+    skos:inScheme p12_7: ;
+    skos:notation "structure" ;
+    skos:prefLabel "هيكل بارز"@ar,
+        "Estructura aflorant"@ca,
+        "Sichtbare Struktur"@de,
+        "Επιφανειακή κατασκευή"@el,
+        "Outcropping structure"@en,
+        "Estructura aflorante"@es,
+        "Structure affleurante"@fr,
+        "Struttura affiorante"@it,
+        "Odsłonięta konstrukcja"@pl,
+        "Estrutura aflorante"@pt,
+        "Structură aflorantă"@ro ;
+    skos:topConceptOf p12_7: .
+
+p12_7:traces a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), ut_table 12.7 «Definizione UT», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "دليل على نشاط بشري قديم"@ar,
+        "Evidències d'activitat humana antiga"@ca,
+        "Nachweise alter menschlicher Aktivität"@de,
+        "Ενδείξεις αρχαίας ανθρώπινης δραστηριότητας"@el,
+        "Evidence of ancient human activity"@en,
+        "Evidencias de actividad humana antigua"@es,
+        "Preuves d'activité humaine ancienne"@fr,
+        "Evidenze di attività umana antica"@it,
+        "Ślady dawnej działalności człowieka"@pl,
+        "Evidências de atividade humana antiga"@pt,
+        "Dovezi ale activității umane antice"@ro ;
+    skos:inScheme p12_7: ;
+    skos:notation "traces" ;
+    skos:prefLabel "آثار بشرية"@ar,
+        "Traces antròpiques"@ca,
+        "Anthropogene Spuren"@de,
+        "Ανθρωπογενή ίχνη"@el,
+        "Anthropic traces"@en,
+        "Trazas antrópicas"@es,
+        "Traces anthropiques"@fr,
+        "Tracce antropiche"@it,
+        "Ślady antropogeniczne"@pl,
+        "Vestígios antrópicos"@pt,
+        "Urme antropice"@ro ;
+    skos:topConceptOf p12_7: .
+
+p12_1: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), ut_table 12.1 «Tipo ricognizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.33.5-alpha" ;
+    skos:hasTopConcept p12_1:extensive,
+        p12_1:intensive,
+        p12_1:random,
+        p12_1:targeted ;
+    skos:prefLabel "pyArchInit — Scheda UT, 12.1 Tipo ricognizione"@it .
+
+p12_3: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), ut_table 12.3 «Metodo GPS», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.33.5-alpha" ;
+    skos:hasTopConcept p12_3:dgps,
+        p12_3:handheld,
+        p12_3:rtk,
+        p12_3:total-station ;
+    skos:prefLabel "pyArchInit — Scheda UT, 12.3 Metodo GPS"@it .
+
+p12_5: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), ut_table 12.5 «Accessibilità», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.33.5-alpha" ;
+    skos:hasTopConcept p12_5:difficult,
+        p12_5:easy,
+        p12_5:moderate-access,
+        p12_5:restricted ;
+    skos:prefLabel "pyArchInit — Scheda UT, 12.5 Accessibilità"@it .
+
+p12_6: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), ut_table 12.6 «Condizioni meteo», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.33.5-alpha" ;
+    skos:hasTopConcept p12_6:cloudy,
+        p12_6:rainy,
+        p12_6:sunny,
+        p12_6:windy ;
+    skos:prefLabel "pyArchInit — Scheda UT, 12.6 Condizioni meteo"@it .
+
+p12_2: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), ut_table 12.2 «Copertura vegetazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.33.5-alpha" ;
+    skos:hasTopConcept p12_2:dense,
+        p12_2:moderate,
+        p12_2:none,
+        p12_2:sparse,
+        p12_2:very-dense ;
+    skos:prefLabel "pyArchInit — Scheda UT, 12.2 Copertura vegetazione"@it .
+
+p12_4: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), ut_table 12.4 «Condizione superficie», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.33.5-alpha" ;
+    skos:hasTopConcept p12_4:pasture,
+        p12_4:ploughed,
+        p12_4:stubble,
+        p12_4:urban,
+        p12_4:woodland ;
+    skos:prefLabel "pyArchInit — Scheda UT, 12.4 Condizione superficie"@it .
+
+p12_7: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), ut_table 12.7 «Definizione UT», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.33.5-alpha" ;
+    skos:hasTopConcept p12_7:anomaly,
+        p12_7:concentration,
+        p12_7:findspot,
+        p12_7:negative,
+        p12_7:scatter,
+        p12_7:site,
+        p12_7:structure,
+        p12_7:traces ;
+    skos:prefLabel "pyArchInit — Scheda UT, 12.7 Definizione UT"@it .
+

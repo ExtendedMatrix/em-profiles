@@ -1,0 +1,2595 @@
+# pyArchInit — Scheda TMA: le liste di base del thesaurus in SKOS.
+# GENERATO da tools/pyarchinit_thesaurus_to_skos.py (pyArchInit 5.33.5-alpha); non modificare a mano:
+# si rigenera dal database di pyArchInit.
+# Termini: pyArchInit, di Enzo Cocca e dei contributori, licenza GPL-2.0-or-later (vedi LICENSING.md).
+# Origin: external. I termini sono come pyArchInit li scrive; nessuna traduzione aggiunta.
+
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix p10_1: <https://w3id.org/extendedmatrix/vocab/pyarchinit/tma/10.1/> .
+@prefix p10_10: <https://w3id.org/extendedmatrix/vocab/pyarchinit/tma/10.10/> .
+@prefix p10_11: <https://w3id.org/extendedmatrix/vocab/pyarchinit/tma/10.11/> .
+@prefix p10_12: <https://w3id.org/extendedmatrix/vocab/pyarchinit/tma/10.12/> .
+@prefix p10_13: <https://w3id.org/extendedmatrix/vocab/pyarchinit/tma/10.13/> .
+@prefix p10_2: <https://w3id.org/extendedmatrix/vocab/pyarchinit/tma/10.2/> .
+@prefix p10_4: <https://w3id.org/extendedmatrix/vocab/pyarchinit/tma/10.4/> .
+@prefix p10_5: <https://w3id.org/extendedmatrix/vocab/pyarchinit/tma/10.5/> .
+@prefix p10_6: <https://w3id.org/extendedmatrix/vocab/pyarchinit/tma/10.6/> .
+@prefix p10_8: <https://w3id.org/extendedmatrix/vocab/pyarchinit/tma/10.8/> .
+@prefix p10_9: <https://w3id.org/extendedmatrix/vocab/pyarchinit/tma/10.9/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+p10_1:dep-deposito-di-scavo a skos:Concept ;
+    dct:isReplacedBy p10_1:dep ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.1 «Denominazione collocazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:definition "Denominazione collocazione — Deposito di scavo"@it ;
+    skos:inScheme p10_1: ;
+    skos:notation "DEP" ;
+    skos:prefLabel "Deposito di scavo"@it .
+
+p10_1:dep-deposito-universitario a skos:Concept ;
+    dct:isReplacedBy p10_1:dun ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.1 «Denominazione collocazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:definition "Denominazione collocazione — Deposito universitario"@it ;
+    skos:inScheme p10_1: ;
+    skos:notation "DEP" ;
+    skos:prefLabel "Deposito universitario"@it .
+
+p10_1:mag-magazzino-comunale a skos:Concept ;
+    dct:isReplacedBy p10_1:mag ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.1 «Denominazione collocazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:definition "Denominazione collocazione — Magazzino comunale"@it ;
+    skos:inScheme p10_1: ;
+    skos:notation "MAG" ;
+    skos:prefLabel "Magazzino comunale"@it .
+
+p10_1:mag-magazzino-della-soprintendenza a skos:Concept ;
+    dct:isReplacedBy p10_1:mso ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.1 «Denominazione collocazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:definition "Denominazione collocazione — Magazzino della soprintendenza"@it ;
+    skos:inScheme p10_1: ;
+    skos:notation "MAG" ;
+    skos:prefLabel "Magazzino della soprintendenza"@it .
+
+p10_11:cer-ceramica-da-fuoco a skos:Concept ;
+    dct:isReplacedBy p10_11:cfu ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.11 «Classe», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:definition "Classe — Ceramica da fuoco"@it ;
+    skos:inScheme p10_11: ;
+    skos:notation "CER" ;
+    skos:prefLabel "Ceramica da fuoco"@it .
+
+p10_11:cer-ceramica-fine a skos:Concept ;
+    dct:isReplacedBy p10_11:cer ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.11 «Classe», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:definition "Classe — Ceramica fine"@it ;
+    skos:inScheme p10_11: ;
+    skos:notation "CER" ;
+    skos:prefLabel "Ceramica fine"@it .
+
+p10_11:cer-ceramica-grezza a skos:Concept ;
+    dct:isReplacedBy p10_11:cgr ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.11 «Classe», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:definition "Classe — Ceramica grezza"@it ;
+    skos:inScheme p10_11: ;
+    skos:notation "CER" ;
+    skos:prefLabel "Ceramica grezza"@it .
+
+p10_11:cer-ceramica-invetriata a skos:Concept ;
+    dct:isReplacedBy p10_11:cin ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.11 «Classe», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:definition "Classe — Ceramica invetriata"@it ;
+    skos:inScheme p10_11: ;
+    skos:notation "CER" ;
+    skos:prefLabel "Ceramica invetriata"@it .
+
+p10_13:fra-frammento-di-ansa a skos:Concept ;
+    dct:isReplacedBy p10_13:fan ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.13 «Definizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:definition "Definizione — Frammento di ansa"@it ;
+    skos:inScheme p10_13: ;
+    skos:notation "FRA" ;
+    skos:prefLabel "Frammento di ansa"@it .
+
+p10_13:fra-frammento-di-coppo a skos:Concept ;
+    dct:isReplacedBy p10_13:fco ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.13 «Definizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:definition "Definizione — Frammento di coppo"@it ;
+    skos:inScheme p10_13: ;
+    skos:notation "FRA" ;
+    skos:prefLabel "Frammento di coppo"@it .
+
+p10_13:fra-frammento-di-fondo a skos:Concept ;
+    dct:isReplacedBy p10_13:ffo ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.13 «Definizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:definition "Definizione — Frammento di fondo"@it ;
+    skos:inScheme p10_13: ;
+    skos:notation "FRA" ;
+    skos:prefLabel "Frammento di fondo"@it .
+
+p10_13:fra-frammento-di-orlo a skos:Concept ;
+    dct:isReplacedBy p10_13:for ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.13 «Definizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:definition "Definizione — Frammento di orlo"@it ;
+    skos:inScheme p10_13: ;
+    skos:notation "FRA" ;
+    skos:prefLabel "Frammento di orlo"@it .
+
+p10_13:fra-frammento-di-parete a skos:Concept ;
+    dct:isReplacedBy p10_13:fra ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.13 «Definizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:definition "Definizione — Frammento di parete"@it ;
+    skos:inScheme p10_13: ;
+    skos:notation "FRA" ;
+    skos:prefLabel "Frammento di parete"@it .
+
+p10_13:fra-frammento-di-tegola a skos:Concept ;
+    dct:isReplacedBy p10_13:fte ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.13 «Definizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:definition "Definizione — Frammento di tegola"@it ;
+    skos:inScheme p10_13: ;
+    skos:notation "FRA" ;
+    skos:prefLabel "Frammento di tegola"@it .
+
+p10_4:eta-eta-contemporanea a skos:Concept ;
+    dct:isReplacedBy p10_4:eco ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.4 «Fascia cronologica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:definition "Fascia cronologica — Età contemporanea"@it ;
+    skos:inScheme p10_4: ;
+    skos:notation "ETÀ" ;
+    skos:prefLabel "Età contemporanea"@it .
+
+p10_4:eta-eta-del-bronzo a skos:Concept ;
+    dct:isReplacedBy p10_4:eta ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.4 «Fascia cronologica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:definition "Fascia cronologica — Età del Bronzo"@it ;
+    skos:inScheme p10_4: ;
+    skos:notation "ETÀ" ;
+    skos:prefLabel "Età del Bronzo"@it .
+
+p10_4:eta-eta-del-ferro a skos:Concept ;
+    dct:isReplacedBy p10_4:efe ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.4 «Fascia cronologica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:definition "Fascia cronologica — Età del Ferro"@it ;
+    skos:inScheme p10_4: ;
+    skos:notation "ETÀ" ;
+    skos:prefLabel "Età del Ferro"@it .
+
+p10_4:eta-eta-etrusca a skos:Concept ;
+    dct:isReplacedBy p10_4:eet ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.4 «Fascia cronologica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:definition "Fascia cronologica — Età etrusca"@it ;
+    skos:inScheme p10_4: ;
+    skos:notation "ETÀ" ;
+    skos:prefLabel "Età etrusca"@it .
+
+p10_4:eta-eta-moderna a skos:Concept ;
+    dct:isReplacedBy p10_4:emo ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.4 «Fascia cronologica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:definition "Fascia cronologica — Età moderna"@it ;
+    skos:inScheme p10_4: ;
+    skos:notation "ETÀ" ;
+    skos:prefLabel "Età moderna"@it .
+
+p10_4:eta-eta-romana a skos:Concept ;
+    dct:isReplacedBy p10_4:ero ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.4 «Fascia cronologica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:definition "Fascia cronologica — Età romana"@it ;
+    skos:inScheme p10_4: ;
+    skos:notation "ETÀ" ;
+    skos:prefLabel "Età romana"@it .
+
+p10_5:ass a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.5 «Denominazione scavo», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:definition "Denominazione scavo — Assistenza archeologica"@it ;
+    skos:inScheme p10_5: ;
+    skos:notation "ASS" ;
+    skos:prefLabel "Assistenza archeologica"@it .
+
+p10_5:ric a skos:Concept ;
+    dct:isReplacedBy p10_6:ric ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.5 «Denominazione scavo», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:definition "Denominazione scavo — Ricognizione di superficie"@it ;
+    skos:inScheme p10_5: ;
+    skos:notation "RIC" ;
+    skos:prefLabel "Ricognizione di superficie"@it .
+
+p10_5:sag a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.5 «Denominazione scavo», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:definition "Denominazione scavo — Saggio di verifica"@it ;
+    skos:inScheme p10_5: ;
+    skos:notation "SAG" ;
+    skos:prefLabel "Saggio di verifica"@it .
+
+p10_5:sca-scavo-archeologico a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.5 «Denominazione scavo», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:definition "Denominazione scavo — Scavo archeologico"@it ;
+    skos:inScheme p10_5: ;
+    skos:notation "SCA" ;
+    skos:prefLabel "Scavo archeologico"@it .
+
+p10_5:sca-scavo-d-emergenza a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.5 «Denominazione scavo», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:definition "Denominazione scavo — Scavo d'emergenza"@it ;
+    skos:inScheme p10_5: ;
+    skos:notation "SCA" ;
+    skos:prefLabel "Scavo d'emergenza"@it .
+
+p10_9:fot-fotografia-d-insieme a skos:Concept ;
+    dct:isReplacedBy p10_8:fin ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.9 «Tipo fotografia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:definition "Tipo di fotografia — Fotografia d'insieme"@it ;
+    skos:inScheme p10_9: ;
+    skos:notation "FOT" ;
+    skos:prefLabel "Fotografia d'insieme"@it .
+
+p10_9:fot-fotografia-di-cantiere a skos:Concept ;
+    dct:isReplacedBy p10_8:fca ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.9 «Tipo fotografia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:definition "Tipo di fotografia — Fotografia di cantiere"@it ;
+    skos:inScheme p10_9: ;
+    skos:notation "FOT" ;
+    skos:prefLabel "Fotografia di cantiere"@it .
+
+p10_9:fot-fotografia-di-dettaglio a skos:Concept ;
+    dct:isReplacedBy p10_8:fde ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.9 «Tipo fotografia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:definition "Tipo di fotografia — Fotografia di dettaglio"@it ;
+    skos:inScheme p10_9: ;
+    skos:notation "FOT" ;
+    skos:prefLabel "Fotografia di dettaglio"@it .
+
+p10_9:fot-fotografia-digitale a skos:Concept ;
+    dct:isReplacedBy p10_8:fot ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.9 «Tipo fotografia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:definition "Tipo di fotografia — Fotografia digitale"@it ;
+    skos:inScheme p10_9: ;
+    skos:notation "FOT" ;
+    skos:prefLabel "Fotografia digitale"@it .
+
+p10_9:fot-fotopiano a skos:Concept ;
+    dct:isReplacedBy p10_8:fpi ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.9 «Tipo fotografia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:definition "Tipo di fotografia — Fotopiano"@it ;
+    skos:inScheme p10_9: ;
+    skos:notation "FOT" ;
+    skos:prefLabel "Fotopiano"@it .
+
+p10_9:mac a skos:Concept ;
+    dct:isReplacedBy p10_8:mac ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.9 «Tipo fotografia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:definition "Tipo di fotografia — Macrofotografia"@it ;
+    skos:inScheme p10_9: ;
+    skos:notation "MAC" ;
+    skos:prefLabel "Macrofotografia"@it .
+
+p10_1:lab a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.1 «Denominazione collocazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "تسمية مكان الحفظ — مختبر ترميم"@ar,
+        "Denominació de la ubicació — Laboratori de restauració"@ca,
+        "Bezeichnung des Aufbewahrungsorts — Restaurierungswerkstatt"@de,
+        "Ονομασία τόπου φύλαξης — Εργαστήριο συντήρησης"@el,
+        "Location name — Conservation laboratory"@en,
+        "Denominación de la ubicación — Laboratorio de restauración"@es,
+        "Dénomination du lieu de conservation — Laboratoire de restauration"@fr,
+        "Denominazione collocazione — Laboratorio di restauro"@it,
+        "Nazwa miejsca przechowywania — Pracownia konserwatorska"@pl,
+        "Denominação da localização — Laboratório de restauro"@pt,
+        "Denumirea locului de păstrare — Laborator de restaurare"@ro ;
+    skos:inScheme p10_1: ;
+    skos:notation "LAB" ;
+    skos:prefLabel "مختبر ترميم"@ar,
+        "Laboratori de restauració"@ca,
+        "Restaurierungswerkstatt"@de,
+        "Εργαστήριο συντήρησης"@el,
+        "Conservation laboratory"@en,
+        "Laboratorio de restauración"@es,
+        "Laboratoire de restauration"@fr,
+        "Laboratorio di restauro"@it,
+        "Pracownia konserwatorska"@pl,
+        "Laboratório de restauro"@pt,
+        "Laborator de restaurare"@ro ;
+    skos:topConceptOf p10_1: .
+
+p10_1:mus a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.1 «Denominazione collocazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "تسمية مكان الحفظ — متحف بلدي"@ar,
+        "Denominació de la ubicació — Museu municipal"@ca,
+        "Bezeichnung des Aufbewahrungsorts — Städtisches Museum"@de,
+        "Ονομασία τόπου φύλαξης — Δημοτικό μουσείο"@el,
+        "Location name — Civic museum"@en,
+        "Denominación de la ubicación — Museo municipal"@es,
+        "Dénomination du lieu de conservation — Musée municipal"@fr,
+        "Denominazione collocazione — Museo civico"@it,
+        "Nazwa miejsca przechowywania — Muzeum miejskie"@pl,
+        "Denominação da localização — Museu municipal"@pt,
+        "Denumirea locului de păstrare — Muzeu municipal"@ro ;
+    skos:inScheme p10_1: ;
+    skos:notation "MUS" ;
+    skos:prefLabel "متحف بلدي"@ar,
+        "Museu municipal"@ca,
+        "Städtisches Museum"@de,
+        "Δημοτικό μουσείο"@el,
+        "Civic museum"@en,
+        "Museo municipal"@es,
+        "Musée municipal"@fr,
+        "Museo civico"@it,
+        "Muzeum miejskie"@pl,
+        "Museu municipal"@pt,
+        "Muzeu municipal"@ro ;
+    skos:topConceptOf p10_1: .
+
+p10_10:cer a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.10 «Categoria», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "فئة المادة — فخار"@ar,
+        "Categoria del material — Ceràmica"@ca,
+        "Materialkategorie — Keramik"@de,
+        "Κατηγορία υλικού — Κεραμική"@el,
+        "Material category — Pottery"@en,
+        "Categoría del material — Cerámica"@es,
+        "Catégorie du matériau — Céramique"@fr,
+        "Categoria del materiale — Ceramica"@it,
+        "Kategoria materiału — Ceramika"@pl,
+        "Categoria do material — Cerâmica"@pt,
+        "Categoria materialului — Ceramică"@ro ;
+    skos:inScheme p10_10: ;
+    skos:notation "CER" ;
+    skos:prefLabel "فخار"@ar,
+        "Ceràmica"@ca,
+        "Keramik"@de,
+        "Κεραμική"@el,
+        "Pottery"@en,
+        "Cerámica"@es,
+        "Céramique"@fr,
+        "Ceramica"@it,
+        "Ceramika"@pl,
+        "Cerâmica"@pt,
+        "Ceramică"@ro ;
+    skos:topConceptOf p10_10: .
+
+p10_10:int a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.10 «Categoria», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "فئة المادة — لياسة"@ar,
+        "Categoria del material — Arrebossat"@ca,
+        "Materialkategorie — Putz"@de,
+        "Κατηγορία υλικού — Επίχρισμα τοίχου"@el,
+        "Material category — Plaster"@en,
+        "Categoría del material — Enlucido"@es,
+        "Catégorie du matériau — Enduit"@fr,
+        "Categoria del materiale — Intonaco"@it,
+        "Kategoria materiału — Tynk"@pl,
+        "Categoria do material — Reboco"@pt,
+        "Categoria materialului — Tencuială"@ro ;
+    skos:inScheme p10_10: ;
+    skos:notation "INT" ;
+    skos:prefLabel "لياسة"@ar,
+        "Arrebossat"@ca,
+        "Putz"@de,
+        "Επίχρισμα τοίχου"@el,
+        "Plaster"@en,
+        "Enlucido"@es,
+        "Enduit"@fr,
+        "Intonaco"@it,
+        "Tynk"@pl,
+        "Reboco"@pt,
+        "Tencuială"@ro ;
+    skos:topConceptOf p10_10: .
+
+p10_10:lat a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.10 «Categoria», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "فئة المادة — آجر"@ar,
+        "Categoria del material — Material latericià"@ca,
+        "Materialkategorie — Ziegel"@de,
+        "Κατηγορία υλικού — Οπτόπλινθος"@el,
+        "Material category — Brick"@en,
+        "Categoría del material — Material latericio"@es,
+        "Catégorie du matériau — Terre cuite architecturale"@fr,
+        "Categoria del materiale — Laterizio"@it,
+        "Kategoria materiału — Ceramika budowlana"@pl,
+        "Categoria do material — Material latericio"@pt,
+        "Categoria materialului — Material tegular"@ro ;
+    skos:inScheme p10_10: ;
+    skos:notation "LAT" ;
+    skos:prefLabel "آجر"@ar,
+        "Material latericià"@ca,
+        "Ziegel"@de,
+        "Οπτόπλινθος"@el,
+        "Brick"@en,
+        "Material latericio"@es,
+        "Terre cuite architecturale"@fr,
+        "Laterizio"@it,
+        "Ceramika budowlana"@pl,
+        "Material latericio"@pt,
+        "Material tegular"@ro ;
+    skos:topConceptOf p10_10: .
+
+p10_10:mal a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.10 «Categoria», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "فئة المادة — ملاط"@ar,
+        "Categoria del material — Morter"@ca,
+        "Materialkategorie — Mörtel"@de,
+        "Κατηγορία υλικού — Κονίαμα"@el,
+        "Material category — Mortar"@en,
+        "Categoría del material — Mortero"@es,
+        "Catégorie du matériau — Mortier"@fr,
+        "Categoria del materiale — Malta"@it,
+        "Kategoria materiału — Zaprawa"@pl,
+        "Categoria do material — Argamassa"@pt,
+        "Categoria materialului — Mortar"@ro ;
+    skos:inScheme p10_10: ;
+    skos:notation "MAL" ;
+    skos:prefLabel "ملاط"@ar,
+        "Morter"@ca,
+        "Mörtel"@de,
+        "Κονίαμα"@el,
+        "Mortar"@en,
+        "Mortero"@es,
+        "Mortier"@fr,
+        "Malta"@it,
+        "Zaprawa"@pl,
+        "Argamassa"@pt,
+        "Mortar"@ro ;
+    skos:topConceptOf p10_10: .
+
+p10_10:mat a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.10 «Categoria», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "فئة المادة — مادة عضوية"@ar,
+        "Categoria del material — Material orgànic"@ca,
+        "Materialkategorie — Organisches Material"@de,
+        "Κατηγορία υλικού — Οργανικό υλικό"@el,
+        "Material category — Organic material"@en,
+        "Categoría del material — Material orgánico"@es,
+        "Catégorie du matériau — Matériau organique"@fr,
+        "Categoria del materiale — Materiale organico"@it,
+        "Kategoria materiału — Materiał organiczny"@pl,
+        "Categoria do material — Material orgânico"@pt,
+        "Categoria materialului — Material organic"@ro ;
+    skos:inScheme p10_10: ;
+    skos:notation "MAT" ;
+    skos:prefLabel "مادة عضوية"@ar,
+        "Material orgànic"@ca,
+        "Organisches Material"@de,
+        "Οργανικό υλικό"@el,
+        "Organic material"@en,
+        "Material orgánico"@es,
+        "Matériau organique"@fr,
+        "Materiale organico"@it,
+        "Materiał organiczny"@pl,
+        "Material orgânico"@pt,
+        "Material organic"@ro ;
+    skos:topConceptOf p10_10: .
+
+p10_10:met a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.10 «Categoria», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "فئة المادة — معدن"@ar,
+        "Categoria del material — Metall"@ca,
+        "Materialkategorie — Metall"@de,
+        "Κατηγορία υλικού — Μέταλλο"@el,
+        "Material category — Metal"@en,
+        "Categoría del material — Metal"@es,
+        "Catégorie du matériau — Métal"@fr,
+        "Categoria del materiale — Metallo"@it,
+        "Kategoria materiału — Metal"@pl,
+        "Categoria do material — Metal"@pt,
+        "Categoria materialului — Metal"@ro ;
+    skos:inScheme p10_10: ;
+    skos:notation "MET" ;
+    skos:prefLabel "معدن"@ar,
+        "Metall"@ca,
+        "Metall"@de,
+        "Μέταλλο"@el,
+        "Metal"@en,
+        "Metal"@es,
+        "Métal"@fr,
+        "Metallo"@it,
+        "Metal"@pl,
+        "Metal"@pt,
+        "Metal"@ro ;
+    skos:topConceptOf p10_10: .
+
+p10_10:oss a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.10 «Categoria», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "فئة المادة — عظم"@ar,
+        "Categoria del material — Os"@ca,
+        "Materialkategorie — Knochen"@de,
+        "Κατηγορία υλικού — Οστό"@el,
+        "Material category — Bone"@en,
+        "Categoría del material — Hueso"@es,
+        "Catégorie du matériau — Os"@fr,
+        "Categoria del materiale — Osso"@it,
+        "Kategoria materiału — Kość"@pl,
+        "Categoria do material — Osso"@pt,
+        "Categoria materialului — Os"@ro ;
+    skos:inScheme p10_10: ;
+    skos:notation "OSS" ;
+    skos:prefLabel "عظم"@ar,
+        "Os"@ca,
+        "Knochen"@de,
+        "Οστό"@el,
+        "Bone"@en,
+        "Hueso"@es,
+        "Os"@fr,
+        "Osso"@it,
+        "Kość"@pl,
+        "Osso"@pt,
+        "Os"@ro ;
+    skos:topConceptOf p10_10: .
+
+p10_10:pie a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.10 «Categoria», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "فئة المادة — حجر"@ar,
+        "Categoria del material — Pedra"@ca,
+        "Materialkategorie — Stein"@de,
+        "Κατηγορία υλικού — Λίθος"@el,
+        "Material category — Stone"@en,
+        "Categoría del material — Piedra"@es,
+        "Catégorie du matériau — Pierre"@fr,
+        "Categoria del materiale — Pietra"@it,
+        "Kategoria materiału — Kamień"@pl,
+        "Categoria do material — Pedra"@pt,
+        "Categoria materialului — Piatră"@ro ;
+    skos:inScheme p10_10: ;
+    skos:notation "PIE" ;
+    skos:prefLabel "حجر"@ar,
+        "Pedra"@ca,
+        "Stein"@de,
+        "Λίθος"@el,
+        "Stone"@en,
+        "Piedra"@es,
+        "Pierre"@fr,
+        "Pietra"@it,
+        "Kamień"@pl,
+        "Pedra"@pt,
+        "Piatră"@ro ;
+    skos:topConceptOf p10_10: .
+
+p10_10:vet a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.10 «Categoria», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "فئة المادة — زجاج"@ar,
+        "Categoria del material — Vidre"@ca,
+        "Materialkategorie — Glas"@de,
+        "Κατηγορία υλικού — Γυαλί"@el,
+        "Material category — Glass"@en,
+        "Categoría del material — Vidrio"@es,
+        "Catégorie du matériau — Verre"@fr,
+        "Categoria del materiale — Vetro"@it,
+        "Kategoria materiału — Szkło"@pl,
+        "Categoria do material — Vidro"@pt,
+        "Categoria materialului — Sticlă"@ro ;
+    skos:inScheme p10_10: ;
+    skos:notation "VET" ;
+    skos:prefLabel "زجاج"@ar,
+        "Vidre"@ca,
+        "Glas"@de,
+        "Γυαλί"@el,
+        "Glass"@en,
+        "Vidrio"@es,
+        "Verre"@fr,
+        "Vetro"@it,
+        "Szkło"@pl,
+        "Vidro"@pt,
+        "Sticlă"@ro ;
+    skos:topConceptOf p10_10: .
+
+p10_11:anf a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.11 «Classe», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "الصنف — أمفورات"@ar,
+        "Classe — Àmfores"@ca,
+        "Klasse — Amphoren"@de,
+        "Κατηγορία — Αμφορείς"@el,
+        "Class — Amphorae"@en,
+        "Clase — Ánforas"@es,
+        "Classe — Amphores"@fr,
+        "Classe — Anfore"@it,
+        "Klasa — Amfory"@pl,
+        "Classe — Ânforas"@pt,
+        "Clasă — Amfore"@ro ;
+    skos:inScheme p10_11: ;
+    skos:notation "ANF" ;
+    skos:prefLabel "أمفورات"@ar,
+        "Àmfores"@ca,
+        "Amphoren"@de,
+        "Αμφορείς"@el,
+        "Amphorae"@en,
+        "Ánforas"@es,
+        "Amphores"@fr,
+        "Anfore"@it,
+        "Amfory"@pl,
+        "Ânforas"@pt,
+        "Amfore"@ro ;
+    skos:topConceptOf p10_11: .
+
+p10_11:lat a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.11 «Classe», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "الصنف — آجر التسقيف"@ar,
+        "Classe — Materials latericis de coberta"@ca,
+        "Klasse — Dachziegel"@de,
+        "Κατηγορία — Κεραμίδια στέγης"@el,
+        "Class — Roof tiles"@en,
+        "Clase — Material latericio de cubierta"@es,
+        "Classe — Terres cuites de couverture"@fr,
+        "Classe — Laterizi da copertura"@it,
+        "Klasa — Ceramika dachowa"@pl,
+        "Classe — Material latericio de cobertura"@pt,
+        "Clasă — Material tegular de acoperiș"@ro ;
+    skos:inScheme p10_11: ;
+    skos:notation "LAT" ;
+    skos:prefLabel "آجر التسقيف"@ar,
+        "Materials latericis de coberta"@ca,
+        "Dachziegel"@de,
+        "Κεραμίδια στέγης"@el,
+        "Roof tiles"@en,
+        "Material latericio de cubierta"@es,
+        "Terres cuites de couverture"@fr,
+        "Laterizi da copertura"@it,
+        "Ceramika dachowa"@pl,
+        "Material latericio de cobertura"@pt,
+        "Material tegular de acoperiș"@ro ;
+    skos:topConceptOf p10_11: .
+
+p10_11:mai a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.11 «Classe», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "الصنف — ماجوليكا"@ar,
+        "Classe — Majòlica"@ca,
+        "Klasse — Majolika"@de,
+        "Κατηγορία — Μαγιόλικα"@el,
+        "Class — Maiolica"@en,
+        "Clase — Mayólica"@es,
+        "Classe — Majolique"@fr,
+        "Classe — Maiolica"@it,
+        "Klasa — Majolika"@pl,
+        "Classe — Faiança"@pt,
+        "Clasă — Maiolică"@ro ;
+    skos:inScheme p10_11: ;
+    skos:notation "MAI" ;
+    skos:prefLabel "ماجوليكا"@ar,
+        "Majòlica"@ca,
+        "Majolika"@de,
+        "Μαγιόλικα"@el,
+        "Maiolica"@en,
+        "Mayólica"@es,
+        "Majolique"@fr,
+        "Maiolica"@it,
+        "Majolika"@pl,
+        "Faiança"@pt,
+        "Maiolică"@ro ;
+    skos:topConceptOf p10_11: .
+
+p10_11:met a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.11 «Classe», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "الصنف — معدن البناء"@ar,
+        "Classe — Metall de construcció"@ca,
+        "Klasse — Baumetall"@de,
+        "Κατηγορία — Οικοδομικό μέταλλο"@el,
+        "Class — Building metalwork"@en,
+        "Clase — Metal de construcción"@es,
+        "Classe — Métal de construction"@fr,
+        "Classe — Metallo da costruzione"@it,
+        "Klasa — Metal budowlany"@pl,
+        "Classe — Metal de construção"@pt,
+        "Clasă — Metal de construcție"@ro ;
+    skos:inScheme p10_11: ;
+    skos:notation "MET" ;
+    skos:prefLabel "معدن البناء"@ar,
+        "Metall de construcció"@ca,
+        "Baumetall"@de,
+        "Οικοδομικό μέταλλο"@el,
+        "Building metalwork"@en,
+        "Metal de construcción"@es,
+        "Métal de construction"@fr,
+        "Metallo da costruzione"@it,
+        "Metal budowlany"@pl,
+        "Metal de construção"@pt,
+        "Metal de construcție"@ro ;
+    skos:topConceptOf p10_11: .
+
+p10_11:ter a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.11 «Classe», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "الصنف — تيرا سيجيلاتا"@ar,
+        "Classe — Terra sigil·lata"@ca,
+        "Klasse — Terra Sigillata"@de,
+        "Κατηγορία — Terra sigillata"@el,
+        "Class — Terra sigillata"@en,
+        "Clase — Terra sigillata"@es,
+        "Classe — Sigillée"@fr,
+        "Classe — Terra sigillata"@it,
+        "Klasa — Terra sigillata"@pl,
+        "Classe — Terra sigillata"@pt,
+        "Clasă — Terra sigillata"@ro ;
+    skos:inScheme p10_11: ;
+    skos:notation "TER" ;
+    skos:prefLabel "تيرا سيجيلاتا"@ar,
+        "Terra sigil·lata"@ca,
+        "Terra Sigillata"@de,
+        "Terra sigillata"@el,
+        "Terra sigillata"@en,
+        "Terra sigillata"@es,
+        "Sigillée"@fr,
+        "Terra sigillata"@it,
+        "Terra sigillata"@pl,
+        "Terra sigillata"@pt,
+        "Terra sigillata"@ro ;
+    skos:topConceptOf p10_11: .
+
+p10_11:vet a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.11 «Classe», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "الصنف — زجاج المائدة"@ar,
+        "Classe — Vidre de taula"@ca,
+        "Klasse — Tafelglas"@de,
+        "Κατηγορία — Επιτραπέζια υαλικά"@el,
+        "Class — Glass tableware"@en,
+        "Clase — Vidrio de mesa"@es,
+        "Classe — Verre de table"@fr,
+        "Classe — Vetro da mensa"@it,
+        "Klasa — Szkło stołowe"@pl,
+        "Classe — Vidro de mesa"@pt,
+        "Clasă — Sticlă de masă"@ro ;
+    skos:inScheme p10_11: ;
+    skos:notation "VET" ;
+    skos:prefLabel "زجاج المائدة"@ar,
+        "Vidre de taula"@ca,
+        "Tafelglas"@de,
+        "Επιτραπέζια υαλικά"@el,
+        "Glass tableware"@en,
+        "Vidrio de mesa"@es,
+        "Verre de table"@fr,
+        "Vetro da mensa"@it,
+        "Szkło stołowe"@pl,
+        "Vidro de mesa"@pt,
+        "Sticlă de masă"@ro ;
+    skos:topConceptOf p10_11: .
+
+p10_12:anf a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.12 «Precisazione tipologica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "التحديد النمطي — أمفورا"@ar,
+        "Precisió tipològica — Àmfora"@ca,
+        "Typologische Präzisierung — Amphore"@de,
+        "Τυπολογική διευκρίνιση — Αμφορέας"@el,
+        "Typological specification — Amphora"@en,
+        "Precisión tipológica — Ánfora"@es,
+        "Précision typologique — Amphore"@fr,
+        "Precisazione tipologica — Anfora"@it,
+        "Doprecyzowanie typologiczne — Amfora"@pl,
+        "Precisão tipológica — Ânfora"@pt,
+        "Precizare tipologică — Amforă"@ro ;
+    skos:inScheme p10_12: ;
+    skos:notation "ANF" ;
+    skos:prefLabel "أمفورا"@ar,
+        "Àmfora"@ca,
+        "Amphore"@de,
+        "Αμφορέας"@el,
+        "Amphora"@en,
+        "Ánfora"@es,
+        "Amphore"@fr,
+        "Anfora"@it,
+        "Amfora"@pl,
+        "Ânfora"@pt,
+        "Amforă"@ro ;
+    skos:topConceptOf p10_12: .
+
+p10_12:bic a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.12 «Precisazione tipologica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "التحديد النمطي — كوب"@ar,
+        "Precisió tipològica — Got"@ca,
+        "Typologische Präzisierung — Becher"@de,
+        "Τυπολογική διευκρίνιση — Ποτήρι"@el,
+        "Typological specification — Beaker"@en,
+        "Precisión tipológica — Vaso"@es,
+        "Précision typologique — Gobelet"@fr,
+        "Precisazione tipologica — Bicchiere"@it,
+        "Doprecyzowanie typologiczne — Kubek"@pl,
+        "Precisão tipológica — Copo"@pt,
+        "Precizare tipologică — Pahar"@ro ;
+    skos:inScheme p10_12: ;
+    skos:notation "BIC" ;
+    skos:prefLabel "كوب"@ar,
+        "Got"@ca,
+        "Becher"@de,
+        "Ποτήρι"@el,
+        "Beaker"@en,
+        "Vaso"@es,
+        "Gobelet"@fr,
+        "Bicchiere"@it,
+        "Kubek"@pl,
+        "Copo"@pt,
+        "Pahar"@ro ;
+    skos:topConceptOf p10_12: .
+
+p10_12:boc a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.12 «Precisazione tipologica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "التحديد النمطي — كوز"@ar,
+        "Precisió tipològica — Pitxer"@ca,
+        "Typologische Präzisierung — Humpen"@de,
+        "Τυπολογική διευκρίνιση — Κανάτι"@el,
+        "Typological specification — Tankard"@en,
+        "Precisión tipológica — Jarro"@es,
+        "Précision typologique — Pichet"@fr,
+        "Precisazione tipologica — Boccale"@it,
+        "Doprecyzowanie typologiczne — Kufel"@pl,
+        "Precisão tipológica — Caneca"@pt,
+        "Precizare tipologică — Cană"@ro ;
+    skos:inScheme p10_12: ;
+    skos:notation "BOC" ;
+    skos:prefLabel "كوز"@ar,
+        "Pitxer"@ca,
+        "Humpen"@de,
+        "Κανάτι"@el,
+        "Tankard"@en,
+        "Jarro"@es,
+        "Pichet"@fr,
+        "Boccale"@it,
+        "Kufel"@pl,
+        "Caneca"@pt,
+        "Cană"@ro ;
+    skos:topConceptOf p10_12: .
+
+p10_12:bro a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.12 «Precisazione tipologica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "التحديد النمطي — إبريق"@ar,
+        "Precisió tipològica — Gerro"@ca,
+        "Typologische Präzisierung — Kanne"@de,
+        "Τυπολογική διευκρίνιση — Πρόχους"@el,
+        "Typological specification — Jug"@en,
+        "Precisión tipológica — Jarra"@es,
+        "Précision typologique — Cruche"@fr,
+        "Precisazione tipologica — Brocca"@it,
+        "Doprecyzowanie typologiczne — Dzban"@pl,
+        "Precisão tipológica — Jarro"@pt,
+        "Precizare tipologică — Urcior"@ro ;
+    skos:inScheme p10_12: ;
+    skos:notation "BRO" ;
+    skos:prefLabel "إبريق"@ar,
+        "Gerro"@ca,
+        "Kanne"@de,
+        "Πρόχους"@el,
+        "Jug"@en,
+        "Jarra"@es,
+        "Cruche"@fr,
+        "Brocca"@it,
+        "Dzban"@pl,
+        "Jarro"@pt,
+        "Urcior"@ro ;
+    skos:topConceptOf p10_12: .
+
+p10_12:cat a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.12 «Precisazione tipologica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "التحديد النمطي — طست"@ar,
+        "Precisió tipològica — Gibrell"@ca,
+        "Typologische Präzisierung — Schüssel"@de,
+        "Τυπολογική διευκρίνιση — Λεκάνη"@el,
+        "Typological specification — Basin"@en,
+        "Precisión tipológica — Lebrillo"@es,
+        "Précision typologique — Bassine"@fr,
+        "Precisazione tipologica — Catino"@it,
+        "Doprecyzowanie typologiczne — Misa"@pl,
+        "Precisão tipológica — Alguidar"@pt,
+        "Precizare tipologică — Castron"@ro ;
+    skos:inScheme p10_12: ;
+    skos:notation "CAT" ;
+    skos:prefLabel "طست"@ar,
+        "Gibrell"@ca,
+        "Schüssel"@de,
+        "Λεκάνη"@el,
+        "Basin"@en,
+        "Lebrillo"@es,
+        "Bassine"@fr,
+        "Catino"@it,
+        "Misa"@pl,
+        "Alguidar"@pt,
+        "Castron"@ro ;
+    skos:topConceptOf p10_12: .
+
+p10_12:cop a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.12 «Precisazione tipologica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "التحديد النمطي — كأس"@ar,
+        "Precisió tipològica — Copa"@ca,
+        "Typologische Präzisierung — Schale"@de,
+        "Τυπολογική διευκρίνιση — Κύπελλο"@el,
+        "Typological specification — Cup"@en,
+        "Precisión tipológica — Copa"@es,
+        "Précision typologique — Coupe"@fr,
+        "Precisazione tipologica — Coppa"@it,
+        "Doprecyzowanie typologiczne — Czarka"@pl,
+        "Precisão tipológica — Taça"@pt,
+        "Precizare tipologică — Cupă"@ro ;
+    skos:inScheme p10_12: ;
+    skos:notation "COP" ;
+    skos:prefLabel "كأس"@ar,
+        "Copa"@ca,
+        "Schale"@de,
+        "Κύπελλο"@el,
+        "Cup"@en,
+        "Copa"@es,
+        "Coupe"@fr,
+        "Coppa"@it,
+        "Czarka"@pl,
+        "Taça"@pt,
+        "Cupă"@ro ;
+    skos:topConceptOf p10_12: .
+
+p10_12:dol a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.12 «Precisazione tipologica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "التحديد النمطي — دوليوم"@ar,
+        "Precisió tipològica — Dòlium"@ca,
+        "Typologische Präzisierung — Dolium"@de,
+        "Τυπολογική διευκρίνιση — Πίθος"@el,
+        "Typological specification — Dolium"@en,
+        "Precisión tipológica — Dolium"@es,
+        "Précision typologique — Dolium"@fr,
+        "Precisazione tipologica — Dolio"@it,
+        "Doprecyzowanie typologiczne — Dolium"@pl,
+        "Precisão tipológica — Dolium"@pt,
+        "Precizare tipologică — Dolium"@ro ;
+    skos:inScheme p10_12: ;
+    skos:notation "DOL" ;
+    skos:prefLabel "دوليوم"@ar,
+        "Dòlium"@ca,
+        "Dolium"@de,
+        "Πίθος"@el,
+        "Dolium"@en,
+        "Dolium"@es,
+        "Dolium"@fr,
+        "Dolio"@it,
+        "Dolium"@pl,
+        "Dolium"@pt,
+        "Dolium"@ro ;
+    skos:topConceptOf p10_12: .
+
+p10_12:luc a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.12 «Precisazione tipologica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "التحديد النمطي — سراج"@ar,
+        "Precisió tipològica — Llàntia"@ca,
+        "Typologische Präzisierung — Öllampe"@de,
+        "Τυπολογική διευκρίνιση — Λύχνος"@el,
+        "Typological specification — Oil lamp"@en,
+        "Precisión tipológica — Lucerna"@es,
+        "Précision typologique — Lampe à huile"@fr,
+        "Precisazione tipologica — Lucerna"@it,
+        "Doprecyzowanie typologiczne — Lampka"@pl,
+        "Precisão tipológica — Lucerna"@pt,
+        "Precizare tipologică — Opaiț"@ro ;
+    skos:inScheme p10_12: ;
+    skos:notation "LUC" ;
+    skos:prefLabel "سراج"@ar,
+        "Llàntia"@ca,
+        "Öllampe"@de,
+        "Λύχνος"@el,
+        "Oil lamp"@en,
+        "Lucerna"@es,
+        "Lampe à huile"@fr,
+        "Lucerna"@it,
+        "Lampka"@pl,
+        "Lucerna"@pt,
+        "Opaiț"@ro ;
+    skos:topConceptOf p10_12: .
+
+p10_12:mor a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.12 «Precisazione tipologica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "التحديد النمطي — هاون"@ar,
+        "Precisió tipològica — Morter"@ca,
+        "Typologische Präzisierung — Reibschale"@de,
+        "Τυπολογική διευκρίνιση — Ιγδίο"@el,
+        "Typological specification — Mortarium"@en,
+        "Precisión tipológica — Mortero"@es,
+        "Précision typologique — Mortier"@fr,
+        "Precisazione tipologica — Mortaio"@it,
+        "Doprecyzowanie typologiczne — Moździerz"@pl,
+        "Precisão tipológica — Almofariz"@pt,
+        "Precizare tipologică — Mojar"@ro ;
+    skos:inScheme p10_12: ;
+    skos:notation "MOR" ;
+    skos:prefLabel "هاون"@ar,
+        "Morter"@ca,
+        "Reibschale"@de,
+        "Ιγδίο"@el,
+        "Mortarium"@en,
+        "Mortero"@es,
+        "Mortier"@fr,
+        "Mortaio"@it,
+        "Moździerz"@pl,
+        "Almofariz"@pt,
+        "Mojar"@ro ;
+    skos:topConceptOf p10_12: .
+
+p10_12:oll a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.12 «Precisazione tipologica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "التحديد النمطي — قدر"@ar,
+        "Precisió tipològica — Olla"@ca,
+        "Typologische Präzisierung — Olla"@de,
+        "Τυπολογική διευκρίνιση — Χύτρα"@el,
+        "Typological specification — Olla"@en,
+        "Precisión tipológica — Olla"@es,
+        "Précision typologique — Olla"@fr,
+        "Precisazione tipologica — Olla"@it,
+        "Doprecyzowanie typologiczne — Garnek"@pl,
+        "Precisão tipológica — Panela"@pt,
+        "Precizare tipologică — Oală"@ro ;
+    skos:inScheme p10_12: ;
+    skos:notation "OLL" ;
+    skos:prefLabel "قدر"@ar,
+        "Olla"@ca,
+        "Olla"@de,
+        "Χύτρα"@el,
+        "Olla"@en,
+        "Olla"@es,
+        "Olla"@fr,
+        "Olla"@it,
+        "Garnek"@pl,
+        "Panela"@pt,
+        "Oală"@ro ;
+    skos:topConceptOf p10_12: .
+
+p10_12:olp a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.12 «Precisazione tipologica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "التحديد النمطي — أولبي"@ar,
+        "Precisió tipològica — Olpe"@ca,
+        "Typologische Präzisierung — Olpe"@de,
+        "Τυπολογική διευκρίνιση — Όλπη"@el,
+        "Typological specification — Olpe"@en,
+        "Precisión tipológica — Olpe"@es,
+        "Précision typologique — Olpé"@fr,
+        "Precisazione tipologica — Olpe"@it,
+        "Doprecyzowanie typologiczne — Olpe"@pl,
+        "Precisão tipológica — Olpe"@pt,
+        "Precizare tipologică — Olpe"@ro ;
+    skos:inScheme p10_12: ;
+    skos:notation "OLP" ;
+    skos:prefLabel "أولبي"@ar,
+        "Olpe"@ca,
+        "Olpe"@de,
+        "Όλπη"@el,
+        "Olpe"@en,
+        "Olpe"@es,
+        "Olpé"@fr,
+        "Olpe"@it,
+        "Olpe"@pl,
+        "Olpe"@pt,
+        "Olpe"@ro ;
+    skos:topConceptOf p10_12: .
+
+p10_12:pia a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.12 «Precisazione tipologica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "التحديد النمطي — طبق"@ar,
+        "Precisió tipològica — Plat"@ca,
+        "Typologische Präzisierung — Teller"@de,
+        "Τυπολογική διευκρίνιση — Πιάτο"@el,
+        "Typological specification — Plate"@en,
+        "Precisión tipológica — Plato"@es,
+        "Précision typologique — Assiette"@fr,
+        "Precisazione tipologica — Piatto"@it,
+        "Doprecyzowanie typologiczne — Talerz"@pl,
+        "Precisão tipológica — Prato"@pt,
+        "Precizare tipologică — Farfurie"@ro ;
+    skos:inScheme p10_12: ;
+    skos:notation "PIA" ;
+    skos:prefLabel "طبق"@ar,
+        "Plat"@ca,
+        "Teller"@de,
+        "Πιάτο"@el,
+        "Plate"@en,
+        "Plato"@es,
+        "Assiette"@fr,
+        "Piatto"@it,
+        "Talerz"@pl,
+        "Prato"@pt,
+        "Farfurie"@ro ;
+    skos:topConceptOf p10_12: .
+
+p10_12:sco a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.12 «Precisazione tipologica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "التحديد النمطي — زبدية"@ar,
+        "Precisió tipològica — Escudella"@ca,
+        "Typologische Präzisierung — Napf"@de,
+        "Τυπολογική διευκρίνιση — Πινάκιο"@el,
+        "Typological specification — Bowl"@en,
+        "Precisión tipológica — Escudilla"@es,
+        "Précision typologique — Écuelle"@fr,
+        "Precisazione tipologica — Scodella"@it,
+        "Doprecyzowanie typologiczne — Miska"@pl,
+        "Precisão tipológica — Tigela"@pt,
+        "Precizare tipologică — Strachină"@ro ;
+    skos:inScheme p10_12: ;
+    skos:notation "SCO" ;
+    skos:prefLabel "زبدية"@ar,
+        "Escudella"@ca,
+        "Napf"@de,
+        "Πινάκιο"@el,
+        "Bowl"@en,
+        "Escudilla"@es,
+        "Écuelle"@fr,
+        "Scodella"@it,
+        "Miska"@pl,
+        "Tigela"@pt,
+        "Strachină"@ro ;
+    skos:topConceptOf p10_12: .
+
+p10_12:teg a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.12 «Precisazione tipologica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "التحديد النمطي — مقلاة"@ar,
+        "Precisió tipològica — Cassola"@ca,
+        "Typologische Präzisierung — Pfanne"@de,
+        "Τυπολογική διευκρίνιση — Τηγάνι"@el,
+        "Typological specification — Pan"@en,
+        "Precisión tipológica — Cazuela"@es,
+        "Précision typologique — Poêlon"@fr,
+        "Precisazione tipologica — Tegame"@it,
+        "Doprecyzowanie typologiczne — Patelnia"@pl,
+        "Precisão tipológica — Tacho"@pt,
+        "Precizare tipologică — Tigaie"@ro ;
+    skos:inScheme p10_12: ;
+    skos:notation "TEG" ;
+    skos:prefLabel "مقلاة"@ar,
+        "Cassola"@ca,
+        "Pfanne"@de,
+        "Τηγάνι"@el,
+        "Pan"@en,
+        "Cazuela"@es,
+        "Poêlon"@fr,
+        "Tegame"@it,
+        "Patelnia"@pl,
+        "Tacho"@pt,
+        "Tigaie"@ro ;
+    skos:topConceptOf p10_12: .
+
+p10_13:chi a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.13 «Definizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "التعريف — مسمار"@ar,
+        "Definició — Clau"@ca,
+        "Definition — Nagel"@de,
+        "Ορισμός — Καρφί"@el,
+        "Definition — Nail"@en,
+        "Definición — Clavo"@es,
+        "Définition — Clou"@fr,
+        "Definizione — Chiodo"@it,
+        "Definicja — Gwóźdź"@pl,
+        "Definição — Prego"@pt,
+        "Definiție — Cui"@ro ;
+    skos:inScheme p10_13: ;
+    skos:notation "CHI" ;
+    skos:prefLabel "مسمار"@ar,
+        "Clau"@ca,
+        "Nagel"@de,
+        "Καρφί"@el,
+        "Nail"@en,
+        "Clavo"@es,
+        "Clou"@fr,
+        "Chiodo"@it,
+        "Gwóźdź"@pl,
+        "Prego"@pt,
+        "Cui"@ro ;
+    skos:topConceptOf p10_13: .
+
+p10_13:ese a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.13 «Definizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "التعريف — قطعة كاملة"@ar,
+        "Definició — Exemplar sencer"@ca,
+        "Definition — Vollständiges Exemplar"@de,
+        "Ορισμός — Ακέραιο αντικείμενο"@el,
+        "Definition — Complete specimen"@en,
+        "Definición — Ejemplar íntegro"@es,
+        "Définition — Exemplaire entier"@fr,
+        "Definizione — Esemplare integro"@it,
+        "Definicja — Okaz kompletny"@pl,
+        "Definição — Exemplar inteiro"@pt,
+        "Definiție — Exemplar întreg"@ro ;
+    skos:inScheme p10_13: ;
+    skos:notation "ESE" ;
+    skos:prefLabel "قطعة كاملة"@ar,
+        "Exemplar sencer"@ca,
+        "Vollständiges Exemplar"@de,
+        "Ακέραιο αντικείμενο"@el,
+        "Complete specimen"@en,
+        "Ejemplar íntegro"@es,
+        "Exemplaire entier"@fr,
+        "Esemplare integro"@it,
+        "Okaz kompletny"@pl,
+        "Exemplar inteiro"@pt,
+        "Exemplar întreg"@ro ;
+    skos:topConceptOf p10_13: .
+
+p10_13:lam a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.13 «Definizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "التعريف — صفيحة"@ar,
+        "Definició — Làmina"@ca,
+        "Definition — Blech"@de,
+        "Ορισμός — Έλασμα"@el,
+        "Definition — Sheet"@en,
+        "Definición — Lámina"@es,
+        "Définition — Tôle"@fr,
+        "Definizione — Lamina"@it,
+        "Definicja — Blaszka"@pl,
+        "Definição — Lâmina"@pt,
+        "Definiție — Lamină"@ro ;
+    skos:inScheme p10_13: ;
+    skos:notation "LAM" ;
+    skos:prefLabel "صفيحة"@ar,
+        "Làmina"@ca,
+        "Blech"@de,
+        "Έλασμα"@el,
+        "Sheet"@en,
+        "Lámina"@es,
+        "Tôle"@fr,
+        "Lamina"@it,
+        "Blaszka"@pl,
+        "Lâmina"@pt,
+        "Lamină"@ro ;
+    skos:topConceptOf p10_13: .
+
+p10_13:sco a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.13 «Definizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "التعريف — خبث"@ar,
+        "Definició — Escòria"@ca,
+        "Definition — Schlacke"@de,
+        "Ορισμός — Σκωρία"@el,
+        "Definition — Slag"@en,
+        "Definición — Escoria"@es,
+        "Définition — Scorie"@fr,
+        "Definizione — Scoria"@it,
+        "Definicja — Żużel"@pl,
+        "Definição — Escória"@pt,
+        "Definiție — Zgură"@ro ;
+    skos:inScheme p10_13: ;
+    skos:notation "SCO" ;
+    skos:prefLabel "خبث"@ar,
+        "Escòria"@ca,
+        "Schlacke"@de,
+        "Σκωρία"@el,
+        "Slag"@en,
+        "Escoria"@es,
+        "Scorie"@fr,
+        "Scoria"@it,
+        "Żużel"@pl,
+        "Escória"@pt,
+        "Zgură"@ro ;
+    skos:topConceptOf p10_13: .
+
+p10_2:cas a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.2 «Tipologia collocazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "نوع مكان الحفظ — خزنة"@ar,
+        "Tipologia d'ubicació — Caixa forta"@ca,
+        "Art des Aufbewahrungsorts — Tresor"@de,
+        "Τυπολογία τόπου φύλαξης — Χρηματοκιβώτιο"@el,
+        "Location type — Safe"@en,
+        "Tipo de ubicación — Caja fuerte"@es,
+        "Type de lieu de conservation — Coffre-fort"@fr,
+        "Tipologia collocazione — Cassaforte"@it,
+        "Typ miejsca przechowywania — Sejf"@pl,
+        "Tipologia de localização — Cofre"@pt,
+        "Tipul locului de păstrare — Seif"@ro ;
+    skos:inScheme p10_2: ;
+    skos:notation "CAS" ;
+    skos:prefLabel "خزنة"@ar,
+        "Caixa forta"@ca,
+        "Tresor"@de,
+        "Χρηματοκιβώτιο"@el,
+        "Safe"@en,
+        "Caja fuerte"@es,
+        "Coffre-fort"@fr,
+        "Cassaforte"@it,
+        "Sejf"@pl,
+        "Cofre"@pt,
+        "Seif"@ro ;
+    skos:topConceptOf p10_2: .
+
+p10_2:dep a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.2 «Tipologia collocazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "نوع مكان الحفظ — مستودع"@ar,
+        "Tipologia d'ubicació — Dipòsit"@ca,
+        "Art des Aufbewahrungsorts — Depot"@de,
+        "Τυπολογία τόπου φύλαξης — Αποθετήριο"@el,
+        "Location type — Depository"@en,
+        "Tipo de ubicación — Depósito"@es,
+        "Type de lieu de conservation — Dépôt"@fr,
+        "Tipologia collocazione — Deposito"@it,
+        "Typ miejsca przechowywania — Składnica"@pl,
+        "Tipologia de localização — Depósito"@pt,
+        "Tipul locului de păstrare — Depozit"@ro ;
+    skos:inScheme p10_2: ;
+    skos:notation "DEP" ;
+    skos:prefLabel "مستودع"@ar,
+        "Dipòsit"@ca,
+        "Depot"@de,
+        "Αποθετήριο"@el,
+        "Depository"@en,
+        "Depósito"@es,
+        "Dépôt"@fr,
+        "Deposito"@it,
+        "Składnica"@pl,
+        "Depósito"@pt,
+        "Depozit"@ro ;
+    skos:topConceptOf p10_2: .
+
+p10_2:esp a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.2 «Tipologia collocazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "نوع مكان الحفظ — عرض دائم"@ar,
+        "Tipologia d'ubicació — Exposició permanent"@ca,
+        "Art des Aufbewahrungsorts — Dauerausstellung"@de,
+        "Τυπολογία τόπου φύλαξης — Μόνιμη έκθεση"@el,
+        "Location type — Permanent exhibition"@en,
+        "Tipo de ubicación — Exposición permanente"@es,
+        "Type de lieu de conservation — Exposition permanente"@fr,
+        "Tipologia collocazione — Esposizione permanente"@it,
+        "Typ miejsca przechowywania — Wystawa stała"@pl,
+        "Tipologia de localização — Exposição permanente"@pt,
+        "Tipul locului de păstrare — Expoziție permanentă"@ro ;
+    skos:inScheme p10_2: ;
+    skos:notation "ESP" ;
+    skos:prefLabel "عرض دائم"@ar,
+        "Exposició permanent"@ca,
+        "Dauerausstellung"@de,
+        "Μόνιμη έκθεση"@el,
+        "Permanent exhibition"@en,
+        "Exposición permanente"@es,
+        "Exposition permanente"@fr,
+        "Esposizione permanente"@it,
+        "Wystawa stała"@pl,
+        "Exposição permanente"@pt,
+        "Expoziție permanentă"@ro ;
+    skos:topConceptOf p10_2: .
+
+p10_2:lab a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.2 «Tipologia collocazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "نوع مكان الحفظ — مختبر"@ar,
+        "Tipologia d'ubicació — Laboratori"@ca,
+        "Art des Aufbewahrungsorts — Labor"@de,
+        "Τυπολογία τόπου φύλαξης — Εργαστήριο"@el,
+        "Location type — Laboratory"@en,
+        "Tipo de ubicación — Laboratorio"@es,
+        "Type de lieu de conservation — Laboratoire"@fr,
+        "Tipologia collocazione — Laboratorio"@it,
+        "Typ miejsca przechowywania — Laboratorium"@pl,
+        "Tipologia de localização — Laboratório"@pt,
+        "Tipul locului de păstrare — Laborator"@ro ;
+    skos:inScheme p10_2: ;
+    skos:notation "LAB" ;
+    skos:prefLabel "مختبر"@ar,
+        "Laboratori"@ca,
+        "Labor"@de,
+        "Εργαστήριο"@el,
+        "Laboratory"@en,
+        "Laboratorio"@es,
+        "Laboratoire"@fr,
+        "Laboratorio"@it,
+        "Laboratorium"@pl,
+        "Laboratório"@pt,
+        "Laborator"@ro ;
+    skos:topConceptOf p10_2: .
+
+p10_2:mag a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.2 «Tipologia collocazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "نوع مكان الحفظ — مخزن"@ar,
+        "Tipologia d'ubicació — Magatzem"@ca,
+        "Art des Aufbewahrungsorts — Magazin"@de,
+        "Τυπολογία τόπου φύλαξης — Αποθήκη"@el,
+        "Location type — Storehouse"@en,
+        "Tipo de ubicación — Almacén"@es,
+        "Type de lieu de conservation — Réserve"@fr,
+        "Tipologia collocazione — Magazzino"@it,
+        "Typ miejsca przechowywania — Magazyn"@pl,
+        "Tipologia de localização — Armazém"@pt,
+        "Tipul locului de păstrare — Magazie"@ro ;
+    skos:inScheme p10_2: ;
+    skos:notation "MAG" ;
+    skos:prefLabel "مخزن"@ar,
+        "Magatzem"@ca,
+        "Magazin"@de,
+        "Αποθήκη"@el,
+        "Storehouse"@en,
+        "Almacén"@es,
+        "Réserve"@fr,
+        "Magazzino"@it,
+        "Magazyn"@pl,
+        "Armazém"@pt,
+        "Magazie"@ro ;
+    skos:topConceptOf p10_2: .
+
+p10_2:mus a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.2 «Tipologia collocazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "نوع مكان الحفظ — متحف"@ar,
+        "Tipologia d'ubicació — Museu"@ca,
+        "Art des Aufbewahrungsorts — Museum"@de,
+        "Τυπολογία τόπου φύλαξης — Μουσείο"@el,
+        "Location type — Museum"@en,
+        "Tipo de ubicación — Museo"@es,
+        "Type de lieu de conservation — Musée"@fr,
+        "Tipologia collocazione — Museo"@it,
+        "Typ miejsca przechowywania — Muzeum"@pl,
+        "Tipologia de localização — Museu"@pt,
+        "Tipul locului de păstrare — Muzeu"@ro ;
+    skos:inScheme p10_2: ;
+    skos:notation "MUS" ;
+    skos:prefLabel "متحف"@ar,
+        "Museu"@ca,
+        "Museum"@de,
+        "Μουσείο"@el,
+        "Museum"@en,
+        "Museo"@es,
+        "Musée"@fr,
+        "Museo"@it,
+        "Muzeum"@pl,
+        "Museu"@pt,
+        "Muzeu"@ro ;
+    skos:topConceptOf p10_2: .
+
+p10_4:alt a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.4 «Fascia cronologica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "الحقبة الزمنية — العصور الوسطى المبكرة"@ar,
+        "Franja cronològica — Alta edat mitjana"@ca,
+        "Zeitstufe — Frühmittelalter"@de,
+        "Χρονολογικό εύρος — Πρώιμος Μεσαίωνας"@el,
+        "Chronological range — Early Middle Ages"@en,
+        "Franja cronológica — Alta Edad Media"@es,
+        "Tranche chronologique — Haut Moyen Âge"@fr,
+        "Fascia cronologica — Alto medioevo"@it,
+        "Zakres chronologiczny — Wczesne średniowiecze"@pl,
+        "Intervalo cronológico — Alta Idade Média"@pt,
+        "Interval cronologic — Evul Mediu timpuriu"@ro ;
+    skos:inScheme p10_4: ;
+    skos:notation "ALT" ;
+    skos:prefLabel "العصور الوسطى المبكرة"@ar,
+        "Alta edat mitjana"@ca,
+        "Frühmittelalter"@de,
+        "Πρώιμος Μεσαίωνας"@el,
+        "Early Middle Ages"@en,
+        "Alta Edad Media"@es,
+        "Haut Moyen Âge"@fr,
+        "Alto medioevo"@it,
+        "Wczesne średniowiecze"@pl,
+        "Alta Idade Média"@pt,
+        "Evul Mediu timpuriu"@ro ;
+    skos:topConceptOf p10_4: .
+
+p10_4:bas a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.4 «Fascia cronologica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "الحقبة الزمنية — العصور الوسطى المتأخرة"@ar,
+        "Franja cronològica — Baixa edat mitjana"@ca,
+        "Zeitstufe — Spätmittelalter"@de,
+        "Χρονολογικό εύρος — Ύστερος Μεσαίωνας"@el,
+        "Chronological range — Late Middle Ages"@en,
+        "Franja cronológica — Baja Edad Media"@es,
+        "Tranche chronologique — Bas Moyen Âge"@fr,
+        "Fascia cronologica — Basso medioevo"@it,
+        "Zakres chronologiczny — Późne średniowiecze"@pl,
+        "Intervalo cronológico — Baixa Idade Média"@pt,
+        "Interval cronologic — Evul Mediu târziu"@ro ;
+    skos:inScheme p10_4: ;
+    skos:notation "BAS" ;
+    skos:prefLabel "العصور الوسطى المتأخرة"@ar,
+        "Baixa edat mitjana"@ca,
+        "Spätmittelalter"@de,
+        "Ύστερος Μεσαίωνας"@el,
+        "Late Middle Ages"@en,
+        "Baja Edad Media"@es,
+        "Bas Moyen Âge"@fr,
+        "Basso medioevo"@it,
+        "Późne średniowiecze"@pl,
+        "Baixa Idade Média"@pt,
+        "Evul Mediu târziu"@ro ;
+    skos:topConceptOf p10_4: .
+
+p10_4:pre a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.4 «Fascia cronologica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "الحقبة الزمنية — عصور ما قبل التاريخ"@ar,
+        "Franja cronològica — Prehistòria"@ca,
+        "Zeitstufe — Vorgeschichte"@de,
+        "Χρονολογικό εύρος — Προϊστορία"@el,
+        "Chronological range — Prehistory"@en,
+        "Franja cronológica — Prehistoria"@es,
+        "Tranche chronologique — Préhistoire"@fr,
+        "Fascia cronologica — Preistoria"@it,
+        "Zakres chronologiczny — Prahistoria"@pl,
+        "Intervalo cronológico — Pré-história"@pt,
+        "Interval cronologic — Preistorie"@ro ;
+    skos:inScheme p10_4: ;
+    skos:notation "PRE" ;
+    skos:prefLabel "عصور ما قبل التاريخ"@ar,
+        "Prehistòria"@ca,
+        "Vorgeschichte"@de,
+        "Προϊστορία"@el,
+        "Prehistory"@en,
+        "Prehistoria"@es,
+        "Préhistoire"@fr,
+        "Preistoria"@it,
+        "Prahistoria"@pl,
+        "Pré-história"@pt,
+        "Preistorie"@ro ;
+    skos:topConceptOf p10_4: .
+
+p10_4:pro a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.4 «Fascia cronologica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "الحقبة الزمنية — عصور فجر التاريخ"@ar,
+        "Franja cronològica — Protohistòria"@ca,
+        "Zeitstufe — Frühgeschichte"@de,
+        "Χρονολογικό εύρος — Πρωτοϊστορία"@el,
+        "Chronological range — Protohistory"@en,
+        "Franja cronológica — Protohistoria"@es,
+        "Tranche chronologique — Protohistoire"@fr,
+        "Fascia cronologica — Protostoria"@it,
+        "Zakres chronologiczny — Protohistoria"@pl,
+        "Intervalo cronológico — Proto-história"@pt,
+        "Interval cronologic — Protoistorie"@ro ;
+    skos:inScheme p10_4: ;
+    skos:notation "PRO" ;
+    skos:prefLabel "عصور فجر التاريخ"@ar,
+        "Protohistòria"@ca,
+        "Frühgeschichte"@de,
+        "Πρωτοϊστορία"@el,
+        "Protohistory"@en,
+        "Protohistoria"@es,
+        "Protohistoire"@fr,
+        "Protostoria"@it,
+        "Protohistoria"@pl,
+        "Proto-história"@pt,
+        "Protoistorie"@ro ;
+    skos:topConceptOf p10_4: .
+
+p10_4:tar a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.4 «Fascia cronologica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "الحقبة الزمنية — العصور القديمة المتأخرة"@ar,
+        "Franja cronològica — Antiguitat tardana"@ca,
+        "Zeitstufe — Spätantike"@de,
+        "Χρονολογικό εύρος — Ύστερη αρχαιότητα"@el,
+        "Chronological range — Late Antiquity"@en,
+        "Franja cronológica — Antigüedad tardía"@es,
+        "Tranche chronologique — Antiquité tardive"@fr,
+        "Fascia cronologica — Tarda antichità"@it,
+        "Zakres chronologiczny — Późny antyk"@pl,
+        "Intervalo cronológico — Antiguidade Tardia"@pt,
+        "Interval cronologic — Antichitatea târzie"@ro ;
+    skos:inScheme p10_4: ;
+    skos:notation "TAR" ;
+    skos:prefLabel "العصور القديمة المتأخرة"@ar,
+        "Antiguitat tardana"@ca,
+        "Spätantike"@de,
+        "Ύστερη αρχαιότητα"@el,
+        "Late Antiquity"@en,
+        "Antigüedad tardía"@es,
+        "Antiquité tardive"@fr,
+        "Tarda antichità"@it,
+        "Późny antyk"@pl,
+        "Antiguidade Tardia"@pt,
+        "Antichitatea târzie"@ro ;
+    skos:topConceptOf p10_4: .
+
+p10_6:acq a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.6 «Tipologia acquisizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "نوع الاقتناء — شراء"@ar,
+        "Tipus d'adquisició — Compra"@ca,
+        "Erwerbsart — Ankauf"@de,
+        "Τύπος απόκτησης — Αγορά"@el,
+        "Acquisition type — Purchase"@en,
+        "Tipo de adquisición — Compra"@es,
+        "Mode d'acquisition — Achat"@fr,
+        "Tipo di acquisizione — Acquisto"@it,
+        "Sposób pozyskania — Zakup"@pl,
+        "Tipo de aquisição — Aquisição"@pt,
+        "Mod de achiziție — Achiziție"@ro ;
+    skos:inScheme p10_6: ;
+    skos:notation "ACQ" ;
+    skos:prefLabel "شراء"@ar,
+        "Compra"@ca,
+        "Ankauf"@de,
+        "Αγορά"@el,
+        "Purchase"@en,
+        "Compra"@es,
+        "Achat"@fr,
+        "Acquisto"@it,
+        "Zakup"@pl,
+        "Aquisição"@pt,
+        "Achiziție"@ro ;
+    skos:topConceptOf p10_6: .
+
+p10_6:don a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.6 «Tipologia acquisizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "نوع الاقتناء — هبة"@ar,
+        "Tipus d'adquisició — Donació"@ca,
+        "Erwerbsart — Schenkung"@de,
+        "Τύπος απόκτησης — Δωρεά"@el,
+        "Acquisition type — Donation"@en,
+        "Tipo de adquisición — Donación"@es,
+        "Mode d'acquisition — Don"@fr,
+        "Tipo di acquisizione — Donazione"@it,
+        "Sposób pozyskania — Darowizna"@pl,
+        "Tipo de aquisição — Doação"@pt,
+        "Mod de achiziție — Donație"@ro ;
+    skos:inScheme p10_6: ;
+    skos:notation "DON" ;
+    skos:prefLabel "هبة"@ar,
+        "Donació"@ca,
+        "Schenkung"@de,
+        "Δωρεά"@el,
+        "Donation"@en,
+        "Donación"@es,
+        "Don"@fr,
+        "Donazione"@it,
+        "Darowizna"@pl,
+        "Doação"@pt,
+        "Donație"@ro ;
+    skos:topConceptOf p10_6: .
+
+p10_6:rec a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.6 «Tipologia acquisizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "نوع الاقتناء — استرجاع"@ar,
+        "Tipus d'adquisició — Recuperació"@ca,
+        "Erwerbsart — Bergung"@de,
+        "Τύπος απόκτησης — Περισυλλογή"@el,
+        "Acquisition type — Recovery"@en,
+        "Tipo de adquisición — Recuperación"@es,
+        "Mode d'acquisition — Récupération"@fr,
+        "Tipo di acquisizione — Recupero"@it,
+        "Sposób pozyskania — Odzysk"@pl,
+        "Tipo de aquisição — Recuperação"@pt,
+        "Mod de achiziție — Recuperare"@ro ;
+    skos:inScheme p10_6: ;
+    skos:notation "REC" ;
+    skos:prefLabel "استرجاع"@ar,
+        "Recuperació"@ca,
+        "Bergung"@de,
+        "Περισυλλογή"@el,
+        "Recovery"@en,
+        "Recuperación"@es,
+        "Récupération"@fr,
+        "Recupero"@it,
+        "Odzysk"@pl,
+        "Recuperação"@pt,
+        "Recuperare"@ro ;
+    skos:topConceptOf p10_6: .
+
+p10_6:rin a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.6 «Tipologia acquisizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "نوع الاقتناء — اكتشاف عرضي"@ar,
+        "Tipus d'adquisició — Troballa casual"@ca,
+        "Erwerbsart — Zufallsfund"@de,
+        "Τύπος απόκτησης — Τυχαία εύρεση"@el,
+        "Acquisition type — Chance find"@en,
+        "Tipo de adquisición — Hallazgo fortuito"@es,
+        "Mode d'acquisition — Découverte fortuite"@fr,
+        "Tipo di acquisizione — Rinvenimento fortuito"@it,
+        "Sposób pozyskania — Znalezisko przypadkowe"@pl,
+        "Tipo de aquisição — Achado fortuito"@pt,
+        "Mod de achiziție — Descoperire întâmplătoare"@ro ;
+    skos:inScheme p10_6: ;
+    skos:notation "RIN" ;
+    skos:prefLabel "اكتشاف عرضي"@ar,
+        "Troballa casual"@ca,
+        "Zufallsfund"@de,
+        "Τυχαία εύρεση"@el,
+        "Chance find"@en,
+        "Hallazgo fortuito"@es,
+        "Découverte fortuite"@fr,
+        "Rinvenimento fortuito"@it,
+        "Znalezisko przypadkowe"@pl,
+        "Achado fortuito"@pt,
+        "Descoperire întâmplătoare"@ro ;
+    skos:topConceptOf p10_6: .
+
+p10_6:sca a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.6 «Tipologia acquisizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "نوع الاقتناء — حفر طبقي"@ar,
+        "Tipus d'adquisició — Excavació estratigràfica"@ca,
+        "Erwerbsart — Stratigraphische Ausgrabung"@de,
+        "Τύπος απόκτησης — Στρωματογραφική ανασκαφή"@el,
+        "Acquisition type — Stratigraphic excavation"@en,
+        "Tipo de adquisición — Excavación estratigráfica"@es,
+        "Mode d'acquisition — Fouille stratigraphique"@fr,
+        "Tipo di acquisizione — Scavo stratigrafico"@it,
+        "Sposób pozyskania — Wykopaliska stratygraficzne"@pl,
+        "Tipo de aquisição — Escavação estratigráfica"@pt,
+        "Mod de achiziție — Săpătură stratigrafică"@ro ;
+    skos:inScheme p10_6: ;
+    skos:notation "SCA" ;
+    skos:prefLabel "حفر طبقي"@ar,
+        "Excavació estratigràfica"@ca,
+        "Stratigraphische Ausgrabung"@de,
+        "Στρωματογραφική ανασκαφή"@el,
+        "Stratigraphic excavation"@en,
+        "Excavación estratigráfica"@es,
+        "Fouille stratigraphique"@fr,
+        "Scavo stratigrafico"@it,
+        "Wykopaliska stratygraficzne"@pl,
+        "Escavação estratigráfica"@pt,
+        "Săpătură stratigrafică"@ro ;
+    skos:topConceptOf p10_6: .
+
+p10_6:seq a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.6 «Tipologia acquisizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "نوع الاقتناء — مصادرة"@ar,
+        "Tipus d'adquisició — Decomís"@ca,
+        "Erwerbsart — Beschlagnahme"@de,
+        "Τύπος απόκτησης — Κατάσχεση"@el,
+        "Acquisition type — Seizure"@en,
+        "Tipo de adquisición — Decomiso"@es,
+        "Mode d'acquisition — Saisie"@fr,
+        "Tipo di acquisizione — Sequestro"@it,
+        "Sposób pozyskania — Zajęcie"@pl,
+        "Tipo de aquisição — Apreensão"@pt,
+        "Mod de achiziție — Confiscare"@ro ;
+    skos:inScheme p10_6: ;
+    skos:notation "SEQ" ;
+    skos:prefLabel "مصادرة"@ar,
+        "Decomís"@ca,
+        "Beschlagnahme"@de,
+        "Κατάσχεση"@el,
+        "Seizure"@en,
+        "Decomiso"@es,
+        "Saisie"@fr,
+        "Sequestro"@it,
+        "Zajęcie"@pl,
+        "Apreensão"@pt,
+        "Confiscare"@ro ;
+    skos:topConceptOf p10_6: .
+
+p10_9:asn a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.9 «Tipo disegno», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p10_9: ;
+    skos:notation "ASN" ;
+    skos:prefLabel "رسم محوري"@ar,
+        "Axonometria"@ca,
+        "Axonometrie"@de,
+        "Αξονομετρικό"@el,
+        "Axonometric drawing"@en,
+        "Axonometría"@es,
+        "Axonométrie"@fr,
+        "Assonometria"@it,
+        "Aksonometria"@pl,
+        "Axonometria"@pt,
+        "Axonometrie"@ro ;
+    skos:topConceptOf p10_9: .
+
+p10_9:det a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.9 «Tipo disegno», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p10_9: ;
+    skos:notation "DET" ;
+    skos:prefLabel "تفصيل"@ar,
+        "Detall"@ca,
+        "Detail"@de,
+        "Λεπτομέρεια"@el,
+        "Detail"@en,
+        "Detalle"@es,
+        "Détail"@fr,
+        "Dettaglio"@it,
+        "Detal"@pl,
+        "Pormenor"@pt,
+        "Detaliu"@ro ;
+    skos:topConceptOf p10_9: .
+
+p10_9:pia a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.9 «Tipo disegno», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p10_9: ;
+    skos:notation "PIA" ;
+    skos:prefLabel "مسقط أفقي"@ar,
+        "Planta"@ca,
+        "Grundriss"@de,
+        "Κάτοψη"@el,
+        "Plan"@en,
+        "Planta"@es,
+        "Plan"@fr,
+        "Pianta"@it,
+        "Rzut"@pl,
+        "Planta"@pt,
+        "Plan"@ro ;
+    skos:topConceptOf p10_9: .
+
+p10_9:pro a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.9 «Tipo disegno», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p10_9: ;
+    skos:notation "PRO" ;
+    skos:prefLabel "واجهة"@ar,
+        "Alçat"@ca,
+        "Ansicht"@de,
+        "Όψη"@el,
+        "Elevation"@en,
+        "Alzado"@es,
+        "Élévation"@fr,
+        "Prospetto"@it,
+        "Elewacja"@pl,
+        "Alçado"@pt,
+        "Elevație"@ro ;
+    skos:topConceptOf p10_9: .
+
+p10_9:sch a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.9 «Tipo disegno», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p10_9: ;
+    skos:notation "SCH" ;
+    skos:prefLabel "رسم تخطيطي"@ar,
+        "Croquis"@ca,
+        "Skizze"@de,
+        "Σκαρίφημα"@el,
+        "Sketch"@en,
+        "Croquis"@es,
+        "Croquis"@fr,
+        "Schizzo"@it,
+        "Szkic"@pl,
+        "Esboço"@pt,
+        "Schiță"@ro ;
+    skos:topConceptOf p10_9: .
+
+p10_9:sez a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.9 «Tipo disegno», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p10_9: ;
+    skos:notation "SEZ" ;
+    skos:prefLabel "مقطع"@ar,
+        "Secció"@ca,
+        "Schnitt"@de,
+        "Τομή"@el,
+        "Section"@en,
+        "Sección"@es,
+        "Coupe"@fr,
+        "Sezione"@it,
+        "Przekrój"@pl,
+        "Secção"@pt,
+        "Secțiune"@ro ;
+    skos:topConceptOf p10_9: .
+
+p10_1:dep a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.1 «Denominazione collocazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "تسمية مكان الحفظ — مستودع الحفرية"@ar,
+        "Denominació de la ubicació — Dipòsit d'excavació"@ca,
+        "Bezeichnung des Aufbewahrungsorts — Grabungsdepot"@de,
+        "Ονομασία τόπου φύλαξης — Αποθήκη ανασκαφής"@el,
+        "Location name — Excavation storeroom"@en,
+        "Denominación de la ubicación — Depósito de excavación"@es,
+        "Dénomination du lieu de conservation — Dépôt de fouille"@fr,
+        "Denominazione collocazione — Deposito di scavo"@it,
+        "Nazwa miejsca przechowywania — Magazyn wykopaliskowy"@pl,
+        "Denominação da localização — Depósito de escavação"@pt,
+        "Denumirea locului de păstrare — Depozit de șantier"@ro ;
+    skos:inScheme p10_1: ;
+    skos:notation "DEP" ;
+    skos:prefLabel "مستودع الحفرية"@ar,
+        "Dipòsit d'excavació"@ca,
+        "Grabungsdepot"@de,
+        "Αποθήκη ανασκαφής"@el,
+        "Excavation storeroom"@en,
+        "Depósito de excavación"@es,
+        "Dépôt de fouille"@fr,
+        "Deposito di scavo"@it,
+        "Magazyn wykopaliskowy"@pl,
+        "Depósito de escavação"@pt,
+        "Depozit de șantier"@ro ;
+    skos:topConceptOf p10_1: .
+
+p10_1:dun a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.1 «Denominazione collocazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Denominazione collocazione — Deposito universitario"@it ;
+    skos:inScheme p10_1: ;
+    skos:notation "DUN" ;
+    skos:prefLabel "مخزن جامعي"@ar,
+        "Dipòsit universitari"@ca,
+        "Universitätsdepot"@de,
+        "Πανεπιστημιακή αποθήκη"@el,
+        "University storeroom"@en,
+        "Depósito universitario"@es,
+        "Dépôt universitaire"@fr,
+        "Deposito universitario"@it,
+        "Magazyn uniwersytecki"@pl,
+        "Depósito universitário"@pt,
+        "Depozit universitar"@ro ;
+    skos:topConceptOf p10_1: .
+
+p10_1:mag a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.1 «Denominazione collocazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "تسمية مكان الحفظ — مخزن بلدي"@ar,
+        "Denominació de la ubicació — Magatzem municipal"@ca,
+        "Bezeichnung des Aufbewahrungsorts — Städtisches Magazin"@de,
+        "Ονομασία τόπου φύλαξης — Δημοτική αποθήκη"@el,
+        "Location name — Municipal storehouse"@en,
+        "Denominación de la ubicación — Almacén municipal"@es,
+        "Dénomination du lieu de conservation — Dépôt municipal"@fr,
+        "Denominazione collocazione — Magazzino comunale"@it,
+        "Nazwa miejsca przechowywania — Magazyn gminny"@pl,
+        "Denominação da localização — Armazém municipal"@pt,
+        "Denumirea locului de păstrare — Magazie municipală"@ro ;
+    skos:inScheme p10_1: ;
+    skos:notation "MAG" ;
+    skos:prefLabel "مخزن بلدي"@ar,
+        "Magatzem municipal"@ca,
+        "Städtisches Magazin"@de,
+        "Δημοτική αποθήκη"@el,
+        "Municipal storehouse"@en,
+        "Almacén municipal"@es,
+        "Dépôt municipal"@fr,
+        "Magazzino comunale"@it,
+        "Magazyn gminny"@pl,
+        "Armazém municipal"@pt,
+        "Magazie municipală"@ro ;
+    skos:topConceptOf p10_1: .
+
+p10_1:mso a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.1 «Denominazione collocazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Denominazione collocazione — Magazzino della soprintendenza"@it ;
+    skos:inScheme p10_1: ;
+    skos:notation "MSO" ;
+    skos:prefLabel "مخزن هيئة الآثار"@ar,
+        "Magatzem de la Superintendència"@ca,
+        "Magazin der Denkmalbehörde"@de,
+        "Αποθήκη της Εφορείας"@el,
+        "Heritage authority storeroom"@en,
+        "Almacén de la Superintendencia"@es,
+        "Dépôt de la Surintendance"@fr,
+        "Magazzino della soprintendenza"@it,
+        "Magazyn urzędu konserwatorskiego"@pl,
+        "Armazém da Superintendência"@pt,
+        "Depozitul Superintendenței"@ro ;
+    skos:topConceptOf p10_1: .
+
+p10_11:cer a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.11 «Classe», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "الصنف — فخار ناعم"@ar,
+        "Classe — Ceràmica fina"@ca,
+        "Klasse — Feinkeramik"@de,
+        "Κατηγορία — Λεπτή κεραμική"@el,
+        "Class — Fine ware"@en,
+        "Clase — Cerámica fina"@es,
+        "Classe — Céramique fine"@fr,
+        "Classe — Ceramica fine"@it,
+        "Klasa — Ceramika stołowa"@pl,
+        "Classe — Cerâmica fina"@pt,
+        "Clasă — Ceramică fină"@ro ;
+    skos:inScheme p10_11: ;
+    skos:notation "CER" ;
+    skos:prefLabel "فخار ناعم"@ar,
+        "Ceràmica fina"@ca,
+        "Feinkeramik"@de,
+        "Λεπτή κεραμική"@el,
+        "Fine ware"@en,
+        "Cerámica fina"@es,
+        "Céramique fine"@fr,
+        "Ceramica fine"@it,
+        "Ceramika stołowa"@pl,
+        "Cerâmica fina"@pt,
+        "Ceramică fină"@ro ;
+    skos:topConceptOf p10_11: .
+
+p10_11:cfu a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.11 «Classe», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Classe — Ceramica da fuoco"@it ;
+    skos:inScheme p10_11: ;
+    skos:notation "CFU" ;
+    skos:prefLabel "فخار الطهي"@ar,
+        "Ceràmica de cuina"@ca,
+        "Kochkeramik"@de,
+        "Μαγειρική κεραμική"@el,
+        "Cooking ware"@en,
+        "Cerámica de cocina"@es,
+        "Céramique culinaire"@fr,
+        "Ceramica da fuoco"@it,
+        "Ceramika kuchenna"@pl,
+        "Cerâmica de cozinha"@pt,
+        "Ceramică de bucătărie"@ro ;
+    skos:topConceptOf p10_11: .
+
+p10_11:cgr a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.11 «Classe», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Classe — Ceramica grezza"@it ;
+    skos:inScheme p10_11: ;
+    skos:notation "CGR" ;
+    skos:prefLabel "فخار خشن"@ar,
+        "Ceràmica grollera"@ca,
+        "Grobkeramik"@de,
+        "Χονδροειδής κεραμική"@el,
+        "Coarse ware"@en,
+        "Cerámica tosca"@es,
+        "Céramique grossière"@fr,
+        "Ceramica grezza"@it,
+        "Ceramika grubościenna"@pl,
+        "Cerâmica grosseira"@pt,
+        "Ceramică grosieră"@ro ;
+    skos:topConceptOf p10_11: .
+
+p10_11:cin a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.11 «Classe», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Classe — Ceramica invetriata"@it ;
+    skos:inScheme p10_11: ;
+    skos:notation "CIN" ;
+    skos:prefLabel "فخار مزجج"@ar,
+        "Ceràmica vidrada"@ca,
+        "Glasierte Keramik"@de,
+        "Εφυαλωμένη κεραμική"@el,
+        "Lead-glazed ware"@en,
+        "Cerámica vidriada"@es,
+        "Céramique glaçurée"@fr,
+        "Ceramica invetriata"@it,
+        "Ceramika szkliwiona"@pl,
+        "Cerâmica vidrada"@pt,
+        "Ceramică smălțuită"@ro ;
+    skos:topConceptOf p10_11: .
+
+p10_13:fan a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.13 «Definizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Definizione — Frammento di ansa"@it ;
+    skos:inScheme p10_13: ;
+    skos:notation "FAN" ;
+    skos:prefLabel "كسرة مقبض"@ar,
+        "Fragment de nansa"@ca,
+        "Henkelfragment"@de,
+        "Θραύσμα λαβής"@el,
+        "Handle fragment"@en,
+        "Fragmento de asa"@es,
+        "Fragment d'anse"@fr,
+        "Frammento di ansa"@it,
+        "Fragment ucha"@pl,
+        "Fragmento de asa"@pt,
+        "Fragment de toartă"@ro ;
+    skos:topConceptOf p10_13: .
+
+p10_13:fco a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.13 «Definizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Definizione — Frammento di coppo"@it ;
+    skos:inScheme p10_13: ;
+    skos:notation "FCO" ;
+    skos:prefLabel "كسرة قرميد مقوّس"@ar,
+        "Fragment de teula corba"@ca,
+        "Deckziegelfragment"@de,
+        "Θραύσμα καλυπτήρα κεραμίδας"@el,
+        "Cover tile fragment"@en,
+        "Fragmento de teja curva"@es,
+        "Fragment de tuile couvre-joint"@fr,
+        "Frammento di coppo"@it,
+        "Fragment gąsiora"@pl,
+        "Fragmento de telha de canudo"@pt,
+        "Fragment de olan"@ro ;
+    skos:topConceptOf p10_13: .
+
+p10_13:ffo a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.13 «Definizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Definizione — Frammento di fondo"@it ;
+    skos:inScheme p10_13: ;
+    skos:notation "FFO" ;
+    skos:prefLabel "كسرة قاعدة"@ar,
+        "Fragment de base"@ca,
+        "Bodenfragment"@de,
+        "Θραύσμα βάσης"@el,
+        "Base fragment"@en,
+        "Fragmento de base"@es,
+        "Fragment de fond"@fr,
+        "Frammento di fondo"@it,
+        "Fragment dna"@pl,
+        "Fragmento de fundo"@pt,
+        "Fragment de bază"@ro ;
+    skos:topConceptOf p10_13: .
+
+p10_13:for a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.13 «Definizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Definizione — Frammento di orlo"@it ;
+    skos:inScheme p10_13: ;
+    skos:notation "FOR" ;
+    skos:prefLabel "كسرة حافة"@ar,
+        "Fragment de vora"@ca,
+        "Randfragment"@de,
+        "Θραύσμα χείλους"@el,
+        "Rim fragment"@en,
+        "Fragmento de borde"@es,
+        "Fragment de bord"@fr,
+        "Frammento di orlo"@it,
+        "Fragment wylewu"@pl,
+        "Fragmento de bordo"@pt,
+        "Fragment de buză"@ro ;
+    skos:topConceptOf p10_13: .
+
+p10_13:fra a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.13 «Definizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "التعريف — كسرة جدار"@ar,
+        "Definició — Fragment de paret"@ca,
+        "Definition — Wandscherbe"@de,
+        "Ορισμός — Θραύσμα τοιχώματος"@el,
+        "Definition — Wall sherd"@en,
+        "Definición — Fragmento de pared"@es,
+        "Définition — Fragment de panse"@fr,
+        "Definizione — Frammento di parete"@it,
+        "Definicja — Fragment ścianki"@pl,
+        "Definição — Fragmento de parede"@pt,
+        "Definiție — Fragment de perete"@ro ;
+    skos:inScheme p10_13: ;
+    skos:notation "FRA" ;
+    skos:prefLabel "كسرة جدار"@ar,
+        "Fragment de paret"@ca,
+        "Wandscherbe"@de,
+        "Θραύσμα τοιχώματος"@el,
+        "Wall sherd"@en,
+        "Fragmento de pared"@es,
+        "Fragment de panse"@fr,
+        "Frammento di parete"@it,
+        "Fragment ścianki"@pl,
+        "Fragmento de parede"@pt,
+        "Fragment de perete"@ro ;
+    skos:topConceptOf p10_13: .
+
+p10_13:fte a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.13 «Definizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Definizione — Frammento di tegola"@it ;
+    skos:inScheme p10_13: ;
+    skos:notation "FTE" ;
+    skos:prefLabel "كسرة قرميد مسطح"@ar,
+        "Fragment de teula"@ca,
+        "Dachziegelfragment"@de,
+        "Θραύσμα κεραμιδιού στέγης"@el,
+        "Roof tile fragment"@en,
+        "Fragmento de teja"@es,
+        "Fragment de tuile"@fr,
+        "Frammento di tegola"@it,
+        "Fragment dachówki"@pl,
+        "Fragmento de telha"@pt,
+        "Fragment de țiglă"@ro ;
+    skos:topConceptOf p10_13: .
+
+p10_4:eco a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.4 «Fascia cronologica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Fascia cronologica — Età contemporanea"@it ;
+    skos:inScheme p10_4: ;
+    skos:notation "ECO" ;
+    skos:prefLabel "العصر المعاصر"@ar,
+        "Època contemporània"@ca,
+        "Zeitgeschichte"@de,
+        "Σύγχρονη περίοδος"@el,
+        "Contemporary period"@en,
+        "Época contemporánea"@es,
+        "Époque contemporaine"@fr,
+        "Età contemporanea"@it,
+        "Okres współczesny"@pl,
+        "Época contemporânea"@pt,
+        "Epoca contemporană"@ro ;
+    skos:topConceptOf p10_4: .
+
+p10_4:eet a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.4 «Fascia cronologica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Fascia cronologica — Età etrusca"@it ;
+    skos:inScheme p10_4: ;
+    skos:notation "EET" ;
+    skos:prefLabel "العصر الإتروسكي"@ar,
+        "Època etrusca"@ca,
+        "Etruskische Zeit"@de,
+        "Ετρουσκική περίοδος"@el,
+        "Etruscan period"@en,
+        "Época etrusca"@es,
+        "Époque étrusque"@fr,
+        "Età etrusca"@it,
+        "Okres etruski"@pl,
+        "Época etrusca"@pt,
+        "Epoca etruscă"@ro ;
+    skos:topConceptOf p10_4: .
+
+p10_4:efe a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.4 «Fascia cronologica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Fascia cronologica — Età del Ferro"@it ;
+    skos:inScheme p10_4: ;
+    skos:notation "EFE" ;
+    skos:prefLabel "العصر الحديدي"@ar,
+        "Edat del Ferro"@ca,
+        "Eisenzeit"@de,
+        "Εποχή του Σιδήρου"@el,
+        "Iron Age"@en,
+        "Edad del Hierro"@es,
+        "Âge du Fer"@fr,
+        "Età del Ferro"@it,
+        "Epoka żelaza"@pl,
+        "Idade do Ferro"@pt,
+        "Epoca fierului"@ro ;
+    skos:topConceptOf p10_4: .
+
+p10_4:emo a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.4 «Fascia cronologica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Fascia cronologica — Età moderna"@it ;
+    skos:inScheme p10_4: ;
+    skos:notation "EMO" ;
+    skos:prefLabel "العصر الحديث"@ar,
+        "Època moderna"@ca,
+        "Neuzeit"@de,
+        "Νεότερη περίοδος"@el,
+        "Modern period"@en,
+        "Época moderna"@es,
+        "Époque moderne"@fr,
+        "Età moderna"@it,
+        "Okres nowożytny"@pl,
+        "Época moderna"@pt,
+        "Epoca modernă"@ro ;
+    skos:topConceptOf p10_4: .
+
+p10_4:ero a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.4 «Fascia cronologica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Fascia cronologica — Età romana"@it ;
+    skos:inScheme p10_4: ;
+    skos:notation "ERO" ;
+    skos:prefLabel "العصر الروماني"@ar,
+        "Època romana"@ca,
+        "Römische Zeit"@de,
+        "Ρωμαϊκή περίοδος"@el,
+        "Roman period"@en,
+        "Época romana"@es,
+        "Époque romaine"@fr,
+        "Età romana"@it,
+        "Okres rzymski"@pl,
+        "Época romana"@pt,
+        "Epoca romană"@ro ;
+    skos:topConceptOf p10_4: .
+
+p10_4:eta a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.4 «Fascia cronologica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "الحقبة الزمنية — العصر البرونزي"@ar,
+        "Franja cronològica — Edat del bronze"@ca,
+        "Zeitstufe — Bronzezeit"@de,
+        "Χρονολογικό εύρος — Εποχή του Χαλκού"@el,
+        "Chronological range — Bronze Age"@en,
+        "Franja cronológica — Edad del Bronce"@es,
+        "Tranche chronologique — Âge du Bronze"@fr,
+        "Fascia cronologica — Età del Bronzo"@it,
+        "Zakres chronologiczny — Epoka brązu"@pl,
+        "Intervalo cronológico — Idade do Bronze"@pt,
+        "Interval cronologic — Epoca bronzului"@ro ;
+    skos:inScheme p10_4: ;
+    skos:notation "ETÀ" ;
+    skos:prefLabel "العصر البرونزي"@ar,
+        "Edat del bronze"@ca,
+        "Bronzezeit"@de,
+        "Εποχή του Χαλκού"@el,
+        "Bronze Age"@en,
+        "Edad del Bronce"@es,
+        "Âge du Bronze"@fr,
+        "Età del Bronzo"@it,
+        "Epoka brązu"@pl,
+        "Idade do Bronze"@pt,
+        "Epoca bronzului"@ro ;
+    skos:topConceptOf p10_4: .
+
+p10_6:ric a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.6 «Tipologia acquisizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "نوع الاقتناء — مسح سطحي"@ar,
+        "Tipus d'adquisició — Prospecció superficial"@ca,
+        "Erwerbsart — Oberflächenbegehung"@de,
+        "Τύπος απόκτησης — Επιφανειακή έρευνα"@el,
+        "Acquisition type — Surface survey"@en,
+        "Tipo de adquisición — Prospección de superficie"@es,
+        "Mode d'acquisition — Prospection de surface"@fr,
+        "Tipo di acquisizione — Ricognizione di superficie"@it,
+        "Sposób pozyskania — Prospekcja powierzchniowa"@pl,
+        "Tipo de aquisição — Prospeção de superfície"@pt,
+        "Mod de achiziție — Cercetare de suprafață"@ro ;
+    skos:inScheme p10_6: ;
+    skos:notation "RIC" ;
+    skos:prefLabel "مسح سطحي"@ar,
+        "Prospecció superficial"@ca,
+        "Oberflächenbegehung"@de,
+        "Επιφανειακή έρευνα"@el,
+        "Surface survey"@en,
+        "Prospección de superficie"@es,
+        "Prospection de surface"@fr,
+        "Ricognizione di superficie"@it,
+        "Prospekcja powierzchniowa"@pl,
+        "Prospeção de superfície"@pt,
+        "Cercetare de suprafață"@ro ;
+    skos:topConceptOf p10_6: .
+
+p10_8:fca a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.8 «Tipo fotografia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Tipo di fotografia — Fotografia di cantiere"@it ;
+    skos:inScheme p10_8: ;
+    skos:notation "FCA" ;
+    skos:prefLabel "صورة لموقع العمل"@ar,
+        "Fotografia d'obra"@ca,
+        "Baustellenfoto"@de,
+        "Φωτογραφία εργοταξίου"@el,
+        "Site photograph"@en,
+        "Fotografía de obra"@es,
+        "Photographie de chantier"@fr,
+        "Fotografia di cantiere"@it,
+        "Fotografia z terenu prac"@pl,
+        "Fotografia de obra"@pt,
+        "Fotografie de șantier"@ro ;
+    skos:topConceptOf p10_8: .
+
+p10_8:fde a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.8 «Tipo fotografia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Tipo di fotografia — Fotografia di dettaglio"@it ;
+    skos:inScheme p10_8: ;
+    skos:notation "FDE" ;
+    skos:prefLabel "صورة تفصيلية"@ar,
+        "Fotografia de detall"@ca,
+        "Detailaufnahme"@de,
+        "Φωτογραφία λεπτομέρειας"@el,
+        "Detail photograph"@en,
+        "Fotografía de detalle"@es,
+        "Photographie de détail"@fr,
+        "Fotografia di dettaglio"@it,
+        "Fotografia szczegółu"@pl,
+        "Fotografia de pormenor"@pt,
+        "Fotografie de detaliu"@ro ;
+    skos:topConceptOf p10_8: .
+
+p10_8:fin a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.8 «Tipo fotografia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Tipo di fotografia — Fotografia d'insieme"@it ;
+    skos:inScheme p10_8: ;
+    skos:notation "FIN" ;
+    skos:prefLabel "صورة عامة"@ar,
+        "Fotografia de conjunt"@ca,
+        "Gesamtaufnahme"@de,
+        "Γενική φωτογραφία"@el,
+        "Overall photograph"@en,
+        "Fotografía de conjunto"@es,
+        "Photographie d'ensemble"@fr,
+        "Fotografia d'insieme"@it,
+        "Fotografia ogólna"@pl,
+        "Fotografia de conjunto"@pt,
+        "Fotografie de ansamblu"@ro ;
+    skos:topConceptOf p10_8: .
+
+p10_8:fot a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.8 «Tipo fotografia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "نوع الصورة — تصوير رقمي"@ar,
+        "Tipus de fotografia — Fotografia digital"@ca,
+        "Fotoart — Digitalfotografie"@de,
+        "Τύπος φωτογραφίας — Ψηφιακή φωτογραφία"@el,
+        "Photograph type — Digital photograph"@en,
+        "Tipo de fotografía — Fotografía digital"@es,
+        "Type de photographie — Photographie numérique"@fr,
+        "Tipo di fotografia — Fotografia digitale"@it,
+        "Rodzaj fotografii — Fotografia cyfrowa"@pl,
+        "Tipo de fotografia — Fotografia digital"@pt,
+        "Tip de fotografie — Fotografie digitală"@ro ;
+    skos:inScheme p10_8: ;
+    skos:notation "FOT" ;
+    skos:prefLabel "تصوير رقمي"@ar,
+        "Fotografia digital"@ca,
+        "Digitalfotografie"@de,
+        "Ψηφιακή φωτογραφία"@el,
+        "Digital photograph"@en,
+        "Fotografía digital"@es,
+        "Photographie numérique"@fr,
+        "Fotografia digitale"@it,
+        "Fotografia cyfrowa"@pl,
+        "Fotografia digital"@pt,
+        "Fotografie digitală"@ro ;
+    skos:topConceptOf p10_8: .
+
+p10_8:fpi a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.8 «Tipo fotografia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Tipo di fotografia — Fotopiano"@it ;
+    skos:inScheme p10_8: ;
+    skos:notation "FPI" ;
+    skos:prefLabel "مخطط تصويري"@ar,
+        "Fotoplànol"@ca,
+        "Bildplan"@de,
+        "Φωτοσχέδιο"@el,
+        "Photoplan"@en,
+        "Fotoplano"@es,
+        "Photoplan"@fr,
+        "Fotopiano"@it,
+        "Fotoplan"@pl,
+        "Fotoplano"@pt,
+        "Fotoplan"@ro ;
+    skos:topConceptOf p10_8: .
+
+p10_8:mac a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.8 «Tipo fotografia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "نوع الصورة — تصوير مقرب (ماكرو)"@ar,
+        "Tipus de fotografia — Macrofotografia"@ca,
+        "Fotoart — Makrofotografie"@de,
+        "Τύπος φωτογραφίας — Μακροφωτογραφία"@el,
+        "Photograph type — Macrophotography"@en,
+        "Tipo de fotografía — Macrofotografía"@es,
+        "Type de photographie — Macrophotographie"@fr,
+        "Tipo di fotografia — Macrofotografia"@it,
+        "Rodzaj fotografii — Makrofotografia"@pl,
+        "Tipo de fotografia — Macrofotografia"@pt,
+        "Tip de fotografie — Macrofotografie"@ro ;
+    skos:inScheme p10_8: ;
+    skos:notation "MAC" ;
+    skos:prefLabel "تصوير مقرب (ماكرو)"@ar,
+        "Macrofotografia"@ca,
+        "Makrofotografie"@de,
+        "Μακροφωτογραφία"@el,
+        "Macrophotography"@en,
+        "Macrofotografía"@es,
+        "Macrophotographie"@fr,
+        "Macrofotografia"@it,
+        "Makrofotografia"@pl,
+        "Macrofotografia"@pt,
+        "Macrofotografie"@ro ;
+    skos:topConceptOf p10_8: .
+
+p10_5: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.5 «Denominazione scavo», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    owl:versionInfo "5.33.5-alpha" ;
+    skos:prefLabel "pyArchInit — Scheda TMA, 10.5 Denominazione scavo"@it .
+
+p10_2: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.2 «Tipologia collocazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.33.5-alpha" ;
+    skos:hasTopConcept p10_2:cas,
+        p10_2:dep,
+        p10_2:esp,
+        p10_2:lab,
+        p10_2:mag,
+        p10_2:mus ;
+    skos:prefLabel "pyArchInit — Scheda TMA, 10.2 Tipologia collocazione"@it .
+
+p10_8: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.8 «Tipo fotografia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.33.5-alpha" ;
+    skos:hasTopConcept p10_8:fca,
+        p10_8:fde,
+        p10_8:fin,
+        p10_8:fot,
+        p10_8:fpi,
+        p10_8:mac ;
+    skos:prefLabel "pyArchInit — Scheda TMA, 10.8 Tipo fotografia"@it .
+
+p10_6: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.6 «Tipologia acquisizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.33.5-alpha" ;
+    skos:hasTopConcept p10_6:acq,
+        p10_6:don,
+        p10_6:rec,
+        p10_6:ric,
+        p10_6:rin,
+        p10_6:sca,
+        p10_6:seq ;
+    skos:prefLabel "pyArchInit — Scheda TMA, 10.6 Tipologia acquisizione"@it .
+
+p10_1: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.1 «Denominazione collocazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.33.5-alpha" ;
+    skos:hasTopConcept p10_1:dep,
+        p10_1:dun,
+        p10_1:lab,
+        p10_1:mag,
+        p10_1:mso,
+        p10_1:mus ;
+    skos:prefLabel "pyArchInit — Scheda TMA, 10.1 Denominazione collocazione"@it .
+
+p10_10: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.10 «Categoria», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.33.5-alpha" ;
+    skos:hasTopConcept p10_10:cer,
+        p10_10:int,
+        p10_10:lat,
+        p10_10:mal,
+        p10_10:mat,
+        p10_10:met,
+        p10_10:oss,
+        p10_10:pie,
+        p10_10:vet ;
+    skos:prefLabel "pyArchInit — Scheda TMA, 10.10 Categoria"@it .
+
+p10_9: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.9 «Tipo disegno», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.33.5-alpha" ;
+    skos:definition "نوع الرسم"@ar,
+        "Tipus de dibuix"@ca,
+        "Art der Zeichnung"@de,
+        "Τύπος σχεδίου"@el,
+        "Type of drawing"@en,
+        "Tipo de dibujo"@es,
+        "Type de dessin"@fr,
+        "Tipo di disegno"@it,
+        "Typ rysunku"@pl,
+        "Tipo de desenho"@pt,
+        "Tipul desenului"@ro ;
+    skos:hasTopConcept p10_9:asn,
+        p10_9:det,
+        p10_9:pia,
+        p10_9:pro,
+        p10_9:sch,
+        p10_9:sez ;
+    skos:prefLabel "pyArchInit — Scheda TMA, 10.9 Tipo disegno"@it .
+
+p10_11: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.11 «Classe», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.33.5-alpha" ;
+    skos:hasTopConcept p10_11:anf,
+        p10_11:cer,
+        p10_11:cfu,
+        p10_11:cgr,
+        p10_11:cin,
+        p10_11:lat,
+        p10_11:mai,
+        p10_11:met,
+        p10_11:ter,
+        p10_11:vet ;
+    skos:prefLabel "pyArchInit — Scheda TMA, 10.11 Classe"@it .
+
+p10_13: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.13 «Definizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.33.5-alpha" ;
+    skos:hasTopConcept p10_13:chi,
+        p10_13:ese,
+        p10_13:fan,
+        p10_13:fco,
+        p10_13:ffo,
+        p10_13:for,
+        p10_13:fra,
+        p10_13:fte,
+        p10_13:lam,
+        p10_13:sco ;
+    skos:prefLabel "pyArchInit — Scheda TMA, 10.13 Definizione"@it .
+
+p10_12: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_ripetibili 10.12 «Precisazione tipologica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.33.5-alpha" ;
+    skos:hasTopConcept p10_12:anf,
+        p10_12:bic,
+        p10_12:boc,
+        p10_12:bro,
+        p10_12:cat,
+        p10_12:cop,
+        p10_12:dol,
+        p10_12:luc,
+        p10_12:mor,
+        p10_12:oll,
+        p10_12:olp,
+        p10_12:pia,
+        p10_12:sco,
+        p10_12:teg ;
+    skos:prefLabel "pyArchInit — Scheda TMA, 10.12 Precisazione tipologica"@it .
+
+p10_4: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), tma_materiali_archeologici 10.4 «Fascia cronologica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.33.5-alpha" ;
+    skos:hasTopConcept p10_4:alt,
+        p10_4:bas,
+        p10_4:eco,
+        p10_4:eet,
+        p10_4:efe,
+        p10_4:emo,
+        p10_4:ero,
+        p10_4:eta,
+        p10_4:pre,
+        p10_4:pro,
+        p10_4:tar ;
+    skos:prefLabel "pyArchInit — Scheda TMA, 10.4 Fascia cronologica"@it .
+

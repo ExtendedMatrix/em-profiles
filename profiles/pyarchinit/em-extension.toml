@@ -1,6 +1,6 @@
 schema_version = "1.0.0"
 id = "pyarchinit"
-version = "0.4.0"
+version = "0.5.0"
 name = "pyArchInit"
 tagline = "The sheets of pyArchInit into EM, and back"
 maintainer = "Enzo Cocca (pyArchInit), Emanuel Demetrescu (CNR-ISPC)"
@@ -10,148 +10,101 @@ type = "community-package"
 
 [requires]
 core = { em = ">=1.6,<1.7" }
-# the lists the columns are chosen from (source_list.scheme): the SKOS modules
-# pyarchinit-* of ExtendedMatrix/vocabularies. They are pyArchInit's thesaurus,
-# GPL-2.0-or-later: pointed to below, not carried
-vocabularies = [
-  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/campioni/4.1/", version = ">=5.33.5-alpha" },
-  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/documentazione/9.1/", version = ">=5.33.5-alpha" },
-  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/documentazione/9.2/", version = ">=5.33.5-alpha" },
-  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/inventario-materiali/3.1/", version = ">=5.33.5-alpha" },
-  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/inventario-materiali/3.2/", version = ">=5.33.5-alpha" },
-  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/inventario-materiali/3.3/", version = ">=5.33.5-alpha" },
-  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/inventario-materiali/3.4/", version = ">=5.33.5-alpha" },
-  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/inventario-materiali/3.5/", version = ">=5.33.5-alpha" },
-  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/inventario-materiali/3.7/", version = ">=5.33.5-alpha" },
-  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/sito/1.1/", version = ">=5.33.5-alpha" },
-  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/struttura/6.1/", version = ">=5.33.5-alpha" },
-  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/struttura/6.2/", version = ">=5.33.5-alpha" },
-  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/struttura/6.3/", version = ">=5.33.5-alpha" },
-  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/struttura/6.4/", version = ">=5.33.5-alpha" },
-  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/struttura/6.5/", version = ">=5.33.5-alpha" },
-  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/struttura/6.6/", version = ">=5.33.5-alpha" },
-  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/struttura/6.9/", version = ">=5.33.5-alpha" },
-  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/struttura/6.10/", version = ">=5.33.5-alpha" },
-  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/struttura/6.11/", version = ">=5.33.5-alpha" },
-  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/struttura/6.12/", version = ">=5.33.5-alpha" },
-  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/struttura/6.13/", version = ">=5.33.5-alpha" },
-  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/struttura/6.14/", version = ">=5.33.5-alpha" },
-  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/struttura/6.15/", version = ">=5.33.5-alpha" },
-  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/tma/10.1/", version = ">=5.33.5-alpha" },
-  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/tma/10.2/", version = ">=5.33.5-alpha" },
-  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/tma/10.4/", version = ">=5.33.5-alpha" },
-  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/tma/10.5/", version = ">=5.33.5-alpha" },
-  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/tma/10.6/", version = ">=5.33.5-alpha" },
-  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/tma/10.9/", version = ">=5.33.5-alpha" },
-  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/tma/10.10/", version = ">=5.33.5-alpha" },
-  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/tma/10.11/", version = ">=5.33.5-alpha" },
-  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/tma/10.12/", version = ">=5.33.5-alpha" },
-  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/tma/10.13/", version = ">=5.33.5-alpha" },
-  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.3/", version = ">=5.33.5-alpha" },
-  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.4/", version = ">=5.33.5-alpha" },
-  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.6/", version = ">=5.33.5-alpha" },
-  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.7/", version = ">=5.33.5-alpha" },
-  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.8/", version = ">=5.33.5-alpha" },
-  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.9/", version = ">=5.33.5-alpha" },
-  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.10/", version = ">=5.33.5-alpha" },
-  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.11/", version = ">=5.33.5-alpha" },
-  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.12/", version = ">=5.33.5-alpha" },
-  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.13/", version = ">=5.33.5-alpha" },
-  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.14/", version = ">=5.33.5-alpha" },
-  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.15/", version = ">=5.33.5-alpha" },
-  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.19/", version = ">=5.33.5-alpha" },
-  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/us/201.201/", version = ">=5.33.5-alpha" },
-  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/us/202.202/", version = ">=5.33.5-alpha" },
-  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/ut/12.1/", version = ">=5.33.5-alpha" },
-  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/ut/12.2/", version = ">=5.33.5-alpha" },
-  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/ut/12.3/", version = ">=5.33.5-alpha" },
-  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/ut/12.4/", version = ">=5.33.5-alpha" },
-  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/ut/12.5/", version = ">=5.33.5-alpha" },
-  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/ut/12.6/", version = ">=5.33.5-alpha" },
-  { scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/ut/12.7/", version = ">=5.33.5-alpha" }
-]
 
 [data]
-version = "0.4.0"
+version = "0.5.0"
 root = "data/"
 profile = "profile.json"
 
+# The lists the columns are chosen from (source_list.scheme): pyArchInit's
+# thesaurus in SKOS, the modules pyarchinit-* of ExtendedMatrix/vocabularies at
+# the tag pyarchinit-5.33.5, unmodified. They are GPL-2.0-or-later, as
+# pyArchInit: tier B, each a file of its own; the licence is data/vocab/GPL-2.0.txt
+
 [[data.vocabularies]]
+path = "vocab/pyarchinit-campioni.ttl"
 scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/campioni/"
 version = "5.33.5-alpha"
 snapshot_date = "2026-12-29"
 title = { en = "pyArchInit thesaurus: campioni", it = "Thesaurus di pyArchInit: campioni" }
 license = "SPDX:GPL-2.0-or-later"
-tier = "C"
-attribution = "pyArchInit, Enzo Cocca and contributors"
-fetch = { url = "https://raw.githubusercontent.com/ExtendedMatrix/vocabularies/pyarchinit-5.33.5/skos/pyarchinit-campioni.ttl", digest = "sha256:4d647cfb5a817c8aa5ab76c92e254d70b79b3706df62f73f8a2e8af3c58a5595", terms = "https://github.com/ExtendedMatrix/vocabularies/blob/pyarchinit-5.33.5/LICENSING.md" }
+tier = "B"
+attribution = "pyArchInit, Enzo Cocca and contributors (GPL-2.0-or-later)"
+digest = "sha256:4d647cfb5a817c8aa5ab76c92e254d70b79b3706df62f73f8a2e8af3c58a5595"
 
 [[data.vocabularies]]
+path = "vocab/pyarchinit-documentazione.ttl"
 scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/documentazione/"
 version = "5.33.5-alpha"
 snapshot_date = "2026-12-29"
 title = { en = "pyArchInit thesaurus: documentazione", it = "Thesaurus di pyArchInit: documentazione" }
 license = "SPDX:GPL-2.0-or-later"
-tier = "C"
-attribution = "pyArchInit, Enzo Cocca and contributors"
-fetch = { url = "https://raw.githubusercontent.com/ExtendedMatrix/vocabularies/pyarchinit-5.33.5/skos/pyarchinit-documentazione.ttl", digest = "sha256:eed179849e8c7df72b3fea1391e93c00c1f1d91982815d616c8e179e4bbb19d5", terms = "https://github.com/ExtendedMatrix/vocabularies/blob/pyarchinit-5.33.5/LICENSING.md" }
+tier = "B"
+attribution = "pyArchInit, Enzo Cocca and contributors (GPL-2.0-or-later)"
+digest = "sha256:eed179849e8c7df72b3fea1391e93c00c1f1d91982815d616c8e179e4bbb19d5"
 
 [[data.vocabularies]]
+path = "vocab/pyarchinit-inventario-materiali.ttl"
 scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/inventario-materiali/"
 version = "5.33.5-alpha"
 snapshot_date = "2026-12-29"
 title = { en = "pyArchInit thesaurus: inventario-materiali", it = "Thesaurus di pyArchInit: inventario-materiali" }
 license = "SPDX:GPL-2.0-or-later"
-tier = "C"
-attribution = "pyArchInit, Enzo Cocca and contributors"
-fetch = { url = "https://raw.githubusercontent.com/ExtendedMatrix/vocabularies/pyarchinit-5.33.5/skos/pyarchinit-inventario-materiali.ttl", digest = "sha256:b0c4ea196f41a40cd6487bc9a3a59982c0d35b1c05236c3de63536df9b941cf7", terms = "https://github.com/ExtendedMatrix/vocabularies/blob/pyarchinit-5.33.5/LICENSING.md" }
+tier = "B"
+attribution = "pyArchInit, Enzo Cocca and contributors (GPL-2.0-or-later)"
+digest = "sha256:b0c4ea196f41a40cd6487bc9a3a59982c0d35b1c05236c3de63536df9b941cf7"
 
 [[data.vocabularies]]
+path = "vocab/pyarchinit-sito.ttl"
 scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/sito/"
 version = "5.33.5-alpha"
 snapshot_date = "2026-12-29"
 title = { en = "pyArchInit thesaurus: sito", it = "Thesaurus di pyArchInit: sito" }
 license = "SPDX:GPL-2.0-or-later"
-tier = "C"
-attribution = "pyArchInit, Enzo Cocca and contributors"
-fetch = { url = "https://raw.githubusercontent.com/ExtendedMatrix/vocabularies/pyarchinit-5.33.5/skos/pyarchinit-sito.ttl", digest = "sha256:445c2a6e87633624b936ffe281730753e987d28cb826793d04f0cea03400c159", terms = "https://github.com/ExtendedMatrix/vocabularies/blob/pyarchinit-5.33.5/LICENSING.md" }
+tier = "B"
+attribution = "pyArchInit, Enzo Cocca and contributors (GPL-2.0-or-later)"
+digest = "sha256:445c2a6e87633624b936ffe281730753e987d28cb826793d04f0cea03400c159"
 
 [[data.vocabularies]]
+path = "vocab/pyarchinit-struttura.ttl"
 scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/struttura/"
 version = "5.33.5-alpha"
 snapshot_date = "2026-12-29"
 title = { en = "pyArchInit thesaurus: struttura", it = "Thesaurus di pyArchInit: struttura" }
 license = "SPDX:GPL-2.0-or-later"
-tier = "C"
-attribution = "pyArchInit, Enzo Cocca and contributors"
-fetch = { url = "https://raw.githubusercontent.com/ExtendedMatrix/vocabularies/pyarchinit-5.33.5/skos/pyarchinit-struttura.ttl", digest = "sha256:05e8fccde58a0eed40f085ed69ec567e8a90838cc3a159d77999bbf53d829126", terms = "https://github.com/ExtendedMatrix/vocabularies/blob/pyarchinit-5.33.5/LICENSING.md" }
+tier = "B"
+attribution = "pyArchInit, Enzo Cocca and contributors (GPL-2.0-or-later)"
+digest = "sha256:05e8fccde58a0eed40f085ed69ec567e8a90838cc3a159d77999bbf53d829126"
 
 [[data.vocabularies]]
+path = "vocab/pyarchinit-tma.ttl"
 scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/tma/"
 version = "5.33.5-alpha"
 snapshot_date = "2026-12-29"
 title = { en = "pyArchInit thesaurus: tma", it = "Thesaurus di pyArchInit: tma" }
 license = "SPDX:GPL-2.0-or-later"
-tier = "C"
-attribution = "pyArchInit, Enzo Cocca and contributors"
-fetch = { url = "https://raw.githubusercontent.com/ExtendedMatrix/vocabularies/pyarchinit-5.33.5/skos/pyarchinit-tma.ttl", digest = "sha256:ad951e89e19ae4e4fa207dca751a9d9929dd611fedf840dbcdbd061f5ba8ae82", terms = "https://github.com/ExtendedMatrix/vocabularies/blob/pyarchinit-5.33.5/LICENSING.md" }
+tier = "B"
+attribution = "pyArchInit, Enzo Cocca and contributors (GPL-2.0-or-later)"
+digest = "sha256:ad951e89e19ae4e4fa207dca751a9d9929dd611fedf840dbcdbd061f5ba8ae82"
 
 [[data.vocabularies]]
+path = "vocab/pyarchinit-us.ttl"
 scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/us/"
 version = "5.33.5-alpha"
 snapshot_date = "2026-12-29"
 title = { en = "pyArchInit thesaurus: us", it = "Thesaurus di pyArchInit: us" }
 license = "SPDX:GPL-2.0-or-later"
-tier = "C"
-attribution = "pyArchInit, Enzo Cocca and contributors"
-fetch = { url = "https://raw.githubusercontent.com/ExtendedMatrix/vocabularies/pyarchinit-5.33.5/skos/pyarchinit-us.ttl", digest = "sha256:4d9e6632e3c646effb464692761c305127b75cebee18426d86f648bc10f2053e", terms = "https://github.com/ExtendedMatrix/vocabularies/blob/pyarchinit-5.33.5/LICENSING.md" }
+tier = "B"
+attribution = "pyArchInit, Enzo Cocca and contributors (GPL-2.0-or-later)"
+digest = "sha256:4d9e6632e3c646effb464692761c305127b75cebee18426d86f648bc10f2053e"
 
 [[data.vocabularies]]
+path = "vocab/pyarchinit-ut.ttl"
 scheme = "https://w3id.org/extendedmatrix/vocab/pyarchinit/ut/"
 version = "5.33.5-alpha"
 snapshot_date = "2026-12-29"
 title = { en = "pyArchInit thesaurus: ut", it = "Thesaurus di pyArchInit: ut" }
 license = "SPDX:GPL-2.0-or-later"
-tier = "C"
-attribution = "pyArchInit, Enzo Cocca and contributors"
-fetch = { url = "https://raw.githubusercontent.com/ExtendedMatrix/vocabularies/pyarchinit-5.33.5/skos/pyarchinit-ut.ttl", digest = "sha256:a7c0eb823cb86e985bf3f84f70a2fec0d9e01eda122e49fc440364e947b73577", terms = "https://github.com/ExtendedMatrix/vocabularies/blob/pyarchinit-5.33.5/LICENSING.md" }
+tier = "B"
+attribution = "pyArchInit, Enzo Cocca and contributors (GPL-2.0-or-later)"
+digest = "sha256:a7c0eb823cb86e985bf3f84f70a2fec0d9e01eda122e49fc440364e947b73577"

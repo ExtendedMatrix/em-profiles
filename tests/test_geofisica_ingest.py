@@ -136,7 +136,7 @@ def test_a_matrix_stack_enters_as_one_act(tmp_path, session):
     acq = _nodes(g, "dtc_acquisition", "geof:pila")
     assert len(acq) == 1 and acq[0].node_id == out["acquisition"]
     a = acq[0].data
-    assert a["dtc_kind"] == "local_import" and a["method"] == NS + "metodi/ert"
+    assert a["dtc_kind"] == "local_import" and a["technique"] == NS + "metodi/ert"
     assert a["quantity"] == NS + "grandezze/resistivita" and a["unit"] == "ohm.m"
     assert a["value_scale"]["confidence"] == "low" and "epsg" not in a
     assert a["geo_stack_id"] == "basilica-like" and a["georef_source"] == "declared sizes"

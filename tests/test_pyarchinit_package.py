@@ -35,20 +35,38 @@ def test_every_mapping_of_the_repository_is_of_the_1_6_series():
         assert _json(path)["version"].startswith("1.6."), path
 
 
-def test_the_lists_are_cited_and_not_carried():
+def _envelope():
     try:
         import tomllib
     except ModuleNotFoundError:          # Python 3.10
         import tomli as tomllib
-    env = tomllib.loads((PKG / "em-extension.toml").read_text(encoding="utf-8"))
-    cited = [v["scheme"] for v in env["requires"]["vocabularies"]]
-    assert cited and all(s.startswith("https://w3id.org/extendedmatrix/vocab/pyarchinit/")
-                         for s in cited)
-    assert not list(PKG.rglob("*.ttl"))
-    # GPL lists: pointers with a digest, never the content (tier C)
+    return tomllib.loads((PKG / "em-extension.toml").read_text(encoding="utf-8"))
+
+
+def test_the_lists_are_inside_with_their_licence_and_attribution():
+    """E.D., 29 Dec 2026 (MICRO-PYA8): the GPL lets a vocabulary travel."""
+    import hashlib
+    env = _envelope()
+    assert "vocabularies" not in env["requires"]
     carried = env["data"]["vocabularies"]
-    assert carried and all(v["tier"] == "C" and v["fetch"]["digest"].startswith("sha256:")
-                           for v in carried)
+    assert len(carried) == 8
+    for v in carried:
+        blob = (PKG / "data" / v["path"]).read_bytes()
+        assert v["digest"] == "sha256:" + hashlib.sha256(blob).hexdigest()
+        assert v["tier"] == "B" and v["license"] == "SPDX:GPL-2.0-or-later"
+        assert "Enzo Cocca" in v["attribution"] and "fetch" not in v
+    assert "Version 2, June 1991" in (PKG / "data/vocab/GPL-2.0.txt").read_text(encoding="utf-8")
+
+
+def test_every_list_a_column_names_is_in_a_module_of_the_package():
+    from s3dgraphy.vocabularies import scheme_versions
+    inside = set()
+    for v in _envelope()["data"]["vocabularies"]:
+        inside |= set(scheme_versions((PKG / "data" / v["path"]).read_bytes(), "ttl"))
+    named = {c["source_list"]["scheme"] for p in PKG.glob("data/mappings/*.json")
+             for c in _json(p)["column_mappings"].values()
+             if (c.get("source_list") or {}).get("scheme")}
+    assert named and named <= inside, sorted(named - inside)
 
 
 def test_the_older_components_are_read_when_the_new_ones_are_empty():

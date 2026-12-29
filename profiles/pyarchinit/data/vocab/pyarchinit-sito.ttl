@@ -1,0 +1,219 @@
+# pyArchInit — Scheda Sito: le liste di base del thesaurus in SKOS.
+# GENERATO da tools/pyarchinit_thesaurus_to_skos.py (pyArchInit 5.33.5-alpha); non modificare a mano:
+# si rigenera dal database di pyArchInit.
+# Termini: pyArchInit, di Enzo Cocca e dei contributori, licenza GPL-2.0-or-later (vedi LICENSING.md).
+# Origin: external. I termini sono come pyArchInit li scrive; nessuna traduzione aggiunta.
+
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix p1_1: <https://w3id.org/extendedmatrix/vocab/pyarchinit/sito/1.1/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+p1_1:sop a skos:Concept ;
+    dct:isReplacedBy p1_1:son ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), site_table 1.1 «Definizione sito», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:inScheme p1_1: ;
+    skos:notation "Sop" ;
+    skos:prefLabel "Sondaggi preventivi"@it .
+
+p1_1:trp a skos:Concept ;
+    dct:isReplacedBy p1_1:tri ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), site_table 1.1 «Definizione sito», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:inScheme p1_1: ;
+    skos:notation "Trp" ;
+    skos:prefLabel "Trincee preventive"@it .
+
+p1_1:car a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), site_table 1.1 «Definizione sito», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p1_1: ;
+    skos:notation "Car" ;
+    skos:prefLabel "حفر لُبّي (عينات أسطوانية)"@ar,
+        "Sondejos de testimoni"@ca,
+        "Kernbohrungen"@de,
+        "Πυρηνοληψίες"@el,
+        "Coring"@en,
+        "Sondeos de testigo continuo"@es,
+        "Carottages"@fr,
+        "Carotaggi"@it,
+        "Odwierty rdzeniowe"@pl,
+        "Carotagens"@pt,
+        "Carotaje"@ro ;
+    skos:topConceptOf p1_1: .
+
+p1_1:cdo a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), site_table 1.1 «Definizione sito», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p1_1: ;
+    skos:notation "Cdo" ;
+    skos:prefLabel "مراقبة أثرية أثناء الأشغال"@ar,
+        "Seguiment durant l'obra"@ca,
+        "Archäologische Baubegleitung"@de,
+        "Αρχαιολογική επίβλεψη εργασιών"@el,
+        "Watching brief"@en,
+        "Seguimiento arqueológico de obra"@es,
+        "Suivi archéologique de travaux"@fr,
+        "Assistenza in corso d'opera"@it,
+        "Nadzór archeologiczny w trakcie prac"@pl,
+        "Acompanhamento arqueológico de obra"@pt,
+        "Supraveghere arheologică a lucrărilor"@ro ;
+    skos:topConceptOf p1_1: .
+
+p1_1:cpa a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), site_table 1.1 «Definizione sito», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p1_1: ;
+    skos:notation "CPA" ;
+    skos:prefLabel "خريطة الإمكانات الأثرية"@ar,
+        "Carta del potencial arqueològic"@ca,
+        "Karte des archäologischen Potenzials"@de,
+        "Χάρτης αρχαιολογικής δυναμικότητας"@el,
+        "Archaeological potential map"@en,
+        "Mapa del potencial arqueológico"@es,
+        "Carte du potentiel archéologique"@fr,
+        "Carta delle potenzialità archeologiche"@it,
+        "Mapa potencjału archeologicznego"@pl,
+        "Carta de potencial arqueológico"@pt,
+        "Harta potențialului arheologic"@ro ;
+    skos:topConceptOf p1_1: .
+
+p1_1:ipr a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), site_table 1.1 «Definizione sito», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p1_1: ;
+    skos:notation "Ipr" ;
+    skos:prefLabel "تحقيق في علم الآثار الوقائي"@ar,
+        "Intervenció d'arqueologia preventiva"@ca,
+        "Präventivarchäologische Untersuchung"@de,
+        "Έρευνα προληπτικής αρχαιολογίας"@el,
+        "Preventive archaeology investigation"@en,
+        "Intervención de arqueología preventiva"@es,
+        "Opération d'archéologie préventive"@fr,
+        "Indagine di archeologia preventiva"@it,
+        "Badania archeologii prewencyjnej"@pl,
+        "Intervenção de arqueologia preventiva"@pt,
+        "Cercetare de arheologie preventivă"@ro ;
+    skos:topConceptOf p1_1: .
+
+p1_1:res a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), site_table 1.1 «Definizione sito», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p1_1: ;
+    skos:notation "Res" ;
+    skos:prefLabel "ترميم"@ar,
+        "Restauració"@ca,
+        "Restaurierung"@de,
+        "Αποκατάσταση"@el,
+        "Restoration"@en,
+        "Restauración"@es,
+        "Restauration"@fr,
+        "Restauro"@it,
+        "Restauracja"@pl,
+        "Restauro"@pt,
+        "Restaurare"@ro ;
+    skos:topConceptOf p1_1: .
+
+p1_1:sst a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), site_table 1.1 «Definizione sito», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p1_1: ;
+    skos:notation "Sst" ;
+    skos:prefLabel "حفر طبقي"@ar,
+        "Excavació estratigràfica"@ca,
+        "Stratigraphische Ausgrabung"@de,
+        "Στρωματογραφική ανασκαφή"@el,
+        "Stratigraphic excavation"@en,
+        "Excavación estratigráfica"@es,
+        "Fouille stratigraphique"@fr,
+        "Scavo stratigrafico"@it,
+        "Wykopaliska stratygraficzne"@pl,
+        "Escavação estratigráfica"@pt,
+        "Săpătură stratigrafică"@ro ;
+    skos:topConceptOf p1_1: .
+
+p1_1:vpa a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), site_table 1.1 «Definizione sito», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p1_1: ;
+    skos:notation "VPA" ;
+    skos:prefLabel "التحقق المسبق من الأهمية الأثرية"@ar,
+        "Verificació preventiva de l'interès arqueològic"@ca,
+        "Präventive archäologische Prüfung"@de,
+        "Προληπτικός έλεγχος αρχαιολογικού ενδιαφέροντος"@el,
+        "Preventive archaeological assessment"@en,
+        "Verificación preventiva del interés arqueológico"@es,
+        "Diagnostic préventif de l'intérêt archéologique"@fr,
+        "Verifica preventiva dell'interesse archeologico"@it,
+        "Wstępna weryfikacja wartości archeologicznej"@pl,
+        "Avaliação prévia do interesse arqueológico"@pt,
+        "Evaluare preventivă a interesului arheologic"@ro ;
+    skos:topConceptOf p1_1: .
+
+p1_1:son a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), site_table 1.1 «Definizione sito», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p1_1: ;
+    skos:notation "Son" ;
+    skos:prefLabel "مجس استباقي"@ar,
+        "Sondeig preventiu"@ca,
+        "Präventive Sondage"@de,
+        "Προληπτική δοκιμαστική τομή"@el,
+        "Evaluation test pit"@en,
+        "Sondeo preventivo"@es,
+        "Sondage de diagnostic"@fr,
+        "Sondaggio preventivo"@it,
+        "Sondaż rozpoznawczy"@pl,
+        "Sondagem preventiva"@pt,
+        "Sondaj preventiv"@ro ;
+    skos:topConceptOf p1_1: .
+
+p1_1:tri a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), site_table 1.1 «Definizione sito», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p1_1: ;
+    skos:notation "Tri" ;
+    skos:prefLabel "خندق استباقي"@ar,
+        "Rasa preventiva"@ca,
+        "Präventiver Suchschnitt"@de,
+        "Δοκιμαστική τάφρος"@el,
+        "Evaluation trench"@en,
+        "Zanja preventiva"@es,
+        "Tranchée de diagnostic"@fr,
+        "Trincea preventiva"@it,
+        "Rów sondażowy"@pl,
+        "Vala preventiva"@pt,
+        "Tranșee preventivă"@ro ;
+    skos:topConceptOf p1_1: .
+
+p1_1: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), site_table 1.1 «Definizione sito», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.33.5-alpha" ;
+    skos:hasTopConcept p1_1:car,
+        p1_1:cdo,
+        p1_1:cpa,
+        p1_1:ipr,
+        p1_1:res,
+        p1_1:son,
+        p1_1:sst,
+        p1_1:tri,
+        p1_1:vpa ;
+    skos:prefLabel "pyArchInit — Scheda Sito, 1.1 Definizione sito"@it ;
+    skos:scopeNote "نوع التدخل/الموقع"@ar,
+        "نوع التدخل/الموقع."@ar,
+        "Tipologia d'intervenció/jaciment"@ca,
+        "Tipologia d'intervenció/jaciment."@ca,
+        "Art der Maßnahme/des Fundorts"@de,
+        "Art der Maßnahme/des Fundorts."@de,
+        "Τύπος παρέμβασης/θέσης"@el,
+        "Τύπος παρέμβασης/θέσης."@el,
+        "Type of intervention/site"@en,
+        "Type of intervention/site."@en,
+        "Tipología de intervención/sitio"@es,
+        "Tipología de intervención/sitio."@es,
+        "Type d'intervention/de site"@fr,
+        "Type d'intervention/de site."@fr,
+        "Tipologia di intervento/sito"@it,
+        "Tipologia di intervento/sito."@it,
+        "Rodzaj interwencji/stanowiska"@pl,
+        "Rodzaj interwencji/stanowiska."@pl,
+        "Tipologia de intervenção/sítio"@pt,
+        "Tipologia de intervenção/sítio."@pt,
+        "Tipul intervenției/sitului"@ro,
+        "Tipul intervenției/sitului."@ro .
+

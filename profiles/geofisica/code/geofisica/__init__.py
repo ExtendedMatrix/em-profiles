@@ -18,7 +18,7 @@ anomaly traced on the planes of a stack → a USD, its extractor on the slice
 (or a combiner of one per slice), one act.
 """
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 _ctx = None
 

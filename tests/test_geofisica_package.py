@@ -59,7 +59,7 @@ def test_two_builds_are_the_same_bytes(tmp_path):
     a = X.build(PKG, output_dir=tmp_path / "a")
     b = X.build(PKG, output_dir=tmp_path / "b")
     assert a["ok"] and b["ok"], a["errors"] + b["errors"]
-    assert a["file"] == "geofisica-0.1.1.zip" and a["type"] == "mixed"
+    assert a["file"] == "geofisica-0.1.2.zip" and a["type"] == "mixed"
     da = hashlib.sha256(Path(a["path"]).read_bytes()).hexdigest()
     db = hashlib.sha256(Path(b["path"]).read_bytes()).hexdigest()
     assert da == db and a["archive_hash"] == b["archive_hash"] and a["digests"] == b["digests"]

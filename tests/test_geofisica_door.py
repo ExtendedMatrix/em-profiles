@@ -73,7 +73,7 @@ def test_the_reader_alone_reads_the_folder_with_the_formats_method(session, tmp_
     out = _value(_invoke("geofisica.read", folder=str(folder / "250-300cm.ASC")))   # a file: its folder
     g = session.host.graph()
     (acq,) = _nodes(g, "dtc_acquisition", "geof:pila")
-    assert acq.data["method"].endswith("/metodi/ert") and acq.data["geo_stack_id"] == "basilica-like"
+    assert acq.data["technique"].endswith("/metodi/ert") and acq.data["geo_stack_id"] == "basilica-like"
     assert len(out["documents"]) == 3 and all(d["geo_id"].startswith("ert:") for d in out["documents"])
     assert any(w.get("code") == "extent_not_declared" for w in out["warnings"] if isinstance(w, dict)) \
         or any("extent" in json.dumps(w) for w in out["warnings"])

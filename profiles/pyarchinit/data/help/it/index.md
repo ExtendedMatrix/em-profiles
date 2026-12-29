@@ -1,6 +1,6 @@
 # pyArchInit
 
-*Versione 0.4.0, 29 dicembre 2026 · tutte le mappature 1.6.15.*
+*Versione 0.5.0, 29 dicembre 2026 · tutte le mappature 1.6.15.*
 
 Il pacchetto dice come la scheda US di pyArchInit (la tabella `us_table`) diventa
 un grafo di Extended Matrix, e come il grafo torna nella scheda. Dalla versione
@@ -14,7 +14,7 @@ un grafo di Extended Matrix, e come il grafo torna nella scheda. Dalla versione
 - `notes`: su ogni colonna la descrizione del campo di Enzo Cocca e lo stato della
   decisione (certa, incerta, da validare, mancante).
 - `source_list`: la lista del thesaurus da cui si sceglie la voce. Le liste sono i
-  moduli SKOS `pyarchinit-*` dei vocabolari EM; qui c'è solo il puntatore.
+  moduli SKOS `pyarchinit-*` dei vocabolari EM, e sono dentro il pacchetto.
 
 ## Tre regole da conoscere
 
@@ -30,15 +30,15 @@ un grafo di Extended Matrix, e come il grafo torna nella scheda. Dalla versione
 
 ## Le voci delle liste
 
-Se il vocabolario è installato, una voce della lista diventa un concetto, con il suo
+Una voce della lista diventa un concetto, con il suo
 indirizzo e le sue traduzioni. Una voce fuori lista resta testo, com'è scritta:
 «Antropico» non diventa «Antropica». Un concetto ritirato porta a quello che lo
 sostituisce.
 
-I vocabolari hanno licenza GPL e il pacchetto non li contiene: ne porta l'indirizzo e
-l'impronta. Si scaricano sul tuo computer quando installi il pacchetto con l'accesso
-in rete, oppure dopo, uno per uno. Senza vocabolari l'importazione funziona lo stesso
-e le voci restano testo.
+Gli otto vocabolari si installano con il pacchetto, senza scaricare nulla. Sono il
+thesaurus di pyArchInit, di Enzo Cocca e dei contributori, con licenza GPL-2.0-or-later:
+puoi ridistribuirli con la stessa licenza e la stessa attribuzione (`vocab/GPL-2.0.txt`).
+Se li togli, l'importazione funziona lo stesso e le voci restano testo.
 
 Al ritorno puoi indicare la lingua del database di destinazione: se il concetto ha
 un'etichetta in quella lingua, si scrive quella; altrimenti resta la voce di partenza.

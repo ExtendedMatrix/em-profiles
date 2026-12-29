@@ -1,5 +1,18 @@
 # pyarchinit — changes
 
+## 0.5.0 — 29 December 2026 · the lists are inside
+
+E.D.'s decision (MICRO-PYA8): the GPL is a licence that lets a vocabulary travel.
+
+- **The eight SKOS modules** of pyArchInit's thesaurus are in `data/vocab/`, from the tag
+  `pyarchinit-5.33.5` of ExtendedMatrix/vocabularies, unmodified, with their digest, their
+  licence (GPL-2.0-or-later, the text beside them) and their attribution: tier B. They are
+  installed with the package, and nothing is downloaded any more.
+- `[requires].vocabularies` is empty: what the mappings cite, the package carries.
+- The mappings do not change (1.6.15): checked against nodes 1.6.109, connections 1.6.95.
+- **Needs** a version of s3Dgraphy after 1.6.0.dev252: an older one refuses the GPL in
+  tier B.
+
 ## 0.4.0 — 29 December 2026 · what, which part, how many; 1.6.15
 
 The answers of E.D. on the tables (MICRO-PYA6). They are **proposals** for the curator,
