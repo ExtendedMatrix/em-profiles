@@ -1,7 +1,7 @@
 {
   "name": "pyArchInit counts of the bags (TMA)",
   "description": "tma_materiali_ripetibili → a count of the bag it belongs to, a PropertyNode finds_count with three separate things: WHAT (find_class, the category, a key of em-find-class where there is one, and the typology, the concept of pyArchInit's list 10.11), WHICH PART (find_part, a key of em-find-part) and HOW MANY (the value, a number). So s3dgraphy.sampling.sum_counts answers «how many rims of cooking ware», and adds across bags and excavations (MICRO-PYA2 and MICRO-PYA6, E.D. 29 Dec 2026). To be read after tma_materiali_archeologici, in the same graph.",
-  "version": "1.6.15",
+  "version": "1.6.16",
   "table_settings": {
     "format_type": "sqlite",
     "table_name": "tma_materiali_ripetibili",

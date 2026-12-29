@@ -1,7 +1,7 @@
 {
   "name": "pyArchInit counts of the pottery (draft)",
   "description": "DRAFT, not decided (MICRO-PYA6, E.D. 29 Dec 2026). pottery_table read a second time → a count of the group of its row, as those of the bags (TMA): the class, the typology, the part, the number, each apart. To be read after pyarchinit_pottery_mapping, in the same graph.",
-  "version": "1.6.15",
+  "version": "1.6.16",
   "table_settings": {
     "format_type": "sqlite",
     "table_name": "pottery_table",
@@ -80,6 +80,13 @@
           "text": "1.6.15 (MICRO-PYA6), question for E. Cocca: is a row one sherd or a GROUP of sherds (qty)? The dictionary says «del frammento o del gruppo ceramico», and in the example database six rows in ten have qty over 1. ",
           "status": "uncertain",
           "author": "MICRO-PYA6 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": true
+        },
+        {
+          "text": "Answer of the curator: a row can be both, one sherd or a group. The reading as a group (FindsBagNode with its count, qty) holds both: one sherd is a group of one.",
+          "status": "certain",
+          "author": "Enzo Cocca",
           "date": "2026-12-29",
           "transient": false
         }

@@ -1,7 +1,7 @@
 {
   "name": "pyArchInit stone elements (draft)",
   "description": "DRAFT, not decided (MICRO-PYA2). inventario_lapidei_table → SpecialFindUnit.",
-  "version": "1.6.15",
+  "version": "1.6.16",
   "table_settings": {
     "format_type": "sqlite",
     "table_name": "inventario_lapidei_table",

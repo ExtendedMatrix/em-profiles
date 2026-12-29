@@ -1,5 +1,18 @@
 # pyarchinit — changes
 
+## 0.6.0 — 29 December 2026 · the curator's answers, 1.6.16
+
+The answers of Enzo Cocca to the three questions of 0.4.0, each a note on its column.
+
+- **The type of a find** comes from `tipo` (list 10.12), no longer from
+  `criterio_schedatura`, which stays in the database.
+- **The code of a sample**: «CS-001» in the SU and «1» in `campioni_table` are how the
+  example database was filled in, not a convention of pyArchInit. No rule joins them.
+- **A row of the pottery table** can be both a sherd and a group: the draft goes on reading
+  it as a group with its count, the form that holds both.
+- **Changed for whoever imports**: a graph of finds imported with an earlier version has
+  `criterio_schedatura` in the quale `type`. Import that table again into a new graph.
+
 ## 0.5.0 — 29 December 2026 · the lists are inside
 
 E.D.'s decision (MICRO-PYA8): the GPL is a licence that lets a vocabulary travel.

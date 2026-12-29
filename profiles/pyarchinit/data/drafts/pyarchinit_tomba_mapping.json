@@ -1,7 +1,7 @@
 {
   "name": "pyArchInit burials (draft)",
   "description": "DRAFT, not decided (MICRO-PYA2; proposal of E.D., MICRO-PYA6). tomba_table: the sheet describes the WHOLE, the thing and the event. The grave is a crm:E25_Human-Made_Feature, the burial a crm:E7_Activity that took place in it (P8); no EM type.",
-  "version": "1.6.15",
+  "version": "1.6.16",
   "table_settings": {
     "format_type": "sqlite",
     "table_name": "tomba_table",
