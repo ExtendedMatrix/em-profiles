@@ -8,10 +8,11 @@ and [SPEC.md](../SPEC.md).
   (GPR, ERT, magnetometry) as documents, and the anomalies read on them as
   USD units with their extractor. A mixed package (data + code), 0.1.1,
   `proposed`, `scope: community`; built row by row (the geophysics plan, 19 November 2026).
-- [`pyarchinit/`](pyarchinit/) — the SU sheets of pyArchInit (`us_table`) into
-  EM and back: the import mapping, with the description of every field by
-  Enzo Cocca. A data-only package, 0.1.0, `proposed`, `scope: project`
-  (MICRO-PYA1, 29 December 2026).
+- [`pyarchinit/`](pyarchinit/) — the tables of pyArchInit into EM and back: the
+  SU sheets (`us_table`) and thirteen more, one import mapping each, with the
+  description of every field by Enzo Cocca. A data-only package, 0.2.0,
+  `proposed`, `scope: project` (MICRO-PYA1 and PYA2, 29 December 2026). It is a
+  worked example of [the data provider's guide](../docs/data-provider.md).
 - [`quote/`](quote/) — spot heights from cores, historical maps and
   testimonies: the vocabulary of the categories of the Metro C coring tables,
   the colours of the PQ codes and of the categories, two example import

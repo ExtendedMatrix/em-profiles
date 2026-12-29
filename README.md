@@ -24,6 +24,7 @@ its own question of trust. A stratigraphic unit stays the unit of EM.
 
 ```
 SPEC.md          the specification, from 0.2 on (0.1 stays, frozen, in ExtendedMatrix/vocabularies)
+docs/            the data provider's guide, in English and Italian
 schemas/         the JSON schemas of the manifest, byte for byte those s3dgraphy ships
 core-types.json  the node and edge types of the EM core (generated: tools/core_types.py)
 examples/        invented archives that illustrate the specification — not to be cited
@@ -66,6 +67,10 @@ command line and in this repository's CI, in English and Italian
   [EMStudio Python API](https://docs.extendedmatrix.org/projects/emstudio-python-api/en/latest/).
 
 ## Contributing
+
+Bringing the data of a database, a spreadsheet or XML records:
+[The data provider's guide](docs/data-provider.md)
+([in italiano](docs/data-provider.it.md)).
 
 See [CONTRIBUTING.md](CONTRIBUTING.md): an issue first, then a pull request
 that adds `profiles/<id>/` and its curators' line in `.github/CODEOWNERS`.

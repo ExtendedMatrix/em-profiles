@@ -17,6 +17,8 @@ chosen from, and the state of the decision.
   database; so does the planned amount, which has no class in CIDOC.
 - `drafts/`: pottery, stone elements, fauna, burials, individuals. Not decided, not
   declared in `profile.json`, not offered for import.
+- The help says how to correct a mapping and propose it, and points to the data
+  provider's guide (`docs/data-provider.md`).
 - **Needs** a version of s3Dgraphy with `table_settings.reader` (after
   1.6.0.dev251). An older one would read the rows of these tables as units.
 

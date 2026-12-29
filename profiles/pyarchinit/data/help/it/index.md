@@ -57,9 +57,34 @@ mappa non viene mai toccata.
 
 ## Dove si apre
 
-- **In EMStudio**: *Strumenti ▸ Estensioni* installa il pacchetto; la mappatura
+- **In EMStudio**: *Impostazioni… ▸ Estensioni* installa il pacchetto; la mappatura
   compare nel mapper e nella finestra d'importazione.
 - **Da riga di comando**: `python -m s3dgraphy.extensions install <pacchetto>`.
+
+## Correggere una mappatura
+
+Conosci il campo, e la mappatura lo legge male o lo lascia fuori? C'è un solo file da
+cambiare.
+
+1. Aprilo in EMStudio (*File ▸ Importa ▸ Editor di mapping…*) con una tua tabella
+   accanto, oppure in un editor di testo.
+2. Correggi la voce e aggiungi una nota: il tuo nome, la data, lo stato.
+3. Controllalo: `python -m s3dgraphy.mappings.contract <file>`.
+4. Manda una pull request a
+   [em-profiles](https://github.com/ExtendedMatrix/em-profiles), cartella
+   `profiles/pyarchinit/`, alzando la versione.
+
+Il ritorno segue da sé, perché legge lo stesso file. Se il grafo non ha una parola per
+il tuo dato, lascia la colonna in `excluded_columns` con una nota `missing`, e chiedi la
+parola a s3Dgraphy. Non scrivere il dato in `node.data`: lì nessun altro strumento lo
+legge.
+
+Le fotografie e le piante non viaggiano nel grafo: i file vanno nel magazzino di un nodo
+StratiGraph, ciascuno con autore, data e licenza, e il grafo li cita. Nel database di
+esempio di pyArchInit questi tre dati sono vuoti: li dichiara chi deposita i file.
+
+Tutti i passi, con la scheda US come esempio:
+[La guida di chi porta i dati](https://github.com/ExtendedMatrix/em-profiles/blob/main/docs/data-provider.it.md).
 
 ## L'esempio
 

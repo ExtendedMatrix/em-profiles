@@ -57,9 +57,35 @@ never touched.
 
 ## Where it opens
 
-- **In EMStudio**: *Tools ▸ Extensions* installs the package; the mapping appears in
+- **In EMStudio**: *Settings… ▸ Extensions* installs the package; the mapping appears in
   the mapper and in the import window.
 - **From the command line**: `python -m s3dgraphy.extensions install <package>`.
+
+## Correcting a mapping
+
+You know the field, and the mapping reads it wrongly, or leaves it out? The file is
+the only thing to change.
+
+1. Open it in EMStudio (*File ▸ Import ▸ Mapping editor…*) with a table of yours
+   beside it, or in a text editor.
+2. Correct the entry and add a note: your name, the date, the state.
+3. Check it: `python -m s3dgraphy.mappings.contract <file>`.
+4. Send a pull request to
+   [em-profiles](https://github.com/ExtendedMatrix/em-profiles), folder
+   `profiles/pyarchinit/`, with the version raised.
+
+The way back follows by itself, because it reads the same file. If the graph has no
+word for your datum, leave the column in `excluded_columns` with a note marked
+`missing`, and ask s3Dgraphy for the word. Do not write the datum in `node.data`:
+no other tool reads it there.
+
+Photographs and plans do not travel in the graph: their files go into the storage of
+a StratiGraph node, each with its author, its date and its licence, and the graph
+cites them. In pyArchInit's sample database those three are empty: whoever deposits
+the files states them.
+
+Every step, with the SU sheet as the example:
+[The data provider's guide](https://github.com/ExtendedMatrix/em-profiles/blob/main/docs/data-provider.md).
 
 ## The example
 
