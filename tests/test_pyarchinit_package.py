@@ -25,7 +25,7 @@ def test_the_mapping_is_1_6_15_and_keeps_the_contract():
     from s3dgraphy.mappings import annotations, contract
     from s3dgraphy.mappings.authoring import validate_mapping
     m = _json(MAPPING)
-    assert m["version"] == "1.6.15" and m["version_equivalences"] == {"1.7.0": "1.6.11"}
+    assert m["version"] == "1.6.16" and m["version_equivalences"] == {"1.7.0": "1.6.11"}
     assert contract.validate_file(str(MAPPING))["ok"]
     assert validate_mapping(m)["ok"] and annotations.check_notes(m) == []
 
@@ -192,6 +192,19 @@ def test_a_proposal_is_signed_and_a_question_is_asked_to_the_curator():
                         assert "question for E. Cocca" in n["text"] and "?" in n["text"]
     asked = {name for _path, name in said["uncertain"]}
     assert {"criterio_schedatura", "tipo", "nr_campione", "campioni", "id_number"} <= asked
+
+
+def test_the_curator_s_answers_stand_beside_their_questions():
+    finds = _json(MAPPING.with_name("pyarchinit_inventario_materiali_mapping.json"))
+    assert finds["column_mappings"]["tipo"]["property_name"] == "type"
+    assert "criterio_schedatura" in finds["excluded_columns"]
+    for path in [MAPPING] + OTHERS + DRAFTS:
+        m = _json(path)
+        for name, col in {**m["column_mappings"], **m["excluded_columns"]}.items():
+            if name in ("criterio_schedatura", "tipo", "nr_campione", "campioni", "id_number", "qty") \
+                    and any("question for E. Cocca" in n["text"] for n in col["notes"]):
+                assert any(n["text"].startswith("Answer of the curator") and n["author"] == "Enzo Cocca"
+                           for n in col["notes"]), (path.name, name)
 
 
 def test_the_drafts_follow_the_decisions():

@@ -1,6 +1,6 @@
 # pyArchInit
 
-*Version 0.5.0, 29 December 2026 · all the mappings 1.6.15.*
+*Version 0.6.0, 29 December 2026 · all the mappings 1.6.16.*
 
 The package says how the SU sheet of pyArchInit (the table `us_table`) becomes an
 Extended Matrix graph, and how the graph goes back into the sheet. Since version
@@ -87,10 +87,10 @@ database, and the import says it.
 
 A note «to validate» signed by Emanuel Demetrescu is a **proposal**: Enzo Cocca, who keeps
 these mappings, confirms it or changes it with a pull request. A note «uncertain» that
-begins «question for E. Cocca» waits for an answer. Three are open: whether the type of a
-find comes from `criterio_schedatura` or from `tipo`; whether the sample «CS-001» of the SU
-is the sample «1» of `campioni_table`; whether a row of the pottery table is a sherd or a
-group.
+begins «question for E. Cocca» waits for an answer, until a note «Answer of the curator»
+stands beside it. Three are answered: the type of a find comes from `tipo`; «CS-001» and «1»
+are how the example database was filled in, not a rule; a row of the pottery table can be a
+sherd or a group.
 
 The folder `drafts/` holds the **drafts** of five tables, not decided and not offered for
 import: pottery, stone elements, fauna, burials, individuals. Pottery, fauna and

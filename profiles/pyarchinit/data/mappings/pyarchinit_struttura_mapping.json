@@ -1,7 +1,7 @@
 {
   "name": "pyArchInit structures",
   "description": "struttura_table → FunctionalUnitNodeGroup, the work: the same node the units and the finds name with SIGLA-NUMERO (MICRO-PYA2, E.D. 29 Dec 2026).",
-  "version": "1.6.15",
+  "version": "1.6.16",
   "table_settings": {
     "format_type": "sqlite",
     "table_name": "struttura_table",

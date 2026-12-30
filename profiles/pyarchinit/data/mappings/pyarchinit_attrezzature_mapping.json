@@ -1,7 +1,7 @@
 {
   "name": "pyArchInit equipment",
   "description": "attrezzature_table → crm:E22_Human-Made_Object, used by the study (P16) and kept by a person (P49) (MICRO-PYA2, E.D. 29 Dec 2026).",
-  "version": "1.6.15",
+  "version": "1.6.16",
   "table_settings": {
     "format_type": "sqlite",
     "table_name": "attrezzature_table",

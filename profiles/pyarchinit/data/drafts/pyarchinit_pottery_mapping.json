@@ -1,7 +1,7 @@
 {
   "name": "pyArchInit pottery (draft)",
   "description": "DRAFT, not decided (MICRO-PYA2, MICRO-PYA6). pottery_table → FindsBagNode, a group of sherds collected from its unit, with the qualia of pottery; how many, of which class and part, in pyarchinit_pottery_conteggi_mapping. If a row is ONE sherd it is a SpecialFindUnit instead.",
-  "version": "1.6.15",
+  "version": "1.6.16",
   "table_settings": {
     "format_type": "sqlite",
     "table_name": "pottery_table",
@@ -39,13 +39,20 @@
           "status": "uncertain",
           "author": "MICRO-PYA6 (Claude Code, for E.D.)",
           "date": "2026-12-29",
-          "transient": false
+          "transient": true
         },
         {
           "text": "1.6.15 (MICRO-PYA6, proposal of E.D. for the curator, E. Cocca, to confirm or change): read as a group, the form that holds both: a group is not a special find, and only a FindsBagNode has counts. If a row is always one sherd, the class goes back to SpecialFindUnit and us to is_part_of.",
           "status": "to_validate",
           "author": "Emanuel Demetrescu",
           "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": true
+        },
+        {
+          "text": "Answer of the curator: a row can be both, one sherd or a group. The reading as a group (FindsBagNode with its count, qty) holds both: one sherd is a group of one.",
+          "status": "certain",
+          "author": "Enzo Cocca",
           "date": "2026-12-29",
           "transient": false
         }
@@ -100,6 +107,13 @@
           "text": "1.6.15 (MICRO-PYA6), question for E. Cocca: is a row one sherd or a GROUP of sherds (qty)? The dictionary says «del frammento o del gruppo ceramico», and in the example database six rows in ten have qty over 1. A group is collected_from its unit, a single find is_part_of it.",
           "status": "uncertain",
           "author": "MICRO-PYA6 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": true
+        },
+        {
+          "text": "Answer of the curator: a row can be both, one sherd or a group. The reading as a group (FindsBagNode with its count, qty) holds both: one sherd is a group of one.",
+          "status": "certain",
+          "author": "Enzo Cocca",
           "date": "2026-12-29",
           "transient": false
         }
@@ -661,6 +675,13 @@
           "text": "1.6.15 (MICRO-PYA6), question for E. Cocca: is a row one sherd or a GROUP of sherds (qty)? The dictionary says «del frammento o del gruppo ceramico», and in the example database six rows in ten have qty over 1. ",
           "status": "uncertain",
           "author": "MICRO-PYA6 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": true
+        },
+        {
+          "text": "Answer of the curator: a row can be both, one sherd or a group. The reading as a group (FindsBagNode with its count, qty) holds both: one sherd is a group of one.",
+          "status": "certain",
+          "author": "Enzo Cocca",
           "date": "2026-12-29",
           "transient": false
         }

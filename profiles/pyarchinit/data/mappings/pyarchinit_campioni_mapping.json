@@ -1,7 +1,7 @@
 {
   "name": "pyArchInit samples",
   "description": "campioni_table → SampleNode (CRMsci S13), sampled_from its unit and, when the sheet names one, from its find (MICRO-PYA2, E.D. 29 Dec 2026).",
-  "version": "1.6.15",
+  "version": "1.6.16",
   "table_settings": {
     "format_type": "sqlite",
     "table_name": "campioni_table",
@@ -39,13 +39,20 @@
           "status": "uncertain",
           "author": "MICRO-PYA6 (Claude Code, for E.D.)",
           "date": "2026-12-29",
-          "transient": false
+          "transient": true
         },
         {
           "text": "1.6.15 (MICRO-PYA6, proposal of E.D. for the curator, E. Cocca, to confirm or change): a proposed RULE, applied by nobody yet: the full code of a sample is a prefix and a number, «CS-» and the number on three digits, so 1 is CS-001. To be confirmed: the prefix, how many digits, and whether every site uses the same. Until then the two stay two samples.",
           "status": "to_validate",
           "author": "Emanuel Demetrescu",
           "orcid": "0000-0002-5065-7970",
+          "date": "2026-12-29",
+          "transient": true
+        },
+        {
+          "text": "Answer of the curator: «CS-001» in us_table.campioni and «1» in campioni_table.nr_campione are how the example database was filled in, not a convention of pyArchInit. No rule joins them: each site writes its codes as it likes.",
+          "status": "certain",
+          "author": "Enzo Cocca",
           "date": "2026-12-29",
           "transient": false
         }

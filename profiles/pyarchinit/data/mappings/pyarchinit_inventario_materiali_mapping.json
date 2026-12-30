@@ -1,7 +1,7 @@
 {
   "name": "pyArchInit finds",
   "description": "inventario_materiali_table → SpecialFindUnit with the light field sheet (the minimum fields of the ICCD RA sheet), part of its unit (MICRO-PYA2, E.D. 29 Dec 2026).",
-  "version": "1.6.15",
+  "version": "1.6.16",
   "table_settings": {
     "format_type": "sqlite",
     "table_name": "inventario_materiali_table",
@@ -122,17 +122,18 @@
         }
       ]
     },
-    "criterio_schedatura": {
+    "tipo": {
       "node_type": "PropertyNode",
       "property_name": "type",
       "source_list": {
-        "code": "3.2",
-        "name": "Classe materiale",
-        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/inventario-materiali/3.2/"
+        "code": "10.12",
+        "name": "Precisazione tipologica",
+        "open": true,
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/tma/10.12/"
       },
       "notes": [
         {
-          "text": "«Classe di materiale o di produzione del reperto (es. classe ceramica).» Uso: Si sceglie dalla tendina; è uno dei criteri principali delle quantificazioni (forme minime/massime, frammenti, peso) e compare nella scheda PDF. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "text": "«Precisazione tipologica del reperto (tipo, forma di riferimento).» Uso: Si sceglie dalla tendina o si scrive; usata nelle ricerche e nelle stampe. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
           "status": "certain",
           "author": "MICRO-PYA2 (Claude Code, for E.D.)",
           "date": "2026-12-29",
@@ -142,6 +143,13 @@
           "text": "1.6.15 (MICRO-PYA6), question for E. Cocca: does the type of the find come from criterio_schedatura or from tipo? Today criterio_schedatura gives the quale type and tipo stays in the database; in the example database criterio_schedatura says «Per classe» and «Per reperto singolo» (how the sheet was made) and tipo says «Ceramica», «Metallo», «Moneta».",
           "status": "uncertain",
           "author": "MICRO-PYA6 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": true
+        },
+        {
+          "text": "Answer of the curator: the type of the find is this column.",
+          "status": "certain",
+          "author": "Enzo Cocca",
           "date": "2026-12-29",
           "transient": false
         }
@@ -759,30 +767,6 @@
         }
       ]
     },
-    "tipo": {
-      "source_list": {
-        "code": "10.12",
-        "name": "Precisazione tipologica",
-        "open": true,
-        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/tma/10.12/"
-      },
-      "notes": [
-        {
-          "text": "«Precisazione tipologica del reperto (tipo, forma di riferimento).» Uso: Si sceglie dalla tendina o si scrive; usata nelle ricerche e nelle stampe. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
-          "status": "certain",
-          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
-          "date": "2026-12-29",
-          "transient": false
-        },
-        {
-          "text": "1.6.15 (MICRO-PYA6), question for E. Cocca: does the type of the find come from criterio_schedatura or from tipo? Today criterio_schedatura gives the quale type and tipo stays in the database; in the example database criterio_schedatura says «Per classe» and «Per reperto singolo» (how the sheet was made) and tipo says «Ceramica», «Metallo», «Moneta».",
-          "status": "uncertain",
-          "author": "MICRO-PYA6 (Claude Code, for E.D.)",
-          "date": "2026-12-29",
-          "transient": false
-        }
-      ]
-    },
     "eve_orlo": {
       "notes": [
         {
@@ -1096,6 +1080,36 @@
           "text": "1.6.13 (MICRO-PYA2): Campo di sistema: resta nel database.",
           "status": "certain",
           "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        }
+      ]
+    },
+    "criterio_schedatura": {
+      "source_list": {
+        "code": "3.2",
+        "name": "Classe materiale",
+        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/inventario-materiali/3.2/"
+      },
+      "notes": [
+        {
+          "text": "«Classe di materiale o di produzione del reperto (es. classe ceramica).» Uso: Si sceglie dalla tendina; è uno dei criteri principali delle quantificazioni (forme minime/massime, frammenti, peso) e compare nella scheda PDF. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.15 (MICRO-PYA6), question for E. Cocca: does the type of the find come from criterio_schedatura or from tipo? Today criterio_schedatura gives the quale type and tipo stays in the database; in the example database criterio_schedatura says «Per classe» and «Per reperto singolo» (how the sheet was made) and tipo says «Ceramica», «Metallo», «Moneta».",
+          "status": "uncertain",
+          "author": "MICRO-PYA6 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": true
+        },
+        {
+          "text": "Answer of the curator: the type of the find comes from «tipo». This column stays in the database.",
+          "status": "certain",
+          "author": "Enzo Cocca",
           "date": "2026-12-29",
           "transient": false
         }

@@ -1,6 +1,6 @@
 # pyArchInit
 
-*Versione 0.5.0, 29 dicembre 2026 · tutte le mappature 1.6.15.*
+*Versione 0.6.0, 29 dicembre 2026 · tutte le mappature 1.6.16.*
 
 Il pacchetto dice come la scheda US di pyArchInit (la tabella `us_table`) diventa
 un grafo di Extended Matrix, e come il grafo torna nella scheda. Dalla versione
@@ -86,10 +86,10 @@ lista resta nel database, e l'importazione lo dice.
 
 Una nota «to validate» firmata da Emanuel Demetrescu è una **proposta**: Enzo Cocca, che
 mantiene queste mappature, la conferma o la cambia con una pull request. Una nota
-«uncertain» che comincia con «question for E. Cocca» aspetta una risposta. Le domande
-aperte sono tre: se il tipo del reperto viene da `criterio_schedatura` o da `tipo`; se il
-campione «CS-001» della US è il campione «1» di `campioni_table`; se una riga della tabella
-della ceramica è un frammento o un gruppo.
+«uncertain» che comincia con «question for E. Cocca» aspetta una risposta, finché accanto
+non c'è una nota «Answer of the curator». Tre hanno la risposta: il tipo del reperto viene
+da `tipo`; «CS-001» e «1» sono il modo in cui è stato riempito il database di esempio, non
+una regola; una riga della tabella della ceramica può essere un frammento o un gruppo.
 
 La cartella `drafts/` contiene le **bozze** di cinque tabelle, non decise e non offerte
 all'importazione: ceramica, lapidei, fauna, tombe, individui. Ceramica, fauna e individui
