@@ -1,6 +1,6 @@
 # pyArchInit
 
-*Versione 0.6.0, 29 dicembre 2026 · tutte le mappature 1.6.16.*
+*Versione 0.7.0, 30 dicembre 2026 · tutte le mappature 1.6.17.*
 
 Il pacchetto dice come la scheda US di pyArchInit (la tabella `us_table`) diventa
 un grafo di Extended Matrix, e come il grafo torna nella scheda. Dalla versione
@@ -90,6 +90,10 @@ mantiene queste mappature, la conferma o la cambia con una pull request. Una not
 non c'è una nota «Answer of the curator». Tre hanno la risposta: il tipo del reperto viene
 da `tipo`; «CS-001» e «1» sono il modo in cui è stato riempito il database di esempio, non
 una regola; una riga della tabella della ceramica può essere un frammento o un gruppo.
+
+Dalla 0.7.0 cinque proposte sono confermate: il diametro dell'orlo, la fauna, le tombe, gli
+individui, le cassette (TMA). Una tomba è parte della sua struttura, e contiene i resti
+dell'individuo che la sua scheda nomina.
 
 La cartella `drafts/` contiene le **bozze** di cinque tabelle, non decise e non offerte
 all'importazione: ceramica, lapidei, fauna, tombe, individui. Ceramica, fauna e individui

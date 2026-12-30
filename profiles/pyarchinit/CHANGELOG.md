@@ -1,5 +1,20 @@
 # pyarchinit — changes
 
+## 0.7.0 — 30 December 2026 · five proposals confirmed, 1.6.17
+
+The answers of Enzo Cocca to the proposals 4–8 of issue 1, each a note on its column.
+
+- **The rim, the fauna, the bags (TMA)**: confirmed. The diameters of the pottery table are
+  in centimetres: `diametro_rim` now says its unit.
+- **The grave** is a part of its structure, not the structure: one can hold several.
+- **New in the draft of the graves**: `nr_individuo` links the grave to the remains of the
+  individual. Before, both hung from the structure only, and with six graves in one
+  structure nobody could tell who lies where. Import `individui_table` first.
+- **The individuals**: two nodes, confirmed. «Completo» keeps the word of the sheet: no
+  percentage is made up.
+- **Waiting for a quale**: the age at death with its limits, the form and the weight of the
+  pieces counted in a bag. These columns stay in the database.
+
 ## 0.6.0 — 29 December 2026 · the curator's answers, 1.6.16
 
 The answers of Enzo Cocca to the three questions of 0.4.0, each a note on its column.

@@ -1,7 +1,7 @@
 {
   "name": "pyArchInit individuals (draft)",
   "description": "DRAFT, not decided (MICRO-PYA2; proposal of E.D., MICRO-PYA6). individui_table gives TWO nodes: here the REMAINS (crm:E20_Biological_Object), with position and completeness; the PERSON (crm:E21_Person), with sex and age, is in pyarchinit_individui_persone_mapping.",
-  "version": "1.6.16",
+  "version": "1.6.17",
   "table_settings": {
     "format_type": "sqlite",
     "table_name": "individui_table",
@@ -52,6 +52,13 @@
           "author": "Emanuel Demetrescu",
           "orcid": "0000-0002-5065-7970",
           "date": "2026-12-29",
+          "transient": true
+        },
+        {
+          "text": "Answer of the curator: confirmed. The remains and the person are two nodes.",
+          "status": "certain",
+          "author": "Enzo Cocca",
+          "date": "2026-12-30",
           "transient": false
         }
       ]
@@ -153,6 +160,13 @@
           "status": "uncertain",
           "author": "MICRO-PYA6 (Claude Code, for E.D.)",
           "date": "2026-12-29",
+          "transient": true
+        },
+        {
+          "text": "Answer of the curator: the structure of that number, as here. The grave is said by tomba_table, in its column nr_individuo.",
+          "status": "certain",
+          "author": "Enzo Cocca",
+          "date": "2026-12-30",
           "transient": false
         }
       ]
@@ -198,13 +212,20 @@
           "author": "Emanuel Demetrescu",
           "orcid": "0000-0002-5065-7970",
           "date": "2026-12-29",
-          "transient": false
+          "transient": true
         },
         {
           "text": "1.6.15 (MICRO-PYA6), question for E. Cocca: completeness is a percentage, the sheet says yes or no: is «Si» 100, and «No» nothing?",
           "status": "uncertain",
           "author": "MICRO-PYA6 (Claude Code, for E.D.)",
           "date": "2026-12-29",
+          "transient": true
+        },
+        {
+          "text": "Answer of the curator: confirmed as completeness, and the word stays as it is written. «No» does not say how much is missing, so no percentage is made up, for «Sì» either.",
+          "status": "certain",
+          "author": "Enzo Cocca",
+          "date": "2026-12-30",
           "transient": false
         }
       ]
@@ -278,6 +299,13 @@
           "author": "Emanuel Demetrescu",
           "orcid": "0000-0002-5065-7970",
           "date": "2026-12-29",
+          "transient": true
+        },
+        {
+          "text": "Answer of the curator: confirmed.",
+          "status": "certain",
+          "author": "Enzo Cocca",
+          "date": "2026-12-30",
           "transient": false
         }
       ]
@@ -379,6 +407,13 @@
           "date": "2026-12-29",
           "transient": false,
           "request": "property"
+        },
+        {
+          "text": "Answer of the curator: yes, age_at_death with its two limits, on the person. Until the quale exists the column stays in the database.",
+          "status": "certain",
+          "author": "Enzo Cocca",
+          "date": "2026-12-30",
+          "transient": false
         }
       ]
     },
@@ -398,6 +433,13 @@
           "date": "2026-12-29",
           "transient": false,
           "request": "property"
+        },
+        {
+          "text": "Answer of the curator: yes, age_at_death with its two limits, on the person. Until the quale exists the column stays in the database.",
+          "status": "certain",
+          "author": "Enzo Cocca",
+          "date": "2026-12-30",
+          "transient": false
         }
       ]
     },

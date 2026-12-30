@@ -1,6 +1,6 @@
 # pyArchInit
 
-*Version 0.6.0, 29 December 2026 · all the mappings 1.6.16.*
+*Version 0.7.0, 30 December 2026 · all the mappings 1.6.17.*
 
 The package says how the SU sheet of pyArchInit (the table `us_table`) becomes an
 Extended Matrix graph, and how the graph goes back into the sheet. Since version
@@ -91,6 +91,10 @@ begins «question for E. Cocca» waits for an answer, until a note «Answer of t
 stands beside it. Three are answered: the type of a find comes from `tipo`; «CS-001» and «1»
 are how the example database was filled in, not a rule; a row of the pottery table can be a
 sherd or a group.
+
+Since 0.7.0 five proposals are confirmed: the diameter of the rim, the fauna, the graves, the
+individuals, the bags (TMA). A grave is a part of its structure, and holds the remains of the
+individual its sheet names.
 
 The folder `drafts/` holds the **drafts** of five tables, not decided and not offered for
 import: pottery, stone elements, fauna, burials, individuals. Pottery, fauna and

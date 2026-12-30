@@ -1,7 +1,7 @@
 {
   "name": "pyArchInit burials (draft)",
   "description": "DRAFT, not decided (MICRO-PYA2; proposal of E.D., MICRO-PYA6). tomba_table: the sheet describes the WHOLE, the thing and the event. The grave is a crm:E25_Human-Made_Feature, the burial a crm:E7_Activity that took place in it (P8); no EM type.",
-  "version": "1.6.16",
+  "version": "1.6.17",
   "table_settings": {
     "format_type": "sqlite",
     "table_name": "tomba_table",
@@ -52,6 +52,13 @@
           "author": "Emanuel Demetrescu",
           "orcid": "0000-0002-5065-7970",
           "date": "2026-12-29",
+          "transient": true
+        },
+        {
+          "text": "Answer of the curator: confirmed. The sheet describes the grave and the burial together.",
+          "status": "certain",
+          "author": "Enzo Cocca",
+          "date": "2026-12-30",
           "transient": false
         }
       ]
@@ -99,6 +106,48 @@
           "status": "uncertain",
           "author": "MICRO-PYA6 (Claude Code, for E.D.)",
           "date": "2026-12-29",
+          "transient": true
+        },
+        {
+          "text": "Answer of the curator: a part of it, as here: two nodes. One structure can hold several graves (in the example database the building ED 1 has six), and a single node would make them one.",
+          "status": "certain",
+          "author": "Enzo Cocca",
+          "date": "2026-12-30",
+          "transient": false
+        }
+      ]
+    },
+    "nr_individuo": {
+      "row_link": {
+        "table": "individui_table",
+        "mapping": "pyarchinit_individui_mapping",
+        "target_column": "nr_individuo",
+        "match": {
+          "sito": "sito"
+        },
+        "separator": ",",
+        "cidoc": "crm:P46_is_composed_of"
+      },
+      "notes": [
+        {
+          "text": "«Numero dell'individuo (o degli individui) deposto nella tomba.» Uso: Si sceglie dalla tendina degli individui registrati per quella struttura nella scheda Individui. Collega la tomba alla scheda antropologica. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": false
+        },
+        {
+          "text": "1.6.13 (MICRO-PYA2): the individuals: said from their own sheet.",
+          "status": "uncertain",
+          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
+          "date": "2026-12-29",
+          "transient": true
+        },
+        {
+          "text": "Answer of the curator: read from here. The sheet of the individual names only the structure, and with six graves in one structure nobody could tell in which one the individual lies. The remains are linked to their grave by the relation this package already uses between the remains and the structure (P46); if E.D. prefers another property for a body laid in a grave, it changes here.",
+          "status": "certain",
+          "author": "Enzo Cocca",
+          "date": "2026-12-30",
           "transient": false
         }
       ]
@@ -217,6 +266,13 @@
           "author": "Emanuel Demetrescu",
           "orcid": "0000-0002-5065-7970",
           "date": "2026-12-29",
+          "transient": true
+        },
+        {
+          "text": "Answer of the curator: confirmed.",
+          "status": "certain",
+          "author": "Enzo Cocca",
+          "date": "2026-12-30",
           "transient": false
         }
       ]
@@ -245,6 +301,13 @@
           "author": "Emanuel Demetrescu",
           "orcid": "0000-0002-5065-7970",
           "date": "2026-12-29",
+          "transient": true
+        },
+        {
+          "text": "Answer of the curator: confirmed.",
+          "status": "certain",
+          "author": "Enzo Cocca",
+          "date": "2026-12-30",
           "transient": false
         }
       ]
@@ -292,24 +355,6 @@
         },
         {
           "text": "1.6.13 (MICRO-PYA2): a CIDOC entity has no edge to the place of an area; the work has it.",
-          "status": "uncertain",
-          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
-          "date": "2026-12-29",
-          "transient": false
-        }
-      ]
-    },
-    "nr_individuo": {
-      "notes": [
-        {
-          "text": "«Numero dell'individuo (o degli individui) deposto nella tomba.» Uso: Si sceglie dalla tendina degli individui registrati per quella struttura nella scheda Individui. Collega la tomba alla scheda antropologica. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
-          "status": "certain",
-          "author": "MICRO-PYA2 (Claude Code, for E.D.)",
-          "date": "2026-12-29",
-          "transient": false
-        },
-        {
-          "text": "1.6.13 (MICRO-PYA2): the individuals: said from their own sheet.",
           "status": "uncertain",
           "author": "MICRO-PYA2 (Claude Code, for E.D.)",
           "date": "2026-12-29",

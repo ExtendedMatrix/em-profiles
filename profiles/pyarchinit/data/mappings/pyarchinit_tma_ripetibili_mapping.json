@@ -1,7 +1,7 @@
 {
   "name": "pyArchInit counts of the bags (TMA)",
   "description": "tma_materiali_ripetibili → a count of the bag it belongs to, a PropertyNode finds_count with three separate things: WHAT (find_class, the category, a key of em-find-class where there is one, and the typology, the concept of pyArchInit's list 10.11), WHICH PART (find_part, a key of em-find-part) and HOW MANY (the value, a number). So s3dgraphy.sampling.sum_counts answers «how many rims of cooking ware», and adds across bags and excavations (MICRO-PYA2 and MICRO-PYA6, E.D. 29 Dec 2026). To be read after tma_materiali_archeologici, in the same graph.",
-  "version": "1.6.16",
+  "version": "1.6.17",
   "table_settings": {
     "format_type": "sqlite",
     "table_name": "tma_materiali_ripetibili",
@@ -97,6 +97,13 @@
           "author": "Emanuel Demetrescu",
           "orcid": "0000-0002-5065-7970",
           "date": "2026-12-29",
+          "transient": true
+        },
+        {
+          "text": "Answer of the curator: confirmed.",
+          "status": "certain",
+          "author": "Enzo Cocca",
+          "date": "2026-12-30",
           "transient": false
         }
       ]
@@ -158,6 +165,13 @@
           "author": "Emanuel Demetrescu",
           "orcid": "0000-0002-5065-7970",
           "date": "2026-12-29",
+          "transient": true
+        },
+        {
+          "text": "Answer of the curator: confirmed.",
+          "status": "certain",
+          "author": "Enzo Cocca",
+          "date": "2026-12-30",
           "transient": false
         }
       ]
@@ -229,6 +243,13 @@
           "author": "Emanuel Demetrescu",
           "orcid": "0000-0002-5065-7970",
           "date": "2026-12-29",
+          "transient": true
+        },
+        {
+          "text": "Answer of the curator: confirmed. Chiodo, Lamina, Scoria and Esemplare integro belong to this column: it holds «the part preserved or the object» (MACD, ICCD). They stay words, and are not read as parts.",
+          "status": "certain",
+          "author": "Enzo Cocca",
+          "date": "2026-12-30",
           "transient": false
         }
       ]
@@ -481,6 +502,13 @@
           "author": "Emanuel Demetrescu",
           "orcid": "0000-0002-5065-7970",
           "date": "2026-12-29",
+          "transient": true
+        },
+        {
+          "text": "Answer of the curator: confirmed.",
+          "status": "certain",
+          "author": "Enzo Cocca",
+          "date": "2026-12-30",
           "transient": false
         }
       ]
@@ -534,6 +562,13 @@
           "date": "2026-12-29",
           "transient": false,
           "request": "property"
+        },
+        {
+          "text": "Answer of the curator: yes, an element find_form of the count. Until it exists the column stays in the database.",
+          "status": "certain",
+          "author": "Enzo Cocca",
+          "date": "2026-12-30",
+          "transient": false
         }
       ]
     },
@@ -577,6 +612,13 @@
           "date": "2026-12-29",
           "transient": false,
           "request": "property"
+        },
+        {
+          "text": "Answer of the curator: yes, the weight in grams beside the number of pieces, in the same count. Until it exists the column stays in the database.",
+          "status": "certain",
+          "author": "Enzo Cocca",
+          "date": "2026-12-30",
+          "transient": false
         }
       ]
     },

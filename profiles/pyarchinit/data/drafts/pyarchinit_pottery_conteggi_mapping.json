@@ -1,7 +1,7 @@
 {
   "name": "pyArchInit counts of the pottery (draft)",
   "description": "DRAFT, not decided (MICRO-PYA6, E.D. 29 Dec 2026). pottery_table read a second time → a count of the group of its row, as those of the bags (TMA): the class, the typology, the part, the number, each apart. To be read after pyarchinit_pottery_mapping, in the same graph.",
-  "version": "1.6.16",
+  "version": "1.6.17",
   "table_settings": {
     "format_type": "sqlite",
     "table_name": "pottery_table",
