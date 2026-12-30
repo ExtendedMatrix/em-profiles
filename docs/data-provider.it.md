@@ -19,6 +19,7 @@ li segue: **pyArchInit**, le cui tabelle vanno nel grafo e ne tornano, e **STARC
 - [3. Scriverlo in EMStudio](#3-scriverlo-in-emstudio)
 - [4. Controllarlo](#4-controllarlo)
 - [5. Installarlo](#5-installarlo)
+- [Il tuo pacchetto nel tuo repo](#il-tuo-pacchetto-nel-tuo-repo)
 - [6. Proporre una riga, chiedere una parola](#6-proporre-una-riga-chiedere-una-parola)
 - [7. Che cosa non va in `node.data`](#7-che-cosa-non-va-in-nodedata)
 - [8. Andata e ritorno](#8-andata-e-ritorno)
@@ -37,7 +38,7 @@ Tre luoghi, ciascuno con chi ne risponde:
 
 | Che cosa | Dove | Chi decide |
 |---|---|---|
-| la tua mappatura, il tuo esempio, le tue pagine d'aiuto | il tuo pacchetto, `profiles/<id>/` in questo repository | tu, che ne sei il curatore |
+| la tua mappatura, il tuo esempio, le tue pagine d'aiuto | il tuo pacchetto: `profiles/<id>/` in questo repository, o [un repository tuo](#il-tuo-pacchetto-nel-tuo-repo) | tu, che ne sei il curatore |
 | le liste di termini che possono servire anche ad altri | [ExtendedMatrix/vocabularies](https://github.com/ExtendedMatrix/vocabularies) | i curatori di ogni lista |
 | il linguaggio: classi di nodo, relazioni, qualia | [s3Dgraphy](https://github.com/ExtendedMatrix/s3Dgraphy) | il responsabile di EM, Emanuel Demetrescu |
 
@@ -308,10 +309,63 @@ mapping e in `File ▸ Importa ▸ Tabella con mappatura…`.
 Se un pacchetto cita vocabolari che non sono sul computer, l'installazione dice
 *incompleto*. L'importazione funziona lo stesso.
 
+## Il tuo pacchetto nel tuo repo
+
+Quasi tutti i pacchetti abitano qui, in `profiles/`, e ci arrivano con una pull request
+([CONTRIBUTING](../CONTRIBUTING.md)). È la strada più semplice, e quella giusta per
+cominciare. Un pacchetto che cresce, con i suoi collaboratori e i suoi tempi, può
+abitare invece in un repository tuo. Lì decidi tutto tu: chi scrive, quando entra una
+modifica, come si organizza il lavoro. Chi installa il pacchetto non vede differenze,
+perché l'indice in cui arriva è lo stesso.
+
+1. **Crea un repository pubblico su GitHub** e metti il pacchetto in una cartella che si
+   chiama come il suo `id`, fatta esattamente come quelle di `profiles/`:
+
+   ```
+   my-repository/
+     README.md
+     my-dig/
+       em-extension.toml
+       LICENSE
+       CHANGELOG.md
+       data/
+   ```
+
+   Accanto a quella cartella puoi tenere quello che vuoi: appunti, test, script. Dentro,
+   solo il pacchetto. Il repository può anche *essere* il pacchetto, con
+   `em-extension.toml` nella radice; in quel caso non può contenere altro che un README,
+   una licenza e un changelog.
+2. **Controllalo** con lo stesso validatore, dalla radice del repository:
+
+   ```sh
+   python3 -m venv .venv
+   source .venv/bin/activate          # on Windows: .venv\Scripts\activate
+   pip install -r https://raw.githubusercontent.com/ExtendedMatrix/em-profiles/main/requirements.txt
+   python -m s3dgraphy.extensions validate my-dig
+   ```
+
+   I controlli della mappatura e dell'esempio sono quelli del [§4](#4-controllarlo).
+   `tools/validate.py` resta qui: guarda i pacchetti di questo repository.
+3. **Chiedi che il tuo repository sia ammesso**, con una issue o una pull request in
+   [em-extensions](https://github.com/ExtendedMatrix/em-extensions/blob/main/CONTRIBUTING.md#a-package-in-your-own-repository)
+   (in inglese). Dici quale repository, quale pacchetto e chi sono i curatori. Decidono
+   gli editori.
+4. **Pubblica.** Da quel momento alza la versione e porta la modifica sul ramo che hai
+   indicato. Circa una volta l'ora l'indice guarda il tuo repository e prepara la pull
+   request; quando l'editore la fonde, la versione è pubblicata.
+
+Se il tuo pacchetto è già qui, prima si ammette il nuovo repository, poi una pull request
+toglie la cartella da `profiles/`. Un id abita in un posto solo.
+
+Due cose da ricordare. Una versione pubblicata non si riusa mai: qualunque modifica ai
+file del pacchetto, anche al suo README, è una versione nuova. E non riscrivere la storia
+del ramo, né cancellare il repository: l'indice è fatto a partire da un commit preciso, e
+deve poterlo ritrovare.
+
 ## 6. Proporre una riga, chiedere una parola
 
-**Una colonna da aggiungere o da correggere** è una pull request a questo repository,
-sulla mappatura del pacchetto:
+**Una colonna da aggiungere o da correggere** è una pull request al repository in cui
+abita il pacchetto (questo, per i pacchetti di `profiles/`), sulla sua mappatura:
 
 1. cambia la voce, e aggiungi una nota con il tuo nome, la data e lo stato;
 2. alza la `version` della mappatura (`1.6.x`) e quella del pacchetto (due volte in

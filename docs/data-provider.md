@@ -19,6 +19,7 @@ follows them: **pyArchInit**, whose tables go into the graph and come back, and
 - [3. Write it in EMStudio](#3-write-it-in-emstudio)
 - [4. Check it](#4-check-it)
 - [5. Install it](#5-install-it)
+- [Your package in your own repository](#your-package-in-your-own-repository)
 - [6. Propose a row, ask for a word](#6-propose-a-row-ask-for-a-word)
 - [7. What does not go in `node.data`](#7-what-does-not-go-in-nodedata)
 - [8. There and back](#8-there-and-back)
@@ -37,7 +38,7 @@ Three places, each with its owner:
 
 | What | Where | Who decides |
 |---|---|---|
-| your mapping, your example, your help pages | your package, `profiles/<id>/` in this repository | you, its curator |
+| your mapping, your example, your help pages | your package: `profiles/<id>/` in this repository, or [a repository of yours](#your-package-in-your-own-repository) | you, its curator |
 | lists of terms that others may use too | [ExtendedMatrix/vocabularies](https://github.com/ExtendedMatrix/vocabularies) | the curators of each list |
 | the language: classes of node, relations, qualia | [s3Dgraphy](https://github.com/ExtendedMatrix/s3Dgraphy) | the editor of EM, Emanuel Demetrescu |
 
@@ -309,10 +310,62 @@ mapping editor and in `File ▸ Import ▸ Table with a mapping…`.
 If a package cites vocabularies that are not on the computer, the installation
 says *incomplete*. The import works all the same.
 
+## Your package in your own repository
+
+Most packages live here, in `profiles/`, and arrive with a pull request
+([CONTRIBUTING](../CONTRIBUTING.md)). It is the simplest way, and the right one to
+begin with. A package that grows, with its own contributors and its own pace, may live
+in a repository of yours instead. There you decide everything: who writes, when a
+change goes in, how the work is organised. Whoever installs the package sees no
+difference, because it reaches the same index.
+
+1. **Create a public repository on GitHub** and put the package in a folder named as
+   its `id`, made exactly as those of `profiles/`:
+
+   ```
+   my-repository/
+     README.md
+     my-dig/
+       em-extension.toml
+       LICENSE
+       CHANGELOG.md
+       data/
+   ```
+
+   Beside that folder you may keep what you like: notes, tests, scripts. Inside it, only
+   the package. The repository may also *be* the package, with `em-extension.toml` at its
+   root; then it can hold nothing else but a README, a licence and a changelog.
+2. **Check it** with the same validator, from the root of the repository:
+
+   ```sh
+   python3 -m venv .venv
+   source .venv/bin/activate          # on Windows: .venv\Scripts\activate
+   pip install -r https://raw.githubusercontent.com/ExtendedMatrix/em-profiles/main/requirements.txt
+   python -m s3dgraphy.extensions validate my-dig
+   ```
+
+   The checks of the mapping and of the example are those of [§4](#4-check-it).
+   `tools/validate.py` stays here: it looks at the packages of this repository.
+3. **Ask for your repository to be admitted**, with an issue or a pull request in
+   [em-extensions](https://github.com/ExtendedMatrix/em-extensions/blob/main/CONTRIBUTING.md#a-package-in-your-own-repository).
+   You say which repository, which package, and who its curators are. The editors
+   decide.
+4. **Publish.** From then on, raise the version and merge into the branch you gave. Once
+   an hour or so the index looks at your repository and prepares the pull request; when
+   the editor merges it, the version is published.
+
+If your package is already here, first the new repository is admitted, then a pull
+request takes the folder out of `profiles/`. An id lives in one place only.
+
+Two things to keep in mind. A published version is never used again: any change to the
+files of the package, even to its README, is a new version. And do not rewrite the
+history of the branch, nor delete the repository: the index is made from an exact
+commit, and must be able to find it again.
+
 ## 6. Propose a row, ask for a word
 
-**A column to add or correct** is a pull request to this repository, on the
-mapping of the package:
+**A column to add or correct** is a pull request to the repository where the package
+lives (this one, for the packages in `profiles/`), on the mapping of the package:
 
 1. change the entry, and add a note with your name, the date and the state;
 2. raise the `version` of the mapping (`1.6.x`) and of the package

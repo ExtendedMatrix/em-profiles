@@ -29,7 +29,7 @@ schemas/         the JSON schemas of the manifest, byte for byte those s3dgraphy
 core-types.json  the node and edge types of the EM core (generated: tools/core_types.py)
 examples/        invented archives that illustrate the specification — not to be cited
 pilots/          the pilots of the packages on synthetic data (statuaria-sintetica: D-5)
-profiles/        the community packages, one folder each, reviewed by their curators
+profiles/        the community packages that live here, one folder each, reviewed by their curators
 tools/           validate.py (what the CI runs), core_types.py
 tests/           the checks every pull request must pass
 ```
@@ -74,3 +74,6 @@ Bringing the data of a database, a spreadsheet or XML records:
 
 See [CONTRIBUTING.md](CONTRIBUTING.md): an issue first, then a pull request
 that adds `profiles/<id>/` and its curators' line in `.github/CODEOWNERS`.
+
+A large package may live in a repository of its curator instead, and reach the same
+index: [Your package in your own repository](docs/data-provider.md#your-package-in-your-own-repository).
