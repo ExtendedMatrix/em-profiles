@@ -12,6 +12,9 @@ The answers of Enzo Cocca to the proposals 4–8 of issue 1, each a note on its 
   structure nobody could tell who lies where. Import `individui_table` first.
 - **The individuals**: two nodes, confirmed. «Completo» keeps the word of the sheet: no
   percentage is made up.
+- **The counts of the pottery**: `ware` is the class, the grade is in `fabric`; the mapping
+  reads both, and «Grezza» takes its concept from the TMA list 10.11. Material and part
+  confirmed.
 - **Waiting for a quale**: the age at death with its limits, the form and the weight of the
   pieces counted in a bag. These columns stay in the database.
 
