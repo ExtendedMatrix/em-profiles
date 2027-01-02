@@ -1,7 +1,7 @@
 {
   "name": "pyArchInit counts of the faunal remains (draft)",
   "description": "DRAFT, not decided (MICRO-PYA6, E.D. 29 Dec 2026). fauna_table read a second time → the estimated number of remains, a count finds_count of the set of its row, class animal_bone. To be read after pyarchinit_fauna_mapping, in the same graph.",
-  "version": "1.6.17",
+  "version": "1.6.18",
   "table_settings": {
     "format_type": "sqlite",
     "table_name": "fauna_table",

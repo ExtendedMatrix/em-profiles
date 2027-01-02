@@ -1,7 +1,7 @@
 {
   "name": "pyArchInit pottery (draft)",
   "description": "DRAFT, not decided (MICRO-PYA2, MICRO-PYA6). pottery_table → FindsBagNode, a group of sherds collected from its unit, with the qualia of pottery; how many, of which class and part, in pyarchinit_pottery_conteggi_mapping. If a row is ONE sherd it is a SpecialFindUnit instead.",
-  "version": "1.6.17",
+  "version": "1.6.18",
   "table_settings": {
     "format_type": "sqlite",
     "table_name": "pottery_table",

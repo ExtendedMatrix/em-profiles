@@ -1,5 +1,20 @@
 # pyarchinit — changes
 
+## 0.8.0 — 2 January 2027 · the components of a wall, 1.6.18
+
+E.D.'s decisions on the sheet of the walls (his answer on PR 2, MICRO-PYA12/13).
+
+- **Bricks, stone and binder** are three components of the wall: `serCOMP`, `is_part_of`,
+  told apart by their definition. Fifteen columns that stayed in the database now travel,
+  and `spessore_usm`, which was on the wall, is the thickness of the binder.
+- **`altezza_max` is the thickness** of the unit, as its label says.
+- **`lunghezza_usm` and `altezza_usm`** are the length and the height of a wall, read on a
+  USM only.
+- **`soprintendenza`** carried out the excavation: a group, `P14` from the act.
+- **Changed for whoever imports**: a graph imported with an earlier version has the value of
+  `altezza_max` in the quale `height`. Import `us_table` again into a new graph.
+- **Needs** s3Dgraphy 1.6.0.dev256 or later (mapping grammar 1.13).
+
 ## 0.7.0 — 30 December 2026 · five proposals confirmed, 1.6.17
 
 The answers of Enzo Cocca to the proposals 4–8 of issue 1, each a note on its column.

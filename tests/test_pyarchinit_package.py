@@ -21,11 +21,11 @@ def test_the_package_declares_the_mapping_as_a_database_one():
     assert "Enzo Cocca" in prof["curators"][0]
 
 
-def test_the_mapping_is_1_6_15_and_keeps_the_contract():
+def test_the_mapping_is_1_6_18_and_keeps_the_contract():
     from s3dgraphy.mappings import annotations, contract
     from s3dgraphy.mappings.authoring import validate_mapping
     m = _json(MAPPING)
-    assert m["version"] == "1.6.17" and m["version_equivalences"] == {"1.7.0": "1.6.11"}
+    assert m["version"] == "1.6.18" and m["version_equivalences"] == {"1.7.0": "1.6.11"}
     assert contract.validate_file(str(MAPPING))["ok"]
     assert validate_mapping(m)["ok"] and annotations.check_notes(m) == []
 
@@ -219,3 +219,24 @@ def test_the_drafts_follow_the_decisions():
     assert _cols("individui", "drafts")["nr_individuo"]["cidoc"] == "crm:E20_Biological_Object"
     person = _cols("individui_persone", "drafts")
     assert person["nr_individuo"]["cidoc"] == "crm:E21_Person" and {"sesso", "classi_eta"} <= set(person)
+
+
+# ── MICRO-PYA12/13 (E.D., 2 Jan 2027): the components of a wall ──────────────
+
+def test_the_bricks_the_stone_and_the_binder_are_components_of_the_wall():
+    m = _json(MAPPING)
+    groups = {s["name"]: s for s in m["sub_units"]}
+    assert set(groups) == {"laterizi", "pietra", "legante"}
+    for s in groups.values():
+        assert (s["node_type"], s["edge_type"], s["when_unit_type"]) == ("serCOMP", "is_part_of", ["USM"])
+        for name, col in s["column_mappings"].items():
+            assert name not in m["column_mappings"] and name not in m["excluded_columns"], name
+            assert any("E. Cocca, 2026" in n["text"] for n in col["notes"]), name
+    assert groups["legante"]["column_mappings"]["spessore_usm"]["property_name"] == "thickness"
+
+
+def test_the_measures_of_the_wall_and_the_office():
+    cols = _cols("us")
+    assert cols["altezza_max"]["property_name"] == "Thickness"
+    assert cols["lunghezza_usm"]["when_unit_type"] == cols["altezza_usm"]["when_unit_type"] == ["USM"]
+    assert cols["soprintendenza"]["link_from_act"] == "excavation"

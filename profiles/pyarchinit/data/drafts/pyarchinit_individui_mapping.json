@@ -1,7 +1,7 @@
 {
   "name": "pyArchInit individuals (draft)",
   "description": "DRAFT, not decided (MICRO-PYA2; proposal of E.D., MICRO-PYA6). individui_table gives TWO nodes: here the REMAINS (crm:E20_Biological_Object), with position and completeness; the PERSON (crm:E21_Person), with sex and age, is in pyarchinit_individui_persone_mapping.",
-  "version": "1.6.17",
+  "version": "1.6.18",
   "table_settings": {
     "format_type": "sqlite",
     "table_name": "individui_table",

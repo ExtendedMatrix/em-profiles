@@ -1,6 +1,6 @@
 # pyArchInit
 
-*Versione 0.7.0, 30 dicembre 2026 · tutte le mappature 1.6.17.*
+*Versione 0.8.0, 2 gennaio 2027 · tutte le mappature 1.6.18.*
 
 Il pacchetto dice come la scheda US di pyArchInit (la tabella `us_table`) diventa
 un grafo di Extended Matrix, e come il grafo torna nella scheda. Dalla versione
@@ -66,9 +66,8 @@ una persona. Si importa prima `us_table`, poi le altre **nello stesso grafo**: u
 reperto trova così la sua US. L'ordine della tabella qui sopra va bene. Una US che
 non c'è viene contata e detta, mai inventata.
 
-Serve una versione di s3Dgraphy successiva alla 1.6.0.dev251, con la grammatica delle
-mappature 1.11: una più vecchia non conosce queste mappature e leggerebbe ogni riga come
-un'unità stratigrafica.
+Serve una versione di s3Dgraphy 1.6.0.dev256 o successiva, con la grammatica delle mappature
+1.13: una più vecchia non conosce i componenti del muro.
 
 Del personale entra nel grafo solo il nome. Codice fiscale, IBAN, recapiti, data di
 nascita, compensi, ferie e malattie restano nel database.
@@ -94,6 +93,11 @@ una regola; una riga della tabella della ceramica può essere un frammento o un 
 Dalla 0.7.0 cinque proposte sono confermate: il diametro dell'orlo, la fauna, le tombe, gli
 individui, le cassette (TMA). Una tomba è parte della sua struttura, e contiene i resti
 dell'individuo che la sua scheda nomina.
+
+Dalla 0.8.0 i laterizi, la pietra e il legante di un muro sono tre **componenti** del muro
+(`serCOMP`, legati con `is_part_of`), ciascuno con le sue caratteristiche. Nascono solo se la
+riga è una USM e ha almeno un valore in quel gruppo di colonne; non contano come unità, e al
+ritorno i loro valori tornano nelle colonne del muro.
 
 La cartella `drafts/` contiene le **bozze** di cinque tabelle, non decise e non offerte
 all'importazione: ceramica, lapidei, fauna, tombe, individui. Ceramica, fauna e individui

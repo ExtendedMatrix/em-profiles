@@ -1,6 +1,6 @@
 # pyArchInit
 
-*Version 0.7.0, 30 December 2026 · all the mappings 1.6.17.*
+*Version 0.8.0, 2 January 2027 · all the mappings 1.6.18.*
 
 The package says how the SU sheet of pyArchInit (the table `us_table`) becomes an
 Extended Matrix graph, and how the graph goes back into the sheet. Since version
@@ -67,9 +67,8 @@ person. Import `us_table` first, then the others **into the same graph**, so tha
 find meets its unit. The order of the table above is a good one. A unit that is not
 there is counted and said, never invented.
 
-It needs a version of s3Dgraphy later than 1.6.0.dev251, with the mapping grammar 1.11:
-an older one does not know these mappings and would read every row as a stratigraphic
-unit.
+It needs s3Dgraphy 1.6.0.dev256 or later, with the mapping grammar 1.13: an older one does
+not know the components of a wall.
 
 Of the staff only the name enters the graph. Tax code, bank details, addresses, date
 of birth, pay, leave and sickness stay in the database.
@@ -95,6 +94,11 @@ sherd or a group.
 Since 0.7.0 five proposals are confirmed: the diameter of the rim, the fauna, the graves, the
 individuals, the bags (TMA). A grave is a part of its structure, and holds the remains of the
 individual its sheet names.
+
+Since 0.8.0 the bricks, the stone and the binder of a wall are three **components** of it
+(`serCOMP`, `is_part_of`), each with its qualia. They are born only when the row is a USM and
+has a value in that group of columns; they do not count as units, and on the way back their
+values return to the columns of the wall.
 
 The folder `drafts/` holds the **drafts** of five tables, not decided and not offered for
 import: pottery, stone elements, fauna, burials, individuals. Pottery, fauna and
