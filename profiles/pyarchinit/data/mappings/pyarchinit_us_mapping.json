@@ -1,7 +1,7 @@
 {
   "name": "pyArchInit US Table",
-  "description": "Mapping for pyArchInit us_table -> Extended Matrix graph. Tier 1: identity via node_uuid passthrough (#14; canonical UUID v7 column added by the pyArchInit node_uuid backfill migration), spatial via LocationNodeGroup (#24), and intrinsic qualia typed -> CIDOC (E54 Dimension / E55 Type / E57 Material) through em_qualia_types.json. Tier 2 (this version): periodo/fase -> EpochNode via has_first_epoch / survive_in_epoch (resolved against periodizzazione_table by epoch_mappings), documentazione/doc_usv -> DocumentNode via has_documentation, schedatore/direttore_us/responsabile_us -> AuthorNode, the author of an act (ActivityNodeGroup: recording / excavation / revision) via has_author, the unit is_in_activity of the act (1.6.7). 1.6.8: a place says its level with the key of em-place-level (place_level: quad_par → quadrato, ambient → ambiente), not the name of the column. 1.6.9 (MICRO-PT68): every column with a certain destination operates both ways (consistenza → texture, affidabilita → certainty_level, formazione → origin_type, the dates of the acts, campioni → SampleNode, rapporti named); every other column of us_table is in excluded_columns with a note that says why and what is needed to decide (mapping schema 1.1: notes, excluded_columns). 1.6.10 (MICRO-PT83): the voices of rapporti may carry their notes (mapping grammar 1.7, voices): «Uguale a» is to validate. 1.7.0 (MICRO-PT94, E.D. 22 Dec 2026): rebuilt on the dictionary of pyArchInit's fields by Enzo Cocca — his description and use on every column (a note), the thesaurus list it is chosen from (source_list, grammar 1.9), the system columns said as such, the columns to decide reviewed (funz_statica → structural_role, rifinitura_usm → finish, to validate), and the label composed with the site's code (name_compose). 1.6.12 (MICRO-PYA1, E.D. 29 Dec 2026): the versions of the mappings follow the s3Dgraphy series, 1.6.x — the file numbered 1.7.0 (22 Dec 2026) is the 1.6.11 and nothing else; this one is newer than it. The mapping lives in the community package «pyarchinit» of em-profiles. descrizione is the unit's description, d_stratigrafica its definition, interpretazione the description of that definition; heights and depths carry their limits; campioni reads codes only; inclusi, componenti organici and inorganici, modo_formazione, criteri_distinzione, osservazioni arrive on new qualia; quad_par is the wall face on masonry; attivita and struttura are groups. 1.6.14 (MICRO-PYA5, E.D. 29 Dec 2026): the older organici and inorganici are read when componenti_organici and componenti_inorganici are empty; every list that is a skos:ConceptScheme of the EM vocabularies says which (source_list.scheme, grammar 1.11), and the value is tied to its concept. 1.6.15 (MICRO-PYA6): the question on the code of a sample is written on campioni; no destination changes.",
-  "version": "1.6.17",
+  "description": "Mapping for pyArchInit us_table -> Extended Matrix graph. Tier 1: identity via node_uuid passthrough (#14; canonical UUID v7 column added by the pyArchInit node_uuid backfill migration), spatial via LocationNodeGroup (#24), and intrinsic qualia typed -> CIDOC (E54 Dimension / E55 Type / E57 Material) through em_qualia_types.json. Tier 2 (this version): periodo/fase -> EpochNode via has_first_epoch / survive_in_epoch (resolved against periodizzazione_table by epoch_mappings), documentazione/doc_usv -> DocumentNode via has_documentation, schedatore/direttore_us/responsabile_us -> AuthorNode, the author of an act (ActivityNodeGroup: recording / excavation / revision) via has_author, the unit is_in_activity of the act (1.6.7). 1.6.8: a place says its level with the key of em-place-level (place_level: quad_par → quadrato, ambient → ambiente), not the name of the column. 1.6.9 (MICRO-PT68): every column with a certain destination operates both ways (consistenza → texture, affidabilita → certainty_level, formazione → origin_type, the dates of the acts, campioni → SampleNode, rapporti named); every other column of us_table is in excluded_columns with a note that says why and what is needed to decide (mapping schema 1.1: notes, excluded_columns). 1.6.10 (MICRO-PT83): the voices of rapporti may carry their notes (mapping grammar 1.7, voices): «Uguale a» is to validate. 1.7.0 (MICRO-PT94, E.D. 22 Dec 2026): rebuilt on the dictionary of pyArchInit's fields by Enzo Cocca — his description and use on every column (a note), the thesaurus list it is chosen from (source_list, grammar 1.9), the system columns said as such, the columns to decide reviewed (funz_statica → structural_role, rifinitura_usm → finish, to validate), and the label composed with the site's code (name_compose). 1.6.12 (MICRO-PYA1, E.D. 29 Dec 2026): the versions of the mappings follow the s3Dgraphy series, 1.6.x — the file numbered 1.7.0 (22 Dec 2026) is the 1.6.11 and nothing else; this one is newer than it. The mapping lives in the community package «pyarchinit» of em-profiles. descrizione is the unit's description, d_stratigrafica its definition, interpretazione the description of that definition; heights and depths carry their limits; campioni reads codes only; inclusi, componenti organici and inorganici, modo_formazione, criteri_distinzione, osservazioni arrive on new qualia; quad_par is the wall face on masonry; attivita and struttura are groups. 1.6.14 (MICRO-PYA5, E.D. 29 Dec 2026): the older organici and inorganici are read when componenti_organici and componenti_inorganici are empty; every list that is a skos:ConceptScheme of the EM vocabularies says which (source_list.scheme, grammar 1.11), and the value is tied to its concept. 1.6.15 (MICRO-PYA6): the question on the code of a sample is written on campioni; no destination changes. 1.6.18 (MICRO-PYA12/13, E.D. 2 Jan 2027, grammar 1.13): the bricks, the stone and the binder of a wall are three components of it (sub_units: serCOMP, is_part_of); lunghezza_usm and altezza_usm are read on a USM; altezza_max is the thickness; spessore_usm is the thickness of the binder; soprintendenza carried out the excavation.",
+  "version": "1.6.18",
   "table_settings": {
     "format_type": "sqlite",
     "table_name": "us_table",
@@ -395,6 +395,56 @@
         }
       ]
     },
+    "lunghezza_usm": {
+      "node_type": "PropertyNode",
+      "property_name": "Length",
+      "display_name": "Length (USM)",
+      "when_unit_type": [
+        "USM"
+      ],
+      "notes": [
+        {
+          "text": "«Lunghezza della muratura conservata. Solo per USM.» Uso: Si scrive un numero con il punto decimale; il plugin controlla che sia un numero. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PT94 (Claude Code, for E.D.)",
+          "date": "2026-12-22",
+          "transient": false
+        },
+        {
+          "text": "1.6.18 (MICRO-PYA12/13, answer on em-profiles PR 2): the length of a wall: read on a USM only. One measure for a unit: lunghezza_max is the same measure for the other units.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2027-01-02",
+          "transient": false
+        }
+      ]
+    },
+    "altezza_usm": {
+      "node_type": "PropertyNode",
+      "property_name": "Height",
+      "display_name": "Height (USM)",
+      "when_unit_type": [
+        "USM"
+      ],
+      "notes": [
+        {
+          "text": "«Altezza della muratura conservata. Solo per USM.» Uso: Si scrive un numero con il punto decimale; il plugin controlla che sia un numero. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PT94 (Claude Code, for E.D.)",
+          "date": "2026-12-22",
+          "transient": false
+        },
+        {
+          "text": "1.6.18 (MICRO-PYA12/13, answer on em-profiles PR 2): the height of a wall: read on a USM only.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2027-01-02",
+          "transient": false
+        }
+      ]
+    },
     "larghezza_media": {
       "node_type": "PropertyNode",
       "property_name": "Width",
@@ -409,34 +459,11 @@
         }
       ]
     },
-    "altezza_max": {
-      "node_type": "PropertyNode",
-      "property_name": "Height",
-      "display_name": "Height (max)",
-      "notes": [
-        {
-          "text": "«Spessore dell'unità (nella scheda si chiama «Spessore»; la colonna conserva il nome storico di altezza massima).» Uso: Si scrive un numero con il punto decimale; il plugin controlla che sia un numero. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
-          "status": "certain",
-          "author": "MICRO-PT94 (Claude Code, for E.D.)",
-          "date": "2026-12-22",
-          "transient": false
-        },
-        {
-          "text": "1.6.12 (MICRO-PYA1): altezza_max is the quale height, also where the sheet's label says «Spessore»; the thickness is the quale thickness. With altezza_min it is ONE value with its limits.",
-          "status": "certain",
-          "author": "Emanuel Demetrescu",
-          "orcid": "0000-0002-5065-7970",
-          "date": "2026-12-29",
-          "transient": false
-        }
-      ],
-      "range_limit": "max"
-    },
     "altezza_min": {
       "node_type": "PropertyNode",
-      "property_name": "Height",
+      "property_name": "Thickness",
       "range_limit": "min",
-      "display_name": "Height (min)",
+      "display_name": "Thickness (min)",
       "notes": [
         {
           "text": "«Altezza (o spessore) minima dell'unità.» Uso: Si scrive un numero con il punto decimale; il plugin controlla che sia un numero. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
@@ -446,14 +473,36 @@
           "transient": false
         },
         {
-          "text": "1.6.12 (MICRO-PYA1): minimum and maximum height are ONE value with its limits (PropertyNode height, range min/max); the minimum alone, the maximum alone or both are admitted.",
+          "text": "1.6.18: proposal. The dictionary says «Altezza (o spessore) minima»: with altezza_max on the thickness it is its lower limit, ONE value with its limits. Left on height, on a USM it has the same quale as altezza_usm, and an emptied table does not get it back.",
+          "status": "to_validate",
+          "author": "Enzo Cocca",
+          "date": "2027-01-02",
+          "transient": true
+        }
+      ]
+    },
+    "altezza_max": {
+      "node_type": "PropertyNode",
+      "property_name": "Thickness",
+      "display_name": "Thickness (max)",
+      "notes": [
+        {
+          "text": "«Spessore dell'unità (nella scheda si chiama «Spessore»; la colonna conserva il nome storico di altezza massima).» Uso: Si scrive un numero con il punto decimale; il plugin controlla che sia un numero. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PT94 (Claude Code, for E.D.)",
+          "date": "2026-12-22",
+          "transient": false
+        },
+        {
+          "text": "1.6.18 (MICRO-PYA12/13, answer on em-profiles PR 2): the column is the thickness of the unit, as the sheet's label says («Spessore»): the quale thickness, no longer height.",
           "status": "certain",
           "author": "Emanuel Demetrescu",
           "orcid": "0000-0002-5065-7970",
-          "date": "2026-12-29",
+          "date": "2027-01-02",
           "transient": false
         }
-      ]
+      ],
+      "range_limit": "max"
     },
     "profondita_max": {
       "node_type": "PropertyNode",
@@ -493,28 +542,6 @@
         },
         {
           "text": "1.6.12 (MICRO-PYA1): minimum and maximum depth are ONE value with its limits (PropertyNode depth, range min/max); the minimum alone, the maximum alone or both are admitted.",
-          "status": "certain",
-          "author": "Emanuel Demetrescu",
-          "orcid": "0000-0002-5065-7970",
-          "date": "2026-12-29",
-          "transient": false
-        }
-      ]
-    },
-    "spessore_usm": {
-      "node_type": "PropertyNode",
-      "property_name": "Thickness",
-      "display_name": "Thickness (USM)",
-      "notes": [
-        {
-          "text": "«Spessore dello strato di legante fra gli elementi della muratura. Solo per USM.» Uso: Si scrive un numero con il punto decimale; il plugin controlla che sia un numero. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
-          "status": "certain",
-          "author": "MICRO-PT94 (Claude Code, for E.D.)",
-          "date": "2026-12-22",
-          "transient": false
-        },
-        {
-          "text": "1.6.12 (MICRO-PYA1): the thickness is the quale thickness, which exists.",
           "status": "certain",
           "author": "Emanuel Demetrescu",
           "orcid": "0000-0002-5065-7970",
@@ -1242,8 +1269,474 @@
           "transient": false
         }
       ]
+    },
+    "soprintendenza": {
+      "cidoc": "crm:E74_Group",
+      "link_cidoc": "crm:P14_carried_out_by",
+      "link_from_act": "excavation",
+      "notes": [
+        {
+          "text": "«Soprintendenza competente per la tutela del sito (dato ICCD).» Uso: Si sceglie dalla tendina o si scrive. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+          "status": "certain",
+          "author": "MICRO-PT94 (Claude Code, for E.D.)",
+          "date": "2026-12-22",
+          "transient": false
+        },
+        {
+          "text": "1.6.18 (MICRO-PYA12/13, answer on em-profiles PR 2): the office is a group that carried out the excavation: P14 leaves from the act, not from the unit. Usually one office for a campaign.",
+          "status": "certain",
+          "author": "Emanuel Demetrescu",
+          "orcid": "0000-0002-5065-7970",
+          "date": "2027-01-02",
+          "transient": false
+        }
+      ],
+      "source_list": {
+        "code": "2.2",
+        "name": "Soprintendenza",
+        "open": true
+      }
     }
   },
+  "sub_units": [
+    {
+      "name": "laterizi",
+      "display_name": "Laterizi",
+      "node_type": "serCOMP",
+      "edge_type": "is_part_of",
+      "definition": "Laterizi",
+      "when_unit_type": [
+        "USM"
+      ],
+      "column_mappings": {
+        "materiali_lat": {
+          "property_name": "material_type",
+          "notes": [
+            {
+              "text": "«Tipo di laterizi usati nella muratura (mattoni, tegole, coppi…). Solo per USM.» Uso: Si sceglie dalla tendina o si scrive. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+              "status": "certain",
+              "author": "MICRO-PT94 (Claude Code, for E.D.)",
+              "date": "2026-12-22",
+              "transient": false
+            },
+            {
+              "text": "1.6.18 (MICRO-PYA12/13, answer on em-profiles PR 2): a quale of the component «Laterizi» of the wall (serCOMP, is_part_of), not of the wall.",
+              "status": "certain",
+              "author": "Emanuel Demetrescu",
+              "orcid": "0000-0002-5065-7970",
+              "date": "2027-01-02",
+              "transient": false
+            }
+          ],
+          "source_list": {
+            "code": "2.24",
+            "name": "Materiali laterizi",
+            "open": true
+          }
+        },
+        "lavorazione_lat": {
+          "property_name": "construction_technique",
+          "notes": [
+            {
+              "text": "«Lavorazione/cottura dei laterizi (crudi, cotti, semifusi…). Solo per USM.» Uso: Si sceglie dalla tendina o si scrive. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+              "status": "certain",
+              "author": "MICRO-PT94 (Claude Code, for E.D.)",
+              "date": "2026-12-22",
+              "transient": false
+            },
+            {
+              "text": "1.6.18 (MICRO-PYA12/13, answer on em-profiles PR 2): a quale of the component «Laterizi» of the wall (serCOMP, is_part_of), not of the wall.",
+              "status": "certain",
+              "author": "Emanuel Demetrescu",
+              "orcid": "0000-0002-5065-7970",
+              "date": "2027-01-02",
+              "transient": false
+            }
+          ],
+          "source_list": {
+            "code": "2.25",
+            "name": "Lavorazione laterizi",
+            "open": true
+          }
+        },
+        "consistenza_lat": {
+          "property_name": "texture",
+          "notes": [
+            {
+              "text": "«Consistenza (durezza) dei laterizi. Solo per USM.» Uso: Si sceglie dalla tendina o si scrive. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+              "status": "certain",
+              "author": "MICRO-PT94 (Claude Code, for E.D.)",
+              "date": "2026-12-22",
+              "transient": false
+            },
+            {
+              "text": "1.6.18 (MICRO-PYA12/13, answer on em-profiles PR 2): a quale of the component «Laterizi» of the wall (serCOMP, is_part_of), not of the wall.",
+              "status": "certain",
+              "author": "Emanuel Demetrescu",
+              "orcid": "0000-0002-5065-7970",
+              "date": "2027-01-02",
+              "transient": false
+            }
+          ],
+          "source_list": {
+            "code": "2.26",
+            "name": "Consistenza laterizi",
+            "open": true
+          }
+        },
+        "forma_lat": {
+          "property_name": "feature_shape",
+          "notes": [
+            {
+              "text": "«Forma dei laterizi (rettangolari, quadrati, spezzoni…). Solo per USM.» Uso: Si sceglie dalla tendina o si scrive. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+              "status": "certain",
+              "author": "MICRO-PT94 (Claude Code, for E.D.)",
+              "date": "2026-12-22",
+              "transient": false
+            },
+            {
+              "text": "1.6.18 (MICRO-PYA12/13, answer on em-profiles PR 2): a quale of the component «Laterizi» of the wall (serCOMP, is_part_of), not of the wall.",
+              "status": "certain",
+              "author": "Emanuel Demetrescu",
+              "orcid": "0000-0002-5065-7970",
+              "date": "2027-01-02",
+              "transient": false
+            }
+          ],
+          "source_list": {
+            "code": "2.27",
+            "name": "Forma laterizi",
+            "open": true
+          }
+        },
+        "colore_lat": {
+          "property_name": "color",
+          "notes": [
+            {
+              "text": "«Colore dei laterizi. Solo per USM.» Uso: Si sceglie dalla tendina o si scrive. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+              "status": "certain",
+              "author": "MICRO-PT94 (Claude Code, for E.D.)",
+              "date": "2026-12-22",
+              "transient": false
+            },
+            {
+              "text": "1.6.18 (MICRO-PYA12/13, answer on em-profiles PR 2): a quale of the component «Laterizi» of the wall (serCOMP, is_part_of), not of the wall.",
+              "status": "certain",
+              "author": "Emanuel Demetrescu",
+              "orcid": "0000-0002-5065-7970",
+              "date": "2027-01-02",
+              "transient": false
+            }
+          ],
+          "source_list": {
+            "code": "2.28",
+            "name": "Colore laterizi",
+            "open": true
+          }
+        }
+      }
+    },
+    {
+      "name": "pietra",
+      "display_name": "Pietra",
+      "node_type": "serCOMP",
+      "edge_type": "is_part_of",
+      "definition": "Pietra",
+      "when_unit_type": [
+        "USM"
+      ],
+      "column_mappings": {
+        "materiale_p": {
+          "property_name": "material_type",
+          "notes": [
+            {
+              "text": "«Tipo di pietra usata nella muratura (tufo, calcare, arenaria…). Solo per USM.» Uso: Si sceglie dalla tendina o si scrive. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+              "status": "certain",
+              "author": "MICRO-PT94 (Claude Code, for E.D.)",
+              "date": "2026-12-22",
+              "transient": false
+            },
+            {
+              "text": "1.6.18 (MICRO-PYA12/13, answer on em-profiles PR 2): a quale of the component «Pietra» of the wall (serCOMP, is_part_of), not of the wall.",
+              "status": "certain",
+              "author": "Emanuel Demetrescu",
+              "orcid": "0000-0002-5065-7970",
+              "date": "2027-01-02",
+              "transient": false
+            }
+          ],
+          "source_list": {
+            "code": "2.30",
+            "name": "Materiali litici",
+            "open": true
+          }
+        },
+        "forma_p": {
+          "property_name": "feature_shape",
+          "notes": [
+            {
+              "text": "«Forma degli elementi in pietra (regolari, irregolari…). Solo per USM.» Uso: Si sceglie dalla tendina o si scrive. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+              "status": "certain",
+              "author": "MICRO-PT94 (Claude Code, for E.D.)",
+              "date": "2026-12-22",
+              "transient": false
+            },
+            {
+              "text": "1.6.18 (MICRO-PYA12/13, answer on em-profiles PR 2): a quale of the component «Pietra» of the wall (serCOMP, is_part_of), not of the wall.",
+              "status": "certain",
+              "author": "Emanuel Demetrescu",
+              "orcid": "0000-0002-5065-7970",
+              "date": "2027-01-02",
+              "transient": false
+            }
+          ],
+          "source_list": {
+            "code": "2.32",
+            "name": "Forma materiali litici",
+            "open": true
+          }
+        },
+        "colore_p": {
+          "property_name": "color",
+          "notes": [
+            {
+              "text": "«Colore della pietra. Solo per USM.» Uso: Si sceglie dalla tendina o si scrive. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+              "status": "certain",
+              "author": "MICRO-PT94 (Claude Code, for E.D.)",
+              "date": "2026-12-22",
+              "transient": false
+            },
+            {
+              "text": "1.6.18 (MICRO-PYA12/13, answer on em-profiles PR 2): a quale of the component «Pietra» of the wall (serCOMP, is_part_of), not of the wall.",
+              "status": "certain",
+              "author": "Emanuel Demetrescu",
+              "orcid": "0000-0002-5065-7970",
+              "date": "2027-01-02",
+              "transient": false
+            }
+          ],
+          "source_list": {
+            "code": "2.33",
+            "name": "Colore materiali litici",
+            "open": true
+          }
+        },
+        "posa_opera_p": {
+          "property_name": "arrangement",
+          "notes": [
+            {
+              "text": "«Modo in cui sono messi in opera gli elementi in pietra (corsi regolari, irregolari, alternati…). Solo per USM.» Uso: Si sceglie dalla tendina o si scrive. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+              "status": "certain",
+              "author": "MICRO-PT94 (Claude Code, for E.D.)",
+              "date": "2026-12-22",
+              "transient": false
+            },
+            {
+              "text": "1.6.18 (MICRO-PYA12/13, answer on em-profiles PR 2): a quale of the component «Pietra» of the wall (serCOMP, is_part_of), not of the wall.",
+              "status": "certain",
+              "author": "Emanuel Demetrescu",
+              "orcid": "0000-0002-5065-7970",
+              "date": "2027-01-02",
+              "transient": false
+            }
+          ],
+          "source_list": {
+            "code": "2.35",
+            "name": "Posa opera materiali litici",
+            "open": true
+          }
+        },
+        "consistenza_p": {
+          "property_name": "texture",
+          "notes": [
+            {
+              "text": "«Consistenza (durezza) della pietra. Solo per USM.» Uso: Si sceglie dalla tendina o si scrive. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+              "status": "certain",
+              "author": "MICRO-PT94 (Claude Code, for E.D.)",
+              "date": "2026-12-22",
+              "transient": false
+            },
+            {
+              "text": "1.6.18 (MICRO-PYA12/13, answer on em-profiles PR 2): a quale of the component «Pietra» of the wall (serCOMP, is_part_of), not of the wall.",
+              "status": "certain",
+              "author": "Emanuel Demetrescu",
+              "orcid": "0000-0002-5065-7970",
+              "date": "2027-01-02",
+              "transient": false
+            }
+          ],
+          "source_list": {
+            "code": "2.31",
+            "name": "Consistenza materiali litici",
+            "open": true
+          }
+        }
+      }
+    },
+    {
+      "name": "legante",
+      "display_name": "Legante",
+      "node_type": "serCOMP",
+      "edge_type": "is_part_of",
+      "definition": "Legante",
+      "when_unit_type": [
+        "USM"
+      ],
+      "column_mappings": {
+        "tipo_legante_usm": {
+          "property_name": "material_type",
+          "notes": [
+            {
+              "text": "«Tipo di legante (malta di calce, argilla, legante assente…). Solo per USM.» Uso: Si sceglie dalla tendina o si scrive. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+              "status": "certain",
+              "author": "MICRO-PT94 (Claude Code, for E.D.)",
+              "date": "2026-12-22",
+              "transient": false
+            },
+            {
+              "text": "1.6.18 (MICRO-PYA12/13, answer on em-profiles PR 2): a quale of the component «Legante» of the wall (serCOMP, is_part_of), not of the wall.",
+              "status": "certain",
+              "author": "Emanuel Demetrescu",
+              "orcid": "0000-0002-5065-7970",
+              "date": "2027-01-02",
+              "transient": false
+            }
+          ],
+          "source_list": {
+            "code": "2.40",
+            "name": "Tipologia legante",
+            "open": true
+          }
+        },
+        "cons_legante": {
+          "property_name": "texture",
+          "notes": [
+            {
+              "text": "«Consistenza del legante (malta) della muratura. Solo per USM.» Uso: Si sceglie dalla tendina o si scrive. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+              "status": "certain",
+              "author": "MICRO-PT94 (Claude Code, for E.D.)",
+              "date": "2026-12-22",
+              "transient": false
+            },
+            {
+              "text": "1.6.18 (MICRO-PYA12/13, answer on em-profiles PR 2): a quale of the component «Legante» of the wall (serCOMP, is_part_of), not of the wall.",
+              "status": "certain",
+              "author": "Emanuel Demetrescu",
+              "orcid": "0000-0002-5065-7970",
+              "date": "2027-01-02",
+              "transient": false
+            }
+          ],
+          "source_list": {
+            "code": "2.6",
+            "name": "Consistenza legante usm",
+            "open": true,
+            "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.6/"
+          }
+        },
+        "col_legante": {
+          "property_name": "color",
+          "cell_format": "list",
+          "notes": [
+            {
+              "text": "«Colore o colori del legante. Solo per USM.» Uso: Si aggiunge una riga e si sceglie il colore dalla tendina della cella. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+              "status": "certain",
+              "author": "MICRO-PT94 (Claude Code, for E.D.)",
+              "date": "2026-12-22",
+              "transient": false
+            },
+            {
+              "text": "1.6.18 (MICRO-PYA12/13, answer on em-profiles PR 2): a quale of the component «Legante» of the wall (serCOMP, is_part_of), not of the wall.",
+              "status": "certain",
+              "author": "Emanuel Demetrescu",
+              "orcid": "0000-0002-5065-7970",
+              "date": "2027-01-02",
+              "transient": false
+            }
+          ],
+          "source_list": {
+            "code": "201.201",
+            "name": "Colore legante",
+            "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/us/201.201/"
+          }
+        },
+        "aggreg_legante": {
+          "property_name": "granulometry",
+          "cell_format": "list",
+          "notes": [
+            {
+              "text": "«Aggregati presenti nel legante (sabbia, ghiaia, cocciopesto…). Solo per USM.» Uso: Si aggiunge una riga e si scrive la voce (la cella non ha tendina). (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+              "status": "certain",
+              "author": "MICRO-PT94 (Claude Code, for E.D.)",
+              "date": "2026-12-22",
+              "transient": false
+            },
+            {
+              "text": "1.6.18 (MICRO-PYA12/13, answer on em-profiles PR 2): a quale of the component «Legante» of the wall (serCOMP, is_part_of), not of the wall.",
+              "status": "certain",
+              "author": "Emanuel Demetrescu",
+              "orcid": "0000-0002-5065-7970",
+              "date": "2027-01-02",
+              "transient": false
+            }
+          ]
+        },
+        "inerti_usm": {
+          "property_name": "inclusions",
+          "notes": [
+            {
+              "text": "«Inerti presenti nel legante (sabbia, ghiaino…). Solo per USM.» Uso: Si sceglie dalla tendina o si scrive. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+              "status": "certain",
+              "author": "MICRO-PT94 (Claude Code, for E.D.)",
+              "date": "2026-12-22",
+              "transient": false
+            },
+            {
+              "text": "1.6.18 (MICRO-PYA12/13, answer on em-profiles PR 2): a quale of the component «Legante» of the wall (serCOMP, is_part_of), not of the wall.",
+              "status": "certain",
+              "author": "Emanuel Demetrescu",
+              "orcid": "0000-0002-5065-7970",
+              "date": "2027-01-02",
+              "transient": false
+            }
+          ],
+          "source_list": {
+            "code": "2.39",
+            "name": "Inerti",
+            "open": true
+          }
+        },
+        "spessore_usm": {
+          "property_name": "thickness",
+          "notes": [
+            {
+              "text": "«Spessore dello strato di legante fra gli elementi della muratura. Solo per USM.» Uso: Si scrive un numero con il punto decimale; il plugin controlla che sia un numero. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
+              "status": "certain",
+              "author": "MICRO-PT94 (Claude Code, for E.D.)",
+              "date": "2026-12-22",
+              "transient": false
+            },
+            {
+              "text": "1.6.12 (MICRO-PYA1): the thickness is the quale thickness, which exists.",
+              "status": "certain",
+              "author": "Emanuel Demetrescu",
+              "orcid": "0000-0002-5065-7970",
+              "date": "2026-12-29",
+              "transient": false
+            },
+            {
+              "text": "1.6.18 (MICRO-PYA12/13, answer on em-profiles PR 2): a quale of the component «Legante» of the wall (serCOMP, is_part_of), not of the wall. It is the thickness of the binder.",
+              "status": "certain",
+              "author": "Emanuel Demetrescu",
+              "orcid": "0000-0002-5065-7970",
+              "date": "2027-01-02",
+              "transient": false
+            }
+          ]
+        }
+      }
+    }
+  ],
   "relations": [],
   "footprint_layers": {
     "_comment": "v1.6.5 (NIGHT impronte di saggi e tagli, 12 Nov 2026, decided by E.D. 2026-11-11): the GIS layers of the same database whose polygons become FOOTPRINTS (qualia footprint 1.6.11) — read by importer/pyarchinit_footprints.py after the rows, never failing the import. Table and column names MEASURED on pyArchInit's demo database (geometry_columns, SRID 3004, SpatiaLite BLOB). The site → the site place (level sito); sondaggi → the saggio; ripartizioni_spaziali → the area / settore / saggio its tip_rip names (other tip_rip, e.g. Quadrato, have no place column in us_table and are counted as unmatched); pyunitastratigrafiche → ONLY the negative units (USN): a positive unit's polygons are counted, its geometry is the proxy. Each layer is registered as a gis_layer resource hatted by a DocumentNode, the source the extractors cite. enabled:false (or footprints=False to the importer) skips it.",
@@ -1365,11 +1858,11 @@
     "1.7.0 (MICRO-PT94)": "Enzo's descriptions in the notes; source_list on the 49 thesaurus columns; funz_statica → structural_role, rifinitura_usm → finish (to validate); name_compose with site_code; rapporti untouched (is_after has its MICRO)."
   },
   "_validated_against": {
-    "s3dgraphy": "1.6.0.dev251",
-    "schema_version": "1.11",
-    "node_datamodel": "1.6.109",
-    "connections_datamodel": "1.6.95",
-    "on": "2026-12-29"
+    "s3dgraphy": "1.6.0.dev260",
+    "schema_version": "1.13",
+    "node_datamodel": "1.6.120",
+    "connections_datamodel": "1.6.105",
+    "on": "2027-01-02"
   },
   "excluded_columns": {
     "id_us": {
@@ -1676,74 +2169,6 @@
         "open": true
       }
     },
-    "cons_legante": {
-      "hypothesis": "PropertyNode (del componente legante) · quale texture · crm:P2_has_type → crm:E55_Type",
-      "notes": [
-        {
-          "text": "«Consistenza del legante (malta) della muratura. Solo per USM.» Uso: Si sceglie dalla tendina o si scrive. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
-          "status": "certain",
-          "author": "MICRO-PT94 (Claude Code, for E.D.)",
-          "date": "2026-12-22",
-          "transient": false
-        },
-        {
-          "text": "A quale of a COMPONENT of the masonry (the binder, the brick, the stone), not of the unit: written on the unit it would be confused with the unit's own quale. Needs a way to say the component (E.D.).",
-          "status": "uncertain",
-          "author": "MICRO-PT68 (Claude Code, for E.D.)",
-          "date": "2026-12-18",
-          "transient": true
-        }
-      ],
-      "source_list": {
-        "code": "2.6",
-        "name": "Consistenza legante usm",
-        "open": true,
-        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.6/"
-      }
-    },
-    "col_legante": {
-      "hypothesis": "PropertyNode (del componente legante) · quale color · crm:P2_has_type → crm:E55_Type",
-      "notes": [
-        {
-          "text": "«Colore o colori del legante. Solo per USM.» Uso: Si aggiunge una riga e si sceglie il colore dalla tendina della cella. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
-          "status": "certain",
-          "author": "MICRO-PT94 (Claude Code, for E.D.)",
-          "date": "2026-12-22",
-          "transient": false
-        },
-        {
-          "text": "A quale of a COMPONENT of the masonry (the binder, the brick, the stone), not of the unit: written on the unit it would be confused with the unit's own quale. Needs a way to say the component (E.D.).",
-          "status": "uncertain",
-          "author": "MICRO-PT68 (Claude Code, for E.D.)",
-          "date": "2026-12-18",
-          "transient": true
-        }
-      ],
-      "source_list": {
-        "code": "201.201",
-        "name": "Colore legante",
-        "scheme": "https://w3id.org/extendedmatrix/vocab/pyarchinit/us/201.201/"
-      }
-    },
-    "aggreg_legante": {
-      "hypothesis": "PropertyNode (del componente legante) · quale granulometry · crm:P45_consists_of → crm:E57_Material",
-      "notes": [
-        {
-          "text": "«Aggregati presenti nel legante (sabbia, ghiaia, cocciopesto…). Solo per USM.» Uso: Si aggiunge una riga e si scrive la voce (la cella non ha tendina). (dizionario dei campi pyArchInit, E. Cocca, 2026)",
-          "status": "certain",
-          "author": "MICRO-PT94 (Claude Code, for E.D.)",
-          "date": "2026-12-22",
-          "transient": false
-        },
-        {
-          "text": "A quale of a COMPONENT of the masonry (the binder, the brick, the stone), not of the unit: written on the unit it would be confused with the unit's own quale. Needs a way to say the component (E.D.).",
-          "status": "uncertain",
-          "author": "MICRO-PT68 (Claude Code, for E.D.)",
-          "date": "2026-12-18",
-          "transient": true
-        }
-      ]
-    },
     "con_text_mat": {
       "hypothesis": "PropertyNode (del componente materiale) · quale texture · crm:P2_has_type → crm:E55_Type",
       "notes": [
@@ -1887,30 +2312,6 @@
           "transient": true
         }
       ]
-    },
-    "soprintendenza": {
-      "hypothesis": "(manca: attore istituzionale) · crm:E74_Group; crm:P14_carried_out_by",
-      "notes": [
-        {
-          "text": "«Soprintendenza competente per la tutela del sito (dato ICCD).» Uso: Si sceglie dalla tendina o si scrive. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
-          "status": "certain",
-          "author": "MICRO-PT94 (Claude Code, for E.D.)",
-          "date": "2026-12-22",
-          "transient": false
-        },
-        {
-          "text": "An institution (the MiC office): EM has no type for an institutional actor (AuthorNode is a person). Since PT65 an E74 Group with no EM type is a CidocEntityNode crm:E74_Group, linked by P14 / P49: that is the hypothesis, to be confirmed by E.D. (ICCD 2021 keeps ufficio_mic blocked for the same reason).",
-          "status": "missing",
-          "author": "MICRO-PT68 (Claude Code, for E.D.)",
-          "date": "2026-12-18",
-          "transient": true
-        }
-      ],
-      "source_list": {
-        "code": "2.2",
-        "name": "Soprintendenza",
-        "open": true
-      }
     },
     "ref_tm": {
       "hypothesis": "SpecialFindUnit --is_part_of--> (in entrata) · crm:P46i_forms_part_of",
@@ -2089,74 +2490,6 @@
           "author": "MICRO-PT68 (Claude Code, for E.D.)",
           "date": "2026-12-18",
           "transient": true
-        }
-      ]
-    },
-    "lunghezza_usm": {
-      "hypothesis": "PropertyNode · quale length · crm:P43_has_dimension → crm:E54_Dimension",
-      "notes": [
-        {
-          "text": "«Lunghezza della muratura conservata. Solo per USM.» Uso: Si scrive un numero con il punto decimale; il plugin controlla che sia un numero. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
-          "status": "certain",
-          "author": "MICRO-PT94 (Claude Code, for E.D.)",
-          "date": "2026-12-22",
-          "transient": false
-        },
-        {
-          "text": "1.7.0 (MICRO-PT94): Enzo: «Lunghezza della muratura conservata» against lunghezza_max «Lunghezza dell'unità»: two measures of two kinds of row; the id collision of 18 Dec stands.",
-          "status": "uncertain",
-          "author": "MICRO-PT94 (Claude Code, for E.D.)",
-          "date": "2026-12-22",
-          "transient": true
-        },
-        {
-          "text": "Issue #26: Length, «idem» lunghezza_max. But both are filled on the masonry rows of the demo: on the same unit the two would collide on the id <unit>_Length. Which one wins for a USM, or a distinct quale?",
-          "status": "uncertain",
-          "author": "MICRO-PT68 (Claude Code, for E.D.)",
-          "date": "2026-12-18",
-          "transient": true
-        },
-        {
-          "text": "1.6.12 (MICRO-PYA1): non mappato, non bloccante.",
-          "status": "certain",
-          "author": "Emanuel Demetrescu",
-          "orcid": "0000-0002-5065-7970",
-          "date": "2026-12-29",
-          "transient": false
-        }
-      ]
-    },
-    "altezza_usm": {
-      "hypothesis": "PropertyNode · quale height · crm:P43_has_dimension → crm:E54_Dimension",
-      "notes": [
-        {
-          "text": "«Altezza della muratura conservata. Solo per USM.» Uso: Si scrive un numero con il punto decimale; il plugin controlla che sia un numero. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
-          "status": "certain",
-          "author": "MICRO-PT94 (Claude Code, for E.D.)",
-          "date": "2026-12-22",
-          "transient": false
-        },
-        {
-          "text": "1.7.0 (MICRO-PT94): Enzo: «Altezza della muratura conservata». Note: altezza_max is NOT a height (see its note): Height would be free for this column if altezza_max moves to thickness — E.D. to decide both.",
-          "status": "uncertain",
-          "author": "MICRO-PT94 (Claude Code, for E.D.)",
-          "date": "2026-12-22",
-          "transient": true
-        },
-        {
-          "text": "Issue #26: Height, «idem» altezza_max: the same collision as lunghezza_usm on masonry rows.",
-          "status": "uncertain",
-          "author": "MICRO-PT68 (Claude Code, for E.D.)",
-          "date": "2026-12-18",
-          "transient": true
-        },
-        {
-          "text": "1.6.12 (MICRO-PYA1): non mappato, non bloccante.",
-          "status": "certain",
-          "author": "Emanuel Demetrescu",
-          "orcid": "0000-0002-5065-7970",
-          "date": "2026-12-29",
-          "transient": false
         }
       ]
     },
@@ -2433,166 +2766,6 @@
         "open": true
       }
     },
-    "materiali_lat": {
-      "hypothesis": "PropertyNode (del componente laterizio) · quale material_type · crm:P45_consists_of → crm:E57_Material",
-      "notes": [
-        {
-          "text": "«Tipo di laterizi usati nella muratura (mattoni, tegole, coppi…). Solo per USM.» Uso: Si sceglie dalla tendina o si scrive. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
-          "status": "certain",
-          "author": "MICRO-PT94 (Claude Code, for E.D.)",
-          "date": "2026-12-22",
-          "transient": false
-        },
-        {
-          "text": "A quale of a COMPONENT of the masonry (the binder, the brick, the stone), not of the unit: written on the unit it would be confused with the unit's own quale. Needs a way to say the component (E.D.).",
-          "status": "uncertain",
-          "author": "MICRO-PT68 (Claude Code, for E.D.)",
-          "date": "2026-12-18",
-          "transient": true
-        },
-        {
-          "text": "1.6.12 (MICRO-PYA1): non mappato, non bloccante.",
-          "status": "certain",
-          "author": "Emanuel Demetrescu",
-          "orcid": "0000-0002-5065-7970",
-          "date": "2026-12-29",
-          "transient": false
-        }
-      ],
-      "source_list": {
-        "code": "2.24",
-        "name": "Materiali laterizi",
-        "open": true
-      }
-    },
-    "lavorazione_lat": {
-      "hypothesis": "PropertyNode (del componente laterizio) · quale construction_technique · crm:P32_used_general_technique → crm:E55_Type",
-      "notes": [
-        {
-          "text": "«Lavorazione/cottura dei laterizi (crudi, cotti, semifusi…). Solo per USM.» Uso: Si sceglie dalla tendina o si scrive. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
-          "status": "certain",
-          "author": "MICRO-PT94 (Claude Code, for E.D.)",
-          "date": "2026-12-22",
-          "transient": false
-        },
-        {
-          "text": "A quale of a COMPONENT of the masonry (the binder, the brick, the stone), not of the unit: written on the unit it would be confused with the unit's own quale. Needs a way to say the component (E.D.).",
-          "status": "uncertain",
-          "author": "MICRO-PT68 (Claude Code, for E.D.)",
-          "date": "2026-12-18",
-          "transient": true
-        },
-        {
-          "text": "1.6.12 (MICRO-PYA1): non mappato, non bloccante.",
-          "status": "certain",
-          "author": "Emanuel Demetrescu",
-          "orcid": "0000-0002-5065-7970",
-          "date": "2026-12-29",
-          "transient": false
-        }
-      ],
-      "source_list": {
-        "code": "2.25",
-        "name": "Lavorazione laterizi",
-        "open": true
-      }
-    },
-    "consistenza_lat": {
-      "hypothesis": "PropertyNode (del componente laterizio) · quale texture · crm:P2_has_type → crm:E55_Type",
-      "notes": [
-        {
-          "text": "«Consistenza (durezza) dei laterizi. Solo per USM.» Uso: Si sceglie dalla tendina o si scrive. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
-          "status": "certain",
-          "author": "MICRO-PT94 (Claude Code, for E.D.)",
-          "date": "2026-12-22",
-          "transient": false
-        },
-        {
-          "text": "A quale of a COMPONENT of the masonry (the binder, the brick, the stone), not of the unit: written on the unit it would be confused with the unit's own quale. Needs a way to say the component (E.D.).",
-          "status": "uncertain",
-          "author": "MICRO-PT68 (Claude Code, for E.D.)",
-          "date": "2026-12-18",
-          "transient": true
-        },
-        {
-          "text": "1.6.12 (MICRO-PYA1): non mappato, non bloccante.",
-          "status": "certain",
-          "author": "Emanuel Demetrescu",
-          "orcid": "0000-0002-5065-7970",
-          "date": "2026-12-29",
-          "transient": false
-        }
-      ],
-      "source_list": {
-        "code": "2.26",
-        "name": "Consistenza laterizi",
-        "open": true
-      }
-    },
-    "forma_lat": {
-      "hypothesis": "PropertyNode (del componente laterizio) · quale feature_shape · crm:P2_has_type → crm:E55_Type",
-      "notes": [
-        {
-          "text": "«Forma dei laterizi (rettangolari, quadrati, spezzoni…). Solo per USM.» Uso: Si sceglie dalla tendina o si scrive. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
-          "status": "certain",
-          "author": "MICRO-PT94 (Claude Code, for E.D.)",
-          "date": "2026-12-22",
-          "transient": false
-        },
-        {
-          "text": "A quale of a COMPONENT of the masonry (the binder, the brick, the stone), not of the unit: written on the unit it would be confused with the unit's own quale. Needs a way to say the component (E.D.).",
-          "status": "uncertain",
-          "author": "MICRO-PT68 (Claude Code, for E.D.)",
-          "date": "2026-12-18",
-          "transient": true
-        },
-        {
-          "text": "1.6.12 (MICRO-PYA1): non mappato, non bloccante.",
-          "status": "certain",
-          "author": "Emanuel Demetrescu",
-          "orcid": "0000-0002-5065-7970",
-          "date": "2026-12-29",
-          "transient": false
-        }
-      ],
-      "source_list": {
-        "code": "2.27",
-        "name": "Forma laterizi",
-        "open": true
-      }
-    },
-    "colore_lat": {
-      "hypothesis": "PropertyNode (del componente laterizio) · quale color · crm:P2_has_type → crm:E55_Type",
-      "notes": [
-        {
-          "text": "«Colore dei laterizi. Solo per USM.» Uso: Si sceglie dalla tendina o si scrive. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
-          "status": "certain",
-          "author": "MICRO-PT94 (Claude Code, for E.D.)",
-          "date": "2026-12-22",
-          "transient": false
-        },
-        {
-          "text": "A quale of a COMPONENT of the masonry (the binder, the brick, the stone), not of the unit: written on the unit it would be confused with the unit's own quale. Needs a way to say the component (E.D.).",
-          "status": "uncertain",
-          "author": "MICRO-PT68 (Claude Code, for E.D.)",
-          "date": "2026-12-18",
-          "transient": true
-        },
-        {
-          "text": "1.6.12 (MICRO-PYA1): non mappato, non bloccante.",
-          "status": "certain",
-          "author": "Emanuel Demetrescu",
-          "orcid": "0000-0002-5065-7970",
-          "date": "2026-12-29",
-          "transient": false
-        }
-      ],
-      "source_list": {
-        "code": "2.28",
-        "name": "Colore laterizi",
-        "open": true
-      }
-    },
     "impasto_lat": {
       "hypothesis": "PropertyNode (del componente laterizio) · quale (manca) · crm:P45_consists_of → crm:E57_Material",
       "notes": [
@@ -2625,70 +2798,6 @@
         "open": true
       }
     },
-    "forma_p": {
-      "hypothesis": "PropertyNode (del componente pietra) · quale feature_shape · crm:P2_has_type → crm:E55_Type",
-      "notes": [
-        {
-          "text": "«Forma degli elementi in pietra (regolari, irregolari…). Solo per USM.» Uso: Si sceglie dalla tendina o si scrive. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
-          "status": "certain",
-          "author": "MICRO-PT94 (Claude Code, for E.D.)",
-          "date": "2026-12-22",
-          "transient": false
-        },
-        {
-          "text": "A quale of a COMPONENT of the masonry (the binder, the brick, the stone), not of the unit: written on the unit it would be confused with the unit's own quale. Needs a way to say the component (E.D.).",
-          "status": "uncertain",
-          "author": "MICRO-PT68 (Claude Code, for E.D.)",
-          "date": "2026-12-18",
-          "transient": true
-        },
-        {
-          "text": "1.6.12 (MICRO-PYA1): non mappato, non bloccante.",
-          "status": "certain",
-          "author": "Emanuel Demetrescu",
-          "orcid": "0000-0002-5065-7970",
-          "date": "2026-12-29",
-          "transient": false
-        }
-      ],
-      "source_list": {
-        "code": "2.32",
-        "name": "Forma materiali litici",
-        "open": true
-      }
-    },
-    "colore_p": {
-      "hypothesis": "PropertyNode (del componente pietra) · quale color · crm:P2_has_type → crm:E55_Type",
-      "notes": [
-        {
-          "text": "«Colore della pietra. Solo per USM.» Uso: Si sceglie dalla tendina o si scrive. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
-          "status": "certain",
-          "author": "MICRO-PT94 (Claude Code, for E.D.)",
-          "date": "2026-12-22",
-          "transient": false
-        },
-        {
-          "text": "A quale of a COMPONENT of the masonry (the binder, the brick, the stone), not of the unit: written on the unit it would be confused with the unit's own quale. Needs a way to say the component (E.D.).",
-          "status": "uncertain",
-          "author": "MICRO-PT68 (Claude Code, for E.D.)",
-          "date": "2026-12-18",
-          "transient": true
-        },
-        {
-          "text": "1.6.12 (MICRO-PYA1): non mappato, non bloccante.",
-          "status": "certain",
-          "author": "Emanuel Demetrescu",
-          "orcid": "0000-0002-5065-7970",
-          "date": "2026-12-29",
-          "transient": false
-        }
-      ],
-      "source_list": {
-        "code": "2.33",
-        "name": "Colore materiali litici",
-        "open": true
-      }
-    },
     "taglio_p": {
       "hypothesis": "PropertyNode (del componente pietra) · quale (manca) · crm:P32_used_general_technique → crm:E55_Type",
       "notes": [
@@ -2718,166 +2827,6 @@
       "source_list": {
         "code": "2.34",
         "name": "Taglio",
-        "open": true
-      }
-    },
-    "posa_opera_p": {
-      "hypothesis": "PropertyNode (del componente pietra) · quale arrangement · crm:P2_has_type → crm:E55_Type",
-      "notes": [
-        {
-          "text": "«Modo in cui sono messi in opera gli elementi in pietra (corsi regolari, irregolari, alternati…). Solo per USM.» Uso: Si sceglie dalla tendina o si scrive. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
-          "status": "certain",
-          "author": "MICRO-PT94 (Claude Code, for E.D.)",
-          "date": "2026-12-22",
-          "transient": false
-        },
-        {
-          "text": "A quale of a COMPONENT of the masonry (the binder, the brick, the stone), not of the unit: written on the unit it would be confused with the unit's own quale. Needs a way to say the component (E.D.).",
-          "status": "uncertain",
-          "author": "MICRO-PT68 (Claude Code, for E.D.)",
-          "date": "2026-12-18",
-          "transient": true
-        },
-        {
-          "text": "1.6.12 (MICRO-PYA1): non mappato, non bloccante.",
-          "status": "certain",
-          "author": "Emanuel Demetrescu",
-          "orcid": "0000-0002-5065-7970",
-          "date": "2026-12-29",
-          "transient": false
-        }
-      ],
-      "source_list": {
-        "code": "2.35",
-        "name": "Posa opera materiali litici",
-        "open": true
-      }
-    },
-    "inerti_usm": {
-      "hypothesis": "PropertyNode (del componente legante) · quale material_type · crm:P45_consists_of → crm:E57_Material",
-      "notes": [
-        {
-          "text": "«Inerti presenti nel legante (sabbia, ghiaino…). Solo per USM.» Uso: Si sceglie dalla tendina o si scrive. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
-          "status": "certain",
-          "author": "MICRO-PT94 (Claude Code, for E.D.)",
-          "date": "2026-12-22",
-          "transient": false
-        },
-        {
-          "text": "A quale of a COMPONENT of the masonry (the binder, the brick, the stone), not of the unit: written on the unit it would be confused with the unit's own quale. Needs a way to say the component (E.D.).",
-          "status": "uncertain",
-          "author": "MICRO-PT68 (Claude Code, for E.D.)",
-          "date": "2026-12-18",
-          "transient": true
-        },
-        {
-          "text": "1.6.12 (MICRO-PYA1): non mappato, non bloccante.",
-          "status": "certain",
-          "author": "Emanuel Demetrescu",
-          "orcid": "0000-0002-5065-7970",
-          "date": "2026-12-29",
-          "transient": false
-        }
-      ],
-      "source_list": {
-        "code": "2.39",
-        "name": "Inerti",
-        "open": true
-      }
-    },
-    "tipo_legante_usm": {
-      "hypothesis": "PropertyNode (del componente legante) · quale material_type · crm:P45_consists_of → crm:E57_Material",
-      "notes": [
-        {
-          "text": "«Tipo di legante (malta di calce, argilla, legante assente…). Solo per USM.» Uso: Si sceglie dalla tendina o si scrive. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
-          "status": "certain",
-          "author": "MICRO-PT94 (Claude Code, for E.D.)",
-          "date": "2026-12-22",
-          "transient": false
-        },
-        {
-          "text": "A quale of a COMPONENT of the masonry (the binder, the brick, the stone), not of the unit: written on the unit it would be confused with the unit's own quale. Needs a way to say the component (E.D.).",
-          "status": "uncertain",
-          "author": "MICRO-PT68 (Claude Code, for E.D.)",
-          "date": "2026-12-18",
-          "transient": true
-        },
-        {
-          "text": "1.6.12 (MICRO-PYA1): non mappato, non bloccante.",
-          "status": "certain",
-          "author": "Emanuel Demetrescu",
-          "orcid": "0000-0002-5065-7970",
-          "date": "2026-12-29",
-          "transient": false
-        }
-      ],
-      "source_list": {
-        "code": "2.40",
-        "name": "Tipologia legante",
-        "open": true
-      }
-    },
-    "materiale_p": {
-      "hypothesis": "PropertyNode (del componente pietra) · quale material_type · crm:P45_consists_of → crm:E57_Material",
-      "notes": [
-        {
-          "text": "«Tipo di pietra usata nella muratura (tufo, calcare, arenaria…). Solo per USM.» Uso: Si sceglie dalla tendina o si scrive. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
-          "status": "certain",
-          "author": "MICRO-PT94 (Claude Code, for E.D.)",
-          "date": "2026-12-22",
-          "transient": false
-        },
-        {
-          "text": "A quale of a COMPONENT of the masonry (the binder, the brick, the stone), not of the unit: written on the unit it would be confused with the unit's own quale. Needs a way to say the component (E.D.).",
-          "status": "uncertain",
-          "author": "MICRO-PT68 (Claude Code, for E.D.)",
-          "date": "2026-12-18",
-          "transient": true
-        },
-        {
-          "text": "1.6.12 (MICRO-PYA1): non mappato, non bloccante.",
-          "status": "certain",
-          "author": "Emanuel Demetrescu",
-          "orcid": "0000-0002-5065-7970",
-          "date": "2026-12-29",
-          "transient": false
-        }
-      ],
-      "source_list": {
-        "code": "2.30",
-        "name": "Materiali litici",
-        "open": true
-      }
-    },
-    "consistenza_p": {
-      "hypothesis": "PropertyNode (del componente pietra) · quale texture · crm:P2_has_type → crm:E55_Type",
-      "notes": [
-        {
-          "text": "«Consistenza (durezza) della pietra. Solo per USM.» Uso: Si sceglie dalla tendina o si scrive. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
-          "status": "certain",
-          "author": "MICRO-PT94 (Claude Code, for E.D.)",
-          "date": "2026-12-22",
-          "transient": false
-        },
-        {
-          "text": "A quale of a COMPONENT of the masonry (the binder, the brick, the stone), not of the unit: written on the unit it would be confused with the unit's own quale. Needs a way to say the component (E.D.).",
-          "status": "uncertain",
-          "author": "MICRO-PT68 (Claude Code, for E.D.)",
-          "date": "2026-12-18",
-          "transient": true
-        },
-        {
-          "text": "1.6.12 (MICRO-PYA1): non mappato, non bloccante.",
-          "status": "certain",
-          "author": "Emanuel Demetrescu",
-          "orcid": "0000-0002-5065-7970",
-          "date": "2026-12-29",
-          "transient": false
-        }
-      ],
-      "source_list": {
-        "code": "2.31",
-        "name": "Consistenza materiali litici",
         "open": true
       }
     },

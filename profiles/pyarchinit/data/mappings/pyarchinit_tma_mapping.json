@@ -1,7 +1,7 @@
 {
   "name": "pyArchInit bags (TMA)",
   "description": "tma_materiali_archeologici → FindsBagNode, collected_from its unit; the finds it holds are taken_out_of it. Its counts are in pyarchinit_tma_ripetibili_mapping (MICRO-PYA2, E.D. 29 Dec 2026).",
-  "version": "1.6.17",
+  "version": "1.6.18",
   "table_settings": {
     "format_type": "sqlite",
     "table_name": "tma_materiali_archeologici",

@@ -1,7 +1,7 @@
 {
   "name": "pyArchInit expenses",
   "description": "budget_table → crm:E96_Purchase, an expense that was made, part of the study (P9), with its amount (P179, E97) and its currency (P180, E98). What was only planned has no class in CIDOC and stays in the database (MICRO-PYA2, E.D. 29 Dec 2026).",
-  "version": "1.6.17",
+  "version": "1.6.18",
   "table_settings": {
     "format_type": "sqlite",
     "table_name": "budget_table",

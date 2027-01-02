@@ -1,7 +1,7 @@
 {
   "name": "pyArchInit finds",
   "description": "inventario_materiali_table → SpecialFindUnit with the light field sheet (the minimum fields of the ICCD RA sheet), part of its unit (MICRO-PYA2, E.D. 29 Dec 2026).",
-  "version": "1.6.17",
+  "version": "1.6.18",
   "table_settings": {
     "format_type": "sqlite",
     "table_name": "inventario_materiali_table",

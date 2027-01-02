@@ -1,7 +1,7 @@
 {
   "name": "pyArchInit individuals: the persons (draft)",
   "description": "DRAFT, not decided (proposal of E.D., MICRO-PYA6, 29 Dec 2026). individui_table read a second time → crm:E21_Person, who the remains were, with sex and class of age. To be read after pyarchinit_individui_mapping, in the same graph.",
-  "version": "1.6.17",
+  "version": "1.6.18",
   "table_settings": {
     "format_type": "sqlite",
     "table_name": "individui_table",
