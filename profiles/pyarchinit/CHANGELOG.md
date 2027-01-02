@@ -8,6 +8,7 @@ E.D.'s decisions on the sheet of the walls (his answer on PR 2, MICRO-PYA12/13).
   told apart by their definition. Fifteen columns that stayed in the database now travel,
   and `spessore_usm`, which was on the wall, is the thickness of the binder.
 - **`altezza_max` is the thickness** of the unit, as its label says.
+  **`altezza_min`** is its lower limit (proposal, to validate): one value with its limits.
 - **`lunghezza_usm` and `altezza_usm`** are the length and the height of a wall, read on a
   USM only.
 - **`soprintendenza`** carried out the excavation: a group, `P14` from the act.

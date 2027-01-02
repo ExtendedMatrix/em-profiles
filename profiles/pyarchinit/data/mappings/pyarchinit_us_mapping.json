@@ -461,9 +461,9 @@
     },
     "altezza_min": {
       "node_type": "PropertyNode",
-      "property_name": "Height",
+      "property_name": "Thickness",
       "range_limit": "min",
-      "display_name": "Height (min)",
+      "display_name": "Thickness (min)",
       "notes": [
         {
           "text": "«Altezza (o spessore) minima dell'unità.» Uso: Si scrive un numero con il punto decimale; il plugin controlla che sia un numero. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
@@ -473,19 +473,18 @@
           "transient": false
         },
         {
-          "text": "1.6.12 (MICRO-PYA1): minimum and maximum height are ONE value with its limits (PropertyNode height, range min/max); the minimum alone, the maximum alone or both are admitted.",
-          "status": "certain",
-          "author": "Emanuel Demetrescu",
-          "orcid": "0000-0002-5065-7970",
-          "date": "2026-12-29",
-          "transient": false
+          "text": "1.6.18: proposal. The dictionary says «Altezza (o spessore) minima»: with altezza_max on the thickness it is its lower limit, ONE value with its limits. Left on height, on a USM it has the same quale as altezza_usm, and an emptied table does not get it back.",
+          "status": "to_validate",
+          "author": "Enzo Cocca",
+          "date": "2027-01-02",
+          "transient": true
         }
       ]
     },
     "altezza_max": {
       "node_type": "PropertyNode",
       "property_name": "Thickness",
-      "display_name": "Thickness",
+      "display_name": "Thickness (max)",
       "notes": [
         {
           "text": "«Spessore dell'unità (nella scheda si chiama «Spessore»; la colonna conserva il nome storico di altezza massima).» Uso: Si scrive un numero con il punto decimale; il plugin controlla che sia un numero. (dizionario dei campi pyArchInit, E. Cocca, 2026)",
@@ -502,7 +501,8 @@
           "date": "2027-01-02",
           "transient": false
         }
-      ]
+      ],
+      "range_limit": "max"
     },
     "profondita_max": {
       "node_type": "PropertyNode",
