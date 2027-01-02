@@ -4,7 +4,7 @@
   "iri": "https://w3id.org/extendedmatrix/profile/pyarchinit",
   "name": "pyarchinit",
   "prefix": "pyarchinit",
-  "version": "0.6.0",
+  "version": "0.7.0",
   "lifecycle": "proposed",
   "scope": "project",
   "title": {

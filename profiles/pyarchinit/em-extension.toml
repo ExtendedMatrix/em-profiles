@@ -1,6 +1,6 @@
 schema_version = "1.0.0"
 id = "pyarchinit"
-version = "0.6.0"
+version = "0.7.0"
 name = "pyArchInit"
 tagline = "The sheets of pyArchInit into EM, and back"
 maintainer = "Enzo Cocca (pyArchInit), Emanuel Demetrescu (CNR-ISPC)"
@@ -12,7 +12,7 @@ type = "community-package"
 core = { em = ">=1.6,<1.7" }
 
 [data]
-version = "0.6.0"
+version = "0.7.0"
 root = "data/"
 profile = "profile.json"
 

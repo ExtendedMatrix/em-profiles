@@ -25,7 +25,7 @@ def test_the_mapping_is_1_6_15_and_keeps_the_contract():
     from s3dgraphy.mappings import annotations, contract
     from s3dgraphy.mappings.authoring import validate_mapping
     m = _json(MAPPING)
-    assert m["version"] == "1.6.16" and m["version_equivalences"] == {"1.7.0": "1.6.11"}
+    assert m["version"] == "1.6.17" and m["version_equivalences"] == {"1.7.0": "1.6.11"}
     assert contract.validate_file(str(MAPPING))["ok"]
     assert validate_mapping(m)["ok"] and annotations.check_notes(m) == []
 
@@ -205,6 +205,12 @@ def test_the_curator_s_answers_stand_beside_their_questions():
                     and any("question for E. Cocca" in n["text"] for n in col["notes"]):
                 assert any(n["text"].startswith("Answer of the curator") and n["author"] == "Enzo Cocca"
                            for n in col["notes"]), (path.name, name)
+
+
+def test_a_grave_is_linked_to_the_remains_of_its_individual():
+    link = _cols("tomba", "drafts")["nr_individuo"]["row_link"]
+    assert (link["mapping"], link["target_column"]) == ("pyarchinit_individui_mapping", "nr_individuo")
+    assert link["match"] == {"sito": "sito"}
 
 
 def test_the_drafts_follow_the_decisions():

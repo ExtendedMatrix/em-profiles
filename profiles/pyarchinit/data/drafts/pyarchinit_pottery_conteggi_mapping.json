@@ -1,7 +1,7 @@
 {
   "name": "pyArchInit counts of the pottery (draft)",
   "description": "DRAFT, not decided (MICRO-PYA6, E.D. 29 Dec 2026). pottery_table read a second time → a count of the group of its row, as those of the bags (TMA): the class, the typology, the part, the number, each apart. To be read after pyarchinit_pottery_mapping, in the same graph.",
-  "version": "1.6.16",
+  "version": "1.6.17",
   "table_settings": {
     "format_type": "sqlite",
     "table_name": "pottery_table",
@@ -53,6 +53,13 @@
           "author": "Emanuel Demetrescu",
           "orcid": "0000-0002-5065-7970",
           "date": "2026-12-29",
+          "transient": true
+        },
+        {
+          "text": "Answer of the curator: confirmed: one count for each row.",
+          "status": "certain",
+          "author": "Enzo Cocca",
+          "date": "2026-12-30",
           "transient": false
         }
       ]
@@ -74,7 +81,7 @@
           "author": "Emanuel Demetrescu",
           "orcid": "0000-0002-5065-7970",
           "date": "2026-12-29",
-          "transient": false
+          "transient": true
         },
         {
           "text": "1.6.15 (MICRO-PYA6), question for E. Cocca: is a row one sherd or a GROUP of sherds (qty)? The dictionary says «del frammento o del gruppo ceramico», and in the example database six rows in ten have qty over 1. ",
@@ -128,6 +135,13 @@
           "author": "Emanuel Demetrescu",
           "orcid": "0000-0002-5065-7970",
           "date": "2026-12-29",
+          "transient": true
+        },
+        {
+          "text": "Answer of the curator: confirmed. Pietra stays a word until em-find-class has a stone.",
+          "status": "certain",
+          "author": "Enzo Cocca",
+          "date": "2026-12-30",
           "transient": false
         }
       ]
@@ -183,6 +197,12 @@
             "label": "Terra sigillata",
             "lang": "it",
             "vocabulary": "pyarchinit-tma"
+          },
+          "Grezza": {
+            "concept": "https://w3id.org/extendedmatrix/vocab/pyarchinit/tma/10.11/cgr",
+            "label": "Ceramica grezza",
+            "lang": "it",
+            "vocabulary": "pyarchinit-tma"
           }
         }
       },
@@ -205,6 +225,13 @@
           "author": "Emanuel Demetrescu",
           "orcid": "0000-0002-5065-7970",
           "date": "2026-12-29",
+          "transient": true
+        },
+        {
+          "text": "Answer of the curator: the class of the pottery. The grade (fine, medium, coarse) is already said by fabric, list 11.1. The mapping goes on reading both, so a sheet that says Fine, Media or Grossa loses nothing. From the next version of pyArchInit the list 11.6 of the example database holds classes: Fine, Grezza, Comune, Da fuoco, Terra sigillata, Vernice nera, Invetriata, Ingobbiata, Maiolica. «Grezza» takes the concept «Ceramica grezza» of the TMA list 10.11, as Maiolica and Invetriata do; «Ingobbiata» has no concept yet and stays the type of the group.",
+          "status": "certain",
+          "author": "Enzo Cocca",
+          "date": "2026-12-30",
           "transient": false
         }
       ]
@@ -275,6 +302,13 @@
           "author": "Emanuel Demetrescu",
           "orcid": "0000-0002-5065-7970",
           "date": "2026-12-29",
+          "transient": true
+        },
+        {
+          "text": "Answer of the curator: confirmed. Labbro is not joined to Orlo, nor Piede to Fondo: the list keeps them apart. Neck, lip, spout and foot are missing in em-find-part.",
+          "status": "certain",
+          "author": "Enzo Cocca",
+          "date": "2026-12-30",
           "transient": false
         }
       ]

@@ -1,7 +1,7 @@
 {
   "name": "pyArchInit finds",
   "description": "inventario_materiali_table → SpecialFindUnit with the light field sheet (the minimum fields of the ICCD RA sheet), part of its unit (MICRO-PYA2, E.D. 29 Dec 2026).",
-  "version": "1.6.16",
+  "version": "1.6.17",
   "table_settings": {
     "format_type": "sqlite",
     "table_name": "inventario_materiali_table",
@@ -339,6 +339,13 @@
           "author": "Emanuel Demetrescu",
           "orcid": "0000-0002-5065-7970",
           "date": "2026-12-29",
+          "transient": true
+        },
+        {
+          "text": "Answer of the curator: confirmed. «Diametro» here is the diameter of the find; the rim has its own column.",
+          "status": "certain",
+          "author": "Enzo Cocca",
+          "date": "2026-12-30",
           "transient": false
         }
       ]
@@ -381,6 +388,13 @@
           "author": "Emanuel Demetrescu",
           "orcid": "0000-0002-5065-7970",
           "date": "2026-12-29",
+          "transient": true
+        },
+        {
+          "text": "Answer of the curator: confirmed. The diameter of the rim, in centimetres, is not the diameter of the find.",
+          "status": "certain",
+          "author": "Enzo Cocca",
+          "date": "2026-12-30",
           "transient": false
         }
       ]

@@ -1,7 +1,7 @@
 {
   "name": "pyArchInit topographic units",
   "description": "ut_table → TopographicUnitNode, the unit of a surface survey (MICRO-PYA2, E.D. 29 Dec 2026).",
-  "version": "1.6.16",
+  "version": "1.6.17",
   "table_settings": {
     "format_type": "sqlite",
     "table_name": "ut_table",

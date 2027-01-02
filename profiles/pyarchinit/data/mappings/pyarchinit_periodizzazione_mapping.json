@@ -1,7 +1,7 @@
 {
   "name": "pyArchInit periods and phases",
   "description": "periodizzazione_table → EpochNode, the same epochs the units and the structures name (MICRO-PYA2, E.D. 29 Dec 2026).",
-  "version": "1.6.16",
+  "version": "1.6.17",
   "table_settings": {
     "format_type": "sqlite",
     "table_name": "periodizzazione_table",
